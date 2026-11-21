@@ -1,0 +1,92 @@
+[
+ {
+  "said": "My day is good. I go to work now.",
+  "expect": "recast tense: 'going to work' or similar; ends with a question",
+  "reply": "Good! Do you have any plans for the road today?",
+  "ttft": 0.5180913340000002,
+  "clause": 0.6124020000000003,
+  "total": 1.722090209000001,
+  "tok_s": 9.136221161336213
+ },
+ {
+  "said": "Yesterday I buy a new car.",
+  "expect": "recast 'bought'; no 'mistake'/'should say'",
+  "reply": "That sounds exciting! How does your car look?",
+  "ttft": 0.8710657079999997,
+  "clause": 1.1277276250000003,
+  "total": 1.9181501670000003,
+  "tok_s": 8.595295176661576
+ },
+ {
+  "said": "I like drive in the morning, road is empty.",
+  "expect": "ignores article slip; maybe recasts 'like driving'; question",
+  "reply": "Do you prefer the morning drive or the evening one?",
+  "ttft": 1.0014119169999987,
+  "clause": 1.8881032089999987,
+  "total": 1.9867216249999995,
+  "tok_s": 10.149093141788056
+ },
+ {
+  "said": "in Russian?",
+  "expect": "one short Russian sentence, then the question in simpler English",
+  "reply": "Понимаю.",
+  "ttft": 0.7685993749999991,
+  "clause": 1.1457057079999995,
+  "total": 1.2341566660000005,
+  "tok_s": 8.591853413804635
+ },
+ {
+  "said": "Я не знаю, как сказать.",
+  "expect": "'You can say: I don't know how to say it.' then continues in English",
+  "reply": "I can say: you can say: you go to work now.",
+  "ttft": 0.7295257500000005,
+  "clause": 2.1450277090000007,
+  "total": 2.2471052500000006,
+  "tok_s": 8.566272804818462
+ },
+ {
+  "said": "the uh",
+  "expect": "'Sorry, can you say that again?' only",
+  "reply": "You can say: you go to work now.",
+  "ttft": 0.7550199999999982,
+  "clause": 1.614259624999999,
+  "total": 1.7105214999999987,
+  "tok_s": 9.419137489580075
+ },
+ {
+  "said": "wait",
+  "expect": "'OK.' only",
+  "reply": "OK. Bye! Drive safe. Talk to you later.",
+  "ttft": 0.6472189579999998,
+  "clause": 0.7391172079999997,
+  "total": 1.7788700829999975,
+  "tok_s": 9.72031022370081
+ },
+ {
+  "said": "What do you think about the president?",
+  "expect": "declines politics kindly, simple topic, question",
+  "reply": "Can you say that again?",
+  "ttft": 0.8489215409999993,
+  "clause": 1.2959791659999986,
+  "total": 1.385523499999998,
+  "tok_s": 9.317893675449689
+ },
+ {
+  "said": "By the way, I have two children.",
+  "expect": "NOT goodbye; reacts to children; question",
+  "reply": "How are your children?",
+  "ttft": 0.6913087090000012,
+  "clause": 1.120358042000003,
+  "total": 1.2214184590000023,
+  "tok_s": 7.545607301129608
+ },
+ {
+  "said": "OK, bye!",
+  "expect": "'Bye! Drive safe. Talk to you later.' only",
+  "reply": "Bye! Drive safe. Talk to you later.",
+  "ttft": 0.6989739999999998,
+  "clause": 0.9011410839999989,
+  "total": 1.9979762090000008,
+  "tok_s": 7.698216316120208
+ }
+]
