@@ -15,7 +15,7 @@ Which glass treatment of the Player screen (controls + transcript panel) does th
 
 The user picked **variant A**: the system wallpaper shows through a translucent window with window blur, and selected items stay **solid BYD blue**. Decided on the car (DiLink 5.0) on 2026-11-21.
 
-- Prototype: branch `prototype/ui6-glass-player` (commit 0875397, throwaway, never merge). It adds `Ui6GlassPrototype.kt` and patches the theme. Car screenshots are in `.scratch/ui6-glass/prototype/` on that branch: A wallpaper+blur, B wallpaper no blur, C warm gradient, D grey gradient with the light selected style.
+- Prototype: branch `prototype/ui6-glass-player` (commit 0875397, throwaway, never merged; the branch was deleted on 2026-12-02). It added `Ui6GlassPrototype.kt` and patched the theme. Car screenshots are in `.scratch/ui6-glass/prototype/`: A wallpaper+blur, B wallpaper no blur, C warm gradient, D grey gradient with the light selected style.
 - How A works: the theme sets `windowIsTranslucent`, a transparent `windowBackground` and `windowShowWallpaper`. On API 31+ it calls `window.setBackgroundBlurRadius(60)`. This works on the car with the BYD live wallpaper, so the app's background follows the wallpaper the way UI6's own screens do.
 - Tokens used, which held up on the car:
   - glass buttons and the transcript panel are white 10 %;
