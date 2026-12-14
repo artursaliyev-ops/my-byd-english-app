@@ -1,0 +1,801 @@
+{
+ "id": "III_23",
+ "cut_start": 19.14,
+ "unsure": [
+  {
+   "action": "unsure",
+   "start": 869.94,
+   "end": 871.02,
+   "lang": "en",
+   "text": "Muchas gracias!"
+  }
+ ],
+ "lines": [
+  {
+   "start": 22.44,
+   "end": 28.24,
+   "ru": "23-й урок третьего уровня американского английского языка по методу доктора Пимпслера.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili, uchinchi daraja. Yigirma uchinchi dars."
+  },
+  {
+   "start": 30.44,
+   "end": 34.96,
+   "ru": "Вы услышите слово French. Это означает французский.",
+   "uz": "Siz French soʻzini eshitasiz. Bu «fransuzcha» degani."
+  },
+  {
+   "start": 98.68,
+   "end": 100.76,
+   "ru": "В субботу я ездил в Филадельфию.",
+   "uz": "Shanba kuni men Filadelfiyaga bordim."
+  },
+  {
+   "start": 112.12,
+   "end": 116.32,
+   "ru": "Вы провели там день. Скажите буквально, я уезжал на день.",
+   "uz": "Siz u yerda bir kun boʻldingiz. Soʻzma-soʻz ayting: men bir kunga bordim."
+  },
+  {
+   "start": 134.02,
+   "end": 135.22,
+   "ru": "Я ходил в музей.",
+   "uz": "Men muzeyga bordim."
+  },
+  {
+   "start": 143.92,
+   "end": 145.56,
+   "ru": "И обедал с одним приятелем.",
+   "uz": "Va bir doʻstim bilan tushlik qildim."
+  },
+  {
+   "start": 159.92,
+   "end": 161.84,
+   "ru": "Она говорит с вопросительной интонацией.",
+   "uz": "U ayol savol ohangida gapiradi."
+  },
+  {
+   "start": 162.32,
+   "end": 163.62,
+   "ru": "Вы ездили на один день?",
+   "uz": "Siz bir kunga bordingizmi?"
+  },
+  {
+   "start": 170.88,
+   "end": 172.76,
+   "ru": "Да, я часто езжу в Филадельфию.",
+   "uz": "Ha, men Filadelfiyaga tez-tez boraman."
+  },
+  {
+   "start": 183.9,
+   "end": 185.62,
+   "ru": "Обычно я езжу на поезде.",
+   "uz": "Odatda men poyezdda boraman."
+  },
+  {
+   "start": 207.84,
+   "end": 210.12,
+   "ru": "Но на этот раз я ездил на машине.",
+   "uz": "Lekin bu safar mashinada bordim."
+  },
+  {
+   "start": 218.64,
+   "end": 219.96,
+   "ru": "Было много транспорта.",
+   "uz": "Yoʻlda mashina koʻp edi."
+  },
+  {
+   "start": 227.9,
+   "end": 229.14,
+   "ru": "Особенно на шоссе",
+   "uz": "Ayniqsa katta yoʻlda."
+  },
+  {
+   "start": 240.74,
+   "end": 243.62,
+   "ru": "Ограничение скорости 55 миль в час",
+   "uz": "Tezlik chegarasi soatiga ellik besh mil."
+  },
+  {
+   "start": 256.0,
+   "end": 257.84,
+   "ru": "Но большинство людей ездят быстрее.",
+   "uz": "Lekin koʻpchilik tezroq haydaydi."
+  },
+  {
+   "start": 268.68,
+   "end": 270.28,
+   "ru": "— Я знаю, мне нравится водить.",
+   "uz": "Bilaman, menga mashina haydash yoqadi."
+  },
+  {
+   "start": 281.04,
+   "end": 282.2,
+   "ru": "Когда машин немного.",
+   "uz": "Yoʻlda mashina koʻp boʻlmaganda."
+  },
+  {
+   "start": 291.36,
+   "end": 294.6,
+   "ru": "Но обычно машин много. Будьте внимательны к порядку слов.",
+   "uz": "Lekin odatda yoʻlda mashina koʻp boʻladi. Soʻz tartibiga eʼtibor bering."
+  },
+  {
+   "start": 305.94,
+   "end": 306.98,
+   "ru": "Особенно утром.",
+   "uz": "Ayniqsa ertalab."
+  },
+  {
+   "start": 315.76,
+   "end": 318.3,
+   "ru": "Какое ограничение скорости в Мексике?",
+   "uz": "Meksikada tezlik chegarasi qancha?"
+  },
+  {
+   "start": 328.18,
+   "end": 328.8,
+   "ru": "на шоссе.",
+   "uz": "Katta yoʻlda."
+  },
+  {
+   "start": 336.32,
+   "end": 338.24,
+   "ru": "Около 60 миль в час.",
+   "uz": "Soatiga taxminan oltmish mil."
+  },
+  {
+   "start": 349.7,
+   "end": 351.64,
+   "ru": "Но обычно люди ездят быстрее.",
+   "uz": "Lekin odamlar odatda tezroq haydaydi."
+  },
+  {
+   "start": 379.9,
+   "end": 381.92,
+   "ru": "Я слышала, что вы скоро уезжаете.",
+   "uz": "Eshitishimcha, siz yaqinda joʻnab ketar ekansiz."
+  },
+  {
+   "start": 382.14,
+   "end": 382.56,
+   "ru": "Слушайте.",
+   "uz": "Tinglang."
+  },
+  {
+   "start": 388.04,
+   "end": 388.96,
+   "ru": "Я слышала.",
+   "uz": "Men eshitdim."
+  },
+  {
+   "start": 402.72,
+   "end": 404.88,
+   "ru": "Я слышала, что вы уезжаете.",
+   "uz": "Eshitishimcha, siz joʻnab ketar ekansiz."
+  },
+  {
+   "start": 438.22,
+   "end": 441.26,
+   "ru": "Вы уже использовали слово that ранее.",
+   "uz": "Siz that soʻzini avval ham ishlatgansiz."
+  },
+  {
+   "start": 441.66,
+   "end": 446.88,
+   "ru": "Это слово часто опускается, однако используйте его после I heard.",
+   "uz": "Bu soʻz koʻpincha tushirib qoldiriladi, lekin I heard dan keyin uni ishlating."
+  },
+  {
+   "start": 447.32,
+   "end": 450.8,
+   "ru": "Сейчас скажите, я слышала, что вы скоро уезжаете.",
+   "uz": "Endi ayting: eshitishimcha, siz yaqinda joʻnab ketar ekansiz."
+  },
+  {
+   "start": 469.72,
+   "end": 472.28,
+   "ru": "Я слышала, что вы уезжаете в Коста-Рику.",
+   "uz": "Eshitishimcha, siz Kosta-Rikaga joʻnab ketar ekansiz."
+  },
+  {
+   "start": 482.9,
+   "end": 485.06,
+   "ru": "Да, совершенно верно.",
+   "uz": "Ha, toʻgʻri."
+  },
+  {
+   "start": 495.34,
+   "end": 499.04,
+   "ru": "Мне сказали об этом только вчера. Помните о порядке слов.",
+   "uz": "Menga buni faqat kecha aytishdi. Soʻz tartibini unutmang."
+  },
+  {
+   "start": 523.1,
+   "end": 525.3,
+   "ru": "Наш проект.",
+   "uz": "Bizning loyihamiz."
+  },
+  {
+   "start": 534.86,
+   "end": 537.6,
+   "ru": "Наш проект здесь завершен.",
+   "uz": "Bu yerdagi loyihamiz tugadi."
+  },
+  {
+   "start": 555.92,
+   "end": 558.56,
+   "ru": "Мой следующий проект будет в Коста-Рике.",
+   "uz": "Mening keyingi loyiham Kosta-Rikada."
+  },
+  {
+   "start": 573.76,
+   "end": 575.38,
+   "ru": "Мне сказали только вчера.",
+   "uz": "Menga faqat kecha aytishdi."
+  },
+  {
+   "start": 585.32,
+   "end": 586.52,
+   "ru": "Я этого не знала.",
+   "uz": "Men buni bilmagan edim."
+  },
+  {
+   "start": 598.46,
+   "end": 599.72,
+   "ru": "До вчерашнего дня.",
+   "uz": "Kechagacha."
+  },
+  {
+   "start": 611.44,
+   "end": 612.44,
+   "ru": "Я тоже не знал.",
+   "uz": "Men ham bilmagan edim."
+  },
+  {
+   "start": 623.86,
+   "end": 624.74,
+   "ru": "Я слышала.",
+   "uz": "Men eshitdim."
+  },
+  {
+   "start": 633.14,
+   "end": 635.92,
+   "ru": "Я слышала, что Роберто тоже уезжает.",
+   "uz": "Eshitishimcha, Roberto ham joʻnab ketar ekan."
+  },
+  {
+   "start": 653.24,
+   "end": 655.32,
+   "ru": "Да, наш здешний проект завершен.",
+   "uz": "Ha, bu yerdagi loyihamiz tugadi."
+  },
+  {
+   "start": 667.24,
+   "end": 668.7,
+   "ru": "Он возвращается в Мексику.",
+   "uz": "U Meksikaga qaytyapti."
+  },
+  {
+   "start": 669.06,
+   "end": 670.46,
+   "ru": "Он возвращается.",
+   "uz": "U qaytyapti."
+  },
+  {
+   "start": 690.18,
+   "end": 692.28,
+   "ru": "Back означает назад.",
+   "uz": "Back «orqaga» degani."
+  },
+  {
+   "start": 692.58,
+   "end": 693.72,
+   "ru": "Вы можете сказать...",
+   "uz": "Mana bunday deyishingiz mumkin:"
+  },
+  {
+   "start": 696.66,
+   "end": 699.34,
+   "ru": "В дальнейшем употребляйте going back.",
+   "uz": "Bundan keyin going back deb ayting."
+  },
+  {
+   "start": 699.88,
+   "end": 703.38,
+   "ru": "Сейчас попробуйте сказать, он возвращается в Мексику.",
+   "uz": "Endi aytib koʻring: u Meksikaga qaytyapti."
+  },
+  {
+   "start": 714.22,
+   "end": 716.48,
+   "ru": "Я слышал, что он возвращается в Мексику.",
+   "uz": "Eshitishimcha, u Meksikaga qaytar ekan."
+  },
+  {
+   "start": 729.8,
+   "end": 731.02,
+   "ru": "Я этого не знала.",
+   "uz": "Men buni bilmagan edim."
+  },
+  {
+   "start": 737.96,
+   "end": 738.68,
+   "ru": "И я тоже.",
+   "uz": "Men ham."
+  },
+  {
+   "start": 749.54,
+   "end": 752.54,
+   "ru": "Сейчас вы добавляете «до этого утра».",
+   "uz": "Endi siz «bugun ertalabgacha» deb qoʻshasiz."
+  },
+  {
+   "start": 784.5,
+   "end": 787.2,
+   "ru": "Он возвращается на следующей неделе.",
+   "uz": "U keyingi hafta qaytadi."
+  },
+  {
+   "start": 796.34,
+   "end": 799.3,
+   "ru": "Теперь представьте, что вы Роберто Сентено.",
+   "uz": "Endi oʻzingizni Roberto Senteno deb tasavvur qiling."
+  },
+  {
+   "start": 799.64,
+   "end": 802.32,
+   "ru": "Коллега пригласил вас к себе домой на ужин.",
+   "uz": "Hamkasbingiz sizni uyiga kechki ovqatga taklif qildi."
+  },
+  {
+   "start": 802.74,
+   "end": 804.58,
+   "ru": "Его жена открывает дверь.",
+   "uz": "Eshikni uning xotini ochadi."
+  },
+  {
+   "start": 805.2,
+   "end": 807.96,
+   "ru": "Вы приветствуете ее и дарите цветы.",
+   "uz": "Siz u bilan salomlashib, gul sovgʻa qilasiz."
+  },
+  {
+   "start": 808.48,
+   "end": 810.96,
+   "ru": "Она говорит, какие красивые цветы.",
+   "uz": "U ayol «Qanday chiroyli gullar!» deydi."
+  },
+  {
+   "start": 811.6,
+   "end": 813.3,
+   "ru": "Сначала скажите, цветы.",
+   "uz": "Avval ayting: gullar."
+  },
+  {
+   "start": 826.76,
+   "end": 828.68,
+   "ru": "Какие красивые цветы!",
+   "uz": "Qanday chiroyli gullar!"
+  },
+  {
+   "start": 853.5,
+   "end": 857.44,
+   "ru": "Какие красивые цветы! Большое спасибо!",
+   "uz": "Qanday chiroyli gullar! Katta rahmat!"
+  },
+  {
+   "start": 882.42,
+   "end": 884.52,
+   "ru": "Пожалуйста, проходите и садитесь.",
+   "uz": "Marhamat, kiring, oʻtiring."
+  },
+  {
+   "start": 894.2,
+   "end": 896.02,
+   "ru": "Какие красивые цветы!",
+   "uz": "Qanday chiroyli gullar!"
+  },
+  {
+   "start": 905.2,
+   "end": 906.2,
+   "ru": "Мой муж наверху.",
+   "uz": "Erim yuqori qavatda."
+  },
+  {
+   "start": 935.74,
+   "end": 936.54,
+   "ru": "наверху.",
+   "uz": "yuqori qavatda."
+  },
+  {
+   "start": 941.92,
+   "end": 943.38,
+   "ru": "Мой муж наверху.",
+   "uz": "Erim yuqori qavatda."
+  },
+  {
+   "start": 961.18,
+   "end": 962.38,
+   "ru": "Мой муж наверху.",
+   "uz": "Erim yuqori qavatda."
+  },
+  {
+   "start": 971.06,
+   "end": 971.76,
+   "ru": "С детьми.",
+   "uz": "Bolalar bilan."
+  },
+  {
+   "start": 982.38,
+   "end": 983.4,
+   "ru": "Он будет здесь.",
+   "uz": "U shu yerda boʻladi."
+  },
+  {
+   "start": 992.3,
+   "end": 993.42,
+   "ru": "Через несколько минут.",
+   "uz": "Bir necha daqiqadan keyin."
+  },
+  {
+   "start": 999.64,
+   "end": 1001.2,
+   "ru": "Вам бы хотелось бокал вина?",
+   "uz": "Bir qadah vino ichishni xohlaysizmi?"
+  },
+  {
+   "start": 1008.8,
+   "end": 1009.42,
+   "ru": "Или пива?",
+   "uz": "Yoki pivomi?"
+  },
+  {
+   "start": 1017.72,
+   "end": 1022.6,
+   "ru": "Используя some, спросите, или может быть немного минеральной воды?",
+   "uz": "some soʻzini ishlatib soʻrang: yoki balki ozgina mineral suvdir?"
+  },
+  {
+   "start": 1047.28,
+   "end": 1048.3,
+   "ru": "Я думала...",
+   "uz": "Men oʻylagandim..."
+  },
+  {
+   "start": 1056.92,
+   "end": 1059.26,
+   "ru": "Я думала, что большинство мексиканцев.",
+   "uz": "Men koʻpchilik meksikaliklar, deb oʻylagandim..."
+  },
+  {
+   "start": 1073.88,
+   "end": 1077.6,
+   "ru": "Я думала, что большинство мексиканцев предпочитают красное вино.",
+   "uz": "Men koʻpchilik meksikaliklar qizil vinoni afzal koʻradi, deb oʻylagandim."
+  },
+  {
+   "start": 1104.4,
+   "end": 1105.96,
+   "ru": "Мой муж все еще наверху.",
+   "uz": "Erim hali ham yuqori qavatda."
+  },
+  {
+   "start": 1120.66,
+   "end": 1123.6,
+   "ru": "Я принесу ваше вино. Слушайте и повторяйте.",
+   "uz": "Men vinongizni olib kelaman. Tinglang va takrorlang."
+  },
+  {
+   "start": 1143.48,
+   "end": 1149.72,
+   "ru": "Вы уже использовали слово get для того, чтобы спросить, как добраться до какого-либо места.",
+   "uz": "Siz get soʻzini biror joyga qanday borishni soʻrash uchun ishlatgansiz."
+  },
+  {
+   "start": 1150.02,
+   "end": 1153.52,
+   "ru": "Get в данном случае имеет значение принести.",
+   "uz": "Bu yerda get «olib kelmoq» maʼnosini bildiradi."
+  },
+  {
+   "start": 1153.94,
+   "end": 1156.32,
+   "ru": "Скажите, я принесу вам вино.",
+   "uz": "Ayting: men vinongizni olib kelaman."
+  },
+  {
+   "start": 1163.94,
+   "end": 1165.26,
+   "ru": "Она приносит вино.",
+   "uz": "U ayol vino olib keladi."
+  },
+  {
+   "start": 1165.66,
+   "end": 1168.74,
+   "ru": "Затем говорит, спасибо еще раз за цветы.",
+   "uz": "Keyin aytadi: gullar uchun yana bir bor rahmat."
+  },
+  {
+   "start": 1177.68,
+   "end": 1179.58,
+   "ru": "Теперь она показывает вам дом.",
+   "uz": "Endi u sizga uyni koʻrsatadi."
+  },
+  {
+   "start": 1180.16,
+   "end": 1191.16,
+   "ru": "Как обычно в Соединенных Штатах, на заднем дворе дома есть небольшая площадка, покрытая зеленью, называемая «yard» и окруженная цветочным садом.",
+   "uz": "Qoʻshma Shtatlarda odatda uyning orqasida maysa bilan qoplangan kichik hovli boʻladi. U yard deb ataladi va atrofi gulzor bilan oʻralgan."
+  },
+  {
+   "start": 1191.5,
+   "end": 1195.26,
+   "ru": "Указывая на него, скажите «Какой красивый сад!»",
+   "uz": "Uni koʻrsatib, ayting: qanday chiroyli bogʻ!"
+  },
+  {
+   "start": 1207.46,
+   "end": 1209.0,
+   "ru": "Какой красивый сад!",
+   "uz": "Qanday chiroyli bogʻ!"
+  },
+  {
+   "start": 1220.86,
+   "end": 1223.6,
+   "ru": "Она говорит, да, мне нравятся цветы.",
+   "uz": "U ayol aytadi: ha, men gullarni yaxshi koʻraman."
+  },
+  {
+   "start": 1236.32,
+   "end": 1239.6,
+   "ru": "Сейчас приходит ее муж и извиняется за отсутствие.",
+   "uz": "Endi uning eri kelib, yoʻq boʻlgani uchun uzr soʻraydi."
+  },
+  {
+   "start": 1239.98,
+   "end": 1242.46,
+   "ru": "Как он скажет, я был наверху с детьми.",
+   "uz": "U «Men yuqorida bolalar bilan edim» deb qanday aytadi?"
+  },
+  {
+   "start": 1253.12,
+   "end": 1254.74,
+   "ru": "Я слышал, что ваш проект...",
+   "uz": "Eshitishimcha, sizning loyihangiz..."
+  },
+  {
+   "start": 1263.2,
+   "end": 1265.64,
+   "ru": "Я слышал, что ваш проект почти завершен.",
+   "uz": "Eshitishimcha, loyihangiz deyarli tugabdi."
+  },
+  {
+   "start": 1285.16,
+   "end": 1287.7,
+   "ru": "Я слышал, что ваш проект почти завершен.",
+   "uz": "Eshitishimcha, loyihangiz deyarli tugabdi."
+  },
+  {
+   "start": 1301.28,
+   "end": 1303.18,
+   "ru": "— Да, я возвращаюсь в Мексику.",
+   "uz": "Ha, men Meksikaga qaytyapman."
+  },
+  {
+   "start": 1320.06,
+   "end": 1321.18,
+   "ru": "На следующей неделе.",
+   "uz": "Keyingi hafta."
+  },
+  {
+   "start": 1328.0,
+   "end": 1329.38,
+   "ru": "Я этого не знал.",
+   "uz": "Men buni bilmagan edim."
+  },
+  {
+   "start": 1336.58,
+   "end": 1339.64,
+   "ru": "Сейчас его супруга видит, что ваш бокал пуст.",
+   "uz": "Endi uning xotini qadahingiz boʻsh ekanini koʻradi."
+  },
+  {
+   "start": 1340.06,
+   "end": 1344.14,
+   "ru": "Она спрашивает, я могу принести вам еще один бокал вина?",
+   "uz": "U soʻraydi: sizga yana bir qadah vino olib kelaymi?"
+  },
+  {
+   "start": 1370.86,
+   "end": 1373.38,
+   "ru": "Я могу принести вам еще один бокал вина.",
+   "uz": "Sizga yana bir qadah vino olib kelaymi?"
+  },
+  {
+   "start": 1383.6,
+   "end": 1386.6,
+   "ru": "А как она скажет, я принесу вам вина?",
+   "uz": "U «Men vinongizni olib kelaman» deb qanday aytadi?"
+  },
+  {
+   "start": 1400.48,
+   "end": 1405.56,
+   "ru": "Ее муж хочет пива. Попробуйте сказать, пожалуйста, принеси мне пиво.",
+   "uz": "Uning eri pivo xohlaydi. Aytib koʻring: iltimos, menga pivo olib kel."
+  },
+  {
+   "start": 1426.84,
+   "end": 1430.38,
+   "ru": "Сейчас хозяин дома спрашивает, по какой дороге вы ехали.",
+   "uz": "Endi uy egasi qaysi yoʻldan kelganingizni soʻraydi."
+  },
+  {
+   "start": 1440.82,
+   "end": 1442.62,
+   "ru": "Но был большой поток машин.",
+   "uz": "Lekin yoʻlda mashina koʻp edi."
+  },
+  {
+   "start": 1458.54,
+   "end": 1460.12,
+   "ru": "Какие красивые цветы!",
+   "uz": "Qanday chiroyli gullar!"
+  },
+  {
+   "start": 1474.96,
+   "end": 1476.6,
+   "ru": "Мой муж все еще наверху.",
+   "uz": "Erim hali ham yuqori qavatda."
+  },
+  {
+   "start": 1490.32,
+   "end": 1491.08,
+   "ru": "С детьми.",
+   "uz": "Bolalar bilan."
+  },
+  {
+   "start": 1497.32,
+   "end": 1499.04,
+   "ru": "Вам бы хотелось что-нибудь выпить?",
+   "uz": "Biror narsa ichishni xohlaysizmi?"
+  },
+  {
+   "start": 1506.98,
+   "end": 1510.74,
+   "ru": "Она могла бы задать этот вопрос в неформальной форме и сказать,",
+   "uz": "U bu savolni norasmiy tarzda ham berishi mumkin edi:"
+  },
+  {
+   "start": 1511.2,
+   "end": 1513.02,
+   "ru": "«Я могу принести вам что-нибудь выпить?»",
+   "uz": "«Sizga ichishga biror narsa olib kelaymi?»"
+  },
+  {
+   "start": 1529.48,
+   "end": 1531.32,
+   "ru": "Мне бы хотелось пива, пожалуйста.",
+   "uz": "Men pivo xohlardim, iltimos."
+  },
+  {
+   "start": 1541.6,
+   "end": 1547.1,
+   "ru": "После того, как он поздоровался с вами, он говорит.",
+   "uz": "U siz bilan salomlashgach, shunday deydi."
+  },
+  {
+   "start": 1562.66,
+   "end": 1565.24,
+   "ru": "Да, я возвращаюсь в Мексику.",
+   "uz": "Ha, men Meksikaga qaytyapman."
+  },
+  {
+   "start": 1576.64,
+   "end": 1578.68,
+   "ru": "Наш здешний проект почти завершен.",
+   "uz": "Bu yerdagi loyihamiz deyarli tugadi."
+  },
+  {
+   "start": 1610.82,
+   "end": 1613.06,
+   "ru": "На следующей неделе я не знал этого.",
+   "uz": "Keyingi hafta? Men buni bilmagan edim."
+  },
+  {
+   "start": 1623.82,
+   "end": 1625.28,
+   "ru": "Скажите, что вы тоже не знали.",
+   "uz": "Siz ham bilmaganingizni ayting."
+  },
+  {
+   "start": 1633.22,
+   "end": 1634.84,
+   "ru": "Мне сказали только вчера.",
+   "uz": "Menga faqat kecha aytishdi."
+  },
+  {
+   "start": 1645.22,
+   "end": 1652.2,
+   "ru": "Сейчас хозяин дома спросил, было ли у вас время посмотреть Соединенные Штаты. Скажите, в прошлое воскресенье?",
+   "uz": "Endi uy egasi Qoʻshma Shtatlarni koʻrishga vaqtingiz boʻldimi, deb soʻradi. Ayting: oʻtgan yakshanba kuni."
+  },
+  {
+   "start": 1658.96,
+   "end": 1662.76,
+   "ru": "Дословно. Я ездил в Филадельфию на машине на день.",
+   "uz": "Soʻzma-soʻz: men Filadelfiyaga mashinada bir kunga bordim."
+  },
+  {
+   "start": 1673.54,
+   "end": 1674.96,
+   "ru": "А несколько недель назад",
+   "uz": "Bir necha hafta oldin esa"
+  },
+  {
+   "start": 1682.42,
+   "end": 1684.16,
+   "ru": "я ездил на поезде в Бостон.",
+   "uz": "men Bostonga poyezdda bordim."
+  },
+  {
+   "start": 1700.0,
+   "end": 1701.9,
+   "ru": "Вам нравится путешествовать на поезде?",
+   "uz": "Poyezdda sayohat qilishni yoqtirasizmi?"
+  },
+  {
+   "start": 1711.68,
+   "end": 1712.98,
+   "ru": "Ответьте кратко, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 1737.34,
+   "end": 1738.38,
+   "ru": "Или пишу письма.",
+   "uz": "Yoki xat yozaman."
+  },
+  {
+   "start": 1746.72,
+   "end": 1749.88,
+   "ru": "Скажите, что обычно вы читаете или пишете письма.",
+   "uz": "Odatda kitob oʻqishingizni yoki xat yozishingizni ayting."
+  },
+  {
+   "start": 1762.22,
+   "end": 1763.72,
+   "ru": "Мне не нравится водить машину.",
+   "uz": "Men mashina haydashni yoqtirmayman."
+  },
+  {
+   "start": 1776.5,
+   "end": 1778.04,
+   "ru": "Когда слишком много транспорта.",
+   "uz": "Yoʻlda mashina haddan tashqari koʻp boʻlganda."
+  },
+  {
+   "start": 1786.5,
+   "end": 1789.44,
+   "ru": "Вы можете угадать, как ваш знакомый скажет,",
+   "uz": "Tanishingiz buni qanday aytishini topa olasizmi:"
+  },
+  {
+   "start": 1790.0,
+   "end": 1791.12,
+   "ru": "Мне тоже не нравится.",
+   "uz": "Men ham yoqtirmayman."
+  },
+  {
+   "start": 1803.78,
+   "end": 1805.56,
+   "ru": "Я могу принести вам ещё пива.",
+   "uz": "Sizga yana pivo olib kelaymi?"
+  },
+  {
+   "start": 1821.34,
+   "end": 1823.84,
+   "ru": "Это конец двадцать третьего урока.",
+   "uz": "Yigirma uchinchi dars tugadi."
+  }
+ ]
+}

@@ -4,6 +4,7 @@
  "duration": 1772.17,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 126,
+ "repaired": true,
  "segments": [
   {
    "start": 0.16,

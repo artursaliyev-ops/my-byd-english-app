@@ -4,2284 +4,2267 @@
  "duration": 1844.24,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 148,
+ "repaired": true,
  "segments": [
   {
-   "start": 0.0,
-   "end": 9.56,
-   "text": "I'd be the world rover for many years. I'd spend all my money on whiskey and beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 11.18,
-   "end": 19.14,
-   "text": "Школа разведчика spyenglish.ru и я, Игорь Серов, приветствуем вас и представляем...",
-   "lang": "ru"
-  },
-  {
-   "start": 22.06,
-   "end": 28.82,
+   "start": 22.68,
+   "end": 28.9,
    "text": "25-й урок третьего уровня американского английского языка по методу доктора Пимслера.",
    "lang": "ru"
   },
   {
-   "start": 30.2,
-   "end": 31.8,
+   "start": 29.06,
+   "end": 34.2,
    "text": "Вы услышите?",
    "lang": "ru"
   },
   {
-   "start": 33.76,
-   "end": 36.9,
+   "start": 34.58,
+   "end": 37.1,
    "text": "Это означает, я не силен в спорте.",
    "lang": "ru"
   },
   {
-   "start": 36.9,
-   "end": 43.58,
+   "start": 37.66,
+   "end": 42.6,
    "text": "you. Ramon, what do you do in your spare time? Do you play any sports? No, I don't. I'm not very good",
    "lang": "en"
   },
   {
-   "start": 43.58,
-   "end": 49.06,
+   "start": 42.86,
+   "end": 50.0,
    "text": "at sports. You don't play tennis? That's too bad. I really like tennis, and there are some nice",
    "lang": "en"
   },
   {
-   "start": 49.06,
-   "end": 54.68,
+   "start": 50.52,
+   "end": 55.36,
    "text": "courts nearby. One of my colleagues plays pretty well, I think. Maybe you can play tennis with him",
    "lang": "en"
   },
   {
-   "start": 54.68,
-   "end": 55.02,
-   "text": "sometime.",
-   "lang": "en"
-  },
-  {
-   "start": 56.5,
-   "end": 58.9,
+   "start": 56.42,
+   "end": 59.56,
    "text": "Sometimes означает когда-нибудь.",
    "lang": "ru"
   },
   {
-   "start": 59.64,
-   "end": 67.28,
+   "start": 59.72,
+   "end": 68.0,
    "text": "again. Ramon, what do you do in your spare time? Do you play any sports? No, I don't. I'm not very good at",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 67.28,
-   "end": 73.34,
+   "start": 68.22,
+   "end": 73.66,
    "text": "sports. You don't play tennis? That's too bad. I really like tennis, and there are some nice courts nearby.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 73.84,
-   "end": 78.88,
+   "start": 74.22,
+   "end": 79.26,
    "text": "One of my colleagues plays pretty well, I think. Maybe you can play tennis with him sometime.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 79.72,
-   "end": 88.18,
+   "start": 80.02,
+   "end": 89.26,
    "text": "Сейчас вы? Хорхе Сентено. Коллега пригласил вас к себе домой. Вы принесли цветы его жене. Она",
    "lang": "ru"
   },
   {
-   "start": 91.0,
-   "end": 92.46,
+   "start": 89.62,
+   "end": 92.5,
    "text": "Какие красивые цветы!",
    "lang": "ru"
   },
   {
-   "start": 95.06,
-   "end": 96.86,
+   "start": 95.96,
+   "end": 97.32,
    "text": "What beautiful flowers!",
    "lang": "en"
   },
   {
-   "start": 100.0,
-   "end": 104.3,
+   "start": 100.96,
+   "end": 106.24,
    "text": "Вы разговариваете, неожиданно она произносит.",
    "lang": "ru"
   },
   {
-   "start": 104.3,
-   "end": 105.78,
-   "text": "Мой муж наверху.",
-   "lang": "ru"
-  },
-  {
-   "start": 109.32,
-   "end": 110.82,
+   "start": 109.96,
+   "end": 111.42,
    "text": "My husband is upstairs.",
    "lang": "en"
   },
   {
-   "start": 114.0,
-   "end": 115.64,
+   "start": 115.18,
+   "end": 115.92,
    "text": "С детьми.",
    "lang": "ru"
   },
   {
-   "start": 117.96,
-   "end": 119.28,
+   "start": 118.66,
+   "end": 119.54,
    "text": "With the children",
    "lang": "en"
   },
   {
-   "start": 121.52,
-   "end": 123.0,
+   "start": 122.28,
+   "end": 123.3,
    "text": "Now she asks",
    "lang": "en"
   },
   {
-   "start": 123.28,
-   "end": 125.36,
+   "start": 123.68,
+   "end": 125.7,
    "text": "Могу я принести вам что-нибудь выпить?",
    "lang": "ru"
   },
   {
-   "start": 129.06,
-   "end": 130.64,
+   "start": 129.46,
+   "end": 130.76,
    "text": "Can I get you something to drink?",
    "lang": "en"
   },
   {
-   "start": 134.04,
-   "end": 138.9,
-   "text": "Говори, что бы вы хотели, пожалуйста, один чайник воды.",
-   "lang": "ru"
+   "start": 134.48,
+   "end": 136.78,
+   "text": "Say that you'd like a glass of water, please.",
+   "lang": "en"
   },
   {
-   "start": 140.3,
-   "end": 142.48,
-   "text": "Я хочу один чайник воды, пожалуйста.",
-   "lang": "ru"
+   "start": 140.88,
+   "end": 142.8,
+   "text": "I'd like a glass of water please.",
+   "lang": "en"
   },
   {
-   "start": 146.56,
-   "end": 148.98,
+   "start": 147.06,
+   "end": 149.6,
    "text": "Она говорит, я принесу вам воды.",
    "lang": "ru"
   },
   {
-   "start": 151.5,
-   "end": 152.68,
-   "text": "I'll get your water.",
-   "lang": "ru"
-  },
-  {
-   "start": 155.54,
-   "end": 156.56,
+   "start": 151.88,
+   "end": 152.84,
    "text": "I'll get your water.",
    "lang": "en"
   },
   {
-   "start": 159.18,
-   "end": 160.76,
-   "text": "Her husband asks,",
-   "lang": "ru"
+   "start": 155.74,
+   "end": 156.74,
+   "text": "I'll get your water.",
+   "lang": "en"
   },
   {
-   "start": 161.36,
-   "end": 162.92,
+   "start": 159.88,
+   "end": 161.0,
+   "text": "Her husband asks,",
+   "lang": "en"
+  },
+  {
+   "start": 161.48,
+   "end": 163.04,
    "text": "Можешь принести мне пиво?",
    "lang": "ru"
   },
   {
-   "start": 165.9,
-   "end": 167.4,
+   "start": 166.4,
+   "end": 167.66,
    "text": "Can you get me a beer?",
-   "lang": "ru"
-  },
-  {
-   "start": 170.64,
-   "end": 172.48,
-   "text": "Can you get me a beer, please?",
-   "lang": "ru"
-  },
-  {
-   "start": 172.48,
-   "end": 172.76,
-   "text": "Peace.",
    "lang": "en"
   },
   {
-   "start": 176.62,
-   "end": 179.54,
+   "start": 171.14,
+   "end": 172.82,
+   "text": "Can you get me a beer, please?",
+   "lang": "en"
+  },
+  {
+   "start": 176.8,
+   "end": 180.16,
    "text": "Затем он добавляет, если ты не возражаешь.",
    "lang": "ru"
   },
   {
-   "start": 182.34,
-   "end": 183.82,
+   "start": 182.92,
+   "end": 184.06,
    "text": "If you don't mind.",
-   "lang": "ru"
-  },
-  {
-   "start": 186.76,
-   "end": 188.12,
-   "text": "If you don't mind.",
-   "lang": "ru"
-  },
-  {
-   "start": 188.12,
-   "end": 188.4,
-   "text": "mind?",
    "lang": "en"
   },
   {
-   "start": 191.28,
-   "end": 197.0,
+   "start": 187.34,
+   "end": 188.46,
+   "text": "If you don't mind.",
+   "lang": "en"
+  },
+  {
+   "start": 191.46,
+   "end": 197.48,
    "text": "Сейчас вы говорите о том, как вы проводите время. Скажите, в свободное время?",
    "lang": "ru"
   },
   {
-   "start": 197.0,
-   "end": 197.1,
-   "text": "Amen.",
-   "lang": "en"
-  },
-  {
-   "start": 200.3,
-   "end": 201.76,
+   "start": 200.84,
+   "end": 202.06,
    "text": "In your spare time.",
-   "lang": "ru"
-  },
-  {
-   "start": 201.76,
-   "end": 202.0,
-   "text": "time.",
    "lang": "en"
   },
   {
-   "start": 204.98,
-   "end": 205.86,
+   "start": 205.32,
+   "end": 206.18,
    "text": "Spare time.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 208.06,
-   "end": 209.58,
+   "start": 208.74,
+   "end": 210.3,
    "text": "Your colleagues watch you.",
    "lang": "en"
   },
   {
-   "start": 209.6,
-   "end": 212.52,
+   "start": 210.54,
+   "end": 213.0,
    "text": "Чем вы занимаетесь в свободное время?",
    "lang": "ru"
   },
   {
-   "start": 212.52,
-   "end": 212.62,
-   "text": "Amen.",
-   "lang": "en"
-  },
-  {
-   "start": 216.54,
-   "end": 218.56,
+   "start": 217.08,
+   "end": 218.84,
    "text": "What do you do in your spare time?",
-   "lang": "ru"
-  },
-  {
-   "start": 218.56,
-   "end": 218.76,
-   "text": "time.",
    "lang": "en"
   },
   {
-   "start": 222.62,
-   "end": 225.54,
+   "start": 223.14,
+   "end": 225.76,
    "text": "What do you do in your spare time, Mr. Santano?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 231.3,
-   "end": 236.36,
+   "start": 231.46,
+   "end": 236.52,
    "text": "Вы занимаетесь каким-нибудь спортом? Не забудьте сказать слово «играете».",
    "lang": "ru"
   },
   {
-   "start": 239.0,
-   "end": 240.48,
+   "start": 239.54,
+   "end": 240.82,
    "text": "Do you play any sports?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 242.86,
-   "end": 244.64,
+   "start": 244.22,
+   "end": 245.1,
    "text": "Any sports?",
    "lang": "en"
   },
   {
-   "start": 246.76,
-   "end": 249.82,
+   "start": 247.82,
+   "end": 250.06,
    "text": "Мне нравится гольф.",
    "lang": "ru"
   },
   {
-   "start": 252.5,
-   "end": 253.7,
+   "start": 253.08,
+   "end": 253.86,
    "text": "I like golf.",
    "lang": "en"
   },
   {
-   "start": 256.48,
-   "end": 257.58,
+   "start": 257.0,
+   "end": 257.86,
    "text": "I like golf.",
    "lang": "en"
   },
   {
-   "start": 259.44,
-   "end": 262.32,
+   "start": 260.72,
+   "end": 262.66,
    "text": "Но в Мексике гольф дорогой.",
    "lang": "ru"
   },
   {
-   "start": 267.0,
-   "end": 269.46,
+   "start": 267.6,
+   "end": 269.78,
    "text": "But in Mexico, golf is expensive.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 274.7,
-   "end": 275.84,
+   "start": 275.2,
+   "end": 276.08,
    "text": "Try to say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 275.84,
-   "end": 278.36,
+   "start": 276.5,
+   "end": 279.26,
    "text": "Когда у меня есть свободное время",
    "lang": "ru"
   },
   {
-   "start": 281.96,
-   "end": 283.68,
+   "start": 282.54,
+   "end": 283.98,
    "text": "When I have spare time",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 287.0,
-   "end": 288.7,
+   "start": 287.58,
+   "end": 289.06,
    "text": "When I have spare time.",
    "lang": "en"
   },
   {
-   "start": 292.52,
-   "end": 294.4,
+   "start": 292.64,
+   "end": 294.98,
    "text": "Иногда я играю в теннис.",
    "lang": "ru"
   },
   {
-   "start": 298.2,
-   "end": 300.18,
+   "start": 298.8,
+   "end": 300.42,
    "text": "Sometimes I play tennis",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 303.46,
-   "end": 305.6,
+   "start": 304.24,
+   "end": 305.9,
    "text": "Sometimes I play tennis",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 308.86,
-   "end": 311.02,
+   "start": 309.58,
+   "end": 311.28,
    "text": "с одним из моих коллег",
    "lang": "ru"
   },
   {
-   "start": 311.02,
-   "end": 316.38,
+   "start": 315.24,
+   "end": 316.74,
    "text": "with one of my colleagues",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 319.92,
-   "end": 321.6,
+   "start": 320.74,
+   "end": 321.92,
    "text": "Your colleague says",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 321.6,
-   "end": 324.12,
+   "start": 322.3,
+   "end": 324.28,
    "text": "Неподалеку есть несколько кортов.",
    "lang": "ru"
   },
   {
-   "start": 328.12,
-   "end": 330.2,
+   "start": 328.76,
+   "end": 330.48,
    "text": "There are some courts nearby.",
-   "lang": "ru"
-  },
-  {
-   "start": 330.2,
-   "end": 330.38,
-   "text": "Bye.",
    "lang": "en"
   },
   {
-   "start": 334.26,
-   "end": 335.2,
+   "start": 335.08,
+   "end": 335.86,
    "text": "nearby",
-   "lang": "ru"
-  },
-  {
-   "start": 337.54,
-   "end": 338.48,
-   "text": "courts",
-   "lang": "ru"
-  },
-  {
-   "start": 338.48,
-   "end": 342.14,
-   "text": "some courts",
-   "lang": "ru"
-  },
-  {
-   "start": 344.28,
-   "end": 346.56,
-   "text": "There are some courts nearby.",
-   "lang": "ru"
-  },
-  {
-   "start": 346.56,
-   "end": 346.86,
-   "text": "Goodbye.",
    "lang": "en"
   },
   {
-   "start": 350.86,
-   "end": 353.42,
+   "start": 338.68,
+   "end": 339.26,
+   "text": "Quartz",
+   "lang": "en"
+  },
+  {
+   "start": 341.54,
+   "end": 342.48,
+   "text": "some courts",
+   "lang": "en"
+  },
+  {
+   "start": 345.24,
+   "end": 346.98,
+   "text": "There are some courts nearby.",
+   "lang": "en"
+  },
+  {
+   "start": 351.74,
+   "end": 353.6,
    "text": "Они находятся прямо за углом.",
    "lang": "ru"
   },
   {
-   "start": 357.1,
-   "end": 358.8,
+   "start": 357.58,
+   "end": 359.08,
    "text": "They're just around the corner.",
    "lang": "en"
   },
   {
-   "start": 360.46,
-   "end": 363.9,
+   "start": 362.88,
+   "end": 363.92,
    "text": "рядом с церковью",
    "lang": "ru"
   },
   {
-   "start": 366.7,
-   "end": 368.08,
+   "start": 367.24,
+   "end": 368.44,
    "text": "Next to the church",
    "lang": "en"
   },
   {
-   "start": 370.96,
-   "end": 372.56,
+   "start": 371.74,
+   "end": 372.94,
    "text": "Next to the church",
    "lang": "en"
   },
   {
-   "start": 373.92,
-   "end": 377.72,
+   "start": 376.24,
+   "end": 377.96,
    "text": "может быть на этих выходных",
    "lang": "ru"
   },
   {
-   "start": 380.32,
-   "end": 381.78,
+   "start": 380.96,
+   "end": 382.14,
    "text": "Maybe this weekend?",
    "lang": "en"
   },
   {
-   "start": 384.78,
-   "end": 387.36,
+   "start": 385.52,
+   "end": 387.88,
    "text": "Мы с вами сможем поиграть в теннис.",
    "lang": "ru"
   },
   {
-   "start": 391.44,
-   "end": 393.42,
+   "start": 392.04,
+   "end": 393.8,
    "text": "You and I can play tennis.",
    "lang": "en"
   },
   {
-   "start": 397.02,
-   "end": 401.78,
+   "start": 397.82,
+   "end": 405.12,
    "text": "Сейчас вы идете по туристическому маршруту с одной знакомой.",
    "lang": "ru"
   },
   {
-   "start": 401.78,
-   "end": 404.68,
-   "text": "Она говорит, в той церкви вон там.",
-   "lang": "ru"
-  },
-  {
-   "start": 408.04,
-   "end": 409.76,
+   "start": 408.72,
+   "end": 410.0,
    "text": "That church over there?",
    "lang": "en"
   },
   {
-   "start": 413.42,
-   "end": 414.36,
+   "start": 413.68,
+   "end": 414.48,
    "text": "200 лет.",
    "lang": "ru"
   },
   {
-   "start": 417.68,
-   "end": 419.92,
+   "start": 418.54,
+   "end": 420.08,
    "text": "is 200 years old.",
    "lang": "en"
   },
   {
-   "start": 423.38,
-   "end": 424.5,
+   "start": 424.0,
+   "end": 424.82,
    "text": "She asks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 424.96,
-   "end": 427.26,
+   "start": 425.3,
+   "end": 427.52,
    "text": "Вам бы хотелось пойти посмотреть ее?",
    "lang": "ru"
   },
   {
-   "start": 427.26,
-   "end": 427.38,
-   "text": "video.",
+   "start": 430.98,
+   "end": 432.16,
+   "text": "Would you like to go see it?",
    "lang": "en"
   },
   {
-   "start": 430.42,
-   "end": 432.08,
-   "text": "Would you like to go see it?",
-   "lang": "ru"
-  },
-  {
-   "start": 435.12,
-   "end": 436.04,
+   "start": 435.64,
+   "end": 436.34,
    "text": "Go see.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 438.04,
-   "end": 439.78,
+   "start": 438.62,
+   "end": 439.82,
    "text": "Would you like to go see it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 442.44,
-   "end": 444.12,
+   "start": 442.94,
+   "end": 444.52,
    "text": "Ответьте кратко, что да.",
    "lang": "ru"
   },
   {
-   "start": 446.38,
-   "end": 447.54,
+   "start": 446.92,
+   "end": 447.8,
    "text": "Yes I would",
    "lang": "en"
   },
   {
-   "start": 450.04,
-   "end": 451.2,
+   "start": 450.56,
+   "end": 451.46,
    "text": "Yes I would",
    "lang": "en"
   },
   {
-   "start": 453.96,
-   "end": 456.34,
+   "start": 454.2,
+   "end": 456.78,
    "text": "Добавьте, если вы не возражаете.",
    "lang": "ru"
   },
   {
-   "start": 458.86,
-   "end": 460.18,
+   "start": 459.48,
+   "end": 460.48,
    "text": "If you don't mind.",
    "lang": "en"
   },
   {
-   "start": 462.5,
-   "end": 465.4,
+   "start": 463.14,
+   "end": 465.94,
    "text": "Мне бы хотелось пойти посмотреть ее.",
    "lang": "ru"
   },
   {
-   "start": 469.62,
-   "end": 470.96,
+   "start": 469.9,
+   "end": 471.06,
    "text": "I'd like to go see it.",
    "lang": "en"
   },
   {
-   "start": 472.54,
-   "end": 475.64,
+   "start": 474.46,
+   "end": 476.0,
    "text": "Если вы не возражаете.",
    "lang": "ru"
   },
   {
-   "start": 478.24,
-   "end": 479.66,
+   "start": 478.94,
+   "end": 480.0,
    "text": "If you don't mind.",
    "lang": "en"
   },
   {
-   "start": 483.06,
-   "end": 486.72,
+   "start": 483.12,
+   "end": 484.73,
+   "text": "Now your acquaintance says,",
+   "lang": "en"
+  },
+  {
+   "start": 484.73,
+   "end": 487.04,
    "text": "Я слышала, что вы скоро уезжаете.",
    "lang": "ru"
   },
   {
-   "start": 490.74,
-   "end": 492.56,
-   "text": "Я слышала, что вы скоро уйдете.",
-   "lang": "ru"
-  },
-  {
-   "start": 492.56,
-   "end": 492.94,
-   "text": "soon.",
+   "start": 491.38,
+   "end": 493.06,
+   "text": "I heard that you're leaving soon.",
    "lang": "en"
   },
   {
-   "start": 497.16,
-   "end": 501.08,
-   "text": "Да, я возвращаюсь в Мексику на следующей неделе.",
+   "start": 497.54,
+   "end": 498.04,
+   "text": "Answer",
+   "lang": "en"
+  },
+  {
+   "start": 498.36,
+   "end": 501.72,
+   "text": "— Да, я возвращаюсь в Мексику на следующей неделе.",
    "lang": "ru"
   },
   {
-   "start": 506.5,
-   "end": 509.56,
-   "text": "Да, я возвращаюсь в Мексику на следующей неделе.",
-   "lang": "ru"
+   "start": 507.08,
+   "end": 509.68,
+   "text": "Yes, I'm going back to Mexico next week.",
+   "lang": "en"
   },
   {
-   "start": 514.44,
-   "end": 517.5,
+   "start": 515.12,
+   "end": 517.7,
    "text": "Трое из моих коллег тоже уезжают.",
    "lang": "ru"
   },
   {
-   "start": 522.36,
-   "end": 524.74,
+   "start": 522.84,
+   "end": 525.02,
    "text": "Three of my colleagues are leaving too.",
    "lang": "en"
   },
   {
-   "start": 529.36,
-   "end": 531.44,
+   "start": 529.88,
+   "end": 531.82,
    "text": "Я слышал, что один из них",
    "lang": "ru"
   },
   {
-   "start": 534.86,
-   "end": 536.62,
+   "start": 535.4,
+   "end": 536.82,
    "text": "I heard that one of them",
    "lang": "en"
   },
   {
-   "start": 540.24,
-   "end": 541.38,
+   "start": 540.44,
+   "end": 541.62,
    "text": "едет в Монреаль",
    "lang": "ru"
   },
   {
-   "start": 545.12,
-   "end": 546.68,
+   "start": 545.64,
+   "end": 547.02,
    "text": "He is going to Montreal.",
    "lang": "en"
   },
   {
-   "start": 550.72,
-   "end": 551.8,
+   "start": 550.82,
+   "end": 551.9,
    "text": "Двое из них",
    "lang": "ru"
   },
   {
-   "start": 553.4,
-   "end": 554.24,
+   "start": 553.72,
+   "end": 554.46,
    "text": "Two of them?",
    "lang": "en"
   },
   {
-   "start": 556.6,
-   "end": 558.22,
+   "start": 556.58,
+   "end": 558.34,
    "text": "возвращаются в Мексику со мной.",
    "lang": "ru"
   },
   {
-   "start": 558.22,
-   "end": 564.86,
+   "start": 563.04,
+   "end": 565.06,
    "text": "are going back to Mexico with me.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 570.0,
-   "end": 578.32,
+   "start": 570.26,
+   "end": 578.84,
    "text": "Теперь представьте, что вы мексиканка. Вы в гостях у одного знакомого. Он говорит, моя жена наверху с детьми.",
    "lang": "ru"
   },
   {
-   "start": 583.72,
-   "end": 586.46,
+   "start": 584.3,
+   "end": 586.78,
    "text": "My wife is upstairs with the children.",
    "lang": "en"
   },
   {
-   "start": 591.04,
-   "end": 598.14,
+   "start": 592.88,
+   "end": 598.54,
    "text": "Вы немного поболтали. Затем он спрашивает. Что вы делаете в свое свободное время?",
    "lang": "ru"
   },
   {
-   "start": 602.36,
-   "end": 604.8,
+   "start": 603.3,
+   "end": 605.16,
    "text": "What do you do in your spare time?",
    "lang": "en"
   },
   {
-   "start": 609.08,
-   "end": 611.82,
+   "start": 610.02,
+   "end": 611.96,
    "text": "Вы занимаетесь каким-нибудь спортом?",
    "lang": "ru"
   },
   {
-   "start": 614.92,
-   "end": 616.44,
+   "start": 615.48,
+   "end": 616.92,
    "text": "Do you play any sports?",
    "lang": "en"
   },
   {
-   "start": 620.56,
-   "end": 621.44,
+   "start": 621.04,
+   "end": 621.96,
    "text": "Any sports?",
    "lang": "en"
   },
   {
-   "start": 623.8,
-   "end": 626.28,
+   "start": 624.68,
+   "end": 626.54,
    "text": "Вы играете в гольф или теннис?",
    "lang": "ru"
   },
   {
-   "start": 629.86,
-   "end": 632.0,
+   "start": 630.64,
+   "end": 632.32,
    "text": "Do you play golf or tennis?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 636.16,
-   "end": 636.92,
+   "start": 636.66,
+   "end": 637.18,
    "text": "Answer",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 636.92,
-   "end": 638.44,
+   "start": 637.56,
+   "end": 638.82,
    "text": "Мне нравится спорт.",
    "lang": "ru"
   },
   {
-   "start": 641.02,
-   "end": 642.42,
+   "start": 641.76,
+   "end": 642.74,
    "text": "I like sports.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 645.1,
-   "end": 646.48,
+   "start": 645.86,
+   "end": 646.82,
    "text": "I like sports.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 649.28,
-   "end": 650.52,
+   "start": 649.96,
+   "end": 650.8,
    "text": "Try to say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 650.52,
-   "end": 653.22,
+   "start": 651.16,
+   "end": 653.54,
    "text": "Но гольф отнимает слишком много времени.",
    "lang": "ru"
   },
   {
-   "start": 657.6,
-   "end": 660.0,
+   "start": 658.32,
+   "end": 660.16,
    "text": "But golf takes too much time.",
    "lang": "en"
   },
   {
-   "start": 664.56,
-   "end": 666.24,
+   "start": 665.02,
+   "end": 666.48,
    "text": "Golf takes too much time.",
    "lang": "en"
   },
   {
-   "start": 668.4,
-   "end": 671.42,
+   "start": 670.02,
+   "end": 671.66,
    "text": "Я немного играю в теннис.",
    "lang": "ru"
   },
   {
-   "start": 674.34,
-   "end": 676.12,
-   "text": "I play a little tennis.",
-   "lang": "ru"
-  },
-  {
-   "start": 679.52,
-   "end": 681.1,
+   "start": 675.0,
+   "end": 676.42,
    "text": "I play a little tennis.",
    "lang": "en"
   },
   {
-   "start": 684.2,
-   "end": 687.9,
-   "text": "He says, неподалеку есть теннисные корты.",
+   "start": 680.06,
+   "end": 681.5,
+   "text": "I play a little tennis.",
+   "lang": "en"
+  },
+  {
+   "start": 685.14,
+   "end": 685.78,
+   "text": "He says.",
+   "lang": "en"
+  },
+  {
+   "start": 686.2,
+   "end": 688.34,
+   "text": "Неподалеку есть теннисные корты.",
    "lang": "ru"
   },
   {
-   "start": 692.7,
-   "end": 694.78,
+   "start": 693.26,
+   "end": 695.34,
    "text": "There are some tennis courts nearby.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 700.0,
-   "end": 701.42,
+   "start": 700.56,
+   "end": 701.78,
    "text": "Some tennis courts",
    "lang": "en"
   },
   {
-   "start": 703.44,
-   "end": 707.2,
+   "start": 705.02,
+   "end": 707.36,
    "text": "Вам бы хотелось поиграть сегодня днем?",
    "lang": "ru"
   },
   {
-   "start": 711.96,
-   "end": 713.84,
+   "start": 712.46,
+   "end": 714.22,
    "text": "Would you like to play this afternoon?",
    "lang": "en"
   },
   {
-   "start": 718.32,
-   "end": 720.1,
+   "start": 718.78,
+   "end": 720.2,
    "text": "Неподалеку есть корты.",
    "lang": "ru"
   },
   {
-   "start": 724.78,
-   "end": 726.08,
+   "start": 724.84,
+   "end": 726.54,
    "text": "There are some courts nearby.",
-   "lang": "ru"
-  },
-  {
-   "start": 726.08,
-   "end": 726.22,
-   "text": "bye",
    "lang": "en"
   },
   {
-   "start": 730.72,
-   "end": 733.48,
+   "start": 731.26,
+   "end": 733.8,
    "text": "Today you have a lot to do. Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 733.76,
-   "end": 735.86,
+   "start": 734.1,
+   "end": 736.52,
    "text": "Я бы, пожалуй, поиграл завтра.",
    "lang": "ru"
   },
   {
-   "start": 739.68,
-   "end": 741.16,
+   "start": 740.16,
+   "end": 741.54,
    "text": "I'd rather play tomorrow.",
-   "lang": "ru"
-  },
-  {
-   "start": 741.16,
-   "end": 741.36,
-   "text": "tomorrow.",
    "lang": "en"
   },
   {
-   "start": 745.2,
-   "end": 746.62,
+   "start": 745.44,
+   "end": 746.94,
    "text": "Если вы не возражаете.",
    "lang": "ru"
   },
   {
-   "start": 750.1,
-   "end": 751.38,
+   "start": 750.62,
+   "end": 751.78,
    "text": "If you don't mind.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 754.3,
-   "end": 760.88,
+   "start": 754.96,
+   "end": 761.24,
    "text": "Сейчас он спрашивает о ваших детях. Скажите, что ваша дочь только что закончила колледж.",
    "lang": "ru"
   },
   {
-   "start": 765.3,
-   "end": 767.74,
+   "start": 765.94,
+   "end": 768.02,
    "text": "My daughter just graduated from college.",
    "lang": "en"
   },
   {
-   "start": 772.82,
-   "end": 774.6,
+   "start": 772.9,
+   "end": 773.34,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 773.8,
+   "end": 775.12,
    "text": "Она ищет работу.",
    "lang": "ru"
   },
   {
-   "start": 778.62,
-   "end": 780.14,
+   "start": 778.94,
+   "end": 780.36,
    "text": "She's looking for a job.",
    "lang": "en"
   },
   {
-   "start": 784.04,
-   "end": 785.72,
+   "start": 784.56,
+   "end": 785.86,
    "text": "She's looking for a job.",
+   "lang": "en"
+  },
+  {
+   "start": 790.02,
+   "end": 790.74,
+   "text": "He asks.",
+   "lang": "en"
+  },
+  {
+   "start": 791.1,
+   "end": 792.07,
+   "text": "Какую работу?",
    "lang": "ru"
   },
   {
-   "start": 789.36,
-   "end": 791.64,
-   "text": "He asks, Какую работу?",
-   "lang": "ru"
-  },
-  {
-   "start": 791.94,
-   "end": 792.8,
+   "start": 792.07,
+   "end": 792.98,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 793.36,
-   "end": 794.86,
+   "start": 793.98,
+   "end": 795.08,
    "text": "What kind of job?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 798.26,
-   "end": 798.94,
+   "start": 798.58,
+   "end": 799.14,
    "text": "Job",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 800.86,
-   "end": 801.54,
+   "start": 801.54,
+   "end": 801.98,
    "text": "of",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 803.76,
-   "end": 804.44,
-   "text": "kind",
-   "lang": "ru"
+   "start": 804.3,
+   "end": 804.9,
+   "text": "Kind",
+   "lang": "en"
   },
   {
-   "start": 806.92,
-   "end": 807.6,
-   "text": "kind",
-   "lang": "ru"
-  },
-  {
-   "start": 807.6,
-   "end": 808.46,
+   "start": 807.36,
+   "end": 807.94,
    "text": "kind of",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 808.46,
-   "end": 811.14,
+   "start": 810.58,
+   "end": 811.22,
    "text": "Kind of",
    "lang": "en"
   },
   {
-   "start": 812.86,
-   "end": 814.26,
+   "start": 814.18,
+   "end": 814.6,
    "text": "What?",
    "lang": "en"
   },
   {
-   "start": 815.8,
-   "end": 822.38,
-   "text": "What kind of? What kind of job?",
-   "lang": "ru"
-  },
-  {
-   "start": 825.94,
-   "end": 828.64,
-   "text": "Ask again. Какую работу?",
-   "lang": "ru"
-  },
-  {
-   "start": 828.64,
-   "end": 828.82,
-   "text": "boot.",
+   "start": 817.22,
+   "end": 818.18,
+   "text": "What kind of?",
    "lang": "en"
   },
   {
-   "start": 831.94,
-   "end": 834.26,
-   "text": "Какое слово «работа»?",
+   "start": 821.6,
+   "end": 822.76,
+   "text": "What kind of job?",
+   "lang": "en"
+  },
+  {
+   "start": 826.66,
+   "end": 827.44,
+   "text": "Ask again.",
+   "lang": "en"
+  },
+  {
+   "start": 828.04,
+   "end": 829.28,
+   "text": "Какую работу?",
    "lang": "ru"
   },
   {
-   "start": 859.74,
-   "end": 862.48,
+   "start": 833.12,
+   "end": 834.34,
+   "text": "What kind of job?",
+   "lang": "en"
+  },
+  {
+   "start": 838.22,
+   "end": 855.1,
+   "text": "Обратите внимание, что для слова «работа» вы можете использовать «job» или «work». С этого момента говорите «job», если вас не попросят говорить по-другому. Сейчас попробуйте спросить, какую работу она ищет.",
+   "lang": "ru"
+  },
+  {
+   "start": 860.6,
+   "end": 862.62,
    "text": "What kind of job is she looking for?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 867.88,
-   "end": 869.42,
+   "start": 868.36,
+   "end": 869.58,
    "text": "Is she looking for?",
    "lang": "en"
   },
   {
-   "start": 873.02,
-   "end": 875.32,
+   "start": 873.52,
+   "end": 875.54,
    "text": "What kind of job is she looking for?",
    "lang": "en"
   },
   {
-   "start": 880.2,
-   "end": 883.86,
-   "text": "Она хочет преподавать.",
+   "start": 881.26,
+   "end": 882.08,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 882.5,
+   "end": 884.62,
+   "text": "она хочет преподавать",
    "lang": "ru"
   },
   {
-   "start": 887.4,
-   "end": 888.88,
-   "text": "She wants to teach.",
-   "lang": "ru"
-  },
-  {
-   "start": 891.86,
-   "end": 893.22,
+   "start": 888.0,
+   "end": 889.06,
    "text": "She wants to teach.",
    "lang": "en"
   },
   {
-   "start": 896.18,
-   "end": 898.52,
+   "start": 892.4,
+   "end": 893.48,
+   "text": "She wants to teach.",
+   "lang": "en"
+  },
+  {
+   "start": 896.88,
+   "end": 898.74,
    "text": "Она ищет работу учителя.",
    "lang": "ru"
   },
   {
-   "start": 899.0,
-   "end": 899.6,
+   "start": 898.9,
+   "end": 899.92,
    "text": "Учителя.",
    "lang": "ru"
   },
   {
-   "start": 899.82,
-   "end": 900.8,
+   "start": 900.12,
+   "end": 901.0,
    "text": "Lesson and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 901.54,
-   "end": 902.62,
+   "start": 902.0,
+   "end": 902.8,
    "text": "As a teacher.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 905.44,
-   "end": 906.04,
+   "start": 905.88,
+   "end": 906.38,
    "text": "As.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 908.3,
-   "end": 909.22,
+   "start": 908.74,
+   "end": 909.36,
    "text": "As a.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 911.3,
-   "end": 912.36,
+   "start": 911.8,
+   "end": 912.58,
    "text": "As a teacher.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 914.6,
-   "end": 916.26,
-   "text": "A job as a teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 919.66,
-   "end": 924.64,
-   "text": "Раньше вы использовали as для того, чтобы сравнить что-либо.",
-   "lang": "ru"
-  },
-  {
-   "start": 924.72,
-   "end": 928.5,
-   "text": "В данном случае это слово имеет значение в качестве.",
-   "lang": "ru"
-  },
-  {
-   "start": 929.16,
-   "end": 930.02,
-   "text": "Сейчас скажите.",
-   "lang": "ru"
-  },
-  {
-   "start": 930.46,
-   "end": 931.96,
-   "text": "Работа учителя.",
-   "lang": "ru"
-  },
-  {
-   "start": 932.12,
-   "end": 932.8,
-   "text": "Дословно.",
-   "lang": "ru"
-  },
-  {
-   "start": 932.8,
-   "end": 934.96,
-   "text": "Работа в качестве учителя.",
-   "lang": "ru"
-  },
-  {
-   "start": 938.06,
-   "end": 939.76,
-   "text": "A job as a teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 942.7,
-   "end": 945.32,
+   "start": 915.3,
+   "end": 916.42,
    "text": "A job as a teacher.",
    "lang": "en"
   },
   {
-   "start": 949.76,
-   "end": 953.5,
+   "start": 919.88,
+   "end": 935.14,
+   "text": "Раньше вы использовали as для того, чтобы сравнить что-либо. В данном случае это слово имеет значение в качестве. Сейчас скажите. Работа учителя. Дословно. Работа в качестве учителя.",
+   "lang": "ru"
+  },
+  {
+   "start": 938.72,
+   "end": 939.98,
+   "text": "A job as a teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 943.62,
+   "end": 945.62,
+   "text": "A job as a teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 950.72,
+   "end": 951.5,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 951.68,
+   "end": 953.72,
    "text": "Она ищет работу учителя.",
    "lang": "ru"
   },
   {
-   "start": 958.08,
-   "end": 960.26,
+   "start": 958.48,
+   "end": 960.48,
    "text": "She's looking for a job as a teacher",
    "lang": "en"
   },
   {
-   "start": 972.1,
-   "end": 973.04,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 973.58,
-   "end": 974.44,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 975.52,
-   "end": 976.26,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 976.26,
-   "end": 976.52,
-   "text": "teacher.",
-   "lang": "en"
-  },
-  {
-   "start": 979.86,
-   "end": 980.6,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 982.48,
-   "end": 983.18,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 985.14,
-   "end": 985.88,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 985.88,
-   "end": 985.94,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 987.5,
-   "end": 988.52,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 990.52,
-   "end": 991.54,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 991.9,
-   "end": 992.08,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 993.74,
-   "end": 994.34,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 994.4,
-   "end": 995.0,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 995.0,
-   "end": 995.62,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 995.62,
-   "end": 995.82,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 996.6,
-   "end": 996.74,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 998.46,
-   "end": 999.38,
-   "text": "Учители истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 1000.94,
-   "end": 1002.4,
-   "text": "A History Teacher",
-   "lang": "en"
-  },
-  {
-   "start": 1004.88,
-   "end": 1006.94,
-   "text": "Она ищет работу.",
-   "lang": "ru"
-  },
-  {
-   "start": 1010.48,
-   "end": 1012.12,
-   "text": "She's looking for a job.",
-   "lang": "ru"
-  },
-  {
-   "start": 1015.58,
-   "end": 1017.08,
-   "text": "She's looking for a job.",
-   "lang": "en"
-  },
-  {
-   "start": 1019.96,
-   "end": 1021.74,
-   "text": "Учителя истории",
-   "lang": "ru"
-  },
-  {
-   "start": 1023.96,
-   "end": 1025.68,
-   "text": "Учителя истории",
-   "lang": "ru"
-  },
-  {
-   "start": 1029.18,
-   "end": 1031.54,
-   "text": "She's looking for a job as a history teacher.",
-   "lang": "en"
-  },
-  {
-   "start": 1034.84,
-   "end": 1039.42,
-   "text": "Вот как будет средняя школа.",
-   "lang": "ru"
-  },
-  {
-   "start": 1039.42,
-   "end": 1040.7,
-   "text": "Listen and repeat.",
-   "lang": "en"
-  },
-  {
-   "start": 1069.18,
-   "end": 1069.38,
-   "text": "Слушайте и повторяйте.",
-   "lang": "ru"
-  },
-  {
-   "start": 1069.42,
-   "end": 1070.9,
-   "text": "Учитель средней школы.",
-   "lang": "ru"
-  },
-  {
-   "start": 1073.4,
-   "end": 1074.92,
-   "text": "High school teacher",
-   "lang": "en"
-  },
-  {
-   "start": 1077.5,
-   "end": 1079.18,
-   "text": "A high school teacher",
-   "lang": "en"
-  },
-  {
-   "start": 1082.54,
-   "end": 1085.5,
-   "text": "Ей бы хотелось преподавать историю.",
-   "lang": "ru"
-  },
-  {
-   "start": 1088.8,
-   "end": 1090.34,
-   "text": "She'd like to teach history.",
-   "lang": "en"
-  },
-  {
-   "start": 1093.18,
-   "end": 1094.92,
-   "text": "Она ищет работу.",
-   "lang": "ru"
-  },
-  {
-   "start": 1098.52,
-   "end": 1100.0,
-   "text": "She's looking for a job.",
-   "lang": "en"
-  },
-  {
-   "start": 1102.96,
-   "end": 1104.92,
-   "text": "Учителя средней школы.",
-   "lang": "ru"
-  },
-  {
-   "start": 1104.92,
-   "end": 1109.4,
-   "text": "As a high school teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 1112.36,
-   "end": 1113.72,
-   "text": "A high school teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 1116.92,
-   "end": 1119.36,
-   "text": "She's looking for a job as a high school teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 1119.36,
-   "end": 1119.54,
-   "text": "teacher.",
-   "lang": "en"
-  },
-  {
-   "start": 1123.7,
-   "end": 1125.64,
-   "text": "Say, она хочет быть.",
-   "lang": "ru"
-  },
-  {
-   "start": 1128.58,
-   "end": 1129.92,
-   "text": "She wants to be.",
-   "lang": "ru"
-  },
-  {
-   "start": 1132.36,
-   "end": 1132.92,
-   "text": "Be.",
-   "lang": "ru"
-  },
-  {
-   "start": 1132.92,
-   "end": 1134.24,
-   "text": "to be",
-   "lang": "en"
-  },
-  {
-   "start": 1135.14,
-   "end": 1135.36,
-   "text": "to be",
-   "lang": "en"
-  },
-  {
-   "start": 1136.88,
-   "end": 1138.52,
-   "text": "She wants to be.",
-   "lang": "ru"
-  },
-  {
-   "start": 1141.0,
-   "end": 1142.12,
-   "text": "Try to say.",
-   "lang": "ru"
-  },
-  {
-   "start": 1142.94,
-   "end": 1145.3,
-   "text": "Она хочет быть учителем средней школы.",
-   "lang": "ru"
-  },
-  {
-   "start": 1149.34,
-   "end": 1151.5,
-   "text": "She wants to be a high school teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 1155.32,
-   "end": 1156.74,
-   "text": "A high school teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 1159.64,
-   "end": 1160.52,
-   "text": "Now say.",
-   "lang": "ru"
-  },
-  {
-   "start": 1160.7,
-   "end": 1162.72,
-   "text": "Она хочет быть учителем истории.",
-   "lang": "ru"
-  },
-  {
-   "start": 1166.96,
-   "end": 1169.0,
-   "text": "She wants to be a history teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 1172.66,
-   "end": 1174.34,
-   "text": "A history teacher",
-   "lang": "en"
-  },
-  {
-   "start": 1177.0,
-   "end": 1180.34,
-   "text": "Say that she wants to be a high school history teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 1185.62,
-   "end": 1188.46,
-   "text": "She wants to be a high school history teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 1193.68,
-   "end": 1195.78,
-   "text": "A high school history teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 1199.52,
-   "end": 1201.54,
-   "text": "Your acquaintance asks again.",
-   "lang": "ru"
-  },
-  {
-   "start": 1202.22,
-   "end": 1204.14,
-   "text": "Какую работу она ищет?",
-   "lang": "ru"
-  },
-  {
-   "start": 1209.42,
-   "end": 1212.04,
-   "text": "What kind of job is she looking for?",
-   "lang": "ru"
-  },
-  {
-   "start": 1217.56,
-   "end": 1220.0,
-   "text": "What kind of job is she looking for?",
-   "lang": "en"
-  },
-  {
-   "start": 1225.94,
-   "end": 1228.34,
-   "text": "Она ищет работу учителя.",
-   "lang": "ru"
-  },
-  {
-   "start": 1232.96,
-   "end": 1234.94,
+   "start": 965.32,
+   "end": 967.3,
    "text": "She's looking for a job as a teacher.",
    "lang": "en"
   },
   {
-   "start": 1239.5,
-   "end": 1241.6,
+   "start": 972.12,
+   "end": 973.5,
+   "text": "Учители истории.",
+   "lang": "ru"
+  },
+  {
+   "start": 973.82,
+   "end": 974.7,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 975.64,
+   "end": 976.76,
+   "text": "A history teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 980.14,
+   "end": 980.72,
+   "text": "History",
+   "lang": "en"
+  },
+  {
+   "start": 982.9,
+   "end": 983.38,
+   "text": "3.",
+   "lang": "en"
+  },
+  {
+   "start": 985.54,
+   "end": 985.88,
+   "text": "Kiss",
+   "lang": "en"
+  },
+  {
+   "start": 988.04,
+   "end": 988.6,
+   "text": "History",
+   "lang": "en"
+  },
+  {
+   "start": 990.98,
+   "end": 992.0,
+   "text": "A history teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 995.24,
+   "end": 996.84,
+   "text": "Say, Historia.",
+   "lang": "en"
+  },
+  {
+   "start": 998.88,
+   "end": 999.46,
+   "text": "History",
+   "lang": "en"
+  },
+  {
+   "start": 1001.66,
+   "end": 1002.7,
+   "text": "A History Teacher",
+   "lang": "en"
+  },
+  {
+   "start": 1006.02,
+   "end": 1007.38,
+   "text": "Она ищет работу.",
+   "lang": "ru"
+  },
+  {
+   "start": 1010.76,
+   "end": 1012.16,
+   "text": "She's looking for a job.",
+   "lang": "en"
+  },
+  {
+   "start": 1015.88,
+   "end": 1017.3,
+   "text": "She's looking for a job.",
+   "lang": "en"
+  },
+  {
+   "start": 1020.72,
+   "end": 1022.52,
+   "text": "Учителя истории",
+   "lang": "ru"
+  },
+  {
+   "start": 1025.12,
+   "end": 1026.34,
+   "text": "as a history teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1029.54,
+   "end": 1031.9,
+   "text": "She's looking for a job as a history teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1037.3,
+   "end": 1039.74,
+   "text": "Вот как будет средняя школа.",
+   "lang": "ru"
+  },
+  {
+   "start": 1039.96,
+   "end": 1040.88,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 1041.94,
+   "end": 1042.64,
+   "text": "High School",
+   "lang": "en"
+  },
+  {
+   "start": 1045.28,
+   "end": 1045.9,
+   "text": "School.",
+   "lang": "en"
+  },
+  {
+   "start": 1048.42,
+   "end": 1049.02,
+   "text": "school",
+   "lang": "en"
+  },
+  {
+   "start": 1051.5,
+   "end": 1051.9,
+   "text": "Hi.",
+   "lang": "en"
+  },
+  {
+   "start": 1054.14,
+   "end": 1054.84,
+   "text": "High school.",
+   "lang": "en"
+  },
+  {
+   "start": 1057.32,
+   "end": 1057.98,
+   "text": "High school.",
+   "lang": "en"
+  },
+  {
+   "start": 1060.72,
+   "end": 1062.76,
+   "text": "ЦАЭ. Средняя школа.",
+   "lang": "ru"
+  },
+  {
+   "start": 1065.04,
+   "end": 1065.78,
+   "text": "High school.",
+   "lang": "en"
+  },
+  {
+   "start": 1068.36,
+   "end": 1069.14,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1069.5,
+   "end": 1071.16,
+   "text": "Учитель средней школы.",
+   "lang": "ru"
+  },
+  {
+   "start": 1074.18,
+   "end": 1075.2,
+   "text": "High school teacher",
+   "lang": "en"
+  },
+  {
+   "start": 1078.32,
+   "end": 1079.46,
+   "text": "A high school teacher",
+   "lang": "en"
+  },
+  {
+   "start": 1082.52,
+   "end": 1083.0,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1083.34,
+   "end": 1085.68,
+   "text": "Ей бы хотелось преподавать историю.",
+   "lang": "ru"
+  },
+  {
+   "start": 1089.1,
+   "end": 1090.56,
+   "text": "She'd like to teach history.",
+   "lang": "en"
+  },
+  {
+   "start": 1094.16,
+   "end": 1095.48,
+   "text": "Она ищет работу.",
+   "lang": "ru"
+  },
+  {
+   "start": 1098.84,
+   "end": 1100.22,
+   "text": "She's looking for a job.",
+   "lang": "en"
+  },
+  {
+   "start": 1103.56,
+   "end": 1105.1,
+   "text": "Учителя средней школы.",
+   "lang": "ru"
+  },
+  {
+   "start": 1108.32,
+   "end": 1109.64,
+   "text": "As a high school teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1112.94,
+   "end": 1114.02,
+   "text": "A high school teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1117.32,
+   "end": 1119.74,
+   "text": "She's looking for a job as a high school teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1124.06,
+   "end": 1124.52,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1124.8,
+   "end": 1126.3,
+   "text": "Она хочет быть?",
+   "lang": "ru"
+  },
+  {
+   "start": 1129.08,
+   "end": 1130.06,
+   "text": "She wants to be.",
+   "lang": "en"
+  },
+  {
+   "start": 1132.9,
+   "end": 1133.26,
+   "text": "to be",
+   "lang": "en"
+  },
+  {
+   "start": 1135.2,
+   "end": 1135.7,
+   "text": "to be",
+   "lang": "en"
+  },
+  {
+   "start": 1137.74,
+   "end": 1138.7,
+   "text": "She wants to be.",
+   "lang": "en"
+  },
+  {
+   "start": 1141.58,
+   "end": 1142.38,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 1142.82,
+   "end": 1145.82,
+   "text": "Она хочет быть учителем средней школы.",
+   "lang": "ru"
+  },
+  {
+   "start": 1149.82,
+   "end": 1151.76,
+   "text": "She wants to be a high school teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1155.94,
+   "end": 1157.02,
+   "text": "A high school teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1160.14,
+   "end": 1160.82,
+   "text": "Now say.",
+   "lang": "en"
+  },
+  {
+   "start": 1161.08,
+   "end": 1163.04,
+   "text": "Она хочет быть учителем истории.",
+   "lang": "ru"
+  },
+  {
+   "start": 1167.46,
+   "end": 1169.22,
+   "text": "She wants to be a history teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1173.64,
+   "end": 1174.64,
+   "text": "A history teacher",
+   "lang": "en"
+  },
+  {
+   "start": 1177.7,
+   "end": 1180.62,
+   "text": "Say that she wants to be a high school history teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1186.28,
+   "end": 1188.72,
+   "text": "She wants to be a high school history teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1194.36,
+   "end": 1196.06,
+   "text": "A high school history teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1200.16,
+   "end": 1201.98,
+   "text": "Your acquaintance asks again.",
+   "lang": "en"
+  },
+  {
+   "start": 1202.5,
+   "end": 1204.52,
+   "text": "Какую работу она ищет?",
+   "lang": "ru"
+  },
+  {
+   "start": 1210.08,
+   "end": 1212.26,
+   "text": "What kind of job is she looking for?",
+   "lang": "en"
+  },
+  {
+   "start": 1218.12,
+   "end": 1220.22,
+   "text": "What kind of job is she looking for?",
+   "lang": "en"
+  },
+  {
+   "start": 1226.06,
+   "end": 1226.52,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1226.8,
+   "end": 1228.7,
+   "text": "Она ищет работу учителя.",
+   "lang": "ru"
+  },
+  {
+   "start": 1233.24,
+   "end": 1235.18,
+   "text": "She's looking for a job as a teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1239.68,
+   "end": 1242.16,
    "text": "Учителя истории в средней школе.",
    "lang": "ru"
   },
   {
-   "start": 1245.58,
-   "end": 1247.7,
+   "start": 1246.22,
+   "end": 1248.0,
    "text": "As a high school history teacher.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1251.9,
-   "end": 1253.96,
+   "start": 1252.56,
+   "end": 1254.2,
    "text": "A high school history teacher.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1258.14,
-   "end": 1260.44,
+   "start": 1258.52,
+   "end": 1260.86,
    "text": "Она всегда хотела быть учителем.",
    "lang": "ru"
   },
   {
-   "start": 1260.86,
-   "end": 1261.5,
+   "start": 1261.18,
+   "end": 1261.6,
    "text": "Lesson.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1262.06,
-   "end": 1264.42,
+   "start": 1262.6,
+   "end": 1264.64,
    "text": "She has always wanted to be a teacher.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1265.2,
-   "end": 1267.26,
+   "start": 1265.56,
+   "end": 1267.44,
    "text": "She's always wanted to be a teacher.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1267.8,
-   "end": 1270.34,
+   "start": 1268.06,
+   "end": 1270.52,
    "text": "Сначала скажите «Она хотела».",
    "lang": "ru"
   },
   {
-   "start": 1270.34,
-   "end": 1271.4,
+   "start": 1270.76,
+   "end": 1271.7,
    "text": "Lesson and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1272.34,
-   "end": 1273.24,
+   "start": 1272.44,
+   "end": 1273.42,
    "text": "She has wanted.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1276.32,
-   "end": 1277.12,
+   "start": 1276.36,
+   "end": 1277.24,
    "text": "Wanted.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1279.6,
-   "end": 1280.88,
+   "start": 1280.34,
+   "end": 1281.16,
    "text": "Has wanted.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1282.96,
-   "end": 1284.42,
+   "start": 1283.66,
+   "end": 1284.62,
    "text": "She has wanted.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1287.1,
-   "end": 1288.3,
+   "start": 1287.56,
+   "end": 1288.5,
    "text": "She's wanted.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1290.74,
-   "end": 1292.72,
+   "start": 1291.38,
+   "end": 1292.96,
    "text": "Она всегда хотела.",
    "lang": "ru"
   },
   {
-   "start": 1292.78,
-   "end": 1294.04,
+   "start": 1293.1,
+   "end": 1294.38,
    "text": "Listen and repeat again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1295.4,
-   "end": 1296.5,
+   "start": 1295.38,
+   "end": 1296.7,
    "text": "She has always wanted.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1300.12,
-   "end": 1301.74,
+   "start": 1300.66,
+   "end": 1301.96,
    "text": "She's always wanted.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1305.38,
-   "end": 1311.3,
+   "start": 1305.76,
+   "end": 1311.42,
    "text": "Обратите внимание на порядок слов. Скажите еще раз. Она всегда хотела.",
    "lang": "ru"
   },
   {
-   "start": 1314.72,
-   "end": 1316.24,
+   "start": 1315.22,
+   "end": 1316.48,
    "text": "She's always wanted.",
    "lang": "en"
   },
   {
-   "start": 1319.44,
-   "end": 1323.14,
+   "start": 1319.84,
+   "end": 1320.82,
+   "text": "Now try to say,",
+   "lang": "en"
+  },
+  {
+   "start": 1321.22,
+   "end": 1323.34,
    "text": "Она всегда хотела стать учителем.",
    "lang": "ru"
   },
   {
-   "start": 1326.9,
-   "end": 1330.0,
-   "text": "Она всегда хотела быть учителем.",
-   "lang": "ru"
+   "start": 1328.1,
+   "end": 1330.04,
+   "text": "She's always wanted to be a teacher.",
+   "lang": "en"
   },
   {
-   "start": 1334.72,
-   "end": 1336.68,
+   "start": 1335.02,
+   "end": 1336.88,
    "text": "She's always wanted to be a teacher",
    "lang": "en"
   },
   {
-   "start": 1341.34,
-   "end": 1345.2,
+   "start": 1341.5,
+   "end": 1345.26,
    "text": "Скажите еще раз, что она всегда хотела быть учителем.",
    "lang": "ru"
   },
   {
-   "start": 1349.34,
-   "end": 1351.52,
+   "start": 1349.88,
+   "end": 1351.66,
    "text": "She's always wanted to be a teacher.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1355.76,
+   "start": 1356.44,
    "end": 1357.64,
    "text": "Your acquaintance says...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1358.28,
-   "end": 1359.7,
+   "start": 1358.14,
+   "end": 1360.34,
    "text": "Одна из моих племянниц.",
    "lang": "ru"
   },
   {
-   "start": 1362.94,
-   "end": 1364.44,
+   "start": 1363.58,
+   "end": 1364.76,
    "text": "One of my nieces.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1368.12,
-   "end": 1368.84,
+   "start": 1368.1,
+   "end": 1369.26,
    "text": "Nieces.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1369.34,
-   "end": 1373.54,
+   "start": 1372.68,
+   "end": 1373.82,
    "text": "One of my nieces.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1376.3,
-   "end": 1378.1,
+   "start": 1377.0,
+   "end": 1378.68,
    "text": "Учительница истории",
    "lang": "ru"
   },
   {
-   "start": 1381.1,
-   "end": 1382.56,
+   "start": 1381.7,
+   "end": 1382.84,
    "text": "is a history teacher.",
    "lang": "en"
   },
   {
-   "start": 1385.02,
-   "end": 1388.94,
-   "text": "А в свое свободное время",
+   "start": 1386.22,
+   "end": 1387.06,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1387.32,
+   "end": 1389.32,
+   "text": "А в свое свободное время...",
    "lang": "ru"
   },
   {
-   "start": 1392.48,
-   "end": 1394.34,
-   "text": "И в ее spare time",
-   "lang": "ru"
+   "start": 1393.08,
+   "end": 1394.54,
+   "text": "And in her spare time,",
+   "lang": "en"
   },
   {
-   "start": 1397.88,
-   "end": 1399.34,
+   "start": 1398.52,
+   "end": 1399.68,
    "text": "In her spare time",
    "lang": "en"
   },
   {
-   "start": 1401.54,
-   "end": 1405.24,
+   "start": 1403.0,
+   "end": 1405.54,
    "text": "Она изучает испанский язык.",
    "lang": "ru"
   },
   {
-   "start": 1408.14,
-   "end": 1410.28,
+   "start": 1409.16,
+   "end": 1410.56,
    "text": "She's studying Spanish.",
-   "lang": "ru"
-  },
-  {
-   "start": 1413.54,
-   "end": 1415.16,
-   "text": "She's studying Spanish.",
-   "lang": "ru"
-  },
-  {
-   "start": 1415.16,
-   "end": 1415.5,
-   "text": "Spanish",
    "lang": "en"
   },
   {
-   "start": 1418.48,
-   "end": 1421.44,
-   "text": "Now he asks, А ваш сын?",
+   "start": 1414.18,
+   "end": 1415.62,
+   "text": "She's studying Spanish.",
+   "lang": "en"
+  },
+  {
+   "start": 1419.24,
+   "end": 1420.26,
+   "text": "Now he asks,",
+   "lang": "en"
+  },
+  {
+   "start": 1420.5,
+   "end": 1421.9,
+   "text": "— А ваш сын?",
    "lang": "ru"
   },
   {
-   "start": 1424.06,
-   "end": 1425.48,
+   "start": 1424.8,
+   "end": 1425.76,
    "text": "And your son?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1428.82,
-   "end": 1433.26,
+   "start": 1428.76,
+   "end": 1433.84,
    "text": "Имея в виду работу вашего сына, он спрашивает, чем он занимается.",
    "lang": "ru"
   },
   {
-   "start": 1435.68,
-   "end": 1437.08,
+   "start": 1436.44,
+   "end": 1437.32,
    "text": "What does he do?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1437.08,
-   "end": 1440.86,
-   "text": "Что он делает?",
-   "lang": "ru"
+   "start": 1440.26,
+   "end": 1441.16,
+   "text": "What does he do?",
+   "lang": "en"
   },
   {
-   "start": 1443.26,
-   "end": 1445.74,
-   "text": "Говори, что он в колледже.",
-   "lang": "ru"
+   "start": 1444.12,
+   "end": 1445.98,
+   "text": "say that he's still in college.",
+   "lang": "en"
   },
   {
-   "start": 1448.16,
-   "end": 1455.74,
+   "start": 1449.26,
+   "end": 1450.44,
+   "text": "He's still in college.",
+   "lang": "en"
+  },
+  {
+   "start": 1453.52,
+   "end": 1456.1,
    "text": "Он хочет стать программистом.",
    "lang": "ru"
   },
   {
-   "start": 1456.3,
-   "end": 1457.54,
-   "text": "Компьютерным программистом.",
-   "lang": "ru"
-  },
-  {
-   "start": 1457.58,
-   "end": 1459.78,
+   "start": 1456.28,
+   "end": 1462.24,
    "text": "Но слово компьютерный мы будем опускать.",
    "lang": "ru"
   },
   {
-   "start": 1459.8,
-   "end": 1461.84,
-   "text": "Сначала скажите программист.",
-   "lang": "ru"
+   "start": 1462.66,
+   "end": 1463.56,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 1462.02,
-   "end": 1463.42,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 1464.5,
+   "end": 1465.28,
+   "text": "programmer",
+   "lang": "en"
   },
   {
-   "start": 1464.02,
-   "end": 1465.14,
-   "text": "Программер.",
-   "lang": "ru"
+   "start": 1468.16,
+   "end": 1468.64,
+   "text": "graham now",
+   "lang": "en"
   },
   {
-   "start": 1468.36,
-   "end": 1471.92,
-   "text": "грамм грамм мэр",
-   "lang": "ru"
+   "start": 1470.86,
+   "end": 1471.9,
+   "text": "Grammar",
+   "lang": "en"
   },
   {
-   "start": 1474.12,
+   "start": 1475.44,
    "end": 1477.06,
-   "text": "про грам мэр",
-   "lang": "ru"
+   "text": "Programmer.",
+   "lang": "en"
   },
   {
-   "start": 1480.74,
-   "end": 1482.14,
-   "text": "программэр",
-   "lang": "ru"
+   "start": 1481.44,
+   "end": 1482.16,
+   "text": "programmer",
+   "lang": "en"
   },
   {
-   "start": 1483.64,
-   "end": 1486.0,
+   "start": 1484.56,
+   "end": 1486.38,
    "text": "Теперь компьютер.",
    "lang": "ru"
   },
   {
-   "start": 1487.98,
-   "end": 1489.38,
-   "text": "компьютер",
-   "lang": "ru"
+   "start": 1486.64,
+   "end": 1487.86,
+   "text": "Listen and repeat again.",
+   "lang": "en"
   },
   {
-   "start": 1491.36,
-   "end": 1493.74,
-   "text": "Ком-пью-тер",
-   "lang": "ru"
+   "start": 1488.74,
+   "end": 1489.4,
+   "text": "computer",
+   "lang": "en"
   },
   {
-   "start": 1498.26,
-   "end": 1499.54,
-   "text": "Компьютер",
-   "lang": "ru"
+   "start": 1492.38,
+   "end": 1494.04,
+   "text": "COM-PU-TER",
+   "lang": "en"
   },
   {
-   "start": 1501.32,
-   "end": 1503.24,
-   "text": "Компьютер-программер",
-   "lang": "ru"
+   "start": 1498.92,
+   "end": 1499.58,
+   "text": "Computer",
+   "lang": "en"
   },
   {
-   "start": 1505.92,
-   "end": 1507.5,
+   "start": 1502.08,
+   "end": 1503.34,
+   "text": "Computer Programmer",
+   "lang": "en"
+  },
+  {
+   "start": 1507.1,
+   "end": 1507.86,
    "text": "Say again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1507.76,
-   "end": 1510.92,
+   "start": 1508.02,
+   "end": 1513.34,
    "text": "Компьютерный программист или просто программист.",
    "lang": "ru"
   },
   {
-   "start": 1510.92,
-   "end": 1512.84,
-   "text": "Будьте внимательны к произношению.",
-   "lang": "ru"
+   "start": 1516.72,
+   "end": 1517.96,
+   "text": "Computer Programmer",
+   "lang": "en"
   },
   {
-   "start": 1515.9,
-   "end": 1517.82,
-   "text": "Компьютер-программер",
-   "lang": "ru"
+   "start": 1521.56,
+   "end": 1522.24,
+   "text": "programmer",
+   "lang": "en"
   },
   {
-   "start": 1520.7,
-   "end": 1522.1,
-   "text": "программер",
-   "lang": "ru"
+   "start": 1524.7,
+   "end": 1526.0,
+   "text": "a computer programmer.",
+   "lang": "en"
   },
   {
-   "start": 1522.1,
-   "end": 1532.46,
+   "start": 1529.78,
+   "end": 1530.24,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1530.8,
+   "end": 1532.62,
    "text": "Он хочет быть программистом.",
    "lang": "ru"
   },
   {
-   "start": 1532.46,
-   "end": 1539.08,
+   "start": 1537.38,
+   "end": 1539.4,
    "text": "He wants to be a computer programmer.",
-   "lang": "ru"
-  },
-  {
-   "start": 1539.08,
-   "end": 1539.28,
-   "text": "grammar.",
    "lang": "en"
   },
   {
-   "start": 1543.88,
-   "end": 1545.18,
+   "start": 1544.48,
+   "end": 1545.52,
    "text": "Моя дочь",
    "lang": "ru"
   },
   {
-   "start": 1545.18,
-   "end": 1548.76,
+   "start": 1548.34,
+   "end": 1548.96,
    "text": "My daughter",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1551.22,
-   "end": 1554.54,
+   "start": 1551.76,
+   "end": 1555.0,
    "text": "хочет быть учителем истории в средней школе.",
    "lang": "ru"
   },
   {
-   "start": 1560.1,
-   "end": 1562.46,
+   "start": 1560.58,
+   "end": 1562.74,
    "text": "wants to be a high school history teacher.",
    "lang": "en"
   },
   {
-   "start": 1567.92,
-   "end": 1569.78,
+   "start": 1568.5,
+   "end": 1570.08,
    "text": "A high school history teacher.",
    "lang": "en"
   },
   {
-   "start": 1572.04,
-   "end": 1576.3,
+   "start": 1574.4,
+   "end": 1576.72,
    "text": "Она всегда хотела стать учителем.",
    "lang": "ru"
   },
   {
-   "start": 1580.72,
-   "end": 1582.52,
+   "start": 1580.96,
+   "end": 1582.74,
    "text": "She's always wanted to be a teacher.",
    "lang": "en"
   },
   {
-   "start": 1585.64,
-   "end": 1587.74,
+   "start": 1587.0,
+   "end": 1588.22,
    "text": "А мой сын?",
    "lang": "ru"
   },
   {
-   "start": 1590.52,
-   "end": 1591.56,
+   "start": 1590.96,
+   "end": 1591.84,
    "text": "And my son?",
    "lang": "en"
   },
   {
-   "start": 1593.72,
-   "end": 1596.14,
+   "start": 1594.68,
+   "end": 1596.32,
    "text": "Хочет быть программистом.",
    "lang": "ru"
   },
   {
-   "start": 1600.08,
-   "end": 1602.14,
+   "start": 1600.7,
+   "end": 1602.44,
    "text": "Wants to be a computer programmer.",
    "lang": "en"
   },
   {
-   "start": 1606.3,
-   "end": 1608.64,
+   "start": 1606.9,
+   "end": 1609.12,
    "text": "Say that he's always liked computers.",
    "lang": "en"
   },
   {
-   "start": 1612.86,
-   "end": 1614.52,
+   "start": 1613.52,
+   "end": 1615.08,
    "text": "He's always liked computers.",
    "lang": "en"
   },
   {
-   "start": 1614.54,
-   "end": 1615.02,
-   "text": "Компьютеры.",
+   "start": 1619.48,
+   "end": 1620.26,
+   "text": "Computers",
+   "lang": "en"
+  },
+  {
+   "start": 1622.98,
+   "end": 1623.68,
+   "text": "He has liked",
+   "lang": "en"
+  },
+  {
+   "start": 1626.8,
+   "end": 1627.68,
+   "text": "He's liked.",
+   "lang": "en"
+  },
+  {
+   "start": 1630.94,
+   "end": 1632.5,
+   "text": "He's always liked computers.",
+   "lang": "en"
+  },
+  {
+   "start": 1636.72,
+   "end": 1637.2,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1637.46,
+   "end": 1639.4,
+   "text": "Ему также нравится спорт.",
    "lang": "ru"
   },
   {
-   "start": 1619.04,
-   "end": 1619.88,
-   "text": "Компьютеры.",
+   "start": 1643.16,
+   "end": 1644.46,
+   "text": "He likes sports too.",
+   "lang": "en"
+  },
+  {
+   "start": 1648.22,
+   "end": 1649.48,
+   "text": "Your acquaintance asks.",
+   "lang": "en"
+  },
+  {
+   "start": 1649.82,
+   "end": 1652.46,
+   "text": "— Ваша дочь занимается каким-нибудь спортом?",
    "lang": "ru"
   },
   {
-   "start": 1622.18,
-   "end": 1623.7,
-   "text": "Он любил.",
-   "lang": "ru"
-  },
-  {
-   "start": 1626.02,
-   "end": 1627.56,
-   "text": "Он любил.",
-   "lang": "ru"
-  },
-  {
-   "start": 1630.1,
-   "end": 1632.28,
-   "text": "Он всегда любил компьютеры.",
-   "lang": "ru"
-  },
-  {
-   "start": 1636.2,
-   "end": 1638.84,
-   "text": "Сэй, ему также нравится спорт.",
-   "lang": "ru"
-  },
-  {
-   "start": 1642.3,
-   "end": 1644.26,
-   "text": "Он любит спорт, тоже.",
-   "lang": "ru"
-  },
-  {
-   "start": 1647.58,
-   "end": 1652.14,
-   "text": "Ваша дочь занимается каким-нибудь спортом?",
-   "lang": "ru"
-  },
-  {
-   "start": 1656.42,
-   "end": 1658.58,
+   "start": 1657.04,
+   "end": 1658.96,
    "text": "Does your daughter play any sports?",
    "lang": "en"
   },
   {
-   "start": 1670.38,
-   "end": 1671.94,
+   "start": 1663.82,
+   "end": 1665.64,
+   "text": "Does your daughter play any sports?",
+   "lang": "en"
+  },
+  {
+   "start": 1670.48,
+   "end": 1672.7,
    "text": "Ответьте кратко, что нет.",
    "lang": "ru"
   },
   {
-   "start": 1674.64,
-   "end": 1680.6,
-   "text": "Нет, она не играет в спорт.",
-   "lang": "ru"
-  },
-  {
-   "start": 1680.6,
-   "end": 1680.92,
-   "text": "Sports.",
+   "start": 1675.58,
+   "end": 1676.42,
+   "text": "No, she doesn't.",
    "lang": "en"
   },
   {
-   "start": 1684.18,
-   "end": 1688.64,
-   "text": "Теперь он говорит, что неподалеку есть интересная церковь.",
-   "lang": "ru"
-  },
-  {
-   "start": 1693.0,
-   "end": 1695.24,
-   "text": "Небесная церковь.",
-   "lang": "ru"
-  },
-  {
-   "start": 1695.24,
-   "end": 1695.66,
-   "text": "nearby",
+   "start": 1679.5,
+   "end": 1681.08,
+   "text": "She doesn't play any sports.",
    "lang": "en"
   },
   {
-   "start": 1700.8,
-   "end": 1702.48,
-   "text": "Небесная церковь.",
+   "start": 1685.18,
+   "end": 1686.06,
+   "text": "Now he says,",
+   "lang": "en"
+  },
+  {
+   "start": 1686.32,
+   "end": 1688.72,
+   "text": "Неподалеку есть интересная церковь.",
    "lang": "ru"
   },
   {
-   "start": 1705.36,
-   "end": 1708.14,
+   "start": 1693.82,
+   "end": 1696.02,
+   "text": "There's an interesting church nearby.",
+   "lang": "en"
+  },
+  {
+   "start": 1701.3,
+   "end": 1702.74,
+   "text": "An interesting church.",
+   "lang": "en"
+  },
+  {
+   "start": 1706.22,
+   "end": 1708.52,
    "text": "Мы можем сходить посмотреть ее попозже.",
    "lang": "ru"
   },
   {
-   "start": 1711.58,
-   "end": 1713.3,
+   "start": 1712.08,
+   "end": 1713.5,
    "text": "We can go see it later.",
    "lang": "en"
   },
   {
-   "start": 1717.0,
-   "end": 1718.46,
+   "start": 1717.48,
+   "end": 1719.34,
    "text": "On the way to the church.",
    "lang": "en"
   },
   {
-   "start": 1718.78,
-   "end": 1720.98,
+   "start": 1719.54,
+   "end": 1721.7,
    "text": "Какой замечательный день!",
    "lang": "ru"
   },
   {
-   "start": 1723.96,
-   "end": 1725.22,
+   "start": 1724.48,
+   "end": 1725.52,
    "text": "What a nice day!",
    "lang": "en"
   },
   {
-   "start": 1728.08,
-   "end": 1731.52,
+   "start": 1728.58,
+   "end": 1731.72,
    "text": "You see a garden. Ask what kind of flowers they are.",
    "lang": "en"
   },
   {
-   "start": 1735.62,
-   "end": 1737.4,
+   "start": 1736.08,
+   "end": 1737.62,
    "text": "What kind of flowers are they?",
    "lang": "en"
   },
   {
-   "start": 1741.44,
-   "end": 1743.22,
+   "start": 1741.98,
+   "end": 1743.5,
    "text": "What kind of flowers are they?",
    "lang": "en"
   },
   {
-   "start": 1747.06,
-   "end": 1750.08,
+   "start": 1747.84,
+   "end": 1749.1,
+   "text": "Your acquaintance answers.",
+   "lang": "en"
+  },
+  {
+   "start": 1749.24,
+   "end": 1750.56,
    "text": "Я не знаю.",
    "lang": "ru"
   },
   {
-   "start": 1752.58,
-   "end": 1753.58,
+   "start": 1753.1,
+   "end": 1753.86,
    "text": "I don't know.",
    "lang": "en"
   },
   {
-   "start": 1755.46,
-   "end": 1761.34,
+   "start": 1756.46,
+   "end": 1759.78,
+   "text": "Now, a colleague is talking about his children. He says,",
+   "lang": "en"
+  },
+  {
+   "start": 1760.08,
+   "end": 1761.8,
    "text": "Мой сын ищет работу.",
    "lang": "ru"
   },
   {
-   "start": 1761.34,
-   "end": 1761.52,
-   "text": "Boto.",
-   "lang": "en"
-  },
-  {
-   "start": 1765.54,
-   "end": 1768.04,
+   "start": 1766.28,
+   "end": 1768.2,
    "text": "My son is looking for a job.",
-   "lang": "ru"
-  },
-  {
-   "start": 1772.4,
-   "end": 1774.1,
-   "text": "Ask. Какую работу?",
-   "lang": "ru"
-  },
-  {
-   "start": 1777.04,
-   "end": 1778.34,
-   "text": "What kind of job?",
-   "lang": "ru"
-  },
-  {
-   "start": 1780.92,
-   "end": 1783.08,
-   "text": "What kind of job is he looking for?",
-   "lang": "ru"
-  },
-  {
-   "start": 1787.5,
-   "end": 1789.68,
-   "text": "He says. Он ищет работу.",
-   "lang": "ru"
-  },
-  {
-   "start": 1792.2,
-   "end": 1795.24,
-   "text": "Он хочет работать",
-   "lang": "ru"
-  },
-  {
-   "start": 1795.24,
-   "end": 1795.6,
-   "text": "job.",
    "lang": "en"
   },
   {
-   "start": 1799.68,
-   "end": 1801.18,
+   "start": 1772.72,
+   "end": 1773.16,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1773.48,
+   "end": 1774.58,
+   "text": "какую работу?",
+   "lang": "ru"
+  },
+  {
+   "start": 1777.54,
+   "end": 1778.5,
+   "text": "What kind of job?",
+   "lang": "en"
+  },
+  {
+   "start": 1781.46,
+   "end": 1783.32,
+   "text": "What kind of job is he looking for?",
+   "lang": "en"
+  },
+  {
+   "start": 1787.98,
+   "end": 1788.58,
+   "text": "He says,",
+   "lang": "en"
+  },
+  {
+   "start": 1788.76,
+   "end": 1790.4,
+   "text": "Он ищет работу?",
+   "lang": "ru"
+  },
+  {
+   "start": 1794.26,
+   "end": 1795.68,
+   "text": "He's looking for a job.",
+   "lang": "en"
+  },
+  {
+   "start": 1799.66,
+   "end": 1801.24,
    "text": "Учителя средней школы",
    "lang": "ru"
   },
   {
-   "start": 1803.68,
-   "end": 1805.28,
+   "start": 1804.2,
+   "end": 1805.52,
    "text": "As a high school teacher",
    "lang": "en"
   },
   {
-   "start": 1810.7,
-   "end": 1814.92,
+   "start": 1808.74,
+   "end": 1810.0,
+   "text": "as a high school teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1812.88,
+   "end": 1815.0,
    "text": "Он всегда хотел стать учителем.",
    "lang": "ru"
   },
   {
-   "start": 1819.28,
-   "end": 1821.2,
+   "start": 1819.5,
+   "end": 1821.4,
    "text": "He's always wanted to be a teacher",
    "lang": "en"
   },
   {
-   "start": 1823.62,
-   "end": 1828.54,
+   "start": 1825.88,
+   "end": 1828.98,
    "text": "А моя дочь хочет стать программистом.",
    "lang": "ru"
   },
   {
-   "start": 1833.92,
-   "end": 1836.78,
+   "start": 1834.46,
+   "end": 1837.12,
    "text": "And my daughter wants to be a computer programmer",
    "lang": "en"
   },
   {
-   "start": 1839.46,
-   "end": 1843.2,
+   "start": 1840.5,
+   "end": 1844.1,
    "text": "Это конец 25-го урока.",
    "lang": "ru"
   }

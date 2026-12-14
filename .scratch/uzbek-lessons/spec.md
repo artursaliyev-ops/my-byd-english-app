@@ -22,21 +22,21 @@ Out:
 |---|---|---|
 | Repair | 2.2–2.9 min (seven lessons) | about 4 h |
 | Translation | 33 s (one lesson) | about 1 h |
-| Voice | 62–81 s (three lessons) | about 2 h, with assembly |
-| Assembly and mp3 | 3 s | |
-| **Total** | **4–5 min** | **6–8 h** |
+| Voice, assembly and mp3 | 15–19 s (three lessons) | about 0.5 h |
+| Checks | 2 s | a few minutes |
+| **Total** | **3–4 min** | **5–6 h** |
 
-No money is spent: the voice runs offline, and translation uses the user's Claude plan. Not included: the checks of §7 (not timed), fixing what they find, and the user's listening. Output is about 14 MB a lesson, 1.3 GB for 90.
+No money is spent: the voice runs offline, and translation uses the user's Claude plan. Not included: fixing what the checks find, and the user's listening. (The voice took 62–81 s in the prototype, which loaded the model for every line.) Output is about 14 MB a lesson, 1.3 GB for 90.
 
 ## 3. Repair
 
-*From "Decide how the transcripts are repaired" and "Make the repair run without hand fixes". Reference: `tools/proto_uz_repair2.py`.*
+*From "Decide how the transcripts are repaired" and "Make the repair run without hand fixes". Code: `tools/uzbek/repair.py`.*
 
 - Cut the audio into phrases at every 160 ms hush. Give each phrase a spoken language from audio detection, the script of the text over it and its neighbours together.
 - Rebuild the segments on the phrases: no speech under a segment means it is dropped; matching phrases keep the text and move its edges to the speech; mixed ones are split by language and by pauses over 1.2 s and re-transcribed; speech under no segment is transcribed and added.
 - A Russian sentence quoting a few English words stays one line. A phrase that sounds like neither language is cut at a breath and both halves are judged again.
 - The spyenglish.ru opening of parts II and III is recorded as `cut_start`.
-- `lang` becomes the spoken language. The result replaces `transcripts/<id>.json`, without `cut_start`; I_01 is already done.
+- `lang` becomes the spoken language. The result replaces `transcripts/<id>.json`, marked `repaired`; `cut_start` and the unsure lines are kept with the translation. The Whisper original is copied to the gitignored `tools/out/uzbek/original/` and stays in git history.
 - What the rules cannot settle is listed as unsure, never guessed silently.
 
 ## 4. Translation
@@ -49,7 +49,7 @@ No money is spent: the voice runs offline, and translation uses the user's Claud
 
 ## 5. Voice and assembly
 
-*From "Decide how an Uzbek lesson's audio is put together" and "Build one Uzbek trial lesson and judge it". Reference: `tools/proto_uz_assemble.py`.*
+*From "Decide how an Uzbek lesson's audio is put together" and "Build one Uzbek trial lesson and judge it". Code: `tools/uzbek/lesson.py`.*
 
 - **Voice:** Piper 1.9.1, model `uz_UZ-cv30fd02-medium` (CC0, female), for the whole course. `ʻ` is sent as `'`.
 - English stretches and silences are copied from the original. Each Russian stretch is replaced by its Uzbek recording, matched in loudness, with 20 ms fades.
@@ -93,7 +93,7 @@ The user listens to six more lessons, two from each part, those with the most un
 
 ## 9. Order of work
 
-1. **Pipeline:** turn the prototypes into production tools, with the checks of §7 as one command. The checks exist today only as throwaway scripts in the gitignored `tools/out/uz_trial/checks/` and have to be rewritten.
+1. **Pipeline:** done. `tools/.venv/bin/python tools/uzbek` lists its commands (repair, lines, fill, build, check, status); translations are kept in `translations/uz/`, a person's corrections in `tools/uzbek/fixes.json`. I_01, I_13 and III_23 are built and pass the checks; II_17 and III_25 are repaired and wait for translation.
 2. **App changes** of §8, tested with I_01, I_13 and III_23. Independent of step 3.
 3. **The run:** repair all 90, translate, voice, assemble, check; then the user's six lessons.
 
