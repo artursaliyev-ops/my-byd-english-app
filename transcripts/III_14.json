@@ -4,2368 +4,2495 @@
  "duration": 1797.02,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 147,
+ "repaired": true,
  "segments": [
   {
-   "start": 0.0,
-   "end": 9.56,
-   "text": "I'd be the world rover for many years. I'd spend all my money on whiskey and beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 11.18,
-   "end": 19.14,
-   "text": "Школа разведчика spyenglish.ru и я, Игорь Серов, приветствуем вас и представляем...",
-   "lang": "ru"
-  },
-  {
-   "start": 22.36,
-   "end": 29.02,
+   "start": 22.6,
+   "end": 29.1,
    "text": "...четырнадцатый урок третьего уровня американского английского языка по методу доктора Пимслера.",
    "lang": "ru"
   },
   {
-   "start": 29.02,
-   "end": 30.8,
+   "start": 29.78,
+   "end": 31.18,
    "text": "Listen to this conversation.",
    "lang": "en"
   },
   {
-   "start": 32.24,
-   "end": 34.12,
+   "start": 32.46,
+   "end": 34.4,
    "text": "Excuse me, may I use your phone?",
    "lang": "en"
   },
   {
-   "start": 34.38,
-   "end": 37.26,
+   "start": 34.6,
+   "end": 37.4,
    "text": "Of course, go right ahead. It's on the table over there.",
    "lang": "en"
   },
   {
-   "start": 37.48,
-   "end": 39.8,
+   "start": 37.74,
+   "end": 42.86,
    "text": "Thanks. Do you know the area code for...",
    "lang": "en"
   },
   {
-   "start": 39.9,
-   "end": 42.7,
-   "text": "Продолжение следует...",
-   "lang": "ru"
-  },
-  {
-   "start": 43.3,
-   "end": 44.88,
+   "start": 43.36,
+   "end": 45.38,
    "text": "No, wait. It's 617.",
    "lang": "en"
   },
   {
-   "start": 45.52,
-   "end": 46.34,
+   "start": 45.86,
+   "end": 46.48,
    "text": "Thanks a lot.",
    "lang": "en"
   },
   {
-   "start": 47.24,
-   "end": 47.96,
+   "start": 47.6,
+   "end": 48.32,
    "text": "Listen again.",
    "lang": "en"
   },
   {
-   "start": 49.34,
-   "end": 51.24,
+   "start": 49.56,
+   "end": 51.5,
    "text": "Excuse me. May I use your phone?",
    "lang": "en"
   },
   {
-   "start": 51.48,
-   "end": 54.38,
+   "start": 51.72,
+   "end": 54.5,
    "text": "Of course. Go right ahead. It's on the table over there.",
    "lang": "en"
   },
   {
-   "start": 54.6,
-   "end": 57.2,
+   "start": 54.84,
+   "end": 57.56,
    "text": "Thanks. Do you know the area code for Boston?",
    "lang": "en"
   },
   {
-   "start": 57.58,
-   "end": 59.5,
+   "start": 57.86,
+   "end": 59.96,
    "text": "I think it's 607.",
    "lang": "en"
   },
   {
-   "start": 60.02,
-   "end": 61.92,
+   "start": 60.46,
+   "end": 62.48,
    "text": "No, wait. It's 617.",
    "lang": "en"
   },
   {
-   "start": 62.54,
-   "end": 67.86,
+   "start": 62.96,
+   "end": 63.58,
+   "text": "Thanks a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 64.38,
+   "end": 68.0,
    "text": "Вы в гостях у своей знакомой недалеко от Нью-Йорка.",
    "lang": "ru"
   },
   {
-   "start": 68.3,
-   "end": 72.02,
+   "start": 68.68,
+   "end": 72.08,
    "text": "Спросите, можно мне воспользоваться вашим телефоном?",
    "lang": "ru"
   },
   {
-   "start": 75.36,
-   "end": 76.82,
+   "start": 75.84,
+   "end": 77.22,
    "text": "May I use your telephone?",
    "lang": "en"
   },
   {
-   "start": 80.2,
-   "end": 81.96,
+   "start": 80.68,
+   "end": 82.26,
    "text": "May I use your phone, please?",
    "lang": "en"
   },
   {
-   "start": 84.6,
-   "end": 87.22,
-   "text": "Она говорит, конечно.",
-   "lang": "ru"
-  },
-  {
-   "start": 90.7,
-   "end": 92.46,
-   "text": "Конечно, идите вперед.",
-   "lang": "ru"
-  },
-  {
-   "start": 92.46,
-   "end": 97.08,
-   "text": "ahead go right ahead",
+   "start": 86.26,
+   "end": 86.94,
+   "text": "She says.",
    "lang": "en"
   },
   {
-   "start": 98.7,
-   "end": 105.16,
+   "start": 87.32,
+   "end": 87.8,
+   "text": "Конечно.",
+   "lang": "ru"
+  },
+  {
+   "start": 91.5,
+   "end": 92.04,
+   "text": "Of course.",
+   "lang": "en"
+  },
+  {
+   "start": 92.2,
+   "end": 92.84,
+   "text": "Go right ahead.",
+   "lang": "en"
+  },
+  {
+   "start": 96.62,
+   "end": 97.3,
+   "text": "Go right ahead.",
+   "lang": "en"
+  },
+  {
+   "start": 100.06,
+   "end": 105.26,
    "text": "Вы звоните кому-то в Бостон. Скажите, я воспользуюсь кредитной картой.",
    "lang": "ru"
   },
   {
-   "start": 108.28,
-   "end": 110.12,
+   "start": 108.88,
+   "end": 110.28,
    "text": "I'll use my credit card.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 113.42,
-   "end": 114.18,
+   "start": 113.86,
+   "end": 114.26,
    "text": "I'll",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 116.24,
-   "end": 117.42,
+   "start": 116.82,
+   "end": 117.68,
    "text": "I'll use",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 119.78,
-   "end": 121.66,
+   "start": 120.44,
+   "end": 121.78,
    "text": "I'll use my credit card.",
+   "lang": "en"
+  },
+  {
+   "start": 125.42,
+   "end": 125.88,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 126.26,
+   "end": 130.44,
+   "text": "Какой код района? Дословно, что за код района?",
    "lang": "ru"
   },
   {
-   "start": 124.92,
-   "end": 130.32,
-   "text": "Ask. Какой код района? Дословно. Что за код района?",
-   "lang": "ru"
-  },
-  {
-   "start": 133.24,
-   "end": 134.68,
+   "start": 133.8,
+   "end": 134.98,
    "text": "What's the area code?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 137.44,
-   "end": 138.86,
+   "start": 138.1,
+   "end": 139.18,
    "text": "The area code.",
    "lang": "en"
   },
   {
-   "start": 141.16,
-   "end": 142.6,
+   "start": 141.62,
+   "end": 142.86,
    "text": "What's the area code?",
    "lang": "en"
   },
   {
-   "start": 143.82,
-   "end": 147.12,
+   "start": 145.98,
+   "end": 147.32,
    "text": "Какой код Бостона?",
    "lang": "ru"
   },
   {
-   "start": 150.0,
-   "end": 152.34,
+   "start": 150.8,
+   "end": 152.54,
    "text": "What's the area code for Boston?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 155.46,
-   "end": 156.62,
+   "start": 156.1,
+   "end": 156.9,
    "text": "For Boston",
    "lang": "en"
   },
   {
-   "start": 159.16,
-   "end": 161.04,
+   "start": 159.62,
+   "end": 161.34,
    "text": "What's the area code for Boston?",
    "lang": "en"
   },
   {
-   "start": 164.56,
-   "end": 169.62,
+   "start": 164.96,
+   "end": 169.8,
    "text": "Используя полное слово, спросите. Это 607?",
    "lang": "ru"
   },
   {
-   "start": 172.44,
-   "end": 174.9,
+   "start": 173.36,
+   "end": 175.18,
    "text": "Is it 607?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 178.58,
-   "end": 179.58,
+   "start": 179.34,
+   "end": 179.88,
    "text": "Zero.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 181.26,
-   "end": 183.76,
+   "start": 182.22,
+   "end": 184.02,
    "text": "Is it six-zero-seven?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 187.56,
-   "end": 191.18,
+   "start": 188.02,
+   "end": 191.22,
    "text": "Используя сокращенную форму, она спрашивает.",
    "lang": "ru"
   },
   {
-   "start": 191.32,
-   "end": 192.64,
+   "start": 191.7,
+   "end": 192.68,
    "text": "Шесть-ноль-семь?",
    "lang": "ru"
   },
   {
-   "start": 196.2,
-   "end": 197.28,
+   "start": 196.28,
+   "end": 197.46,
    "text": "Six-oh-seven?",
-   "lang": "ru"
-  },
-  {
-   "start": 200.14,
-   "end": 202.02,
-   "text": "Six-oh-seven?",
-   "lang": "ru"
-  },
-  {
-   "start": 204.66,
-   "end": 209.62,
-   "text": "Нет, код города 617.",
-   "lang": "ru"
-  },
-  {
-   "start": 209.62,
-   "end": 209.9,
-   "text": "scene.",
    "lang": "en"
   },
   {
-   "start": 214.22,
-   "end": 217.28,
+   "start": 201.0,
+   "end": 202.18,
+   "text": "Six-oh-seven?",
+   "lang": "en"
+  },
+  {
+   "start": 205.76,
+   "end": 209.98,
    "text": "Нет, код города 617.",
    "lang": "ru"
   },
   {
-   "start": 217.9,
-   "end": 224.94,
-   "text": "Нет, код города 617.",
-   "lang": "ru"
+   "start": 215.28,
+   "end": 217.9,
+   "text": "No, the area code is 617.",
+   "lang": "en"
   },
   {
-   "start": 230.14,
-   "end": 233.88,
+   "start": 223.0,
+   "end": 225.62,
+   "text": "The area code for Boston is 617.",
+   "lang": "en"
+  },
+  {
+   "start": 230.62,
+   "end": 233.92,
    "text": "После того, как вы позвонили, вы разговариваете со знакомым.",
    "lang": "ru"
   },
   {
-   "start": 233.88,
-   "end": 236.46,
+   "start": 234.34,
+   "end": 236.66,
    "text": "Say that this weekend you're going into the city.",
    "lang": "en"
   },
   {
-   "start": 240.54,
-   "end": 242.76,
+   "start": 240.96,
+   "end": 242.94,
    "text": "This weekend I'm going into the city.",
    "lang": "en"
   },
   {
-   "start": 246.86,
-   "end": 249.08,
+   "start": 247.26,
+   "end": 249.5,
    "text": "Say that you'd like to go to some museums.",
-   "lang": "ru"
-  },
-  {
-   "start": 252.56,
-   "end": 254.72,
-   "text": "Я хочу пойти в некоторые музеи.",
-   "lang": "ru"
-  },
-  {
-   "start": 258.54,
-   "end": 259.3,
-   "text": "Слышите.",
-   "lang": "ru"
-  },
-  {
-   "start": 259.7,
-   "end": 262.46,
-   "text": "Метрополитен Музей артистов находится близ Кентрального парка.",
-   "lang": "ru"
-  },
-  {
-   "start": 263.02,
-   "end": 264.72,
-   "text": "Метрополитен Музей артистов.",
-   "lang": "ru"
-  },
-  {
-   "start": 264.74,
-   "end": 269.16,
-   "text": "Вы хотите сказать, художественный музей Метрополитен.",
-   "lang": "ru"
-  },
-  {
-   "start": 269.64,
-   "end": 270.4,
-   "text": "Спросите.",
-   "lang": "ru"
-  },
-  {
-   "start": 271.0,
-   "end": 272.02,
-   "text": "О, неужели?",
-   "lang": "ru"
-  },
-  {
-   "start": 274.5,
-   "end": 275.0,
-   "text": "О, реально?",
-   "lang": "ru"
-  },
-  {
-   "start": 276.98,
-   "end": 279.42,
-   "text": "Тогда по дороге в музей.",
-   "lang": "ru"
-  },
-  {
-   "start": 282.46,
-   "end": 284.06,
-   "text": "Then on the way to the museum",
    "lang": "en"
   },
   {
-   "start": 287.06,
-   "end": 288.76,
-   "text": "On the way to the museum",
+   "start": 253.32,
+   "end": 255.16,
+   "text": "I'd like to go to some museums.",
    "lang": "en"
   },
   {
-   "start": 290.96,
-   "end": 294.5,
-   "text": "Я могу пойти погулять в парк.",
-   "lang": "ru"
-  },
-  {
-   "start": 298.1,
-   "end": 300.06,
-   "text": "I can go for a walk in the park.",
-   "lang": "en"
-  },
-  {
-   "start": 303.26,
-   "end": 307.64,
-   "text": "Также мне бы хотелось увидеть ботанический сад Нью-Йорка.",
-   "lang": "ru"
-  },
-  {
-   "start": 310.16,
-   "end": 312.2,
-   "text": "Скажите, что это красивый сад.",
-   "lang": "ru"
-  },
-  {
-   "start": 315.1,
-   "end": 316.74,
-   "text": "It's a beautiful garden.",
-   "lang": "ru"
-  },
-  {
-   "start": 319.98,
-   "end": 320.76,
-   "text": "Garden",
-   "lang": "ru"
-  },
-  {
-   "start": 323.74,
-   "end": 325.14,
-   "text": "It's a beautiful garden.",
-   "lang": "en"
-  },
-  {
-   "start": 328.86,
-   "end": 330.68,
-   "text": "Ваша знакомая предлагает.",
-   "lang": "ru"
-  },
-  {
-   "start": 330.72,
-   "end": 331.9,
-   "text": "Я пойду с вами.",
-   "lang": "ru"
-  },
-  {
-   "start": 334.6,
-   "end": 335.98,
-   "text": "I'll go with you.",
-   "lang": "en"
-  },
-  {
-   "start": 338.84,
-   "end": 339.84,
-   "text": "I'll go with you.",
-   "lang": "en"
-  },
-  {
-   "start": 342.28,
-   "end": 343.82,
-   "text": "Now try to say.",
-   "lang": "ru"
-  },
-  {
-   "start": 344.14,
-   "end": 345.92,
-   "text": "Может, я пойду с вами.",
-   "lang": "ru"
-  },
-  {
-   "start": 348.82,
-   "end": 350.18,
-   "text": "Maybe I'll go with you.",
-   "lang": "ru"
-  },
-  {
-   "start": 353.14,
-   "end": 354.44,
-   "text": "Maybe I'll go with you.",
-   "lang": "en"
-  },
-  {
-   "start": 356.9,
-   "end": 359.74,
-   "text": "Мне бы тоже хотелось увидеть сад.",
-   "lang": "ru"
-  },
-  {
-   "start": 363.52,
-   "end": 365.16,
-   "text": "I'd like to see the garden too.",
-   "lang": "en"
-  },
-  {
-   "start": 368.78,
-   "end": 370.98,
-   "text": "Большинство людей его не знают.",
-   "lang": "ru"
-  },
-  {
-   "start": 373.88,
-   "end": 375.16,
-   "text": "Многие люди не знают.",
-   "lang": "ru"
-  },
-  {
-   "start": 375.16,
-   "end": 383.28,
-   "text": "A few days later you're in Boston. You're visiting a friend and you want to go to Newberry Street.",
-   "lang": "en"
-  },
-  {
-   "start": 389.52,
-   "end": 391.46,
-   "text": "On the way to Newberry Street.",
-   "lang": "en"
-  },
-  {
-   "start": 402.3,
-   "end": 404.68,
-   "text": "I'd like to see the Boston Public Garden.",
-   "lang": "ru"
-  },
-  {
-   "start": 408.68,
-   "end": 410.42,
-   "text": "The Boston Public Garden.",
-   "lang": "ru"
-  },
-  {
-   "start": 410.42,
-   "end": 410.58,
-   "text": "garden.",
-   "lang": "en"
-  },
-  {
-   "start": 413.76,
-   "end": 416.02,
-   "text": "Ask her if she knows how far it is.",
-   "lang": "ru"
-  },
-  {
-   "start": 420.5,
-   "end": 422.42,
-   "text": "Do you know how far it is?",
-   "lang": "ru"
-  },
-  {
-   "start": 426.18,
-   "end": 427.1,
-   "text": "She answers.",
-   "lang": "ru"
-  },
-  {
-   "start": 427.36,
-   "end": 428.84,
-   "text": "Он прямо за углом.",
-   "lang": "ru"
-  },
-  {
-   "start": 428.84,
-   "end": 428.98,
-   "text": "Boom.",
-   "lang": "en"
-  },
-  {
-   "start": 432.02,
-   "end": 433.7,
-   "text": "It's just around the corner.",
-   "lang": "ru"
-  },
-  {
-   "start": 436.96,
-   "end": 437.88,
-   "text": "Say again.",
-   "lang": "ru"
-  },
-  {
-   "start": 438.18,
-   "end": 439.64,
-   "text": "По пути к улице.",
-   "lang": "ru"
-  },
-  {
-   "start": 439.68,
-   "end": 440.64,
-   "text": "Newberry Street.",
-   "lang": "ru"
-  },
-  {
-   "start": 440.64,
-   "end": 440.8,
-   "text": "Street.",
-   "lang": "en"
-  },
-  {
-   "start": 443.8,
-   "end": 445.58,
-   "text": "On the way to Newberry Street.",
-   "lang": "ru"
-  },
-  {
-   "start": 448.68,
-   "end": 451.62,
-   "text": "Мне бы хотелось увидеть общественный сад.",
-   "lang": "ru"
-  },
-  {
-   "start": 455.4,
-   "end": 457.46,
-   "text": "I'd like to see the public garden.",
-   "lang": "ru"
-  },
-  {
-   "start": 461.36,
-   "end": 464.4,
-   "text": "Your friend says, уже почти полдень.",
-   "lang": "ru"
-  },
-  {
-   "start": 467.08,
-   "end": 468.52,
-   "text": "It's almost noon.",
-   "lang": "ru"
-  },
-  {
-   "start": 471.5,
-   "end": 472.78,
-   "text": "It's almost noon.",
-   "lang": "ru"
-  },
-  {
-   "start": 475.64,
-   "end": 478.1,
-   "text": "Она предлагает, я пойду с вами.",
-   "lang": "ru"
-  },
-  {
-   "start": 480.28,
-   "end": 481.54,
-   "text": "I'll go with you.",
-   "lang": "ru"
-  },
-  {
-   "start": 484.02,
-   "end": 485.28,
-   "text": "I'll go with you.",
-   "lang": "ru"
-  },
-  {
-   "start": 487.78,
-   "end": 489.96,
-   "text": "Мы можем вместе пообедать.",
-   "lang": "ru"
-  },
-  {
-   "start": 492.82,
-   "end": 494.46,
-   "text": "We can have lunch together.",
-   "lang": "ru"
-  },
-  {
-   "start": 497.86,
-   "end": 501.46,
-   "text": "Say Хорошо, если вы позволите мне заплатить.",
-   "lang": "ru"
-  },
-  {
-   "start": 505.32,
-   "end": 507.28,
-   "text": "Alright, if you let me pay.",
-   "lang": "ru"
-  },
-  {
-   "start": 511.48,
-   "end": 514.08,
-   "text": "Now you're at a restaurant on Newberry Street.",
-   "lang": "ru"
-  },
-  {
-   "start": 514.32,
-   "end": 517.68,
-   "text": "Ask your friend if she'd rather sit inside or outside.",
-   "lang": "ru"
-  },
-  {
-   "start": 517.68,
-   "end": 517.98,
-   "text": "side.",
-   "lang": "en"
-  },
-  {
-   "start": 523.96,
-   "end": 526.64,
-   "text": "Would you rather sit inside or outside?",
-   "lang": "ru"
-  },
-  {
-   "start": 526.64,
-   "end": 526.94,
-   "text": "side.",
-   "lang": "en"
-  },
-  {
-   "start": 531.72,
-   "end": 532.9,
-   "text": "She answers",
-   "lang": "ru"
-  },
-  {
-   "start": 532.9,
-   "end": 534.9,
-   "text": "Сегодня большинство людей внутри",
-   "lang": "ru"
-  },
-  {
-   "start": 534.9,
-   "end": 535.14,
-   "text": "three",
-   "lang": "en"
-  },
-  {
-   "start": 539.18,
-   "end": 541.3,
-   "text": "Today most people are inside",
-   "lang": "ru"
-  },
-  {
-   "start": 541.3,
-   "end": 541.52,
-   "text": "side.",
-   "lang": "en"
-  },
-  {
-   "start": 545.44,
-   "end": 548.18,
-   "text": "Но я бы предпочла сесть снаружи",
-   "lang": "ru"
-  },
-  {
-   "start": 551.66,
-   "end": 553.58,
-   "text": "Но я бы хотел сидеть за окном.",
-   "lang": "ru"
-  },
-  {
-   "start": 557.28,
-   "end": 558.6,
-   "text": "I'd rather sit outside.",
-   "lang": "en"
-  },
-  {
-   "start": 562.26,
-   "end": 564.92,
-   "text": "Давайте сядем за тот столик вон там.",
-   "lang": "ru"
-  },
-  {
-   "start": 569.32,
-   "end": 571.38,
-   "text": "Давайте сядем за тот столик вон там.",
-   "lang": "ru"
-  },
-  {
-   "start": 575.64,
-   "end": 582.02,
-   "text": "The waiter arrives at your table. He asks if you would like something to drink. Say that you'll have a beer.",
-   "lang": "en"
-  },
-  {
-   "start": 585.1,
-   "end": 586.12,
-   "text": "I'll have a beer.",
-   "lang": "en"
-  },
-  {
-   "start": 589.18,
-   "end": 590.14,
-   "text": "I'll have a beer.",
-   "lang": "en"
-  },
-  {
-   "start": 592.28,
-   "end": 597.24,
-   "text": "После того, как вы оба сделали заказ, вы говорите знакомой.",
-   "lang": "ru"
-  },
-  {
-   "start": 597.26,
-   "end": 598.32,
-   "text": "Извините, пожалуйста.",
-   "lang": "ru"
-  },
-  {
-   "start": 601.54,
-   "end": 602.76,
-   "text": "Excuse me, please.",
-   "lang": "ru"
-  },
-  {
-   "start": 605.64,
-   "end": 607.9,
-   "text": "Мне нужно сделать один звонок.",
-   "lang": "ru"
-  },
-  {
-   "start": 611.0,
-   "end": 612.72,
-   "text": "I have to make a phone call.",
-   "lang": "ru"
-  },
-  {
-   "start": 615.84,
-   "end": 617.68,
-   "text": "Your friend says, конечно.",
-   "lang": "ru"
-  },
-  {
-   "start": 621.78,
-   "end": 623.62,
-   "text": "Of course, go right ahead.",
-   "lang": "ru"
-  },
-  {
-   "start": 623.62,
-   "end": 623.8,
-   "text": "head.",
-   "lang": "en"
-  },
-  {
-   "start": 627.58,
-   "end": 630.76,
-   "text": "You go inside and ask if there's a phone you can use.",
-   "lang": "ru"
-  },
-  {
-   "start": 631.38,
-   "end": 635.46,
-   "text": "Одна девушка сообщает, что общественный телефон находится снаружи.",
-   "lang": "ru"
-  },
-  {
-   "start": 636.18,
-   "end": 638.34,
-   "text": "Она говорит, он прямо за углом.",
-   "lang": "ru"
-  },
-  {
-   "start": 642.16,
-   "end": 643.82,
-   "text": "It's just around the corner.",
-   "lang": "en"
-  },
-  {
-   "start": 647.56,
-   "end": 651.78,
-   "text": "Вместо того, чтобы позвонить, вы возвращаетесь к своему столику.",
-   "lang": "ru"
-  },
-  {
-   "start": 652.46,
-   "end": 656.3,
-   "text": "Ваша знакомая говорит, вы можете воспользоваться моим мобильным телефоном.",
-   "lang": "ru"
-  },
-  {
-   "start": 656.3,
-   "end": 657.08,
+   "start": 259.0,
+   "end": 259.42,
    "text": "Listen.",
    "lang": "en"
   },
   {
-   "start": 661.38,
-   "end": 662.48,
+   "start": 259.78,
+   "end": 262.64,
+   "text": "The Metropolitan Museum of Art is near Central Park.",
+   "lang": "en"
+  },
+  {
+   "start": 263.18,
+   "end": 264.72,
+   "text": "Metropolitan Museum of Art",
+   "lang": "en"
+  },
+  {
+   "start": 265.28,
+   "end": 269.26,
+   "text": "Вы хотите сказать, художественный музей Метрополитен.",
+   "lang": "ru"
+  },
+  {
+   "start": 269.76,
+   "end": 270.46,
+   "text": "Спросите.",
+   "lang": "ru"
+  },
+  {
+   "start": 271.06,
+   "end": 272.18,
+   "text": "О, неужели?",
+   "lang": "ru"
+  },
+  {
+   "start": 274.6,
+   "end": 275.22,
+   "text": "Oh really?",
+   "lang": "en"
+  },
+  {
+   "start": 277.94,
+   "end": 279.48,
+   "text": "Тогда по дороге в музей.",
+   "lang": "ru"
+  },
+  {
+   "start": 282.82,
+   "end": 284.32,
+   "text": "Then on the way to the museum",
+   "lang": "en"
+  },
+  {
+   "start": 287.72,
+   "end": 289.06,
+   "text": "On the way to the museum",
+   "lang": "en"
+  },
+  {
+   "start": 292.6,
+   "end": 294.52,
+   "text": "Я могу пойти погулять в парк.",
+   "lang": "ru"
+  },
+  {
+   "start": 298.48,
+   "end": 300.24,
+   "text": "I can go for a walk in the park.",
+   "lang": "en"
+  },
+  {
+   "start": 304.06,
+   "end": 307.7,
+   "text": "Также мне бы хотелось увидеть ботанический сад Нью-Йорка.",
+   "lang": "ru"
+  },
+  {
+   "start": 308.32,
+   "end": 309.86,
+   "text": "New York Botanical Garden",
+   "lang": "en"
+  },
+  {
+   "start": 310.52,
+   "end": 312.22,
+   "text": "Скажите, что это красивый сад.",
+   "lang": "ru"
+  },
+  {
+   "start": 315.72,
+   "end": 316.96,
+   "text": "It's a beautiful garden.",
+   "lang": "en"
+  },
+  {
+   "start": 320.52,
+   "end": 321.32,
+   "text": "Garden",
+   "lang": "en"
+  },
+  {
+   "start": 324.22,
+   "end": 325.38,
+   "text": "It's a beautiful garden.",
+   "lang": "en"
+  },
+  {
+   "start": 329.24,
+   "end": 330.76,
+   "text": "Ваша знакомая предлагает.",
+   "lang": "ru"
+  },
+  {
+   "start": 331.12,
+   "end": 332.1,
+   "text": "Я пойду с вами.",
+   "lang": "ru"
+  },
+  {
+   "start": 335.3,
+   "end": 336.14,
+   "text": "I'll go with you.",
+   "lang": "en"
+  },
+  {
+   "start": 339.2,
+   "end": 340.02,
+   "text": "I'll go with you.",
+   "lang": "en"
+  },
+  {
+   "start": 343.1,
+   "end": 344.04,
+   "text": "Now try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 344.46,
+   "end": 346.08,
+   "text": "Может, я пойду с вами.",
+   "lang": "ru"
+  },
+  {
+   "start": 349.24,
+   "end": 350.32,
+   "text": "Maybe I'll go with you.",
+   "lang": "en"
+  },
+  {
+   "start": 353.5,
+   "end": 354.58,
+   "text": "Maybe I'll go with you.",
+   "lang": "en"
+  },
+  {
+   "start": 357.8,
+   "end": 359.94,
+   "text": "Мне бы тоже хотелось увидеть сад.",
+   "lang": "ru"
+  },
+  {
+   "start": 363.8,
+   "end": 365.36,
+   "text": "I'd like to see the garden too.",
+   "lang": "en"
+  },
+  {
+   "start": 369.14,
+   "end": 371.06,
+   "text": "Большинство людей его не знают.",
+   "lang": "ru"
+  },
+  {
+   "start": 374.18,
+   "end": 375.34,
+   "text": "Most people don't know it.",
+   "lang": "en"
+  },
+  {
+   "start": 378.54,
+   "end": 382.96,
+   "text": "A few days later you're in Boston. You're visiting a friend and you want to go to Newberry Street.",
+   "lang": "en"
+  },
+  {
+   "start": 383.34,
+   "end": 383.74,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 383.96,
+   "end": 386.34,
+   "text": "по дороге на улицу Бьюбери-стрит.",
+   "lang": "ru"
+  },
+  {
+   "start": 390.14,
+   "end": 391.66,
+   "text": "On the way to Newberry Street.",
+   "lang": "en"
+  },
+  {
+   "start": 395.34,
+   "end": 398.52,
+   "text": "Мне бы хотелось увидеть общественный сад Бостона.",
+   "lang": "ru"
+  },
+  {
+   "start": 402.76,
+   "end": 404.9,
+   "text": "I'd like to see the Boston Public Garden.",
+   "lang": "en"
+  },
+  {
+   "start": 409.28,
+   "end": 410.76,
+   "text": "The Boston Public Garden.",
+   "lang": "en"
+  },
+  {
+   "start": 414.2,
+   "end": 416.22,
+   "text": "Ask her if she knows how far it is.",
+   "lang": "en"
+  },
+  {
+   "start": 421.04,
+   "end": 422.58,
+   "text": "Do you know how far it is?",
+   "lang": "en"
+  },
+  {
+   "start": 426.64,
+   "end": 427.4,
+   "text": "She answers.",
+   "lang": "en"
+  },
+  {
+   "start": 427.78,
+   "end": 428.98,
+   "text": "Он прямо за углом.",
+   "lang": "ru"
+  },
+  {
+   "start": 432.54,
+   "end": 433.84,
+   "text": "It's just around the corner.",
+   "lang": "en"
+  },
+  {
+   "start": 437.52,
+   "end": 438.24,
+   "text": "Say again.",
+   "lang": "en"
+  },
+  {
+   "start": 438.56,
+   "end": 439.76,
+   "text": "По пути к улице.",
+   "lang": "ru"
+  },
+  {
+   "start": 440.08,
+   "end": 440.92,
+   "text": "Newberry Street.",
+   "lang": "en"
+  },
+  {
+   "start": 444.4,
+   "end": 445.78,
+   "text": "On the way to Newberry Street.",
+   "lang": "en"
+  },
+  {
+   "start": 449.2,
+   "end": 451.82,
+   "text": "Мне бы хотелось увидеть общественный сад.",
+   "lang": "ru"
+  },
+  {
+   "start": 455.9,
+   "end": 457.68,
+   "text": "I'd like to see the public garden.",
+   "lang": "en"
+  },
+  {
+   "start": 462.02,
+   "end": 462.94,
+   "text": "Your friend says.",
+   "lang": "en"
+  },
+  {
+   "start": 463.26,
+   "end": 464.46,
+   "text": "Уже почти полдень.",
+   "lang": "ru"
+  },
+  {
+   "start": 467.64,
+   "end": 468.78,
+   "text": "It's almost noon.",
+   "lang": "en"
+  },
+  {
+   "start": 472.06,
+   "end": 473.06,
+   "text": "It's almost noon.",
+   "lang": "en"
+  },
+  {
+   "start": 476.16,
+   "end": 478.3,
+   "text": "Она предлагает, я пойду с вами.",
+   "lang": "ru"
+  },
+  {
+   "start": 480.84,
+   "end": 481.62,
+   "text": "I'll go with you.",
+   "lang": "en"
+  },
+  {
+   "start": 484.6,
+   "end": 485.36,
+   "text": "I'll go with you.",
+   "lang": "en"
+  },
+  {
+   "start": 488.44,
+   "end": 490.02,
+   "text": "Мы можем вместе пообедать.",
+   "lang": "ru"
+  },
+  {
+   "start": 493.48,
+   "end": 494.7,
+   "text": "We can have lunch together.",
+   "lang": "en"
+  },
+  {
+   "start": 498.34,
+   "end": 498.8,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 499.02,
+   "end": 501.5,
+   "text": "Хорошо, если вы позволите мне заплатить.",
+   "lang": "ru"
+  },
+  {
+   "start": 505.78,
+   "end": 507.54,
+   "text": "Alright, if you let me pay.",
+   "lang": "en"
+  },
+  {
+   "start": 511.96,
+   "end": 514.24,
+   "text": "Now you're at a restaurant on Newberry Street.",
+   "lang": "en"
+  },
+  {
+   "start": 514.76,
+   "end": 518.04,
+   "text": "Ask your friend if she'd rather sit inside or outside.",
+   "lang": "en"
+  },
+  {
+   "start": 524.74,
+   "end": 527.02,
+   "text": "Would you rather sit inside or outside?",
+   "lang": "en"
+  },
+  {
+   "start": 532.42,
+   "end": 535.34,
+   "text": "Сегодня большинство людей внутри",
+   "lang": "ru"
+  },
+  {
+   "start": 539.92,
+   "end": 541.58,
+   "text": "Today most people are inside",
+   "lang": "en"
+  },
+  {
+   "start": 546.08,
+   "end": 548.2,
+   "text": "Но я бы предпочла сесть снаружи",
+   "lang": "ru"
+  },
+  {
+   "start": 552.18,
+   "end": 553.74,
+   "text": "But I'd rather sit outside.",
+   "lang": "en"
+  },
+  {
+   "start": 557.66,
+   "end": 558.88,
+   "text": "I'd rather sit outside.",
+   "lang": "en"
+  },
+  {
+   "start": 562.48,
+   "end": 565.04,
+   "text": "Давайте сядем за тот столик вон там.",
+   "lang": "ru"
+  },
+  {
+   "start": 569.76,
+   "end": 571.56,
+   "text": "Let's sit at that table over there.",
+   "lang": "en"
+  },
+  {
+   "start": 576.12,
+   "end": 582.24,
+   "text": "The waiter arrives at your table. He asks if you would like something to drink. Say that you'll have a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 585.44,
+   "end": 586.3,
+   "text": "I'll have a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 589.52,
+   "end": 590.38,
+   "text": "I'll have a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 593.56,
+   "end": 597.26,
+   "text": "После того, как вы оба сделали заказ, вы говорите знакомой.",
+   "lang": "ru"
+  },
+  {
+   "start": 597.64,
+   "end": 598.72,
+   "text": "Извините, пожалуйста.",
+   "lang": "ru"
+  },
+  {
+   "start": 601.88,
+   "end": 603.04,
+   "text": "Excuse me, please.",
+   "lang": "en"
+  },
+  {
+   "start": 606.14,
+   "end": 607.86,
+   "text": "Мне нужно сделать один звонок.",
+   "lang": "ru"
+  },
+  {
+   "start": 611.48,
+   "end": 612.94,
+   "text": "I have to make a phone call.",
+   "lang": "en"
+  },
+  {
+   "start": 616.4,
+   "end": 617.32,
+   "text": "Your friend says,",
+   "lang": "en"
+  },
+  {
+   "start": 617.54,
+   "end": 618.04,
+   "text": "конечно.",
+   "lang": "ru"
+  },
+  {
+   "start": 622.26,
+   "end": 623.84,
+   "text": "Of course, go right ahead.",
+   "lang": "en"
+  },
+  {
+   "start": 628.18,
+   "end": 631.06,
+   "text": "You go inside and ask if there's a phone you can use.",
+   "lang": "en"
+  },
+  {
+   "start": 631.52,
+   "end": 635.48,
+   "text": "Одна девушка сообщает, что общественный телефон находится снаружи.",
+   "lang": "ru"
+  },
+  {
+   "start": 636.26,
+   "end": 638.36,
+   "text": "Она говорит, он прямо за углом.",
+   "lang": "ru"
+  },
+  {
+   "start": 642.58,
+   "end": 644.04,
+   "text": "It's just around the corner.",
+   "lang": "en"
+  },
+  {
+   "start": 648.02,
+   "end": 651.9,
+   "text": "Вместо того, чтобы позвонить, вы возвращаетесь к своему столику.",
+   "lang": "ru"
+  },
+  {
+   "start": 652.4,
+   "end": 656.36,
+   "text": "Ваша знакомая говорит, вы можете воспользоваться моим мобильным телефоном.",
+   "lang": "ru"
+  },
+  {
+   "start": 656.98,
+   "end": 661.22,
+   "text": "Listen. You can use my cell phone. You can use my cell phone.",
+   "lang": "en"
+  },
+  {
+   "start": 661.56,
+   "end": 662.78,
    "text": "Поблагодарить ее.",
    "lang": "ru"
   },
   {
-   "start": 662.48,
-   "end": 665.78,
+   "start": 665.5,
+   "end": 665.96,
    "text": "Thank you.",
    "lang": "en"
   },
   {
-   "start": 667.98,
-   "end": 668.64,
+   "start": 668.5,
+   "end": 668.98,
    "text": "Thanks.",
    "lang": "en"
   },
   {
-   "start": 671.16,
-   "end": 674.96,
+   "start": 671.54,
+   "end": 672.0,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 672.3,
+   "end": 675.16,
    "text": "Номер телефона 863.",
    "lang": "ru"
   },
   {
-   "start": 680.44,
-   "end": 683.56,
+   "start": 681.14,
+   "end": 683.62,
    "text": "The phone number is 863-",
    "lang": "en"
   },
   {
-   "start": 687.56,
-   "end": 691.28,
+   "start": 689.34,
+   "end": 690.96,
    "text": "0-9-2-2",
    "lang": "ru"
   },
   {
-   "start": 691.28,
-   "end": 694.96,
+   "start": 691.16,
+   "end": 695.14,
    "text": "Используйте полную форму слова 0.",
    "lang": "ru"
   },
   {
-   "start": 694.96,
-   "end": 695.1,
-   "text": "hole.",
+   "start": 699.52,
+   "end": 701.12,
+   "text": "0-9-2-2",
    "lang": "en"
   },
   {
-   "start": 699.14,
-   "end": 700.98,
-   "text": "0-9-2-2",
+   "start": 705.38,
+   "end": 705.84,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 706.36,
+   "end": 708.36,
+   "text": "Какой телефонный код Нью-Йорка?",
    "lang": "ru"
   },
   {
-   "start": 705.22,
-   "end": 708.26,
-   "text": "Ask. Какой телефонный код Нью-Йорка?",
-   "lang": "ru"
-  },
-  {
-   "start": 712.38,
-   "end": 714.74,
+   "start": 712.9,
+   "end": 714.8,
    "text": "What's the area code for New York?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 718.62,
-   "end": 720.94,
+   "start": 719.16,
+   "end": 721.0,
    "text": "What's the area code for New York?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 724.7,
-   "end": 733.82,
+   "start": 725.38,
+   "end": 734.0,
    "text": "Это 2-0-2? С этого момента используйте сокращенную форму от слова 0. Спросите, это 2-0-2?",
    "lang": "ru"
   },
   {
-   "start": 737.58,
-   "end": 739.42,
+   "start": 738.18,
+   "end": 739.7,
    "text": "Is it 2-0-2?",
    "lang": "en"
   },
   {
-   "start": 739.64,
-   "end": 746.66,
-   "text": "Нет, телефонный код Нью-Йорка.",
+   "start": 743.74,
+   "end": 744.66,
+   "text": "Your friend says.",
+   "lang": "en"
+  },
+  {
+   "start": 745.02,
+   "end": 746.96,
+   "text": "Нет, телефонный код Нью-Йорка...",
    "lang": "ru"
   },
   {
-   "start": 751.28,
-   "end": 753.7,
+   "start": 751.78,
+   "end": 753.88,
    "text": "No, the area code for New York.",
    "lang": "en"
   },
   {
-   "start": 758.34,
-   "end": 759.42,
+   "start": 758.7,
+   "end": 759.76,
    "text": "212.",
    "lang": "ru"
   },
   {
-   "start": 764.06,
-   "end": 765.14,
+   "start": 764.24,
+   "end": 764.98,
    "text": "212.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 765.14,
-   "end": 765.64,
+   "start": 765.12,
+   "end": 765.84,
    "text": "One, two.",
    "lang": "en"
   },
   {
-   "start": 769.08,
+   "start": 769.76,
    "end": 772.18,
    "text": "Человек, которому вы звоните, отвечает.",
    "lang": "ru"
   },
   {
-   "start": 772.2,
-   "end": 775.46,
+   "start": 772.6,
+   "end": 775.66,
    "text": "Представьте, что вас зовут Мануэль Торрес.",
    "lang": "ru"
   },
   {
-   "start": 776.16,
-   "end": 777.0,
+   "start": 776.18,
+   "end": 777.18,
    "text": "Как вы представитесь?",
    "lang": "ru"
   },
   {
-   "start": 780.22,
-   "end": 781.76,
+   "start": 780.86,
+   "end": 782.18,
    "text": "This is Manuel Torres.",
    "lang": "en"
   },
   {
-   "start": 785.0,
-   "end": 786.74,
+   "start": 785.6,
+   "end": 787.2,
    "text": "Hi, this is Manuel Torres.",
    "lang": "en"
   },
   {
-   "start": 789.16,
-   "end": 795.32,
+   "start": 791.0,
+   "end": 795.3,
    "text": "Когда вы закончили разговаривать, скажите, позвольте мне заплатить за звонок.",
    "lang": "ru"
   },
   {
-   "start": 798.88,
-   "end": 800.38,
+   "start": 799.28,
+   "end": 800.66,
    "text": "Let me pay for the call.",
    "lang": "en"
   },
   {
-   "start": 802.78,
-   "end": 807.94,
+   "start": 804.52,
+   "end": 807.76,
    "text": "Как сказать в неформальной форме? Нет, все в порядке.",
    "lang": "ru"
   },
   {
-   "start": 811.36,
-   "end": 812.72,
-   "text": "No, that's okay.",
-   "lang": "ru"
-  },
-  {
-   "start": 816.26,
-   "end": 817.56,
+   "start": 811.76,
+   "end": 812.94,
    "text": "No, that's okay.",
    "lang": "en"
   },
   {
-   "start": 820.76,
-   "end": 822.78,
+   "start": 816.6,
+   "end": 817.8,
+   "text": "No, that's okay.",
+   "lang": "en"
+  },
+  {
+   "start": 821.44,
+   "end": 823.04,
    "text": "Now you're both ready to leave.",
+   "lang": "en"
+  },
+  {
+   "start": 823.42,
+   "end": 823.86,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 824.06,
+   "end": 825.52,
+   "text": "Сейчас я поеду на почту.",
    "lang": "ru"
   },
   {
-   "start": 823.1,
-   "end": 825.5,
-   "text": "Say, сейчас я поеду на почту.",
-   "lang": "ru"
-  },
-  {
-   "start": 829.54,
-   "end": 831.5,
+   "start": 829.92,
+   "end": 831.74,
    "text": "Now I'm going to the post office.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 835.68,
-   "end": 837.7,
+   "start": 836.12,
+   "end": 837.94,
    "text": "Now I'm going to the post office.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 841.7,
-   "end": 842.9,
+   "start": 842.4,
+   "end": 843.1,
    "text": "А по пути?",
    "lang": "ru"
   },
   {
-   "start": 845.92,
-   "end": 846.86,
+   "start": 846.22,
+   "end": 847.1,
    "text": "and on the way",
    "lang": "en"
   },
   {
-   "start": 849.88,
-   "end": 852.54,
+   "start": 850.34,
+   "end": 852.6,
    "text": "Я хочу купить что-нибудь для моей жены.",
    "lang": "ru"
   },
   {
-   "start": 856.4,
-   "end": 858.92,
+   "start": 857.08,
+   "end": 859.02,
    "text": "I want to buy something for my wife.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 863.08,
-   "end": 867.98,
+   "start": 863.56,
+   "end": 868.02,
    "text": "Сейчас вы в своем офисе, но вы не установили автоответчик.",
    "lang": "ru"
   },
   {
-   "start": 868.1,
-   "end": 870.72,
+   "start": 868.52,
+   "end": 870.82,
    "text": "Вы хотите спросить, кто-нибудь звонил?",
    "lang": "ru"
   },
   {
-   "start": 871.02,
-   "end": 872.1,
+   "start": 871.42,
+   "end": 872.3,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 872.98,
-   "end": 873.9,
+   "start": 873.0,
+   "end": 874.14,
    "text": "Did anyone call?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 876.88,
-   "end": 877.56,
+   "start": 877.32,
+   "end": 877.9,
    "text": "Anyone?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 879.92,
-   "end": 880.6,
+   "start": 880.54,
+   "end": 880.98,
+   "text": "1.",
+   "lang": "en"
+  },
+  {
+   "start": 883.52,
+   "end": 883.98,
    "text": "One.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 882.76,
-   "end": 883.66,
-   "text": "One.",
-   "lang": "ru"
-  },
-  {
-   "start": 886.46,
-   "end": 886.62,
+   "start": 886.48,
+   "end": 886.82,
    "text": "Any.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 889.14,
-   "end": 889.88,
+   "start": 889.26,
+   "end": 890.24,
    "text": "Any one.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 892.82,
-   "end": 893.8,
+   "start": 892.92,
+   "end": 894.06,
    "text": "Did anyone call?",
+   "lang": "en"
+  },
+  {
+   "start": 897.24,
+   "end": 897.7,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 897.96,
+   "end": 898.78,
+   "text": "Кто-нибудь?",
    "lang": "ru"
   },
   {
-   "start": 897.18,
-   "end": 898.54,
-   "text": "Say, кто-нибудь.",
-   "lang": "ru"
-  },
-  {
-   "start": 900.34,
-   "end": 901.24,
+   "start": 901.04,
+   "end": 901.58,
    "text": "Anyone.",
+   "lang": "en"
+  },
+  {
+   "start": 903.9,
+   "end": 904.38,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 904.74,
+   "end": 905.78,
+   "text": "Кто-нибудь звонил?",
    "lang": "ru"
   },
   {
-   "start": 903.28,
-   "end": 905.68,
-   "text": "Ask, кто-нибудь звонил?",
-   "lang": "ru"
-  },
-  {
-   "start": 907.86,
-   "end": 909.6,
+   "start": 908.74,
+   "end": 909.88,
    "text": "Did anyone call?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 912.54,
-   "end": 913.8,
+   "start": 913.04,
+   "end": 914.16,
    "text": "Did call.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 916.64,
-   "end": 918.24,
+   "start": 917.38,
+   "end": 918.5,
    "text": "Did anyone call?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 921.02,
-   "end": 925.44,
+   "start": 921.64,
+   "end": 925.6,
    "text": "Ваша помощница говорит, что кто-то звонил несколько минут назад.",
    "lang": "ru"
   },
   {
-   "start": 925.8,
-   "end": 926.24,
+   "start": 926.06,
+   "end": 926.46,
    "text": "Listen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 927.08,
-   "end": 928.6,
+   "end": 928.86,
    "text": "Someone called a few minutes ago.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 929.46,
-   "end": 930.92,
+   "start": 929.42,
+   "end": 931.14,
    "text": "Someone called a few minutes ago.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 931.16,
-   "end": 934.0,
+   "start": 931.52,
+   "end": 934.18,
    "text": "Сейчас послушайте и повторите первую часть.",
    "lang": "ru"
   },
   {
-   "start": 934.32,
-   "end": 935.58,
+   "start": 934.78,
+   "end": 935.72,
    "text": "Someone called.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 938.06,
-   "end": 938.82,
+   "start": 938.54,
+   "end": 939.12,
    "text": "Called.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 941.42,
-   "end": 941.6,
+   "end": 941.88,
    "text": "Called.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 944.38,
-   "end": 947.18,
+   "start": 944.16,
+   "end": 944.74,
    "text": "someone, one",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 947.18,
-   "end": 949.86,
+   "start": 947.12,
+   "end": 947.48,
    "text": "Sum",
    "lang": "en"
   },
   {
-   "start": 951.22,
-   "end": 954.02,
-   "text": "Someone called.",
-   "lang": "ru"
+   "start": 949.86,
+   "end": 950.36,
+   "text": "Sum",
+   "lang": "en"
   },
   {
-   "start": 956.02,
-   "end": 957.16,
+   "start": 952.7,
+   "end": 953.82,
    "text": "Someone called.",
    "lang": "en"
   },
   {
-   "start": 960.16,
-   "end": 960.58,
-   "text": "Say again.",
-   "lang": "ru"
+   "start": 956.46,
+   "end": 957.36,
+   "text": "Someone called.",
+   "lang": "en"
   },
   {
-   "start": 960.92,
-   "end": 962.18,
+   "start": 960.22,
+   "end": 960.94,
+   "text": "Say again.",
+   "lang": "en"
+  },
+  {
+   "start": 961.3,
+   "end": 962.26,
    "text": "Кто-то звонил.",
    "lang": "ru"
   },
   {
-   "start": 964.22,
-   "end": 965.7,
-   "text": "Someone called.",
-   "lang": "ru"
-  },
-  {
-   "start": 968.04,
-   "end": 969.3,
+   "start": 964.98,
+   "end": 965.88,
    "text": "Someone called.",
    "lang": "en"
   },
   {
-   "start": 971.76,
-   "end": 981.34,
+   "start": 968.64,
+   "end": 969.52,
+   "text": "Someone called.",
+   "lang": "en"
+  },
+  {
+   "start": 972.36,
+   "end": 981.28,
    "text": "Обратите внимание, что обычно используют anyone в вопросительных предложениях, а someone в утвердительных предложениях.",
    "lang": "ru"
   },
   {
-   "start": 981.36,
-   "end": 984.58,
+   "start": 981.7,
+   "end": 984.68,
    "text": "Сейчас спросите еще раз. Кто-нибудь звонил?",
    "lang": "ru"
   },
   {
-   "start": 987.54,
-   "end": 988.5,
+   "start": 987.6,
+   "end": 988.78,
    "text": "Did anyone call?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 988.5,
-   "end": 992.6,
+   "start": 991.76,
+   "end": 992.94,
    "text": "Did anyone call?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 995.12,
-   "end": 996.58,
+   "start": 996.1,
+   "end": 996.9,
    "text": "She answers.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 996.86,
-   "end": 998.02,
+   "start": 997.14,
+   "end": 998.1,
    "text": "Кто-то звонил.",
    "lang": "ru"
   },
   {
-   "start": 1000.0,
-   "end": 1001.58,
-   "text": "Someone called.",
-   "lang": "ru"
-  },
-  {
-   "start": 1003.78,
-   "end": 1005.16,
+   "start": 1000.84,
+   "end": 1001.76,
    "text": "Someone called.",
    "lang": "en"
   },
   {
-   "start": 1007.36,
-   "end": 1009.32,
+   "start": 1004.44,
+   "end": 1005.38,
+   "text": "Someone called.",
+   "lang": "en"
+  },
+  {
+   "start": 1007.94,
+   "end": 1009.42,
    "text": "Послушайте и повторите.",
    "lang": "ru"
   },
   {
-   "start": 1009.5,
-   "end": 1011.0,
+   "start": 1009.8,
+   "end": 1011.36,
    "text": "Anyone. Someone.",
-   "lang": "ru"
-  },
-  {
-   "start": 1011.0,
-   "end": 1011.16,
-   "text": "one.",
    "lang": "en"
   },
   {
-   "start": 1014.86,
-   "end": 1016.98,
+   "start": 1015.82,
+   "end": 1017.38,
    "text": "Anyone. Someone.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1020.96,
-   "end": 1022.62,
+   "start": 1021.84,
+   "end": 1022.92,
    "text": "Did anyone call?",
    "lang": "en"
   },
   {
-   "start": 1025.72,
-   "end": 1026.92,
+   "start": 1026.26,
+   "end": 1027.16,
    "text": "Someone called.",
    "lang": "en"
   },
   {
-   "start": 1029.84,
-   "end": 1033.4,
+   "start": 1030.12,
+   "end": 1031.16,
+   "text": "Now try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1031.38,
+   "end": 1033.56,
    "text": "Кто-то звонил несколько минут назад.",
    "lang": "ru"
   },
   {
-   "start": 1037.12,
-   "end": 1039.04,
+   "start": 1037.56,
+   "end": 1039.3,
    "text": "Someone called a few minutes ago.",
    "lang": "en"
   },
   {
-   "start": 1053.14,
-   "end": 1054.86,
+   "start": 1043.42,
+   "end": 1044.48,
+   "text": "A few minutes ago,",
+   "lang": "en"
+  },
+  {
+   "start": 1047.84,
+   "end": 1049.64,
+   "text": "Someone called a few minutes ago.",
+   "lang": "en"
+  },
+  {
+   "start": 1053.82,
+   "end": 1055.2,
    "text": "10 минут назад.",
    "lang": "ru"
   },
   {
-   "start": 1057.68,
-   "end": 1059.0,
+   "start": 1058.34,
+   "end": 1059.26,
    "text": "10 minutes ago.",
    "lang": "en"
   },
   {
-   "start": 1061.94,
-   "end": 1063.76,
+   "start": 1062.34,
+   "end": 1064.08,
    "text": "Около 10 минут назад.",
    "lang": "ru"
   },
   {
-   "start": 1064.14,
-   "end": 1065.42,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 1064.66,
+   "end": 1065.54,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 1065.42,
-   "end": 1067.36,
+   "start": 1066.22,
+   "end": 1067.62,
    "text": "About ten minutes ago.",
    "lang": "en"
   },
   {
-   "start": 1070.7,
-   "end": 1071.42,
+   "start": 1071.16,
+   "end": 1071.56,
    "text": "About.",
    "lang": "en"
   },
   {
-   "start": 1073.92,
-   "end": 1075.42,
+   "start": 1074.56,
+   "end": 1075.66,
    "text": "About ten minutes.",
    "lang": "en"
   },
   {
-   "start": 1078.5,
-   "end": 1080.12,
+   "start": 1079.06,
+   "end": 1080.34,
    "text": "About ten minutes ago.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1083.28,
-   "end": 1088.44,
+   "start": 1083.86,
+   "end": 1088.86,
    "text": "Сейчас вы использовали слово about для того, чтобы сказать около.",
    "lang": "ru"
   },
   {
-   "start": 1088.78,
-   "end": 1092.46,
+   "start": 1089.44,
+   "end": 1092.88,
    "text": "В данном случае вы говорите приблизительно, примерно.",
    "lang": "ru"
   },
   {
-   "start": 1093.4,
-   "end": 1095.82,
+   "start": 1093.56,
+   "end": 1095.96,
    "text": "Скажите, примерно десять минут назад.",
    "lang": "ru"
   },
   {
-   "start": 1098.94,
-   "end": 1100.58,
+   "start": 1099.54,
+   "end": 1100.82,
    "text": "About ten minutes ago.",
-   "lang": "ru"
-  },
-  {
-   "start": 1100.58,
-   "end": 1100.74,
-   "text": "go.",
    "lang": "en"
   },
   {
-   "start": 1104.02,
-   "end": 1105.94,
+   "start": 1104.14,
+   "end": 1105.98,
    "text": "Спросите, звонил ли кто-нибудь.",
    "lang": "ru"
   },
   {
-   "start": 1108.74,
-   "end": 1110.38,
-   "text": "Did anyone call?",
-   "lang": "ru"
-  },
-  {
-   "start": 1113.32,
-   "end": 1114.72,
+   "start": 1109.48,
+   "end": 1110.62,
    "text": "Did anyone call?",
    "lang": "en"
   },
   {
-   "start": 1117.26,
-   "end": 1118.86,
-   "text": "She answers.",
-   "lang": "ru"
+   "start": 1113.96,
+   "end": 1115.04,
+   "text": "Did anyone call?",
+   "lang": "en"
   },
   {
-   "start": 1119.16,
-   "end": 1120.28,
+   "start": 1118.36,
+   "end": 1119.18,
+   "text": "She answers.",
+   "lang": "en"
+  },
+  {
+   "start": 1119.46,
+   "end": 1120.38,
    "text": "Кто-то звонил.",
    "lang": "ru"
   },
   {
-   "start": 1122.92,
-   "end": 1124.24,
+   "start": 1123.48,
+   "end": 1124.4,
    "text": "Someone called.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1127.3,
-   "end": 1128.04,
+   "start": 1127.38,
+   "end": 1128.32,
    "text": "Someone called.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1130.78,
-   "end": 1132.56,
+   "start": 1131.3,
+   "end": 1132.88,
    "text": "Около десяти минут назад.",
    "lang": "ru"
   },
   {
-   "start": 1135.86,
-   "end": 1137.58,
+   "start": 1136.54,
+   "end": 1137.82,
    "text": "About ten minutes ago.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1141.1,
-   "end": 1143.08,
+   "start": 1141.44,
+   "end": 1143.28,
    "text": "Someone called about 10 minutes ago.",
    "lang": "en"
   },
   {
-   "start": 1147.4,
-   "end": 1149.72,
+   "start": 1147.94,
+   "end": 1148.82,
+   "text": "Try to ask?",
+   "lang": "en"
+  },
+  {
+   "start": 1149.02,
+   "end": 1149.78,
    "text": "Кто звонил?",
    "lang": "ru"
   },
   {
-   "start": 1151.68,
-   "end": 1153.38,
-   "text": "Кто звонил?",
-   "lang": "ru"
+   "start": 1152.78,
+   "end": 1153.48,
+   "text": "Who called?",
+   "lang": "en"
   },
   {
-   "start": 1155.36,
-   "end": 1156.88,
-   "text": "Кто звонил?",
-   "lang": "ru"
+   "start": 1156.28,
+   "end": 1156.94,
+   "text": "Who called?",
+   "lang": "en"
   },
   {
-   "start": 1158.54,
-   "end": 1160.68,
+   "start": 1159.7,
+   "end": 1160.78,
    "text": "Это была женщина?",
    "lang": "ru"
   },
   {
-   "start": 1160.94,
-   "end": 1162.2,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 1161.42,
+   "end": 1162.3,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 1163.14,
-   "end": 1163.86,
-   "text": "Это была женщина?",
-   "lang": "ru"
+   "start": 1163.22,
+   "end": 1164.04,
+   "text": "Was it a woman?",
+   "lang": "en"
   },
   {
-   "start": 1166.4,
-   "end": 1166.46,
-   "text": "Женщина.",
-   "lang": "ru"
-  },
-  {
-   "start": 1166.46,
-   "end": 1167.26,
+   "start": 1167.08,
+   "end": 1167.54,
    "text": "woman",
    "lang": "en"
   },
   {
-   "start": 1169.46,
-   "end": 1170.9,
+   "start": 1170.14,
+   "end": 1171.24,
    "text": "wo-man",
    "lang": "en"
   },
   {
-   "start": 1171.78,
-   "end": 1174.58,
+   "start": 1174.28,
+   "end": 1174.82,
    "text": "a woman",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1176.08,
-   "end": 1177.88,
+   "start": 1177.44,
+   "end": 1178.18,
    "text": "Was it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1179.84,
-   "end": 1181.86,
+   "start": 1181.2,
+   "end": 1182.04,
    "text": "Was it a woman?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1185.12,
+   "start": 1185.1,
    "end": 1186.52,
    "text": "женщина",
    "lang": "ru"
   },
   {
-   "start": 1188.22,
-   "end": 1189.62,
+   "start": 1189.4,
+   "end": 1189.9,
    "text": "woman",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1192.34,
+   "start": 1192.6,
    "end": 1194.38,
    "text": "Спросите, была ли это женщина?",
    "lang": "ru"
   },
   {
-   "start": 1196.98,
-   "end": 1197.88,
+   "start": 1197.26,
+   "end": 1198.1,
    "text": "Was it a woman?",
    "lang": "en"
   },
   {
-   "start": 1200.44,
-   "end": 1203.62,
-   "text": "Нет, это был мужчина.",
+   "start": 1201.04,
+   "end": 1201.72,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1202.1,
+   "end": 1203.66,
+   "text": "— Нет, это был мужчина.",
    "lang": "ru"
   },
   {
-   "start": 1203.62,
-   "end": 1204.74,
+   "start": 1204.02,
+   "end": 1204.92,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 1205.4,
-   "end": 1206.66,
+   "start": 1205.7,
+   "end": 1206.88,
    "text": "No, it was a man.",
    "lang": "en"
   },
   {
-   "start": 1209.94,
-   "end": 1210.42,
+   "start": 1210.12,
+   "end": 1210.56,
    "text": "Man.",
    "lang": "en"
   },
   {
-   "start": 1212.64,
-   "end": 1213.12,
+   "start": 1213.0,
+   "end": 1213.44,
    "text": "Man.",
    "lang": "en"
   },
   {
-   "start": 1215.36,
-   "end": 1216.42,
+   "start": 1215.86,
+   "end": 1216.64,
    "text": "It was a man.",
    "lang": "en"
   },
   {
-   "start": 1219.62,
-   "end": 1221.58,
+   "start": 1219.68,
+   "end": 1220.14,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1220.6,
+   "end": 1221.64,
    "text": "Это была женщина?",
    "lang": "ru"
   },
   {
-   "start": 1224.18,
-   "end": 1224.72,
-   "text": "Was it a",
+   "start": 1224.4,
+   "end": 1225.22,
+   "text": "Was it a woman?",
    "lang": "en"
   },
   {
-   "start": 1224.78,
-   "end": 1229.34,
+   "start": 1227.94,
+   "end": 1229.38,
    "text": "Нет, это был мужчина.",
    "lang": "ru"
   },
   {
-   "start": 1232.32,
-   "end": 1233.56,
+   "start": 1232.58,
+   "end": 1233.76,
    "text": "No, it was a man.",
    "lang": "en"
   },
   {
-   "start": 1234.66,
-   "end": 1238.96,
+   "start": 1237.0,
+   "end": 1239.0,
    "text": "Он не оставил никакого сообщения.",
    "lang": "ru"
   },
   {
-   "start": 1238.96,
-   "end": 1239.52,
+   "start": 1239.38,
+   "end": 1239.78,
    "text": "Listen.",
    "lang": "en"
   },
   {
-   "start": 1239.72,
-   "end": 1241.26,
+   "start": 1240.18,
+   "end": 1241.52,
    "text": "He didn't leave a message.",
    "lang": "en"
   },
   {
-   "start": 1241.72,
-   "end": 1243.2,
+   "start": 1242.22,
+   "end": 1243.46,
    "text": "He didn't leave a message.",
    "lang": "en"
   },
   {
-   "start": 1243.5,
-   "end": 1246.96,
+   "start": 1244.22,
+   "end": 1247.26,
    "text": "Дословно, он не оставил сообщения.",
    "lang": "ru"
   },
   {
-   "start": 1246.96,
-   "end": 1250.1,
+   "start": 1247.58,
+   "end": 1250.2,
    "text": "Сначала скажите сообщение.",
    "lang": "ru"
   },
   {
-   "start": 1250.1,
-   "end": 1252.0,
+   "start": 1251.32,
+   "end": 1252.26,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
    "start": 1253.1,
-   "end": 1253.42,
+   "end": 1253.64,
    "text": "Message",
    "lang": "en"
   },
   {
-   "start": 1254.98,
-   "end": 1256.38,
+   "start": 1256.18,
+   "end": 1256.54,
    "text": "Message",
    "lang": "en"
   },
   {
-   "start": 1256.38,
-   "end": 1257.54,
+   "start": 1256.76,
+   "end": 1257.14,
    "text": "Message",
    "lang": "en"
   },
   {
-   "start": 1262.24,
-   "end": 1265.08,
+   "start": 1260.32,
+   "end": 1260.82,
+   "text": "Message",
+   "lang": "en"
+  },
+  {
+   "start": 1263.28,
+   "end": 1265.14,
    "text": "Он не оставил сообщения.",
    "lang": "ru"
   },
   {
-   "start": 1265.08,
-   "end": 1266.62,
+   "start": 1265.68,
+   "end": 1266.94,
    "text": "Listen and repeat again.",
    "lang": "en"
   },
   {
-   "start": 1267.92,
-   "end": 1268.9,
+   "start": 1267.9,
+   "end": 1269.12,
    "text": "He didn't leave a message.",
    "lang": "en"
   },
   {
-   "start": 1272.34,
-   "end": 1272.94,
+   "start": 1272.76,
+   "end": 1273.14,
    "text": "Leave.",
    "lang": "en"
   },
   {
-   "start": 1275.32,
-   "end": 1276.16,
+   "start": 1275.66,
+   "end": 1276.34,
    "text": "Didn't leave.",
    "lang": "en"
   },
   {
-   "start": 1278.26,
-   "end": 1279.8,
+   "start": 1278.82,
+   "end": 1280.02,
    "text": "He didn't leave a message.",
    "lang": "en"
   },
   {
-   "start": 1282.72,
-   "end": 1295.82,
+   "start": 1283.66,
+   "end": 1295.92,
    "text": "Вы использовали слово leave раньше, чтобы сказать уходить. В данном случае вы говорите оставлять. Спросите с удивлением, он не оставил сообщение?",
    "lang": "ru"
   },
   {
-   "start": 1298.86,
-   "end": 1300.36,
+   "start": 1299.4,
+   "end": 1300.66,
    "text": "He didn't leave a message?",
    "lang": "en"
   },
   {
-   "start": 1303.74,
-   "end": 1305.12,
+   "start": 1304.16,
+   "end": 1305.14,
    "text": "Совершенно верно.",
    "lang": "ru"
   },
   {
-   "start": 1307.44,
-   "end": 1308.28,
+   "start": 1307.86,
+   "end": 1308.42,
    "text": "That's right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1310.72,
-   "end": 1311.58,
+   "start": 1311.2,
+   "end": 1311.72,
    "text": "That's right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1313.9,
-   "end": 1315.0,
+   "start": 1314.48,
+   "end": 1315.26,
    "text": "Try to say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1315.3,
-   "end": 1316.58,
+   "start": 1315.56,
+   "end": 1316.62,
    "text": "Звонил мужчина.",
    "lang": "ru"
   },
   {
-   "start": 1318.96,
-   "end": 1320.34,
+   "start": 1319.6,
+   "end": 1320.5,
    "text": "A man called.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1322.9,
-   "end": 1324.24,
+   "start": 1323.52,
+   "end": 1324.42,
    "text": "A man called.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1327.48,
-   "end": 1329.22,
+   "start": 1327.66,
+   "end": 1329.36,
    "text": "Примерно 15 минут назад.",
    "lang": "ru"
   },
   {
-   "start": 1332.5,
-   "end": 1334.32,
-   "text": "About 15 minutes ago.",
-   "lang": "ru"
-  },
-  {
-   "start": 1337.4,
-   "end": 1339.58,
+   "start": 1333.02,
+   "end": 1334.6,
    "text": "About 15 minutes ago.",
    "lang": "en"
   },
   {
-   "start": 1342.08,
-   "end": 1345.04,
+   "start": 1338.32,
+   "end": 1339.86,
+   "text": "About 15 minutes ago.",
+   "lang": "en"
+  },
+  {
+   "start": 1343.46,
+   "end": 1345.16,
    "text": "Но он не оставил сообщения.",
    "lang": "ru"
   },
   {
-   "start": 1347.84,
-   "end": 1349.58,
+   "start": 1348.46,
+   "end": 1349.82,
    "text": "But he didn't leave a message.",
    "lang": "en"
   },
   {
-   "start": 1352.06,
-   "end": 1355.86,
+   "start": 1353.22,
+   "end": 1356.02,
    "text": "Вот еще один способ сказать то же самое.",
    "lang": "ru"
   },
   {
-   "start": 1355.86,
-   "end": 1357.22,
+   "start": 1356.54,
+   "end": 1357.4,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 1358.26,
-   "end": 1359.1,
+   "start": 1358.24,
+   "end": 1359.32,
    "text": "There was no message.",
    "lang": "en"
   },
   {
-   "start": 1362.0,
-   "end": 1363.02,
+   "start": 1362.52,
+   "end": 1363.3,
    "text": "No message.",
    "lang": "en"
   },
   {
-   "start": 1365.54,
-   "end": 1366.16,
+   "start": 1366.02,
+   "end": 1366.4,
    "text": "No.",
    "lang": "en"
   },
   {
-   "start": 1368.18,
-   "end": 1369.06,
+   "start": 1368.72,
+   "end": 1369.34,
    "text": "There was.",
    "lang": "en"
   },
   {
-   "start": 1371.56,
-   "end": 1372.96,
+   "start": 1372.14,
+   "end": 1373.22,
    "text": "There was no message.",
    "lang": "en"
   },
   {
-   "start": 1376.34,
-   "end": 1378.72,
+   "start": 1376.42,
+   "end": 1378.78,
    "text": "Дословно, не было сообщения.",
    "lang": "ru"
   },
   {
-   "start": 1378.82,
-   "end": 1379.86,
+   "start": 1379.24,
+   "end": 1380.18,
    "text": "Say this again.",
-   "lang": "ru"
-  },
-  {
-   "start": 1383.44,
-   "end": 1384.26,
-   "text": "There was no message.",
-   "lang": "ru"
-  },
-  {
-   "start": 1387.16,
-   "end": 1390.6,
-   "text": "Now she says, мужчина не оставил сообщения.",
-   "lang": "ru"
-  },
-  {
-   "start": 1390.6,
-   "end": 1390.7,
-   "text": "Yeah.",
    "lang": "en"
   },
   {
-   "start": 1394.0,
-   "end": 1395.84,
-   "text": "The man didn't leave a message.",
+   "start": 1383.44,
+   "end": 1384.48,
+   "text": "There was no message.",
+   "lang": "en"
+  },
+  {
+   "start": 1387.72,
+   "end": 1388.58,
+   "text": "Now she says,",
+   "lang": "en"
+  },
+  {
+   "start": 1388.82,
+   "end": 1390.72,
+   "text": "Мужчина не оставил сообщения.",
    "lang": "ru"
   },
   {
-   "start": 1399.46,
-   "end": 1407.84,
+   "start": 1394.66,
+   "end": 1396.08,
+   "text": "The man didn't leave a message.",
+   "lang": "en"
+  },
+  {
+   "start": 1400.08,
+   "end": 1407.94,
    "text": "После этого вы опять вышли из своего кабинета. Когда вы вернулись, вы спрашиваете свою помощницу. Кто-нибудь звонил?",
    "lang": "ru"
   },
   {
-   "start": 1410.32,
-   "end": 1412.04,
+   "start": 1411.16,
+   "end": 1412.34,
    "text": "Did anyone call?",
    "lang": "en"
   },
   {
-   "start": 1414.8,
-   "end": 1422.1,
+   "start": 1415.54,
+   "end": 1416.74,
+   "text": "Did anyone call?",
+   "lang": "en"
+  },
+  {
+   "start": 1419.88,
+   "end": 1420.72,
+   "text": "She answers,",
+   "lang": "en"
+  },
+  {
+   "start": 1421.14,
+   "end": 1422.28,
    "text": "Да, кто-то звонил.",
    "lang": "ru"
   },
   {
-   "start": 1426.0,
-   "end": 1426.94,
+   "start": 1426.32,
+   "end": 1427.58,
    "text": "Yes, some people do.",
    "lang": "en"
   },
   {
-   "start": 1426.96,
-   "end": 1427.44,
-   "text": "Someone called.",
-   "lang": "ru"
-  },
-  {
-   "start": 1429.96,
-   "end": 1431.76,
+   "start": 1431.1,
+   "end": 1431.96,
    "text": "Someone called",
    "lang": "en"
   },
   {
-   "start": 1434.82,
-   "end": 1436.32,
+   "start": 1435.02,
+   "end": 1436.48,
    "text": "Примерно пять минут назад.",
    "lang": "ru"
   },
   {
-   "start": 1439.24,
-   "end": 1440.82,
+   "start": 1439.72,
+   "end": 1441.02,
    "text": "About five minutes ago.",
+   "lang": "en"
+  },
+  {
+   "start": 1444.3,
+   "end": 1444.74,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1445.08,
+   "end": 1446.38,
+   "text": "Мужчина или женщина?",
    "lang": "ru"
   },
   {
-   "start": 1444.0,
-   "end": 1446.34,
-   "text": "Ask. Мужчина или женщина?",
-   "lang": "ru"
-  },
-  {
-   "start": 1449.58,
-   "end": 1451.2,
+   "start": 1450.2,
+   "end": 1451.38,
    "text": "A man or a woman?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1454.54,
-   "end": 1456.24,
+   "start": 1455.16,
+   "end": 1456.42,
    "text": "A man or a woman?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1459.16,
-   "end": 1462.16,
+   "start": 1460.2,
+   "end": 1460.92,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1461.18,
+   "end": 1462.2,
    "text": "Это была женщина.",
    "lang": "ru"
   },
   {
-   "start": 1465.2,
-   "end": 1466.16,
+   "start": 1465.58,
+   "end": 1466.34,
    "text": "It was a woman.",
    "lang": "en"
   },
   {
-   "start": 1469.44,
-   "end": 1471.76,
+   "start": 1469.4,
+   "end": 1469.9,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1470.16,
+   "end": 1471.8,
    "text": "Женщина? Это была...",
    "lang": "ru"
   },
   {
-   "start": 1471.76,
-   "end": 1472.9,
-   "text": "Нэнси Джонсон?",
-   "lang": "ru"
+   "start": 1472.08,
+   "end": 1473.08,
+   "text": "Nancy Johnson",
+   "lang": "en"
   },
   {
-   "start": 1477.36,
-   "end": 1479.74,
+   "start": 1478.0,
+   "end": 1480.08,
    "text": "A woman? Was it Nancy Johnson?",
    "lang": "en"
   },
   {
-   "start": 1484.0,
-   "end": 1485.88,
-   "text": "Нэнси Джонсон?",
-   "lang": "ru"
+   "start": 1484.98,
+   "end": 1486.06,
+   "text": "Nancy Johnson",
+   "lang": "en"
   },
   {
-   "start": 1488.42,
-   "end": 1490.0,
+   "start": 1489.22,
+   "end": 1490.12,
    "text": "Думаю, что да.",
    "lang": "ru"
   },
   {
-   "start": 1492.3,
-   "end": 1493.14,
+   "start": 1492.72,
+   "end": 1493.32,
    "text": "I think so.",
    "lang": "en"
   },
   {
-   "start": 1494.02,
-   "end": 1496.84,
+   "start": 1496.04,
+   "end": 1497.0,
    "text": "Когда она звонила?",
    "lang": "ru"
   },
   {
-   "start": 1500.14,
-   "end": 1501.3,
+   "start": 1500.64,
+   "end": 1501.56,
    "text": "When did she call?",
    "lang": "en"
   },
   {
-   "start": 1504.06,
-   "end": 1506.04,
+   "start": 1504.78,
+   "end": 1506.2,
    "text": "Примерно пять минут назад.",
    "lang": "ru"
   },
   {
-   "start": 1509.2,
-   "end": 1511.1,
+   "start": 1509.94,
+   "end": 1511.32,
    "text": "About five minutes ago.",
    "lang": "en"
   },
   {
-   "start": 1514.26,
-   "end": 1516.22,
+   "start": 1515.0,
+   "end": 1516.34,
    "text": "Она оставила сообщение.",
    "lang": "ru"
   },
   {
-   "start": 1518.84,
-   "end": 1520.42,
+   "start": 1519.46,
+   "end": 1520.7,
    "text": "Did she leave a message?",
    "lang": "en"
   },
   {
-   "start": 1523.66,
-   "end": 1525.08,
+   "start": 1524.2,
+   "end": 1525.36,
    "text": "Did she leave a message?",
    "lang": "en"
   },
   {
-   "start": 1526.48,
-   "end": 1531.86,
+   "start": 1528.76,
+   "end": 1531.98,
    "text": "Она говорит дословно, нет, сообщения не было.",
    "lang": "ru"
   },
   {
-   "start": 1535.5,
-   "end": 1537.22,
+   "start": 1535.92,
+   "end": 1537.48,
    "text": "No, there was no message.",
    "lang": "en"
   },
   {
-   "start": 1540.86,
-   "end": 1542.1,
+   "start": 1541.34,
+   "end": 1542.36,
    "text": "There was no message.",
    "lang": "en"
   },
   {
-   "start": 1544.38,
-   "end": 1547.82,
-   "text": "И после этого",
+   "start": 1545.7,
+   "end": 1546.6,
+   "text": "Now she says,",
+   "lang": "en"
+  },
+  {
+   "start": 1546.92,
+   "end": 1547.9,
+   "text": "И после этого...",
    "lang": "ru"
   },
   {
-   "start": 1550.58,
-   "end": 1552.36,
-   "text": "И после этого",
-   "lang": "ru"
+   "start": 1551.44,
+   "end": 1552.5,
+   "text": "And after that...",
+   "lang": "en"
   },
   {
-   "start": 1555.42,
-   "end": 1556.9,
+   "start": 1555.86,
+   "end": 1557.0,
    "text": "звонила ваша жена.",
    "lang": "ru"
   },
   {
-   "start": 1559.54,
-   "end": 1560.66,
+   "start": 1560.06,
+   "end": 1560.84,
    "text": "Your wife called.",
    "lang": "en"
   },
   {
-   "start": 1563.2,
-   "end": 1564.34,
+   "start": 1563.72,
+   "end": 1564.5,
    "text": "Your wife called.",
    "lang": "en"
   },
   {
-   "start": 1566.34,
-   "end": 1569.16,
+   "start": 1567.46,
+   "end": 1569.3,
    "text": "Она звонила несколько минут назад.",
    "lang": "ru"
   },
   {
-   "start": 1572.86,
-   "end": 1574.88,
+   "start": 1573.54,
+   "end": 1575.12,
    "text": "She called a few minutes ago.",
    "lang": "en"
   },
   {
-   "start": 1578.52,
-   "end": 1579.82,
+   "start": 1579.04,
+   "end": 1580.06,
    "text": "A few minutes ago.",
    "lang": "en"
   },
   {
-   "start": 1582.5,
-   "end": 1586.42,
-   "text": "Как она повторяет, что не было сообщения?",
-   "lang": "ru"
+   "start": 1584.02,
+   "end": 1586.7,
+   "text": "How does she say again that there was no message?",
+   "lang": "en"
   },
   {
-   "start": 1589.44,
-   "end": 1590.6,
+   "start": 1589.88,
+   "end": 1590.88,
    "text": "There was no message.",
    "lang": "en"
   },
   {
-   "start": 1593.34,
-   "end": 1594.4,
-   "text": "Пробуйте сказать.",
-   "lang": "ru"
+   "start": 1594.04,
+   "end": 1594.78,
+   "text": "Try to say.",
+   "lang": "en"
   },
   {
-   "start": 1594.8,
-   "end": 1597.06,
+   "start": 1595.16,
+   "end": 1597.18,
    "text": "Сначала я позвоню Нэнси Джонсон.",
    "lang": "ru"
   },
   {
-   "start": 1599.96,
-   "end": 1602.28,
+   "start": 1600.78,
+   "end": 1602.66,
    "text": "First I'll call Nancy Johnson",
    "lang": "en"
   },
   {
-   "start": 1605.68,
-   "end": 1606.76,
+   "start": 1606.34,
+   "end": 1607.1,
    "text": "I'll call",
    "lang": "en"
   },
   {
-   "start": 1609.5,
-   "end": 1611.82,
+   "start": 1610.24,
+   "end": 1612.08,
    "text": "First I'll call Nancy Johnson.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1614.98,
-   "end": 1617.72,
+   "start": 1615.74,
+   "end": 1617.68,
    "text": "Мы должны обсудить нашу встречу.",
    "lang": "ru"
   },
   {
-   "start": 1620.78,
-   "end": 1623.0,
+   "start": 1621.54,
+   "end": 1623.2,
    "text": "We have to discuss our meeting.",
-   "lang": "ru"
-  },
-  {
-   "start": 1626.52,
-   "end": 1629.76,
-   "text": "Ask. Могу я воспользоваться вашим телефоном?",
-   "lang": "ru"
-  },
-  {
-   "start": 1633.14,
-   "end": 1635.0,
-   "text": "May I use your telephone?",
-   "lang": "ru"
-  },
-  {
-   "start": 1635.0,
-   "end": 1640.06,
-   "text": "She says, конечно.",
-   "lang": "ru"
-  },
-  {
-   "start": 1644.34,
-   "end": 1646.16,
-   "text": "Of course, go right ahead.",
-   "lang": "ru"
-  },
-  {
-   "start": 1646.16,
-   "end": 1646.34,
-   "text": "head.",
    "lang": "en"
   },
   {
-   "start": 1650.28,
-   "end": 1653.84,
-   "text": "Say, думаю, что код 607.",
+   "start": 1627.04,
+   "end": 1627.48,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1627.94,
+   "end": 1629.88,
+   "text": "Могу я воспользоваться вашим телефоном?",
    "lang": "ru"
   },
   {
-   "start": 1659.28,
-   "end": 1662.38,
+   "start": 1633.88,
+   "end": 1635.32,
+   "text": "May I use your telephone?",
+   "lang": "en"
+  },
+  {
+   "start": 1639.08,
+   "end": 1639.76,
+   "text": "She says,",
+   "lang": "en"
+  },
+  {
+   "start": 1639.94,
+   "end": 1640.4,
+   "text": "конечно.",
+   "lang": "ru"
+  },
+  {
+   "start": 1644.88,
+   "end": 1646.38,
+   "text": "Of course, go right ahead.",
+   "lang": "en"
+  },
+  {
+   "start": 1650.74,
+   "end": 1651.18,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1651.46,
+   "end": 1654.08,
+   "text": "Думаю, что код 607.",
+   "lang": "ru"
+  },
+  {
+   "start": 1659.88,
+   "end": 1662.68,
    "text": "I think the area code is 607.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1672.76,
-   "end": 1677.22,
+   "start": 1668.44,
+   "end": 1669.64,
+   "text": "6 0 7",
+   "lang": "en"
+  },
+  {
+   "start": 1673.38,
+   "end": 1677.18,
    "text": "Нэнси Джонсон работает дома. Ее дочь подходит к телефону.",
    "lang": "ru"
   },
   {
-   "start": 1677.96,
-   "end": 1683.86,
+   "start": 1677.84,
+   "end": 1679.26,
+   "text": "Listen. Hello?",
+   "lang": "en"
+  },
+  {
+   "start": 1679.76,
+   "end": 1683.9,
    "text": "Что говорят, отвечая на телефонный звонок в Соединенных Штатах?",
    "lang": "ru"
   },
   {
-   "start": 1685.96,
-   "end": 1687.36,
+   "start": 1687.16,
+   "end": 1687.64,
    "text": "Hello?",
    "lang": "en"
   },
   {
-   "start": 1689.52,
-   "end": 1694.54,
+   "start": 1690.24,
+   "end": 1694.62,
    "text": "Вас зовут Мануэль Торрес. Поздоровайтесь в ответ и представьтесь.",
    "lang": "ru"
   },
   {
-   "start": 1699.36,
-   "end": 1701.14,
-   "text": "Здравствуйте, это Мануэль Торрес.",
-   "lang": "ru"
+   "start": 1699.66,
+   "end": 1701.36,
+   "text": "Hello, this is Manuel Torres.",
+   "lang": "en"
   },
   {
-   "start": 1705.16,
-   "end": 1713.1,
-   "text": "Пожалуйста, если можно, поговорите с Нанси Джонсон.",
-   "lang": "ru"
+   "start": 1705.42,
+   "end": 1707.04,
+   "text": "Hello, this is Manuel Torres.",
+   "lang": "en"
   },
   {
-   "start": 1715.5,
-   "end": 1720.92,
-   "text": "Пожалуйста, если можно, поговорите с Нанси Джонсон.",
-   "lang": "ru"
+   "start": 1711.08,
+   "end": 1713.32,
+   "text": "Ask if you may speak with Nancy Johnson.",
+   "lang": "en"
   },
   {
-   "start": 1725.0,
-   "end": 1725.76,
-   "text": "May I?",
-   "lang": "ru"
-  },
-  {
-   "start": 1727.98,
-   "end": 1730.16,
+   "start": 1719.1,
+   "end": 1721.14,
    "text": "May I speak with Nancy Johnson?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1734.8,
-   "end": 1739.02,
+   "start": 1725.46,
+   "end": 1726.0,
+   "text": "May I?",
+   "lang": "en"
+  },
+  {
+   "start": 1728.56,
+   "end": 1730.46,
+   "text": "May I speak with Nancy Johnson?",
+   "lang": "en"
+  },
+  {
+   "start": 1734.92,
+   "end": 1739.16,
    "text": "Спросите еще раз вежливо, могу ли я поговорить с Нэнси Джонсон?",
    "lang": "ru"
   },
   {
-   "start": 1743.08,
-   "end": 1745.26,
+   "start": 1743.68,
+   "end": 1745.56,
    "text": "May I speak with Nancy Johnson?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1749.14,
-   "end": 1752.1,
+   "start": 1749.66,
+   "end": 1752.22,
    "text": "Вот еще один способ сказать то же самое.",
    "lang": "ru"
   },
   {
-   "start": 1752.1,
-   "end": 1756.58,
+   "start": 1752.76,
+   "end": 1756.84,
    "text": "Listen, is Nancy Johnson there? Is Nancy there?",
    "lang": "en"
   },
   {
-   "start": 1756.88,
-   "end": 1760.54,
+   "start": 1757.64,
+   "end": 1758.64,
+   "text": "Her daughter says.",
+   "lang": "en"
+  },
+  {
+   "start": 1758.84,
+   "end": 1760.64,
    "text": "Нет, ее здесь сейчас нет.",
    "lang": "ru"
   },
   {
-   "start": 1764.82,
-   "end": 1766.48,
+   "start": 1764.88,
+   "end": 1766.64,
    "text": "No, she's not here at the moment.",
    "lang": "en"
   },
   {
-   "start": 1770.14,
-   "end": 1773.02,
+   "start": 1770.54,
+   "end": 1771.36,
+   "text": "Try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1771.66,
+   "end": 1773.14,
    "text": "Вы бы хотели оставить сообщение?",
    "lang": "ru"
   },
   {
-   "start": 1776.46,
-   "end": 1777.92,
+   "start": 1776.88,
+   "end": 1778.24,
    "text": "Would you like to leave a message?",
    "lang": "en"
   },
   {
-   "start": 1781.62,
-   "end": 1783.06,
+   "start": 1782.0,
+   "end": 1783.38,
    "text": "Would you like to leave a message?",
    "lang": "en"
   },
   {
-   "start": 1787.0,
-   "end": 1787.4,
+   "start": 1787.22,
+   "end": 1787.64,
    "text": "Listen.",
    "lang": "en"
   },
   {
-   "start": 1788.1,
-   "end": 1790.1,
+   "start": 1788.28,
+   "end": 1790.34,
    "text": "No, but please tell her I called.",
    "lang": "en"
   },
   {
-   "start": 1790.74,
-   "end": 1795.14,
+   "start": 1791.04,
+   "end": 1792.16,
+   "text": "I'll try again later.",
+   "lang": "en"
+  },
+  {
+   "start": 1792.96,
+   "end": 1795.28,
    "text": "Это конец четырнадцатого урока.",
    "lang": "ru"
   }

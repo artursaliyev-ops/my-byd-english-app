@@ -1,0 +1,875 @@
+{
+ "id": "III_13",
+ "cut_start": 19.14,
+ "unsure": [
+  {
+   "action": "unsure",
+   "start": 1845.42,
+   "end": 1847.34,
+   "lang": "en",
+   "text": "(speech without text)"
+  },
+  {
+   "action": "unsure",
+   "start": 290.74,
+   "end": 291.38,
+   "lang": "ru",
+   "text": "Вон там."
+  },
+  {
+   "action": "unsure",
+   "start": 1845.42,
+   "end": 1847.34,
+   "lang": "en",
+   "text": ""
+  }
+ ],
+ "lines": [
+  {
+   "start": 24.1,
+   "end": 30.6,
+   "ru": "Тринадцатый урок третьего уровня американского английского языка по методу доктора Пимпслера.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili, uchinchi bosqich. Oʻn uchinchi dars."
+  },
+  {
+   "start": 73.8,
+   "end": 78.92,
+   "ru": "Вы со своей знакомой совершаете прогулку по туристическим маршрутам Нью-Йорка.",
+   "uz": "Siz ayol tanishingiz bilan Nyu-Yorkning sayyohlik yoʻnalishlari boʻylab sayr qilyapsiz."
+  },
+  {
+   "start": 79.48,
+   "end": 84.2,
+   "ru": "Вы спрашиваете у прохожего, как добраться до художественного музея Метрополитен.",
+   "uz": "Oʻtkinchidan Metropoliten sanʼat muzeyiga qanday borishni soʻraysiz."
+  },
+  {
+   "start": 85.1,
+   "end": 88.42,
+   "ru": "Как она скажет? На первом повороте сверните налево.",
+   "uz": "U ayol qanday aytadi? Birinchi muyulishda chapga buriling."
+  },
+  {
+   "start": 96.3,
+   "end": 98.16,
+   "ru": "Музей находится прямо за углом.",
+   "uz": "Muzey shundoqqina muyulishda."
+  },
+  {
+   "start": 129.7,
+   "end": 130.92,
+   "ru": "Музей открыт.",
+   "uz": "Muzey ochiq."
+  },
+  {
+   "start": 139.48,
+   "end": 142.06,
+   "ru": "Музей открыт до 6 часов, не так ли?",
+   "uz": "Muzey soat oltigacha ochiq, shunday emasmi?"
+  },
+  {
+   "start": 157.62,
+   "end": 158.66,
+   "ru": "Совершенно верно.",
+   "uz": "Mutlaqo toʻgʻri."
+  },
+  {
+   "start": 165.18,
+   "end": 168.78,
+   "ru": "Вы не торопитесь, а ваша знакомая голодна.",
+   "uz": "Siz shoshmayapsiz, ayol tanishingiz esa och."
+  },
+  {
+   "start": 169.32,
+   "end": 172.22,
+   "ru": "Она говорит, думаю, что там хороший ресторан.",
+   "uz": "U ayol aytadi: menimcha, u yerda yaxshi restoran bor."
+  },
+  {
+   "start": 181.8,
+   "end": 182.86,
+   "ru": "Прямо за углом.",
+   "uz": "Shundoqqina muyulishda."
+  },
+  {
+   "start": 191.9,
+   "end": 194.1,
+   "ru": "Почему бы нам сначала не поесть чего-нибудь?",
+   "uz": "Nega avval biror narsa yemaymiz?"
+  },
+  {
+   "start": 203.44,
+   "end": 206.5,
+   "ru": "Хорошо, если вы позволите мне заплатить.",
+   "uz": "Xoʻp, agar menga toʻlashga ruxsat bersangiz."
+  },
+  {
+   "start": 223.08,
+   "end": 225.68,
+   "ru": "В ресторане есть столики на свежем воздухе.",
+   "uz": "Restoranda ochiq havoda stollar bor."
+  },
+  {
+   "start": 226.12,
+   "end": 230.44,
+   "ru": "Ваша знакомая хочет знать, вы предпочитаете сесть внутри или снаружи.",
+   "uz": "Ayol tanishingiz ichkarida yoki tashqarida oʻtirishni afzal koʻrishingizni bilmoqchi."
+  },
+  {
+   "start": 230.78,
+   "end": 234.08,
+   "ru": "Тогда она спрашивает, вам бы хотелось сесть внутри?",
+   "uz": "Keyin u ayol soʻraydi: ichkarida oʻtirishni xohlarmidingiz?"
+  },
+  {
+   "start": 256.0,
+   "end": 256.84,
+   "ru": "Или снаружи?",
+   "uz": "Yoki tashqaridami?"
+  },
+  {
+   "start": 267.04,
+   "end": 268.42,
+   "ru": "Давайте сядем снаружи.",
+   "uz": "Keling, tashqarida oʻtiraylik."
+  },
+  {
+   "start": 280.68,
+   "end": 282.52,
+   "ru": "Давайте сядем за тот столик.",
+   "uz": "Keling, anavi stolga oʻtiraylik."
+  },
+  {
+   "start": 290.74,
+   "end": 291.38,
+   "ru": "Вон там.",
+   "uz": "Ana u yerda."
+  },
+  {
+   "start": 304.1,
+   "end": 307.12,
+   "ru": "Ой, сегодня большинство людей сидит внутри.",
+   "uz": "Oh, bugun koʻpchilik odamlar ichkarida oʻtiribdi."
+  },
+  {
+   "start": 358.64,
+   "end": 360.3,
+   "ru": "Он недалеко отсюда, не так ли?",
+   "uz": "Bu yerga yaqin, shunday emasmi?"
+  },
+  {
+   "start": 369.42,
+   "end": 370.54,
+   "ru": "Совершенно верно.",
+   "uz": "Mutlaqo toʻgʻri."
+  },
+  {
+   "start": 376.84,
+   "end": 377.96,
+   "ru": "Он прямо за углом.",
+   "uz": "U shundoqqina muyulishda."
+  },
+  {
+   "start": 386.24,
+   "end": 387.8,
+   "ru": "Мы можем что-нибудь поесть.",
+   "uz": "Biz biror narsa yeya olamiz."
+  },
+  {
+   "start": 395.7,
+   "end": 396.68,
+   "ru": "А после этого",
+   "uz": "Undan keyin esa"
+  },
+  {
+   "start": 404.66,
+   "end": 406.4,
+   "ru": "мы можем пойти гулять в парк.",
+   "uz": "bogʻda sayr qila olamiz."
+  },
+  {
+   "start": 417.76,
+   "end": 419.52,
+   "ru": "Потом мы можем пойти в музей.",
+   "uz": "Keyin muzeyga bora olamiz."
+  },
+  {
+   "start": 429.08,
+   "end": 433.64,
+   "ru": "Ваша знакомая заказывает мороженое, а вы заказываете только кофе.",
+   "uz": "Ayol tanishingiz muzqaymoq buyurtma qiladi, siz esa faqat qahva buyurtma qilasiz."
+  },
+  {
+   "start": 434.14,
+   "end": 437.56,
+   "ru": "Знакомая вас спрашивает, разве вы не любите мороженое?",
+   "uz": "Ayol tanishingiz sizdan soʻraydi: nahotki muzqaymoqni yoqtirmasangiz?"
+  },
+  {
+   "start": 451.48,
+   "end": 455.38,
+   "ru": "Скажите более эмоционально, да, мне нравится мороженое.",
+   "uz": "Taʼkidliroq qilib ayting: ha, men muzqaymoqni yaxshi koʻraman."
+  },
+  {
+   "start": 470.08,
+   "end": 471.56,
+   "ru": "Но сейчас я не хочу.",
+   "uz": "Lekin hozir xohlamayman."
+  },
+  {
+   "start": 485.08,
+   "end": 488.9,
+   "ru": "Когда вы закончили, скажите подруге, позвольте мне заплатить.",
+   "uz": "Tugatganingizdan keyin ayol tanishingizga ayting: menga toʻlashga ruxsat bering."
+  },
+  {
+   "start": 504.14,
+   "end": 506.66,
+   "ru": "Где находится общественный сад Бостона?",
+   "uz": "Boston jamoat bogʻi qayerda joylashgan?"
+  },
+  {
+   "start": 506.82,
+   "end": 508.22,
+   "ru": "Сначала сад.",
+   "uz": "Avval: bogʻ."
+  },
+  {
+   "start": 521.28,
+   "end": 529.1,
+   "ru": "Это территория, на которой выращивают декоративные растения, деревья, фрукты, овощи и так далее.",
+   "uz": "Bu manzarali oʻsimliklar, daraxtlar, mevalar, sabzavotlar va hokazo oʻstiriladigan joy."
+  },
+  {
+   "start": 529.64,
+   "end": 531.7,
+   "ru": "Теперь скажите общественный.",
+   "uz": "Endi «jamoat»ni ayting."
+  },
+  {
+   "start": 546.0,
+   "end": 547.28,
+   "ru": "Общественный сад.",
+   "uz": "Jamoat bogʻi."
+  },
+  {
+   "start": 560.18,
+   "end": 563.8,
+   "ru": "Это название самого известного сада в центре Бостона.",
+   "uz": "Bu Boston markazidagi eng mashhur bogʻning nomi."
+  },
+  {
+   "start": 564.18,
+   "end": 566.22,
+   "ru": "Спросите, где находится...",
+   "uz": "Soʻrang: qayerda joylashgan..."
+  },
+  {
+   "start": 579.48,
+   "end": 581.18,
+   "ru": "Он находится прямо за углом.",
+   "uz": "U shundoqqina muyulishda."
+  },
+  {
+   "start": 589.92,
+   "end": 591.72,
+   "ru": "— Мне бы хотелось посмотреть сад.",
+   "uz": "Men bogʻni koʻrishni xohlardim."
+  },
+  {
+   "start": 601.52,
+   "end": 602.46,
+   "ru": "Я иду с вами.",
+   "uz": "Men siz bilan boryapman."
+  },
+  {
+   "start": 607.22,
+   "end": 609.44,
+   "ru": "Дословно, Я пойду с вами.",
+   "uz": "Soʻzma-soʻz: men siz bilan boraman."
+  },
+  {
+   "start": 634.4,
+   "end": 636.28,
+   "ru": "Это сокращенная форма от...",
+   "uz": "Bu qisqa shakl, toʻligʻi..."
+  },
+  {
+   "start": 638.56,
+   "end": 640.42,
+   "ru": "обозначает будущее время.",
+   "uz": "kelasi zamonni bildiradi."
+  },
+  {
+   "start": 641.04,
+   "end": 644.52,
+   "ru": "Используя эту форму, скажите, я пойду с вами.",
+   "uz": "Shu shaklni ishlatib ayting: men siz bilan boraman."
+  },
+  {
+   "start": 660.2,
+   "end": 662.66,
+   "ru": "Хорошо, и после этого?",
+   "uz": "Xoʻp, undan keyin-chi?"
+  },
+  {
+   "start": 672.88,
+   "end": 674.58,
+   "ru": "Давайте выпьем по чашке кофе.",
+   "uz": "Keling, bir finjondan qahva ichaylik."
+  },
+  {
+   "start": 684.42,
+   "end": 687.22,
+   "ru": "— Хорошо, там есть несколько приятных кофешек.",
+   "uz": "Xoʻp, u yerda bir nechta yoqimli kafelar bor."
+  },
+  {
+   "start": 700.84,
+   "end": 701.78,
+   "ru": "на улице",
+   "uz": "koʻchada"
+  },
+  {
+   "start": 718.42,
+   "end": 718.96,
+   "ru": "Летом.",
+   "uz": "Yozda."
+  },
+  {
+   "start": 725.2,
+   "end": 727.18,
+   "ru": "Большинство людей сидят снаружи.",
+   "uz": "Koʻpchilik odamlar tashqarida oʻtiradi."
+  },
+  {
+   "start": 736.06,
+   "end": 739.62,
+   "ru": "Как она предложит, я пойду в общественный сад с вами.",
+   "uz": "U ayol qanday taklif qiladi: men siz bilan jamoat bogʻiga boraman."
+  },
+  {
+   "start": 760.8,
+   "end": 763.38,
+   "ru": "А после этого мы можем выпить немного кофе.",
+   "uz": "Undan keyin esa biroz qahva icha olamiz."
+  },
+  {
+   "start": 775.88,
+   "end": 778.06,
+   "ru": "— Хорошо, но позвольте мне заплатить.",
+   "uz": "Xoʻp, lekin menga toʻlashga ruxsat bering."
+  },
+  {
+   "start": 794.58,
+   "end": 795.54,
+   "ru": "На улице",
+   "uz": "Koʻchada"
+  },
+  {
+   "start": 795.96,
+   "end": 799.82,
+   "ru": "есть не только кафе и рестораны,",
+   "uz": "nafaqat kafe va restoranlar,"
+  },
+  {
+   "start": 800.0,
+   "end": 802.98,
+   "ru": "но также художественная галерея и магазины.",
+   "uz": "balki sanʼat galereyasi va doʻkonlar ham bor."
+  },
+  {
+   "start": 808.04,
+   "end": 809.54,
+   "ru": "По дороге на улицу.",
+   "uz": "Koʻchaga boradigan yoʻlda."
+  },
+  {
+   "start": 833.68,
+   "end": 835.28,
+   "ru": "По дороге на улицу",
+   "uz": "Koʻchaga boradigan yoʻlda"
+  },
+  {
+   "start": 845.98,
+   "end": 847.2,
+   "ru": "Мы можем прогуляться.",
+   "uz": "Biz sayr qila olamiz."
+  },
+  {
+   "start": 855.3,
+   "end": 857.14,
+   "ru": "В общественный сад Бостона.",
+   "uz": "Boston jamoat bogʻida."
+  },
+  {
+   "start": 866.56,
+   "end": 868.42,
+   "ru": "Мы можем погулять в парке.",
+   "uz": "Biz bogʻda sayr qila olamiz."
+  },
+  {
+   "start": 877.04,
+   "end": 878.6,
+   "ru": "По дороге на улицу",
+   "uz": "Koʻchaga boradigan yoʻlda"
+  },
+  {
+   "start": 896.0,
+   "end": 898.52,
+   "ru": "Хорошо, и после этого",
+   "uz": "Xoʻp, undan keyin esa..."
+  },
+  {
+   "start": 909.36,
+   "end": 911.94,
+   "ru": "Мне бы хотелось купить книгу для моей дочери.",
+   "uz": "Men qizimga kitob sotib olishni xohlardim."
+  },
+  {
+   "start": 922.88,
+   "end": 924.06,
+   "ru": "книгу о Бостоне.",
+   "uz": "Boston haqida kitob."
+  },
+  {
+   "start": 931.66,
+   "end": 934.24,
+   "ru": "Ваша знакомая предлагает, я пойду с вами.",
+   "uz": "Ayol tanishingiz taklif qiladi: men siz bilan boraman."
+  },
+  {
+   "start": 941.94,
+   "end": 942.9,
+   "ru": "А по пути?",
+   "uz": "Yoʻlda-chi?"
+  },
+  {
+   "start": 950.38,
+   "end": 952.32,
+   "ru": "Мне бы хотелось зайти в банк.",
+   "uz": "Men bankka borishni xohlardim."
+  },
+  {
+   "start": 961.22,
+   "end": 963.42,
+   "ru": "Большинство банков сейчас закрыты, не так ли?",
+   "uz": "Hozir banklarning koʻpchiligi yopiq, shunday emasmi?"
+  },
+  {
+   "start": 986.76,
+   "end": 989.42,
+   "ru": "Мне бы хотелось сделать телефонный звонок.",
+   "uz": "Men telefon qilishni xohlardim."
+  },
+  {
+   "start": 998.04,
+   "end": 1000.48,
+   "ru": "Можно ли мне воспользоваться вашим телефоном?",
+   "uz": "Telefoningizdan foydalansam boʻladimi?"
+  },
+  {
+   "start": 1000.64,
+   "end": 1002.62,
+   "ru": "Сначала можно ли мне?",
+   "uz": "Avval: mumkinmi?"
+  },
+  {
+   "start": 1017.72,
+   "end": 1027.36,
+   "ru": "В английском языке may и can могут употребляться в одном и том же значении, но may более вежливая форма.",
+   "uz": "Ingliz tilida may va can bir xil maʼnoda ishlatilishi mumkin, lekin may xushmuomalaroq shakl."
+  },
+  {
+   "start": 1028.16,
+   "end": 1032.06,
+   "ru": "Сейчас скажите, можно ли мне воспользоваться вашим телефоном?",
+   "uz": "Endi ayting: telefoningizdan foydalansam boʻladimi?"
+  },
+  {
+   "start": 1057.54,
+   "end": 1061.5,
+   "ru": "Спросите еще раз, можно ли мне воспользоваться вашим телефоном.",
+   "uz": "Yana bir marta soʻrang: telefoningizdan foydalansam boʻladimi?"
+  },
+  {
+   "start": 1074.28,
+   "end": 1079.22,
+   "ru": "Послушайте и повторите ее ответ, который означает, что вы можете это сделать.",
+   "uz": "U ayolning javobini tinglang va takrorlang, bu «mumkin» degan maʼnoni bildiradi."
+  },
+  {
+   "start": 1103.02,
+   "end": 1116.32,
+   "ru": "Эта фраза состоит из двух слов, которые вы уже знаете. Буквально она означает «идите все время прямо». Она используется, чтобы сказать, что вы должны идти прямо или, конечно.",
+   "uz": "Bu ibora siz allaqachon biladigan ikki soʻzdan iborat. Soʻzma-soʻz u «toʻppa-toʻgʻri olgʻa yuring» degani. U toʻgʻri yurishingiz kerakligini aytish uchun yoki «albatta» maʼnosida ishlatiladi."
+  },
+  {
+   "start": 1130.3,
+   "end": 1132.56,
+   "ru": "воспользоваться вашим телефоном.",
+   "uz": "telefoningizdan foydalanish."
+  },
+  {
+   "start": 1142.58,
+   "end": 1143.12,
+   "ru": "конечно.",
+   "uz": "albatta."
+  },
+  {
+   "start": 1155.72,
+   "end": 1157.3,
+   "ru": "Телефон находится вон там.",
+   "uz": "Telefon ana u yerda."
+  },
+  {
+   "start": 1170.22,
+   "end": 1175.94,
+   "ru": "Используя may, она говорит вежливо, конечно, вы можете воспользоваться телефоном.",
+   "uz": "May soʻzini ishlatib, u ayol xushmuomalalik bilan aytadi: albatta, telefondan foydalanishingiz mumkin."
+  },
+  {
+   "start": 1194.26,
+   "end": 1194.88,
+   "ru": "Конечно.",
+   "uz": "Albatta."
+  },
+  {
+   "start": 1205.1,
+   "end": 1206.38,
+   "ru": "Вам нужен справочник?",
+   "uz": "Sizga telefon maʼlumotnomasi kerakmi?"
+  },
+  {
+   "start": 1214.92,
+   "end": 1216.88,
+   "ru": "Нет, спасибо. Я знаю номер.",
+   "uz": "Yoʻq, rahmat. Men raqamni bilaman."
+  },
+  {
+   "start": 1234.9,
+   "end": 1235.4,
+   "ru": "номер.",
+   "uz": "Raqam."
+  },
+  {
+   "start": 1242.0,
+   "end": 1242.42,
+   "ru": "Три.",
+   "uz": "Uch."
+  },
+  {
+   "start": 1242.72,
+   "end": 1243.26,
+   "ru": "6.",
+   "uz": "Olti."
+  },
+  {
+   "start": 1243.76,
+   "end": 1244.22,
+   "ru": "9.",
+   "uz": "Toʻqqiz."
+  },
+  {
+   "start": 1261.06,
+   "end": 1263.3,
+   "ru": "Семь, пять, два, пять.",
+   "uz": "Yetti, besh, ikki, besh."
+  },
+  {
+   "start": 1263.7,
+   "end": 1264.14,
+   "ru": "5.",
+   "uz": "Besh."
+  },
+  {
+   "start": 1275.96,
+   "end": 1277.2,
+   "ru": "телефонный код.",
+   "uz": "Telefon kodi."
+  },
+  {
+   "start": 1301.2,
+   "end": 1306.5,
+   "ru": "Дословно, код района. Скажите, телефонный код.",
+   "uz": "Soʻzma-soʻz: hudud kodi. Ayting: telefon kodi."
+  },
+  {
+   "start": 1317.4,
+   "end": 1320.88,
+   "ru": "Какой кот? Дословно. Что за кот?",
+   "uz": "Kod qanday? Soʻzma-soʻz: qanaqa kod?"
+  },
+  {
+   "start": 1333.18,
+   "end": 1334.72,
+   "ru": "9-7-0",
+   "uz": "Toʻqqiz-yetti-nol."
+  },
+  {
+   "start": 1335.4,
+   "end": 1335.84,
+   "ru": "Ноль.",
+   "uz": "Nol."
+  },
+  {
+   "start": 1348.8,
+   "end": 1350.56,
+   "ru": "9-7-0",
+   "uz": "Toʻqqiz-yetti-nol."
+  },
+  {
+   "start": 1364.66,
+   "end": 1366.32,
+   "ru": "Часто в английском языке",
+   "uz": "Ingliz tilida koʻpincha"
+  },
+  {
+   "start": 1366.54,
+   "end": 1368.58,
+   "ru": "сокращается до",
+   "uz": "qisqartiriladi"
+  },
+  {
+   "start": 1368.84,
+   "end": 1373.6,
+   "ru": "Попробуйте сказать 970 в сокращенной форме.",
+   "uz": "Toʻqqiz-yetti-nolni qisqa shaklda aytib koʻring."
+  },
+  {
+   "start": 1389.22,
+   "end": 1391.86,
+   "ru": "Используя сокращение, попробуйте сказать",
+   "uz": "Qisqa shaklni ishlatib, aytib koʻring:"
+  },
+  {
+   "start": 1392.28,
+   "end": 1394.66,
+   "ru": "Телефонный код 970",
+   "uz": "Telefon kodi toʻqqiz-yetti-nol."
+  },
+  {
+   "start": 1415.98,
+   "end": 1418.28,
+   "ru": "Вы набираете номер, но ошибаетесь.",
+   "uz": "Siz raqamni terasiz, lekin xato qilasiz."
+  },
+  {
+   "start": 1418.66,
+   "end": 1419.86,
+   "ru": "Попробуйте сказать.",
+   "uz": "Aytib koʻring."
+  },
+  {
+   "start": 1420.22,
+   "end": 1421.98,
+   "ru": "Возможно, это неправильный номер.",
+   "uz": "Balki bu notoʻgʻri raqamdir."
+  },
+  {
+   "start": 1439.48,
+   "end": 1441.16,
+   "ru": "Я попробую еще раз.",
+   "uz": "Yana urinib koʻraman."
+  },
+  {
+   "start": 1455.06,
+   "end": 1458.86,
+   "ru": "Все еще не получается. Вы проверяете номер. Скажите.",
+   "uz": "Hali ham ulanmayapti. Raqamni tekshirasiz. Ayting:"
+  },
+  {
+   "start": 1459.8,
+   "end": 1461.76,
+   "ru": "Это был неправильный телефонный код.",
+   "uz": "Bu notoʻgʻri telefon kodi edi."
+  },
+  {
+   "start": 1476.62,
+   "end": 1477.58,
+   "ru": "Правильный код",
+   "uz": "Toʻgʻri kod"
+  },
+  {
+   "start": 1485.5,
+   "end": 1487.1,
+   "ru": "Не 970.",
+   "uz": "Toʻqqiz-yetti-nol emas."
+  },
+  {
+   "start": 1487.6,
+   "end": 1489.42,
+   "ru": "Используйте сокращенную форму.",
+   "uz": "Qisqa shaklni ishlating."
+  },
+  {
+   "start": 1499.26,
+   "end": 1502.1,
+   "ru": "Правильный код 978.",
+   "uz": "Toʻgʻri kod toʻqqiz-yetti-sakkiz."
+  },
+  {
+   "start": 1518.04,
+   "end": 1522.98,
+   "ru": "На этот раз вы застали своего знакомого.",
+   "uz": "Bu safar tanishingizni telefonda topdingiz."
+  },
+  {
+   "start": 1526.54,
+   "end": 1528.6,
+   "ru": "Представьте, что вас зовут Педро.",
+   "uz": "Tasavvur qiling, ismingiz Pedro."
+  },
+  {
+   "start": 1529.02,
+   "end": 1533.0,
+   "ru": "Приветствуйте своего знакомого в неформальной форме и представьтесь.",
+   "uz": "Tanishingiz bilan norasmiy tarzda salomlashing va oʻzingizni tanishtiring."
+  },
+  {
+   "start": 1540.76,
+   "end": 1542.04,
+   "ru": "Разве вы не помните?",
+   "uz": "Nahotki esingizda boʻlmasa?"
+  },
+  {
+   "start": 1542.34,
+   "end": 1543.96,
+   "ru": "Педро из Гуадалахары.",
+   "uz": "Gvadalaxaralik Pedro."
+  },
+  {
+   "start": 1556.38,
+   "end": 1559.12,
+   "ru": "Как ваш знакомый скажет более эмоционально.",
+   "uz": "Tanishingiz qanday qilib taʼkidliroq aytadi:"
+  },
+  {
+   "start": 1559.7,
+   "end": 1561.32,
+   "ru": "Да, я помню.",
+   "uz": "Ha, eslayman."
+  },
+  {
+   "start": 1573.2,
+   "end": 1579.66,
+   "ru": "Позже, так как вы сделали междугородный звонок, скажите коллеге, позвольте мне заплатить за звонок.",
+   "uz": "Keyinroq, shaharlararo qoʻngʻiroq qilganingiz uchun, hamkasbingizga ayting: qoʻngʻiroq uchun menga toʻlashga ruxsat bering."
+  },
+  {
+   "start": 1588.14,
+   "end": 1591.5,
+   "ru": "Как она ответит в неформальной форме, нет, все в порядке.",
+   "uz": "U ayol norasmiy tarzda qanday javob beradi: yoʻq, hammasi joyida."
+  },
+  {
+   "start": 1601.5,
+   "end": 1603.1,
+   "ru": "Мне бы хотелось прогуляться.",
+   "uz": "Men sayr qilishni xohlardim."
+  },
+  {
+   "start": 1610.82,
+   "end": 1612.62,
+   "ru": "в общественный сад Бостона",
+   "uz": "Boston jamoat bogʻida"
+  },
+  {
+   "start": 1621.96,
+   "end": 1624.66,
+   "ru": "Ваша знакомая предлагает, я пойду с вами.",
+   "uz": "Ayol tanishingiz taklif qiladi: men siz bilan boraman."
+  },
+  {
+   "start": 1634.48,
+   "end": 1635.48,
+   "ru": "И по пути.",
+   "uz": "Va yoʻlda."
+  },
+  {
+   "start": 1647.06,
+   "end": 1649.08,
+   "ru": "Мне нужно купить кое-что в аптеке.",
+   "uz": "Men dorixonadan biror narsa sotib olishim kerak."
+  },
+  {
+   "start": 1659.12,
+   "end": 1660.4,
+   "ru": "Сегодня воскресенье.",
+   "uz": "Bugun yakshanba."
+  },
+  {
+   "start": 1667.58,
+   "end": 1669.42,
+   "ru": "Но большинство аптек открыто.",
+   "uz": "Lekin dorixonalarning koʻpchiligi ochiq."
+  },
+  {
+   "start": 1678.04,
+   "end": 1685.44,
+   "ru": "Перед тем, как пойти гулять, вам нужно позвонить. Как вы спросите вежливо, могу ли я воспользоваться вашим телефоном?",
+   "uz": "Sayrga chiqishdan oldin qoʻngʻiroq qilishingiz kerak. Xushmuomalalik bilan qanday soʻraysiz: telefoningizdan foydalansam boʻladimi?"
+  },
+  {
+   "start": 1699.42,
+   "end": 1700.84,
+   "ru": "Конечно.",
+   "uz": "Albatta."
+  },
+  {
+   "start": 1714.4,
+   "end": 1716.22,
+   "ru": "Я воспользуюсь кредитной картой.",
+   "uz": "Men kredit kartamdan foydalanaman."
+  },
+  {
+   "start": 1733.94,
+   "end": 1738.1,
+   "ru": "Ваш звонок не получился. Спросите, какой код?",
+   "uz": "Qoʻngʻirogʻingiz amalga oshmadi. Soʻrang: kod qanday?"
+  },
+  {
+   "start": 1761.34,
+   "end": 1765.58,
+   "ru": "Используя полную форму, спросите, 202 не так ли?",
+   "uz": "Toʻliq shaklni ishlatib soʻrang: ikki-nol-ikki, shunday emasmi?"
+  },
+  {
+   "start": 1777.08,
+   "end": 1778.68,
+   "ru": "Нет, код Нью-Йорка.",
+   "uz": "Yoʻq, Nyu-York kodi."
+  },
+  {
+   "start": 1794.64,
+   "end": 1796.06,
+   "ru": "2-1-2",
+   "uz": "Ikki-bir-ikki"
+  },
+  {
+   "start": 1805.18,
+   "end": 1808.02,
+   "ru": "Спасибо, я попробую еще раз.",
+   "uz": "Rahmat, yana urinib koʻraman."
+  },
+  {
+   "start": 1816.7,
+   "end": 1822.2,
+   "ru": "Сейчас ваш друг отвечает на звонок. Вас зовут Педро, как вы представитесь?",
+   "uz": "Endi doʻstingiz qoʻngʻiroqqa javob beradi. Ismingiz Pedro, oʻzingizni qanday tanishtirasiz?"
+  },
+  {
+   "start": 1832.16,
+   "end": 1837.74,
+   "ru": "После того, как разговор окончен, как вы предложите? Сейчас давайте прогуляемся.",
+   "uz": "Suhbat tugagach, qanday taklif qilasiz: endi keling, sayr qilaylik."
+  },
+  {
+   "start": 1849.16,
+   "end": 1851.42,
+   "ru": "Это конец тринадцатого урока.",
+   "uz": "Oʻn uchinchi dars tugadi."
+  }
+ ]
+}

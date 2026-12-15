@@ -4,2344 +4,2495 @@
  "duration": 1859.89,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 140,
+ "repaired": true,
  "segments": [
   {
-   "start": 0.0,
-   "end": 9.52,
-   "text": "I've been a wild rover for many years. I've spent all my young with sea and beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 11.24,
-   "end": 19.04,
-   "text": "Школа разведчика spyenglish.ru и я, Игорь Серов, приветствуем вас и представляем",
-   "lang": "ru"
-  },
-  {
-   "start": 21.74,
-   "end": 28.7,
+   "start": 22.56,
+   "end": 28.8,
    "text": "16-й урок третьего уровня американского английского языка по методу доктора Пимсля.",
    "lang": "ru"
   },
   {
-   "start": 30.06,
-   "end": 42.82,
+   "start": 30.82,
+   "end": 42.8,
    "text": "Филиппе Лопес звонит своей коллеге Энн Джонсон, но отвечает его автоответчик. Вы услышите «after the beep», что означает «деспустье тону».",
    "lang": "ru"
   },
   {
    "start": 43.34,
-   "end": 43.56,
+   "end": 43.74,
    "text": "Listen.",
    "lang": "en"
   },
   {
-   "start": 44.54,
-   "end": 46.12,
+   "start": 44.82,
+   "end": 46.5,
    "text": "Hello, this is Ann Johnson.",
    "lang": "en"
   },
   {
-   "start": 46.34,
-   "end": 48.46,
+   "start": 46.7,
+   "end": 48.62,
    "text": "I'm sorry I can't come to the phone now.",
    "lang": "en"
   },
   {
-   "start": 48.56,
-   "end": 50.48,
+   "start": 49.0,
+   "end": 50.66,
    "text": "Please leave a message after the beep.",
    "lang": "en"
   },
   {
-   "start": 51.24,
-   "end": 53.02,
+   "start": 51.6,
+   "end": 53.5,
    "text": "Hi, Ann. This is Felipe Lopez.",
    "lang": "en"
   },
   {
-   "start": 53.52,
-   "end": 56.06,
+   "start": 53.88,
+   "end": 56.26,
    "text": "It's Wednesday afternoon, about 3 o'clock.",
    "lang": "en"
   },
   {
-   "start": 56.26,
-   "end": 58.54,
+   "start": 56.66,
+   "end": 58.66,
    "text": "I'd like to discuss our meeting next week.",
    "lang": "en"
   },
   {
-   "start": 58.68,
-   "end": 59.78,
+   "start": 59.06,
+   "end": 60.04,
    "text": "Please call me back.",
    "lang": "en"
   },
   {
-   "start": 60.0,
-   "end": 65.16,
+   "start": 60.42,
+   "end": 65.46,
    "text": "My number is 860-2433. Thanks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 66.3,
-   "end": 67.14,
+   "start": 66.72,
+   "end": 67.46,
    "text": "Listen again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 68.14,
-   "end": 74.18,
+   "start": 68.54,
+   "end": 74.3,
    "text": "Hello, this is Anne Johnson. I'm sorry I can't come to the phone now. Please leave a message after the beep.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 74.82,
-   "end": 88.94,
+   "start": 75.3,
+   "end": 89.18,
    "text": "Hi Anne, this is Felipe Lopez. It's Wednesday afternoon, about 3 o'clock. I'd like to discuss our meeting next week. Please call me back. My number is 860-2433. Thanks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 90.0,
-   "end": 94.3,
+   "start": 90.3,
+   "end": 94.26,
    "text": "Ваш телефон звонит. Что вы скажете, отвечая на звонок?",
    "lang": "ru"
   },
   {
-   "start": 94.3,
-   "end": 96.7,
+   "start": 96.58,
+   "end": 96.98,
    "text": "Hello?",
    "lang": "en"
   },
   {
-   "start": 99.1,
-   "end": 99.6,
+   "start": 99.52,
+   "end": 99.96,
    "text": "Hello?",
    "lang": "en"
   },
   {
-   "start": 102.08,
-   "end": 109.06,
+   "start": 102.54,
+   "end": 109.2,
    "text": "Женщина, которая вам звонит, Сьюзен Джонсон. Как она поздоровается в неформальной форме и представится?",
    "lang": "ru"
   },
   {
-   "start": 113.18,
-   "end": 115.1,
+   "start": 113.68,
+   "end": 115.36,
    "text": "Hi, this is Susan Johnson.",
    "lang": "en"
   },
   {
-   "start": 117.76,
-   "end": 123.66,
+   "start": 119.7,
+   "end": 123.78,
    "text": "Как она вежливо попросит, могу я поговорить с Пабло Торресом?",
    "lang": "ru"
   },
   {
-   "start": 127.18,
-   "end": 128.9,
+   "start": 127.72,
+   "end": 129.28,
    "text": "May I speak with Pablo Torres?",
    "lang": "en"
   },
   {
-   "start": 132.58,
-   "end": 135.04,
+   "start": 133.26,
+   "end": 135.06,
    "text": "Вы Пабло, представьтесь.",
    "lang": "ru"
   },
   {
-   "start": 137.84,
-   "end": 138.72,
+   "start": 138.22,
+   "end": 139.02,
    "text": "This is Pablo.",
    "lang": "en"
   },
   {
-   "start": 141.82,
-   "end": 148.88,
+   "start": 142.48,
+   "end": 147.36,
    "text": "Вы помните, что вы можете ответить и по-другому. Скажите дословно «говорю».",
    "lang": "ru"
   },
   {
-   "start": 148.88,
-   "end": 150.24,
+   "start": 149.92,
+   "end": 150.58,
    "text": "speaking",
    "lang": "en"
   },
   {
-   "start": 151.92,
-   "end": 153.32,
+   "start": 153.14,
+   "end": 153.8,
    "text": "speaking",
    "lang": "en"
   },
   {
-   "start": 155.86,
-   "end": 164.32,
+   "start": 156.44,
+   "end": 164.36,
    "text": "Теперь представьте, что вы только что пришли в офис. Автоответчик не работает. Спросите секретаршу, звонил ли вам кто-нибудь.",
    "lang": "ru"
   },
   {
-   "start": 167.32,
-   "end": 168.92,
+   "start": 168.1,
+   "end": 169.22,
    "text": "Did anyone call?",
    "lang": "en"
   },
   {
-   "start": 172.18,
-   "end": 174.7,
+   "start": 172.4,
+   "end": 173.22,
+   "text": "She answers.",
+   "lang": "en"
+  },
+  {
+   "start": 173.48,
+   "end": 174.8,
    "text": "Нет, никто не звонил.",
    "lang": "ru"
   },
   {
-   "start": 177.76,
-   "end": 179.3,
+   "start": 178.26,
+   "end": 179.5,
    "text": "No, no one called.",
    "lang": "en"
   },
   {
-   "start": 182.42,
-   "end": 183.5,
+   "start": 182.96,
+   "end": 183.74,
    "text": "No one called.",
    "lang": "en"
   },
   {
-   "start": 186.0,
-   "end": 188.76,
+   "start": 186.54,
+   "end": 188.9,
    "text": "Погодите минутку. Кто-то звонил.",
    "lang": "ru"
   },
   {
-   "start": 192.58,
-   "end": 194.62,
+   "start": 193.0,
+   "end": 194.88,
    "text": "Wait a minute, someone called?",
    "lang": "en"
   },
   {
-   "start": 197.88,
-   "end": 200.28,
+   "start": 198.82,
+   "end": 200.52,
    "text": "Примерно полчаса назад",
    "lang": "ru"
   },
   {
-   "start": 203.6,
+   "start": 204.22,
    "end": 205.64,
    "text": "About half an hour ago...",
    "lang": "en"
   },
   {
-   "start": 208.98,
+   "start": 209.58,
    "end": 210.94,
    "text": "About half an hour ago...",
    "lang": "en"
   },
   {
-   "start": 212.44,
-   "end": 215.94,
+   "start": 214.92,
+   "end": 215.96,
    "text": "Это была женщина.",
    "lang": "ru"
   },
   {
-   "start": 218.54,
-   "end": 219.5,
+   "start": 218.92,
+   "end": 219.7,
    "text": "It was a woman.",
    "lang": "en"
   },
   {
-   "start": 221.56,
-   "end": 224.8,
+   "start": 222.76,
+   "end": 225.1,
    "text": "Она звонила примерно в 10 часов.",
    "lang": "ru"
   },
   {
-   "start": 228.2,
-   "end": 230.4,
+   "start": 229.04,
+   "end": 230.6,
    "text": "She called about 10 o'clock.",
    "lang": "en"
   },
   {
-   "start": 234.0,
-   "end": 235.42,
+   "start": 234.5,
+   "end": 235.58,
    "text": "About 10 o'clock.",
    "lang": "en"
   },
   {
-   "start": 238.2,
-   "end": 241.3,
+   "start": 239.08,
+   "end": 241.44,
    "text": "К сожалению, она не оставила сообщения.",
    "lang": "ru"
   },
   {
-   "start": 245.3,
-   "end": 247.64,
+   "start": 245.7,
+   "end": 247.88,
    "text": "Unfortunately, she didn't leave a message.",
    "lang": "en"
   },
   {
-   "start": 251.22,
-   "end": 255.08,
+   "start": 252.24,
+   "end": 255.16,
    "text": "Скажите дословно, не было сообщения.",
    "lang": "ru"
   },
   {
-   "start": 257.82,
-   "end": 259.16,
+   "start": 258.32,
+   "end": 259.42,
    "text": "There was no message.",
    "lang": "en"
   },
   {
-   "start": 262.14,
-   "end": 264.28,
+   "start": 262.72,
+   "end": 264.46,
    "text": "Она перезвонит.",
    "lang": "ru"
   },
   {
-   "start": 267.44,
-   "end": 268.56,
+   "start": 267.9,
+   "end": 268.86,
    "text": "She'll call back.",
    "lang": "en"
   },
   {
-   "start": 271.76,
-   "end": 272.66,
+   "start": 272.28,
+   "end": 272.94,
    "text": "She will.",
    "lang": "en"
   },
   {
-   "start": 275.22,
-   "end": 275.82,
+   "start": 275.64,
+   "end": 276.08,
    "text": "She'll.",
    "lang": "en"
   },
   {
-   "start": 278.76,
-   "end": 279.7,
+   "start": 278.82,
+   "end": 279.74,
    "text": "She'll call back.",
+   "lang": "en"
+  },
+  {
+   "start": 283.26,
+   "end": 284.22,
+   "text": "Now try to say,",
+   "lang": "en"
+  },
+  {
+   "start": 284.5,
+   "end": 286.12,
+   "text": "Может быть, она перезвонит.",
    "lang": "ru"
   },
   {
-   "start": 282.66,
-   "end": 286.08,
-   "text": "Now try to say, может быть, она перезвонит.",
-   "lang": "ru"
-  },
-  {
-   "start": 289.18,
-   "end": 290.94,
+   "start": 289.68,
+   "end": 291.04,
    "text": "Maybe she'll call back.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 294.08,
-   "end": 295.64,
+   "start": 294.58,
+   "end": 295.86,
    "text": "Maybe she'll call back.",
+   "lang": "en"
+  },
+  {
+   "start": 299.4,
+   "end": 299.84,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 300.34,
+   "end": 301.9,
+   "text": "Звонил кто-нибудь еще?",
    "lang": "ru"
   },
   {
-   "start": 299.0,
-   "end": 301.62,
-   "text": "Ask. Звонил кто-нибудь еще?",
-   "lang": "ru"
-  },
-  {
-   "start": 304.88,
-   "end": 306.46,
-   "text": "Did anyone else call?",
-   "lang": "ru"
-  },
-  {
-   "start": 309.16,
-   "end": 314.12,
-   "text": "Ещё. Кто-нибудь ещё звонил?",
-   "lang": "ru"
-  },
-  {
-   "start": 316.46,
-   "end": 317.96,
+   "start": 305.5,
+   "end": 306.72,
    "text": "Did anyone else call?",
    "lang": "en"
   },
   {
-   "start": 319.34,
-   "end": 324.24,
+   "start": 310.24,
+   "end": 310.74,
+   "text": "Else",
+   "lang": "en"
+  },
+  {
+   "start": 313.2,
+   "end": 314.04,
+   "text": "Anyone else?",
+   "lang": "en"
+  },
+  {
+   "start": 316.94,
+   "end": 318.2,
+   "text": "Did anyone else call?",
+   "lang": "en"
+  },
+  {
+   "start": 321.7,
+   "end": 324.3,
    "text": "Да, ещё звонил мужчина.",
    "lang": "ru"
   },
   {
-   "start": 327.42,
-   "end": 329.5,
-   "text": "Да, человек звонил.",
-   "lang": "ru"
+   "start": 328.3,
+   "end": 330.06,
+   "text": "Yes, a man called too.",
+   "lang": "en"
   },
   {
-   "start": 333.38,
-   "end": 335.04,
+   "start": 334.12,
+   "end": 335.36,
    "text": "A man called Two",
    "lang": "en"
   },
   {
-   "start": 338.3,
-   "end": 341.0,
+   "start": 338.74,
+   "end": 341.06,
    "text": "Спросите, оставил ли он сообщение.",
    "lang": "ru"
   },
   {
-   "start": 344.3,
-   "end": 350.46,
+   "start": 344.38,
+   "end": 345.44,
+   "text": "Did he leave a message?",
+   "lang": "en"
+  },
+  {
+   "start": 348.86,
+   "end": 350.58,
    "text": "Да, он оставил сообщение.",
    "lang": "ru"
   },
   {
-   "start": 353.6,
-   "end": 355.4,
+   "start": 354.12,
+   "end": 355.66,
    "text": "Yes, he left a message.",
    "lang": "en"
   },
   {
-   "start": 359.02,
-   "end": 359.58,
+   "start": 359.36,
+   "end": 359.8,
    "text": "Left.",
    "lang": "en"
   },
   {
-   "start": 361.54,
-   "end": 362.86,
+   "start": 362.12,
+   "end": 363.06,
    "text": "He left a message.",
    "lang": "en"
   },
   {
-   "start": 364.9,
-   "end": 367.54,
+   "start": 366.16,
+   "end": 367.64,
    "text": "Оно рядом с вашим телефоном.",
    "lang": "ru"
   },
   {
-   "start": 371.18,
-   "end": 372.62,
+   "start": 371.6,
+   "end": 372.98,
    "text": "It's next to your telephone.",
    "lang": "en"
   },
   {
-   "start": 375.62,
-   "end": 378.18,
+   "start": 376.64,
+   "end": 378.32,
    "text": "Он оставил сообщение для вас.",
    "lang": "ru"
   },
   {
-   "start": 381.8,
-   "end": 383.36,
+   "start": 382.26,
+   "end": 383.52,
    "text": "He left a message for you.",
    "lang": "en"
   },
   {
-   "start": 386.2,
-   "end": 387.88,
+   "start": 387.08,
+   "end": 388.06,
    "text": "Он перезвонит.",
    "lang": "ru"
   },
   {
-   "start": 390.5,
-   "end": 392.08,
+   "start": 391.26,
+   "end": 392.12,
    "text": "He'll call back.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 395.14,
-   "end": 395.84,
+   "start": 395.18,
+   "end": 396.08,
    "text": "He'll call back.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 398.36,
-   "end": 401.26,
-   "text": "Try to say через полчаса.",
-   "lang": "ru"
+   "start": 399.12,
+   "end": 401.3,
+   "text": "Try to say? Judas Balthasar.",
+   "lang": "en"
   },
   {
-   "start": 404.0,
-   "end": 405.54,
-   "text": "In half an hour.",
-   "lang": "ru"
-  },
-  {
-   "start": 408.86,
-   "end": 409.0,
-   "text": "In.",
-   "lang": "ru"
-  },
-  {
-   "start": 411.02,
-   "end": 412.26,
+   "start": 404.78,
+   "end": 405.7,
    "text": "In half an hour.",
    "lang": "en"
   },
   {
-   "start": 414.58,
-   "end": 416.64,
+   "start": 408.86,
+   "end": 409.22,
+   "text": "In.",
+   "lang": "en"
+  },
+  {
+   "start": 411.52,
+   "end": 412.42,
+   "text": "In half an hour.",
+   "lang": "en"
+  },
+  {
+   "start": 415.36,
+   "end": 416.76,
    "text": "Больше никто не звонил.",
    "lang": "ru"
   },
   {
-   "start": 419.48,
-   "end": 420.66,
+   "start": 419.92,
+   "end": 420.84,
    "text": "No one else called.",
    "lang": "en"
   },
   {
-   "start": 423.0,
-   "end": 427.96,
+   "start": 423.98,
+   "end": 428.06,
    "text": "К вам подходит коллега. Как она скажет, сегодня днем.",
    "lang": "ru"
   },
   {
-   "start": 429.8,
-   "end": 431.74,
+   "start": 431.16,
+   "end": 432.16,
    "text": "This afternoon",
    "lang": "en"
   },
   {
-   "start": 434.62,
-   "end": 436.72,
+   "start": 435.38,
+   "end": 436.9,
    "text": "Будет важное собрание.",
    "lang": "ru"
   },
   {
-   "start": 440.46,
-   "end": 441.72,
+   "start": 440.52,
+   "end": 441.88,
    "text": "There's an important meeting.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 444.9,
-   "end": 445.58,
+   "start": 445.34,
+   "end": 445.98,
    "text": "Important.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 447.88,
-   "end": 449.42,
+   "start": 448.4,
+   "end": 449.66,
    "text": "There's an important meeting.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 452.68,
-   "end": 454.46,
+   "start": 453.22,
+   "end": 454.7,
    "text": "Все должны быть там.",
    "lang": "ru"
   },
   {
-   "start": 454.62,
-   "end": 456.0,
+   "start": 454.92,
+   "end": 455.58,
    "text": "Сначала все.",
    "lang": "ru"
   },
   {
-   "start": 456.34,
-   "end": 457.58,
-   "text": "Listen and repeat.",
-   "lang": "ru"
-  },
-  {
-   "start": 458.38,
-   "end": 459.06,
-   "text": "Everyone.",
-   "lang": "ru"
-  },
-  {
-   "start": 461.5,
-   "end": 462.18,
-   "text": "One.",
-   "lang": "ru"
-  },
-  {
-   "start": 464.58,
-   "end": 465.26,
-   "text": "Every.",
-   "lang": "ru"
-  },
-  {
-   "start": 468.06,
-   "end": 468.08,
-   "text": "Re.",
-   "lang": "ru"
-  },
-  {
-   "start": 470.92,
-   "end": 471.6,
-   "text": "Everyone.",
-   "lang": "ru"
-  },
-  {
-   "start": 471.6,
-   "end": 474.3,
-   "text": "Everyone",
-   "lang": "en"
-  },
-  {
-   "start": 478.28,
-   "end": 478.96,
-   "text": "Say.",
-   "lang": "ru"
-  },
-  {
-   "start": 479.3,
-   "end": 479.84,
+   "start": 455.94,
+   "end": 456.36,
    "text": "Все.",
    "lang": "ru"
   },
   {
-   "start": 479.84,
-   "end": 480.04,
-   "text": "See ya.",
+   "start": 456.88,
+   "end": 457.76,
+   "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 482.9,
-   "end": 483.58,
+   "start": 458.64,
+   "end": 459.34,
    "text": "Everyone.",
+   "lang": "en"
+  },
+  {
+   "start": 462.16,
+   "end": 462.52,
+   "text": "1.",
+   "lang": "en"
+  },
+  {
+   "start": 465.08,
+   "end": 465.58,
+   "text": "Every.",
+   "lang": "en"
+  },
+  {
+   "start": 468.04,
+   "end": 468.42,
+   "text": "3",
+   "lang": "en"
+  },
+  {
+   "start": 470.96,
+   "end": 471.22,
+   "text": "Everyone.",
+   "lang": "en"
+  },
+  {
+   "start": 471.6,
+   "end": 471.92,
+   "text": "Everyone",
+   "lang": "en"
+  },
+  {
+   "start": 475.42,
+   "end": 476.06,
+   "text": "everyone",
+   "lang": "en"
+  },
+  {
+   "start": 478.92,
+   "end": 479.36,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 479.7,
+   "end": 480.12,
+   "text": "Все.",
    "lang": "ru"
   },
   {
-   "start": 485.74,
-   "end": 487.5,
+   "start": 483.18,
+   "end": 483.8,
+   "text": "Everyone.",
+   "lang": "en"
+  },
+  {
+   "start": 486.28,
+   "end": 487.62,
    "text": "Все должны быть там.",
    "lang": "ru"
   },
   {
-   "start": 487.68,
-   "end": 488.88,
+   "start": 487.98,
+   "end": 489.2,
    "text": "Listen and repeat again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 489.54,
-   "end": 491.22,
+   "start": 489.94,
+   "end": 491.3,
    "text": "Everyone should be there.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 494.72,
-   "end": 495.4,
+   "start": 495.3,
+   "end": 495.64,
    "text": "There.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 497.4,
-   "end": 498.08,
-   "text": "Be.",
-   "lang": "ru"
+   "start": 498.12,
+   "end": 498.48,
+   "text": "B.",
+   "lang": "en"
   },
   {
-   "start": 500.46,
-   "end": 501.44,
+   "start": 501.0,
+   "end": 501.72,
    "text": "Should be.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 503.78,
-   "end": 505.1,
+   "start": 504.48,
+   "end": 505.24,
    "text": "Should be there.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 507.48,
-   "end": 509.24,
+   "start": 508.06,
+   "end": 509.38,
    "text": "Everyone should be there.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 513.04,
-   "end": 515.8,
+   "start": 513.28,
+   "end": 515.98,
    "text": "Дословно, каждый должен быть там.",
    "lang": "ru"
   },
   {
-   "start": 516.06,
-   "end": 519.14,
+   "start": 516.5,
+   "end": 519.34,
    "text": "Скажите еще раз, все должны быть там.",
    "lang": "ru"
   },
   {
-   "start": 523.14,
-   "end": 524.8,
+   "start": 523.6,
+   "end": 524.96,
    "text": "Everyone should be there.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 528.1,
-   "end": 529.88,
+   "start": 528.86,
+   "end": 530.02,
    "text": "Это важное собрание.",
    "lang": "ru"
   },
   {
-   "start": 533.06,
-   "end": 534.66,
+   "start": 533.62,
+   "end": 534.88,
    "text": "It's an important meeting.",
    "lang": "en"
   },
   {
-   "start": 537.2,
-   "end": 539.66,
+   "start": 538.52,
+   "end": 539.82,
    "text": "Все должны там быть.",
    "lang": "ru"
   },
   {
-   "start": 543.32,
-   "end": 544.72,
+   "start": 543.56,
+   "end": 544.84,
    "text": "Everyone should be there.",
    "lang": "en"
   },
   {
-   "start": 548.12,
-   "end": 549.56,
+   "start": 548.44,
+   "end": 549.7,
    "text": "Everyone should be there.",
    "lang": "en"
   },
   {
-   "start": 552.84,
-   "end": 554.64,
+   "start": 553.32,
+   "end": 553.78,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 554.08,
+   "end": 554.84,
    "text": "Как долго?",
    "lang": "ru"
   },
   {
-   "start": 557.34,
-   "end": 558.42,
+   "start": 558.06,
+   "end": 558.72,
    "text": "How long?",
    "lang": "en"
   },
   {
-   "start": 560.46,
-   "end": 566.98,
+   "start": 561.68,
+   "end": 562.34,
+   "text": "How long?",
+   "lang": "en"
+  },
+  {
+   "start": 565.18,
+   "end": 567.18,
    "text": "Как долго будет длиться собрание?",
    "lang": "ru"
   },
   {
-   "start": 566.98,
-   "end": 573.52,
+   "start": 571.7,
+   "end": 573.78,
    "text": "How long is the meeting going to last?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 578.2,
-   "end": 578.84,
+   "start": 578.68,
+   "end": 579.22,
    "text": "Last.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 581.4,
-   "end": 582.56,
+   "start": 581.94,
+   "end": 582.94,
    "text": "Going to last.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 585.42,
-   "end": 587.8,
+   "start": 586.06,
+   "end": 588.14,
    "text": "How long is the meeting going to last?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 592.36,
-   "end": 593.46,
+   "start": 592.98,
+   "end": 593.84,
    "text": "She answers.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 593.86,
-   "end": 595.22,
+   "start": 594.26,
+   "end": 595.3,
    "text": "Около получаса.",
    "lang": "ru"
   },
   {
-   "start": 598.02,
-   "end": 599.46,
+   "start": 598.48,
+   "end": 599.6,
    "text": "About half an hour?",
    "lang": "en"
   },
   {
-   "start": 602.32,
-   "end": 603.34,
+   "start": 602.76,
+   "end": 603.5,
    "text": "Half an hour?",
    "lang": "en"
   },
   {
-   "start": 605.14,
-   "end": 607.08,
+   "start": 606.1,
+   "end": 607.42,
    "text": "или, может быть, час.",
    "lang": "ru"
   },
   {
-   "start": 609.92,
-   "end": 611.68,
+   "start": 610.66,
+   "end": 611.88,
    "text": "Or maybe an hour",
    "lang": "en"
   },
   {
-   "start": 614.14,
-   "end": 616.24,
+   "start": 615.22,
+   "end": 616.42,
    "text": "Or maybe an hour",
    "lang": "en"
   },
   {
-   "start": 619.2,
-   "end": 621.04,
+   "start": 619.78,
+   "end": 621.4,
    "text": "Оно начинается в 3.30.",
    "lang": "ru"
   },
   {
-   "start": 624.4,
-   "end": 626.12,
+   "start": 624.94,
+   "end": 626.3,
    "text": "It starts at 3.30.",
    "lang": "en"
   },
   {
-   "start": 629.38,
-   "end": 631.02,
+   "start": 629.86,
+   "end": 631.22,
    "text": "It starts at 3.30.",
    "lang": "en"
   },
   {
-   "start": 634.12,
-   "end": 635.8,
+   "start": 634.84,
+   "end": 636.0,
    "text": "Оно будет длиться?",
    "lang": "ru"
   },
   {
-   "start": 638.28,
-   "end": 640.06,
+   "start": 639.18,
+   "end": 640.34,
    "text": "It's going to last",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 643.16,
-   "end": 644.44,
+   "start": 643.58,
+   "end": 644.76,
    "text": "It's going to last.",
    "lang": "en"
   },
   {
-   "start": 646.58,
-   "end": 649.56,
+   "start": 648.1,
+   "end": 649.5,
    "text": "1 или 2 часа",
    "lang": "ru"
   },
   {
-   "start": 652.28,
-   "end": 653.58,
+   "start": 652.78,
+   "end": 653.78,
    "text": "1 or 2 hours",
    "lang": "en"
   },
   {
-   "start": 655.46,
-   "end": 658.12,
+   "start": 656.98,
+   "end": 658.32,
    "text": "Все должны быть там.",
    "lang": "ru"
   },
   {
-   "start": 661.46,
-   "end": 662.94,
+   "start": 661.72,
+   "end": 663.08,
    "text": "Everyone should be there.",
    "lang": "en"
   },
   {
-   "start": 666.34,
-   "end": 667.88,
+   "start": 666.68,
+   "end": 668.06,
    "text": "Everyone should be there.",
    "lang": "en"
   },
   {
-   "start": 670.94,
-   "end": 675.26,
+   "start": 671.6,
+   "end": 675.3,
    "text": "Немного позже звонит мужчина, который должен был перезвонить.",
    "lang": "ru"
   },
   {
-   "start": 675.96,
-   "end": 677.42,
+   "start": 676.04,
+   "end": 677.5,
    "text": "Вы отвечаете на звонок.",
    "lang": "ru"
   },
   {
    "start": 678.02,
-   "end": 679.14,
+   "end": 679.38,
    "text": "Он спрашивает вас.",
    "lang": "ru"
   },
   {
-   "start": 679.56,
-   "end": 681.18,
+   "start": 680.16,
+   "end": 681.12,
    "text": "Как вы можете ответить?",
    "lang": "ru"
   },
   {
-   "start": 683.4,
-   "end": 683.9,
+   "start": 683.6,
+   "end": 684.2,
    "text": "Speaking",
    "lang": "en"
   },
   {
-   "start": 689.44,
-   "end": 692.24,
+   "start": 686.8,
+   "end": 687.44,
+   "text": "Speaking.",
+   "lang": "en"
+  },
+  {
+   "start": 690.04,
+   "end": 692.64,
    "text": "That evening, you and a friend are at a restaurant.",
    "lang": "en"
   },
   {
-   "start": 692.36,
+   "start": 693.02,
+   "end": 693.94,
+   "text": "You want to say?",
+   "lang": "en"
+  },
+  {
+   "start": 694.42,
    "end": 695.16,
    "text": "Я голоден.",
    "lang": "ru"
   },
   {
-   "start": 695.2,
-   "end": 711.4,
-   "text": "Я голоден.",
-   "lang": "ru"
+   "start": 695.68,
+   "end": 697.96,
+   "text": "Listen and repeat. I'm hungry.",
+   "lang": "en"
   },
   {
-   "start": 711.4,
-   "end": 714.18,
+   "start": 700.72,
+   "end": 701.16,
+   "text": "Hungry",
+   "lang": "en"
+  },
+  {
+   "start": 703.58,
+   "end": 703.96,
+   "text": "Gris",
+   "lang": "en"
+  },
+  {
+   "start": 706.28,
+   "end": 707.4,
+   "text": "Hungry.",
+   "lang": "en"
+  },
+  {
+   "start": 710.9,
+   "end": 711.36,
+   "text": "Hungry",
+   "lang": "en"
+  },
+  {
+   "start": 713.84,
+   "end": 714.32,
    "text": "I'm",
    "lang": "en"
   },
   {
-   "start": 715.58,
-   "end": 717.24,
+   "start": 716.78,
+   "end": 717.5,
    "text": "I'm hungry.",
    "lang": "en"
   },
   {
-   "start": 720.08,
-   "end": 722.34,
+   "start": 720.18,
+   "end": 722.38,
    "text": "Скажите еще раз, что вы голодны.",
    "lang": "ru"
   },
   {
-   "start": 724.98,
-   "end": 725.64,
+   "start": 725.22,
+   "end": 725.88,
    "text": "I'm hungry.",
    "lang": "en"
   },
   {
-   "start": 728.36,
-   "end": 730.32,
-   "text": "Скажите, что вы будете есть стейк.",
-   "lang": "ru"
-  },
-  {
-   "start": 734.4,
-   "end": 736.08,
-   "text": "Я буду есть стейк.",
-   "lang": "ru"
-  },
-  {
-   "start": 738.66,
-   "end": 740.34,
-   "text": "Your friends",
+   "start": 728.62,
+   "end": 730.46,
+   "text": "Say that you're going to have the steak.",
    "lang": "en"
   },
   {
-   "start": 740.52,
-   "end": 742.02,
+   "start": 734.9,
+   "end": 736.24,
+   "text": "I'm going to have the steak.",
+   "lang": "en"
+  },
+  {
+   "start": 740.0,
+   "end": 740.92,
+   "text": "Your friend says.",
+   "lang": "en"
+  },
+  {
+   "start": 741.38,
+   "end": 742.22,
    "text": "Я не голодна.",
    "lang": "ru"
   },
   {
-   "start": 745.54,
-   "end": 746.52,
-   "text": "I'm not hungry.",
-   "lang": "ru"
-  },
-  {
-   "start": 749.5,
-   "end": 750.68,
+   "start": 745.78,
+   "end": 746.72,
    "text": "I'm not hungry.",
    "lang": "en"
   },
   {
-   "start": 753.74,
-   "end": 755.4,
+   "start": 750.06,
+   "end": 750.98,
+   "text": "I'm not hungry.",
+   "lang": "en"
+  },
+  {
+   "start": 754.34,
+   "end": 755.68,
    "text": "I'm not very hungry.",
    "lang": "en"
   },
   {
-   "start": 759.7,
-   "end": 761.5,
+   "start": 759.6,
+   "end": 761.62,
    "text": "Скажите, что вы не очень голодны.",
    "lang": "ru"
   },
   {
-   "start": 764.72,
-   "end": 766.36,
-   "text": "I'm not very hungry.",
-   "lang": "ru"
-  },
-  {
-   "start": 769.86,
-   "end": 771.26,
+   "start": 765.26,
+   "end": 766.56,
    "text": "I'm not very hungry.",
    "lang": "en"
   },
   {
-   "start": 774.48,
-   "end": 780.58,
+   "start": 770.32,
+   "end": 771.5,
+   "text": "I'm not very hungry.",
+   "lang": "en"
+  },
+  {
+   "start": 775.34,
+   "end": 780.66,
    "text": "Она решает съесть что-нибудь легкое. Вы предлагаете, почему бы нам не заказать?",
    "lang": "ru"
   },
   {
-   "start": 783.22,
-   "end": 784.68,
+   "start": 783.9,
+   "end": 784.94,
    "text": "Why don't we order",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 788.36,
-   "end": 789.94,
+   "start": 788.38,
+   "end": 790.06,
    "text": "полбутылки красного вина?",
    "lang": "ru"
   },
   {
-   "start": 793.5,
-   "end": 795.5,
+   "start": 794.1,
+   "end": 795.72,
    "text": "A half bottle of red wine.",
    "lang": "en"
   },
   {
-   "start": 799.26,
-   "end": 801.96,
+   "start": 799.84,
+   "end": 802.24,
    "text": "Why don't we order a half bottle of red wine?",
    "lang": "en"
   },
   {
-   "start": 806.5,
-   "end": 807.7,
+   "start": 807.08,
+   "end": 808.22,
    "text": "The waiter arrives.",
    "lang": "en"
   },
   {
-   "start": 808.18,
-   "end": 811.04,
+   "start": 808.52,
+   "end": 809.44,
+   "text": "How does he ask?",
+   "lang": "en"
+  },
+  {
+   "start": 809.8,
+   "end": 811.2,
    "text": "Вы готовы сделать заказ?",
    "lang": "ru"
   },
   {
-   "start": 811.04,
-   "end": 815.9,
+   "start": 814.98,
+   "end": 816.14,
    "text": "Are you ready to order?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 819.3,
-   "end": 826.2,
+   "start": 819.76,
+   "end": 826.46,
    "text": "Вас обслуживают очень медленно. Ваша знакомая говорит, теперь я тоже хочу есть.",
    "lang": "ru"
   },
   {
-   "start": 829.3,
-   "end": 831.08,
+   "start": 829.92,
+   "end": 831.34,
    "text": "Now I'm hungry too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 834.36,
-   "end": 835.74,
+   "start": 834.9,
+   "end": 836.0,
    "text": "I'm hungry too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 838.76,
-   "end": 840.04,
+   "start": 839.36,
+   "end": 840.28,
    "text": "It's another day.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 841.04,
-   "end": 843.38,
+   "start": 840.68,
+   "end": 843.42,
    "text": "Спросите секретаршу, звонил ли кто-нибудь.",
    "lang": "ru"
   },
   {
-   "start": 846.2,
-   "end": 847.88,
+   "start": 847.0,
+   "end": 848.18,
    "text": "Did anyone call?",
    "lang": "en"
   },
   {
-   "start": 850.58,
-   "end": 854.32,
-   "text": "Да, звонил господин Дэвис.",
+   "start": 851.5,
+   "end": 852.34,
+   "text": "She answers.",
+   "lang": "en"
+  },
+  {
+   "start": 852.62,
+   "end": 854.5,
+   "text": "— Да, звонил господин Дэвис.",
    "lang": "ru"
   },
   {
-   "start": 858.24,
-   "end": 860.18,
+   "start": 858.72,
+   "end": 860.4,
    "text": "Yes, Mr. Davis called.",
    "lang": "en"
   },
   {
-   "start": 863.76,
-   "end": 865.72,
+   "start": 864.58,
+   "end": 865.84,
    "text": "Он оставил сообщение.",
    "lang": "ru"
   },
   {
-   "start": 868.68,
-   "end": 870.08,
+   "start": 869.3,
+   "end": 870.34,
    "text": "He left a message.",
    "lang": "en"
   },
   {
-   "start": 872.98,
-   "end": 874.28,
+   "start": 873.56,
+   "end": 874.6,
    "text": "He left a message.",
    "lang": "en"
   },
   {
-   "start": 877.2,
-   "end": 878.96,
+   "start": 877.8,
+   "end": 879.26,
    "text": "Do you remember how to say",
    "lang": "en"
   },
   {
-   "start": 879.22,
-   "end": 880.46,
+   "start": 879.54,
+   "end": 880.64,
    "text": "Я перезвоню ему.",
    "lang": "ru"
   },
   {
-   "start": 883.52,
-   "end": 884.88,
-   "text": "I'll call him back.",
-   "lang": "ru"
-  },
-  {
-   "start": 887.98,
-   "end": 889.16,
+   "start": 883.9,
+   "end": 885.02,
    "text": "I'll call him back.",
    "lang": "en"
   },
   {
-   "start": 892.22,
-   "end": 896.58,
+   "start": 888.34,
+   "end": 889.4,
+   "text": "I'll call him back.",
+   "lang": "en"
+  },
+  {
+   "start": 892.84,
+   "end": 896.74,
    "text": "Она говорит, господин Дэвис хотел, чтобы вы ему перезвонили.",
    "lang": "ru"
   },
   {
-   "start": 896.92,
-   "end": 897.44,
+   "start": 897.24,
+   "end": 897.66,
    "text": "Listen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 898.06,
-   "end": 900.36,
-   "text": "Mr. Davis wants you to call him back.",
-   "lang": "ru"
-  },
-  {
-   "start": 901.18,
-   "end": 903.36,
+   "start": 898.52,
+   "end": 900.54,
    "text": "Mr. Davis wants you to call him back.",
    "lang": "en"
   },
   {
-   "start": 904.16,
-   "end": 904.96,
+   "start": 901.58,
+   "end": 903.56,
+   "text": "Mr. Davis wants you to call him back.",
+   "lang": "en"
+  },
+  {
+   "start": 904.44,
+   "end": 905.18,
    "text": "First say it.",
    "lang": "en"
   },
   {
-   "start": 904.98,
-   "end": 922.34,
+   "start": 905.46,
+   "end": 907.1,
+   "text": "Господин Дэвис хочет.",
+   "lang": "ru"
+  },
+  {
+   "start": 910.32,
+   "end": 911.66,
+   "text": "Mr. Davis wants.",
+   "lang": "en"
+  },
+  {
+   "start": 915.04,
+   "end": 916.34,
+   "text": "Mr. Davis wants...",
+   "lang": "en"
+  },
+  {
+   "start": 919.78,
+   "end": 922.5,
    "text": "Господин Дэвис хочет, чтобы вы ему перезвонили.",
    "lang": "ru"
   },
   {
-   "start": 922.46,
-   "end": 925.52,
+   "start": 922.92,
+   "end": 925.58,
    "text": "Слушайте и повторяйте часть за частью.",
    "lang": "ru"
   },
   {
-   "start": 925.52,
-   "end": 926.66,
+   "start": 925.94,
+   "end": 926.86,
    "text": "Call him back.",
    "lang": "en"
   },
   {
-   "start": 929.36,
-   "end": 931.1,
+   "start": 929.9,
+   "end": 931.34,
    "text": "2. Call him back.",
    "lang": "en"
   },
   {
-   "start": 934.96,
-   "end": 936.26,
+   "start": 935.02,
+   "end": 936.28,
    "text": "Mr. Davis wants...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 939.46,
-   "end": 941.58,
+   "start": 940.04,
+   "end": 941.38,
    "text": "Mr. Davis wants you...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 945.1,
-   "end": 947.48,
+   "start": 945.64,
+   "end": 947.34,
    "text": "Mr. Davis wants you to call...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 950.96,
-   "end": 953.3,
+   "start": 951.52,
+   "end": 953.5,
    "text": "Mr. Davis wants you to call him back.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 957.68,
-   "end": 958.58,
+   "start": 958.22,
+   "end": 958.96,
    "text": "Say again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 959.2,
-   "end": 962.16,
+   "start": 959.3,
+   "end": 962.34,
    "text": "Господин Дэвис хочет, чтобы вы ему перезвонили.",
    "lang": "ru"
   },
   {
-   "start": 966.84,
-   "end": 969.08,
+   "start": 967.26,
+   "end": 969.28,
    "text": "Mr Davis wants you to call him back",
    "lang": "en"
   },
   {
-   "start": 973.68,
-   "end": 975.96,
+   "start": 974.14,
+   "end": 976.2,
    "text": "Mr Davis wants you to call him back",
    "lang": "en"
   },
   {
-   "start": 978.94,
-   "end": 982.16,
+   "start": 980.78,
+   "end": 982.2,
    "text": "Вот его номер телефона.",
    "lang": "ru"
   },
   {
-   "start": 984.96,
-   "end": 986.16,
+   "start": 985.32,
+   "end": 986.3,
    "text": "Here's his phone number.",
    "lang": "en"
   },
   {
-   "start": 989.04,
-   "end": 991.76,
+   "start": 989.2,
+   "end": 991.92,
    "text": "Господин Дэвис хочет, чтобы вы ему перезвонили.",
    "lang": "ru"
   },
   {
-   "start": 996.32,
-   "end": 998.62,
+   "start": 996.84,
+   "end": 998.88,
    "text": "Mr. Davis wants you to call him back.",
    "lang": "en"
   },
   {
-   "start": 1003.24,
-   "end": 1004.48,
+   "start": 1003.7,
+   "end": 1004.58,
    "text": "Сегодня днем.",
    "lang": "ru"
   },
   {
-   "start": 1007.48,
-   "end": 1008.68,
+   "start": 1008.16,
+   "end": 1009.02,
    "text": "This afternoon.",
-   "lang": "ru"
-  },
-  {
-   "start": 1011.6,
-   "end": 1014.62,
-   "text": "Mr. Davis wants you to call him back this afternoon.",
-   "lang": "ru"
-  },
-  {
-   "start": 1014.62,
-   "end": 1014.84,
-   "text": "noon.",
    "lang": "en"
   },
   {
-   "start": 1019.76,
-   "end": 1021.96,
-   "text": "Ask. Звонил кто-нибудь еще?",
+   "start": 1012.14,
+   "end": 1014.92,
+   "text": "Mr. Davis wants you to call him back this afternoon.",
+   "lang": "en"
+  },
+  {
+   "start": 1020.06,
+   "end": 1020.5,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1020.78,
+   "end": 1022.18,
+   "text": "Звонил кто-нибудь еще?",
    "lang": "ru"
   },
   {
-   "start": 1025.38,
-   "end": 1027.02,
+   "start": 1025.96,
+   "end": 1027.22,
    "text": "Did anyone else call?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1030.18,
-   "end": 1031.78,
+   "start": 1030.72,
+   "end": 1032.04,
    "text": "Did anyone else call?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1035.5,
-   "end": 1038.14,
+   "end": 1036.26,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1036.62,
+   "end": 1038.26,
    "text": "Нет, больше никто не звонил.",
    "lang": "ru"
   },
   {
-   "start": 1042.08,
-   "end": 1043.88,
+   "start": 1042.42,
+   "end": 1044.02,
    "text": "No, no one else called.",
    "lang": "en"
   },
   {
-   "start": 1047.82,
-   "end": 1049.08,
+   "start": 1048.28,
+   "end": 1049.26,
    "text": "No one else called.",
    "lang": "en"
   },
   {
-   "start": 1052.0,
-   "end": 1053.1,
+   "start": 1052.46,
+   "end": 1053.36,
    "text": "Now she says,",
    "lang": "en"
   },
   {
-   "start": 1053.5,
-   "end": 1057.38,
+   "start": 1053.74,
+   "end": 1057.48,
    "text": "Погодите, одна женщина звонила примерно в 3 часа.",
    "lang": "ru"
   },
   {
-   "start": 1062.36,
-   "end": 1065.06,
+   "start": 1062.86,
+   "end": 1065.26,
    "text": "Wait, a woman called about 3 o'clock",
    "lang": "en"
   },
   {
-   "start": 1069.58,
-   "end": 1071.54,
+   "start": 1070.36,
+   "end": 1071.62,
    "text": "Но сообщения не было.",
    "lang": "ru"
   },
   {
-   "start": 1074.64,
-   "end": 1076.2,
+   "start": 1075.22,
+   "end": 1076.46,
    "text": "But there was no message.",
    "lang": "en"
   },
   {
-   "start": 1079.32,
-   "end": 1081.5,
+   "start": 1080.22,
+   "end": 1081.66,
    "text": "Она перезвонит позже.",
    "lang": "ru"
   },
   {
-   "start": 1084.82,
-   "end": 1086.04,
+   "start": 1085.14,
+   "end": 1086.26,
    "text": "She'll call back later.",
    "lang": "en"
   },
   {
-   "start": 1089.14,
-   "end": 1090.82,
+   "start": 1089.54,
+   "end": 1091.12,
    "text": "Звонил кто-то еще.",
    "lang": "ru"
   },
   {
-   "start": 1090.82,
-   "end": 1091.04,
-   "text": "Sure.",
-   "lang": "en"
-  },
-  {
-   "start": 1094.76,
-   "end": 1096.18,
+   "start": 1095.02,
+   "end": 1096.42,
    "text": "Someone else called, too.",
    "lang": "en"
   },
   {
-   "start": 1098.98,
-   "end": 1101.22,
+   "start": 1100.28,
+   "end": 1101.3,
    "text": "Это был мужчина.",
    "lang": "ru"
   },
   {
-   "start": 1103.76,
-   "end": 1104.72,
+   "start": 1104.12,
+   "end": 1104.92,
    "text": "It was a man.",
    "lang": "en"
   },
   {
-   "start": 1107.08,
-   "end": 1109.18,
+   "start": 1107.98,
+   "end": 1109.32,
    "text": "Он оставил сообщение.",
    "lang": "ru"
   },
   {
-   "start": 1111.92,
-   "end": 1113.26,
+   "start": 1112.5,
+   "end": 1113.48,
    "text": "He left a message.",
    "lang": "en"
   },
   {
-   "start": 1116.04,
-   "end": 1118.42,
+   "start": 1116.7,
+   "end": 1118.7,
    "text": "И кто-нибудь еще?",
    "lang": "ru"
   },
   {
-   "start": 1121.24,
-   "end": 1122.92,
+   "start": 1122.08,
+   "end": 1123.18,
    "text": "And anyone else?",
    "lang": "en"
   },
   {
-   "start": 1126.34,
-   "end": 1127.6,
+   "start": 1126.86,
+   "end": 1127.88,
    "text": "Нет, больше никто.",
    "lang": "ru"
   },
   {
-   "start": 1130.9,
-   "end": 1132.46,
+   "start": 1131.42,
+   "end": 1132.7,
    "text": "No, no one else.",
    "lang": "en"
   },
   {
-   "start": 1135.92,
-   "end": 1136.96,
+   "start": 1136.44,
+   "end": 1137.2,
    "text": "No one else.",
    "lang": "en"
   },
   {
-   "start": 1139.14,
-   "end": 1142.22,
+   "start": 1140.2,
+   "end": 1142.42,
    "text": "She gives you the message. Thank her.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1144.72,
-   "end": 1145.5,
+   "start": 1145.2,
+   "end": 1145.66,
    "text": "Thank you.",
    "lang": "en"
   },
   {
-   "start": 1148.06,
-   "end": 1148.58,
+   "start": 1148.42,
+   "end": 1148.92,
    "text": "Thanks.",
    "lang": "en"
   },
   {
-   "start": 1151.12,
-   "end": 1158.06,
+   "start": 1151.74,
+   "end": 1158.08,
    "text": "Будьте внимательны к порядку слов. Попробуйте сказать. Сначала я перезвоню господину Дэвису.",
    "lang": "ru"
   },
   {
-   "start": 1162.68,
-   "end": 1164.94,
+   "start": 1163.18,
+   "end": 1165.2,
    "text": "First I'll call Mr. Davis back",
    "lang": "en"
   },
   {
-   "start": 1169.46,
-   "end": 1171.34,
+   "start": 1170.12,
+   "end": 1171.62,
    "text": "Call Mr. Davis back",
    "lang": "en"
   },
   {
-   "start": 1174.78,
-   "end": 1177.1,
+   "start": 1175.34,
+   "end": 1177.38,
    "text": "First I'll call Mr. Davis back",
    "lang": "en"
   },
   {
-   "start": 1181.24,
-   "end": 1183.7,
+   "start": 1182.12,
+   "end": 1184.04,
    "text": "Я перезвоню ему прямо сейчас.",
    "lang": "ru"
   },
   {
-   "start": 1184.16,
-   "end": 1185.24,
+   "start": 1184.6,
+   "end": 1185.6,
    "text": "Прямо сейчас.",
    "lang": "ru"
   },
   {
-   "start": 1185.24,
-   "end": 1185.48,
-   "text": "Сейчас.",
-   "lang": "ru"
-  },
-  {
-   "start": 1186.06,
-   "end": 1186.9,
+   "start": 1186.14,
+   "end": 1187.08,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1187.3,
-   "end": 1188.06,
+   "start": 1187.74,
+   "end": 1188.44,
    "text": "Right now.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1190.58,
-   "end": 1191.38,
-   "text": "Now.",
-   "lang": "ru"
+   "start": 1191.26,
+   "end": 1191.76,
+   "text": "Now",
+   "lang": "en"
   },
   {
-   "start": 1193.42,
-   "end": 1194.22,
+   "start": 1194.04,
+   "end": 1194.5,
    "text": "Right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1196.1,
-   "end": 1197.2,
+   "start": 1196.82,
+   "end": 1197.52,
    "text": "Right now.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1199.62,
-   "end": 1207.44,
+   "start": 1199.68,
+   "end": 1207.74,
    "text": "Здесь слово right используется для того, чтобы усилить смысловое ударение, как в выражении go right ahead.",
    "lang": "ru"
   },
   {
-   "start": 1207.72,
-   "end": 1210.18,
+   "start": 1208.12,
+   "end": 1210.52,
    "text": "Скажите еще раз, прямо сейчас.",
    "lang": "ru"
   },
   {
-   "start": 1212.72,
-   "end": 1213.76,
+   "start": 1213.32,
+   "end": 1214.14,
    "text": "Right now.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1216.08,
-   "end": 1217.34,
+   "start": 1216.94,
+   "end": 1217.6,
    "text": "She says,",
    "lang": "en"
   },
   {
-   "start": 1217.84,
-   "end": 1219.94,
+   "start": 1217.94,
+   "end": 1219.9,
    "text": "Да, господин Дэвис хочет...",
    "lang": "ru"
   },
   {
-   "start": 1223.78,
-   "end": 1225.72,
+   "start": 1224.24,
+   "end": 1226.06,
    "text": "Yes, Mr. Davis wants.",
    "lang": "en"
   },
   {
-   "start": 1229.98,
-   "end": 1232.76,
+   "start": 1230.16,
+   "end": 1232.92,
    "text": "Господин Дэвис хочет, чтобы вы ему перезвонили.",
    "lang": "ru"
   },
   {
-   "start": 1237.1,
-   "end": 1239.4,
+   "start": 1237.56,
+   "end": 1239.66,
    "text": "Mr. Davis wants you to call him back.",
    "lang": "en"
   },
   {
-   "start": 1243.66,
-   "end": 1245.9,
+   "start": 1244.16,
+   "end": 1246.12,
    "text": "Mr. Davis wants you to call him back.",
    "lang": "en"
   },
   {
-   "start": 1250.68,
-   "end": 1253.3,
+   "start": 1250.62,
+   "end": 1251.42,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 1251.86,
+   "end": 1253.64,
    "text": "Я перезвоню ему прямо сейчас.",
    "lang": "ru"
   },
   {
-   "start": 1257.26,
-   "end": 1259.16,
+   "start": 1257.64,
+   "end": 1259.36,
    "text": "I'll call him back right now.",
    "lang": "en"
   },
   {
-   "start": 1263.14,
-   "end": 1263.88,
+   "start": 1263.5,
+   "end": 1264.14,
    "text": "Right now.",
    "lang": "en"
   },
   {
-   "start": 1265.86,
-   "end": 1272.26,
-   "text": "Вы звоните ему. Спросите вежливо. Могу я поговорить с Том Дэвис?",
+   "start": 1267.02,
+   "end": 1271.4,
+   "text": "Вы звоните ему. Спросите вежливо, могу я поговорить с...",
    "lang": "ru"
   },
   {
-   "start": 1275.72,
-   "end": 1277.56,
+   "start": 1271.64,
+   "end": 1272.48,
+   "text": "Tom Davis.",
+   "lang": "en"
+  },
+  {
+   "start": 1276.28,
+   "end": 1277.96,
    "text": "May I speak with Tom Davis?",
    "lang": "en"
   },
   {
-   "start": 1281.46,
-   "end": 1282.02,
+   "start": 1281.78,
+   "end": 1282.22,
    "text": "Tom",
    "lang": "en"
   },
   {
-   "start": 1283.88,
-   "end": 1290.46,
-   "text": "Это Том Дэвис. Он может сказать",
+   "start": 1284.74,
+   "end": 1285.58,
+   "text": "Tom Davis",
+   "lang": "en"
+  },
+  {
+   "start": 1288.4,
+   "end": 1290.68,
+   "text": "— Это Том Дэвис. Он может сказать...",
    "lang": "ru"
   },
   {
-   "start": 1290.46,
-   "end": 1294.58,
+   "start": 1291.06,
+   "end": 1294.64,
    "text": "Что еще он может сказать вместо этого?",
    "lang": "ru"
   },
   {
-   "start": 1296.44,
-   "end": 1297.44,
+   "start": 1297.26,
+   "end": 1297.88,
    "text": "Speaking",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1299.44,
-   "end": 1300.44,
-   "text": "Speaking",
-   "lang": "ru"
+   "start": 1300.48,
+   "end": 1301.08,
+   "text": "Speaking.",
+   "lang": "en"
   },
   {
-   "start": 1302.64,
-   "end": 1306.98,
+   "start": 1303.54,
+   "end": 1307.04,
    "text": "Сейчас вы с коллегой обсуждаете встречу с клиентом.",
    "lang": "ru"
   },
   {
-   "start": 1307.02,
-   "end": 1310.62,
+   "start": 1307.38,
+   "end": 1310.68,
    "text": "Спросите, Чарльз Мартин приезжает в четверг, не так ли?",
    "lang": "ru"
   },
   {
-   "start": 1315.24,
-   "end": 1318.62,
-   "text": "Чарльз Мартин приезжает в четверг, не так ли?",
-   "lang": "ru"
-  },
-  {
-   "start": 1318.62,
-   "end": 1333.88,
-   "text": "he? Charles Martin is arriving on Thursday, isn't he? Your colleague answers.",
+   "start": 1316.0,
+   "end": 1318.86,
+   "text": "Charles Martin is arriving on Thursday, isn't he?",
    "lang": "en"
   },
   {
-   "start": 1334.24,
-   "end": 1335.44,
+   "start": 1324.52,
+   "end": 1327.36,
+   "text": "Charles Martin is arriving on Thursday, isn't he?",
+   "lang": "en"
+  },
+  {
+   "start": 1333.02,
+   "end": 1334.28,
+   "text": "Your colleague answers.",
+   "lang": "en"
+  },
+  {
+   "start": 1334.58,
+   "end": 1335.54,
    "text": "Совершенно верно.",
    "lang": "ru"
   },
   {
-   "start": 1338.9,
-   "end": 1339.26,
+   "start": 1338.92,
+   "end": 1339.42,
    "text": "That's right.",
    "lang": "en"
   },
   {
-   "start": 1340.68,
-   "end": 1343.34,
+   "start": 1342.08,
+   "end": 1343.5,
    "text": "А наша встреча в пятницу.",
    "lang": "ru"
   },
   {
-   "start": 1346.88,
-   "end": 1348.88,
+   "start": 1347.44,
+   "end": 1349.12,
    "text": "And our meeting is on Friday.",
    "lang": "en"
   },
   {
-   "start": 1352.14,
-   "end": 1354.22,
+   "start": 1353.18,
+   "end": 1354.32,
    "text": "Это важная встреча.",
    "lang": "ru"
   },
   {
-   "start": 1357.28,
-   "end": 1358.7,
+   "start": 1357.74,
+   "end": 1358.88,
    "text": "It's an important meeting.",
    "lang": "en"
   },
   {
-   "start": 1360.4,
-   "end": 1363.12,
+   "start": 1362.12,
+   "end": 1363.24,
    "text": "Все должны быть там.",
    "lang": "ru"
   },
   {
-   "start": 1366.72,
-   "end": 1368.36,
+   "start": 1367.18,
+   "end": 1368.48,
    "text": "Everyone should be there",
    "lang": "en"
   },
   {
-   "start": 1371.42,
-   "end": 1373.34,
+   "start": 1372.14,
+   "end": 1373.48,
    "text": "Everyone should be there",
    "lang": "en"
   },
   {
-   "start": 1374.78,
-   "end": 1378.14,
+   "start": 1376.84,
+   "end": 1378.7,
    "text": "Это будет долгая встреча.",
    "lang": "ru"
   },
   {
-   "start": 1378.14,
-   "end": 1378.44,
-   "text": "Listen.",
-   "lang": "en"
-  },
-  {
-   "start": 1378.9,
-   "end": 1380.62,
+   "start": 1379.14,
+   "end": 1380.82,
    "text": "It's going to be a long meeting.",
    "lang": "en"
   },
   {
-   "start": 1381.24,
-   "end": 1381.98,
+   "start": 1381.52,
+   "end": 1383.22,
    "text": "It's going to be a long meeting.",
    "lang": "en"
   },
   {
-   "start": 1382.0,
+   "start": 1383.52,
    "end": 1385.42,
    "text": "Сначала долгая встреча.",
    "lang": "ru"
   },
   {
-   "start": 1385.42,
+   "start": 1385.7,
    "end": 1388.32,
-   "text": "Долгая встреча.",
-   "lang": "ru"
+   "text": "Listen and repeat. A long meeting.",
+   "lang": "en"
   },
   {
-   "start": 1389.92,
-   "end": 1391.32,
+   "start": 1391.18,
+   "end": 1391.6,
    "text": "Long",
    "lang": "en"
   },
   {
-   "start": 1391.32,
-   "end": 1393.06,
-   "text": "Long",
+   "start": 1394.1,
+   "end": 1394.56,
+   "text": "long",
    "lang": "en"
   },
   {
-   "start": 1395.08,
-   "end": 1397.86,
+   "start": 1397.1,
+   "end": 1398.0,
    "text": "A long meeting",
    "lang": "en"
   },
   {
-   "start": 1399.6,
-   "end": 1401.0,
+   "start": 1400.88,
+   "end": 1401.3,
    "text": "Say",
    "lang": "en"
   },
   {
-   "start": 1404.76,
-   "end": 1406.56,
-   "text": "Долгая встреча.",
+   "start": 1401.54,
+   "end": 1402.8,
+   "text": "До новых встреч!",
    "lang": "ru"
   },
   {
-   "start": 1409.02,
-   "end": 1409.9,
+   "start": 1405.7,
+   "end": 1406.58,
+   "text": "A long meeting.",
+   "lang": "en"
+  },
+  {
+   "start": 1409.44,
+   "end": 1410.44,
    "text": "Now try to",
    "lang": "en"
   },
   {
-   "start": 1409.98,
-   "end": 1411.26,
+   "start": 1410.82,
+   "end": 1411.66,
    "text": "Это будет",
    "lang": "ru"
   },
   {
-   "start": 1414.32,
-   "end": 1415.64,
+   "start": 1414.8,
+   "end": 1415.82,
    "text": "It's going to be",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1418.36,
-   "end": 1419.0,
-   "text": "be",
-   "lang": "ru"
+   "start": 1418.92,
+   "end": 1419.24,
+   "text": "B",
+   "lang": "en"
   },
   {
-   "start": 1421.28,
-   "end": 1422.16,
+   "start": 1421.9,
+   "end": 1422.38,
    "text": "to be",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1424.44,
-   "end": 1425.64,
+   "start": 1424.96,
+   "end": 1425.78,
    "text": "going to be",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1428.36,
-   "end": 1429.7,
+   "start": 1428.86,
+   "end": 1429.88,
    "text": "It's going to be",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1432.3,
-   "end": 1432.94,
+   "start": 1432.82,
+   "end": 1433.28,
    "text": "say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1432.94,
-   "end": 1436.88,
+   "start": 1433.56,
+   "end": 1436.9,
    "text": "Это будет долгая встреча или долгие переговоры.",
    "lang": "ru"
   },
   {
-   "start": 1440.38,
-   "end": 1442.3,
+   "start": 1440.74,
+   "end": 1442.48,
    "text": "It's going to be a long meeting.",
    "lang": "en"
   },
   {
-   "start": 1445.86,
-   "end": 1447.66,
+   "start": 1446.22,
+   "end": 1447.88,
    "text": "It's going to be a long meeting.",
    "lang": "en"
   },
   {
-   "start": 1450.78,
-   "end": 1452.92,
+   "start": 1451.4,
+   "end": 1453.04,
    "text": "Чарльз – важный клиент.",
    "lang": "ru"
   },
   {
-   "start": 1453.0,
-   "end": 1454.0,
+   "start": 1453.5,
+   "end": 1454.1,
    "text": "Клиент.",
    "lang": "ru"
   },
   {
-   "start": 1454.12,
-   "end": 1455.24,
+   "start": 1454.52,
+   "end": 1455.42,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1455.7,
-   "end": 1456.7,
+   "start": 1456.2,
+   "end": 1456.82,
    "text": "Client.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1458.6,
-   "end": 1459.6,
-   "text": "And.",
-   "lang": "ru"
-  },
-  {
-   "start": 1461.36,
-   "end": 1462.76,
-   "text": "Клай",
-   "lang": "ru"
-  },
-  {
-   "start": 1464.74,
-   "end": 1466.6,
-   "text": "Клай-энт",
-   "lang": "ru"
-  },
-  {
-   "start": 1468.38,
-   "end": 1469.92,
-   "text": "Клай-энт",
-   "lang": "ru"
-  },
-  {
-   "start": 1471.42,
-   "end": 1473.28,
-   "text": "Try to say",
-   "lang": "ru"
-  },
-  {
-   "start": 1473.28,
-   "end": 1474.8,
-   "text": "важный клиент",
-   "lang": "ru"
-  },
-  {
-   "start": 1476.74,
-   "end": 1478.86,
-   "text": "important client",
-   "lang": "ru"
-  },
-  {
-   "start": 1480.98,
-   "end": 1483.64,
-   "text": "an important client",
-   "lang": "ru"
-  },
-  {
-   "start": 1483.64,
-   "end": 1483.9,
+   "start": 1459.58,
+   "end": 1459.96,
    "text": "End",
    "lang": "en"
   },
   {
-   "start": 1486.98,
-   "end": 1489.54,
+   "start": 1462.58,
+   "end": 1463.0,
+   "text": "Cly",
+   "lang": "en"
+  },
+  {
+   "start": 1465.76,
+   "end": 1466.78,
+   "text": "Classified Classified",
+   "lang": "en"
+  },
+  {
+   "start": 1469.52,
+   "end": 1470.06,
+   "text": "Client",
+   "lang": "en"
+  },
+  {
+   "start": 1472.78,
+   "end": 1473.54,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1473.7,
+   "end": 1474.82,
+   "text": "важный клиент",
+   "lang": "ru"
+  },
+  {
+   "start": 1477.94,
+   "end": 1479.14,
+   "text": "important client",
+   "lang": "en"
+  },
+  {
+   "start": 1482.28,
+   "end": 1483.92,
+   "text": "an important client",
+   "lang": "en"
+  },
+  {
+   "start": 1487.88,
+   "end": 1489.66,
    "text": "Чарльз важный клиент.",
    "lang": "ru"
   },
   {
-   "start": 1493.56,
-   "end": 1494.58,
+   "start": 1493.68,
+   "end": 1495.52,
    "text": "Charles is an important",
    "lang": "en"
   },
   {
-   "start": 1494.9,
-   "end": 1501.22,
+   "start": 1499.6,
+   "end": 1501.44,
    "text": "Да, я знаю.",
    "lang": "ru"
   },
   {
-   "start": 1503.78,
-   "end": 1504.94,
-   "text": "Я знаю.",
-   "lang": "ru"
+   "start": 1504.58,
+   "end": 1505.48,
+   "text": "Yes I know.",
+   "lang": "en"
   },
   {
-   "start": 1507.74,
-   "end": 1510.02,
+   "start": 1508.48,
+   "end": 1510.3,
    "text": "Я перезвоню ему прямо сейчас.",
    "lang": "ru"
   },
   {
-   "start": 1514.14,
-   "end": 1516.06,
+   "start": 1514.54,
+   "end": 1516.32,
    "text": "I'm going to call him right now.",
    "lang": "en"
   },
   {
-   "start": 1519.32,
-   "end": 1522.66,
+   "start": 1520.58,
+   "end": 1522.9,
    "text": "Потому что мы должны обсудить некоторые вещи.",
    "lang": "ru"
   },
   {
-   "start": 1526.78,
-   "end": 1529.14,
+   "start": 1527.34,
+   "end": 1529.48,
    "text": "because we have to discuss a few things.",
    "lang": "en"
   },
   {
-   "start": 1531.36,
-   "end": 1534.86,
+   "start": 1533.74,
+   "end": 1534.8,
    "text": "До нашей встречи.",
    "lang": "ru"
   },
   {
-   "start": 1537.42,
-   "end": 1538.7,
+   "start": 1537.86,
+   "end": 1538.86,
    "text": "Before our meeting.",
    "lang": "en"
   },
   {
-   "start": 1539.8,
-   "end": 1543.06,
+   "start": 1542.14,
+   "end": 1543.16,
    "text": "Он важный клиент.",
    "lang": "ru"
   },
   {
-   "start": 1546.32,
-   "end": 1547.82,
+   "start": 1546.72,
+   "end": 1548.14,
    "text": "He's an important client.",
    "lang": "en"
   },
   {
-   "start": 1551.18,
-   "end": 1553.7,
+   "start": 1551.62,
+   "end": 1554.04,
    "text": "Ask how long the meeting is going to last.",
    "lang": "en"
   },
   {
-   "start": 1557.8,
-   "end": 1560.02,
+   "start": 1558.32,
+   "end": 1560.32,
    "text": "How long is the meeting going to last?",
    "lang": "en"
   },
   {
-   "start": 1563.72,
+   "start": 1564.56,
+   "end": 1565.26,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1565.54,
    "end": 1566.9,
    "text": "Это будет долгая встреча.",
    "lang": "ru"
   },
   {
-   "start": 1570.5,
-   "end": 1572.3,
+   "start": 1570.82,
+   "end": 1572.48,
    "text": "It's going to be a long meeting.",
    "lang": "en"
   },
   {
-   "start": 1575.88,
-   "end": 1576.78,
+   "start": 1576.18,
+   "end": 1576.98,
    "text": "Going to be.",
    "lang": "en"
   },
   {
-   "start": 1579.78,
-   "end": 1581.56,
+   "start": 1580.1,
+   "end": 1581.76,
    "text": "It's going to be a long meeting.",
    "lang": "en"
   },
   {
-   "start": 1584.68,
-   "end": 1588.82,
+   "start": 1585.42,
+   "end": 1588.9,
    "text": "Здесь также можно употребить другое время глагола.",
    "lang": "ru"
   },
   {
    "start": 1589.48,
-   "end": 1590.06,
+   "end": 1590.52,
    "text": "Это будет.",
    "lang": "ru"
   },
   {
-   "start": 1590.52,
-   "end": 1591.5,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 1590.8,
+   "end": 1591.72,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 1591.5,
-   "end": 1592.7,
+   "start": 1592.36,
+   "end": 1592.98,
    "text": "will be",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1595.5,
-   "end": 1595.72,
-   "text": "be",
-   "lang": "ru"
+   "start": 1595.76,
+   "end": 1596.1,
+   "text": "B.",
+   "lang": "en"
   },
   {
-   "start": 1598.5,
-   "end": 1598.76,
+   "start": 1598.58,
+   "end": 1598.96,
    "text": "will",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1601.5,
-   "end": 1601.78,
+   "start": 1601.56,
+   "end": 1601.94,
    "text": "will",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1601.78,
-   "end": 1604.84,
+   "start": 1604.46,
+   "end": 1605.12,
    "text": "will be",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1607.5,
-   "end": 1608.26,
+   "start": 1607.78,
+   "end": 1608.48,
    "text": "it will be",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1610.02,
-   "end": 1611.88,
+   "start": 1611.38,
+   "end": 1612.14,
    "text": "try to say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1611.88,
+   "start": 1612.44,
    "end": 1614.58,
    "text": "Это будет продолжительная встреча.",
    "lang": "ru"
   },
   {
-   "start": 1617.68,
-   "end": 1619.16,
+   "start": 1618.06,
+   "end": 1619.36,
    "text": "It will be a long meeting.",
    "lang": "en"
   },
   {
-   "start": 1621.84,
-   "end": 1630.72,
-   "text": "Вы использовали сокращение от will, говоря I'll, he'll, she'll, s, it.",
+   "start": 1622.92,
+   "end": 1626.84,
+   "text": "вы использовали сокращение от well, говоря.",
    "lang": "ru"
   },
   {
-   "start": 1630.98,
-   "end": 1633.82,
+   "start": 1627.2,
+   "end": 1631.02,
+   "text": "I'll heal, she'll, see it.",
+   "lang": "en"
+  },
+  {
+   "start": 1631.32,
+   "end": 1633.9,
    "text": "Данное сокращение используется реже.",
    "lang": "ru"
   },
   {
-   "start": 1633.84,
-   "end": 1637.7,
+   "start": 1634.32,
+   "end": 1637.78,
    "text": "Скажите еще раз, что это будет продолжительная встреча.",
    "lang": "ru"
   },
   {
-   "start": 1640.78,
-   "end": 1642.32,
+   "start": 1641.18,
+   "end": 1642.56,
    "text": "It will be a long meeting.",
    "lang": "en"
   },
   {
-   "start": 1645.08,
-   "end": 1648.3,
+   "start": 1645.84,
+   "end": 1648.44,
    "text": "Как долго она будет продолжаться?",
    "lang": "ru"
   },
   {
-   "start": 1652.1,
-   "end": 1653.94,
+   "start": 1652.64,
+   "end": 1654.24,
    "text": "How long is it going to last?",
    "lang": "en"
   },
   {
-   "start": 1657.68,
-   "end": 1659.5,
+   "start": 1658.34,
+   "end": 1659.72,
    "text": "Возможно, часа два.",
    "lang": "ru"
   },
   {
-   "start": 1662.18,
-   "end": 1663.86,
+   "start": 1662.84,
+   "end": 1664.04,
    "text": "Maybe two hours.",
    "lang": "en"
   },
   {
-   "start": 1667.14,
-   "end": 1667.98,
+   "start": 1667.12,
+   "end": 1668.2,
    "text": "Maybe two hours.",
    "lang": "en"
   },
   {
-   "start": 1670.64,
-   "end": 1671.76,
+   "start": 1671.24,
+   "end": 1672.04,
    "text": "Try to say.",
    "lang": "en"
   },
   {
-   "start": 1671.94,
-   "end": 1674.3,
+   "start": 1672.26,
+   "end": 1674.32,
    "text": "Встреча состоится в пятницу утром.",
    "lang": "ru"
   },
   {
-   "start": 1677.78,
-   "end": 1679.88,
+   "start": 1678.42,
+   "end": 1680.1,
    "text": "The meeting will be Friday morning.",
    "lang": "en"
   },
   {
-   "start": 1683.4,
-   "end": 1684.34,
+   "start": 1683.84,
+   "end": 1684.72,
    "text": "Friday morning.",
    "lang": "en"
   },
   {
-   "start": 1686.98,
-   "end": 1689.18,
+   "start": 1687.62,
+   "end": 1689.38,
    "text": "The meeting will be Friday morning.",
    "lang": "en"
   },
   {
-   "start": 1692.32,
-   "end": 1693.82,
+   "start": 1693.14,
+   "end": 1694.1,
    "text": "В 10 часов.",
    "lang": "ru"
   },
   {
-   "start": 1696.7,
-   "end": 1697.94,
+   "start": 1697.2,
+   "end": 1698.1,
    "text": "At 10 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1700.48,
-   "end": 1703.34,
+   "start": 1701.14,
+   "end": 1703.64,
    "text": "Наш клиент сможет остаться до 5 часов.",
    "lang": "ru"
   },
   {
-   "start": 1707.56,
-   "end": 1710.82,
+   "start": 1708.48,
+   "end": 1710.96,
    "text": "Our client can stay until 5 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1715.18,
-   "end": 1718.1,
+   "start": 1715.86,
+   "end": 1718.24,
    "text": "Our client can stay until 5 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1722.86,
+   "start": 1723.12,
+   "end": 1723.8,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1724.18,
    "end": 1725.96,
    "text": "Это будет продолжительная встреча.",
    "lang": "ru"
   },
   {
-   "start": 1729.54,
-   "end": 1731.42,
+   "start": 1729.92,
+   "end": 1731.64,
    "text": "It's going to be a long meeting.",
    "lang": "en"
   },
   {
-   "start": 1734.58,
-   "end": 1738.32,
+   "start": 1735.42,
+   "end": 1735.92,
+   "text": "Answer.",
+   "lang": "en"
+  },
+  {
+   "start": 1736.24,
+   "end": 1738.36,
    "text": "Да, это будет продолжительная встреча.",
    "lang": "ru"
   },
   {
-   "start": 1742.16,
-   "end": 1744.1,
+   "start": 1742.56,
+   "end": 1744.3,
    "text": "Yes, it will be a long meeting.",
    "lang": "en"
   },
   {
-   "start": 1753.64,
-   "end": 1755.72,
+   "start": 1748.54,
+   "end": 1750.28,
+   "text": "Yes, it will be a long meeting.",
+   "lang": "en"
+  },
+  {
+   "start": 1754.4,
+   "end": 1755.7,
    "text": "Но это важная встреча.",
    "lang": "ru"
   },
   {
-   "start": 1759.24,
-   "end": 1760.96,
+   "start": 1759.7,
+   "end": 1761.18,
    "text": "But it's an important meeting.",
    "lang": "en"
   },
   {
-   "start": 1763.92,
-   "end": 1766.32,
+   "start": 1765.24,
+   "end": 1766.54,
    "text": "И все должны быть там.",
    "lang": "ru"
   },
   {
-   "start": 1769.82,
-   "end": 1771.86,
-   "text": "И все должны быть там.",
-   "lang": "ru"
+   "start": 1770.4,
+   "end": 1772.02,
+   "text": "And everyone should be there.",
+   "lang": "en"
   },
   {
-   "start": 1775.56,
-   "end": 1778.68,
-   "text": "Попробуйте сказать, что наш клиент тоже там будет.",
-   "lang": "ru"
+   "start": 1775.96,
+   "end": 1776.78,
+   "text": "Try to say",
+   "lang": "en"
   },
   {
-   "start": 1782.46,
-   "end": 1784.14,
+   "start": 1777.2,
+   "end": 1778.76,
    "text": "Наш клиент тоже там будет.",
    "lang": "ru"
   },
   {
-   "start": 1784.14,
-   "end": 1790.32,
+   "start": 1782.98,
+   "end": 1784.62,
    "text": "Our client will be there too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1794.32,
-   "end": 1794.96,
+   "start": 1788.9,
+   "end": 1790.54,
+   "text": "Our client will be there too.",
+   "lang": "en"
+  },
+  {
+   "start": 1794.82,
+   "end": 1795.24,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1795.2,
-   "end": 1797.5,
+   "start": 1795.6,
+   "end": 1797.6,
    "text": "Я знаю, но сейчас я хочу есть.",
    "lang": "ru"
   },
   {
-   "start": 1797.5,
-   "end": 1797.6,
-   "text": "Peace.",
+   "start": 1802.2,
+   "end": 1804.16,
+   "text": "I know, but now I'm hungry.",
    "lang": "en"
   },
   {
-   "start": 1801.64,
-   "end": 1803.94,
-   "text": "I know, but now I'm hungry.",
-   "lang": "ru"
-  },
-  {
-   "start": 1808.28,
-   "end": 1809.28,
+   "start": 1808.8,
+   "end": 1809.48,
    "text": "I'm hungry.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1812.04,
-   "end": 1813.56,
+   "start": 1812.62,
+   "end": 1813.54,
    "text": "Я пойду обедать.",
    "lang": "ru"
   },
   {
-   "start": 1816.82,
-   "end": 1818.24,
+   "start": 1817.2,
+   "end": 1818.5,
    "text": "I'm going to have lunch.",
+   "lang": "en"
+  },
+  {
+   "start": 1822.0,
+   "end": 1822.68,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1823.02,
+   "end": 1826.16,
+   "text": "— Подождите, ваша жена хочет, чтобы вы ей позвонили.",
    "lang": "ru"
   },
   {
-   "start": 1821.52,
-   "end": 1826.04,
-   "text": "She says, Подождите, ваша жена хочет, чтобы вы ей позвонили.",
-   "lang": "ru"
-  },
-  {
-   "start": 1830.42,
-   "end": 1832.78,
+   "start": 1830.76,
+   "end": 1832.9,
    "text": "Wait, your wife wants you to call her.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1837.0,
-   "end": 1838.72,
+   "start": 1837.5,
+   "end": 1838.82,
    "text": "Your wife wants you to call her.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1841.82,
-   "end": 1845.28,
+   "start": 1842.6,
+   "end": 1845.62,
    "text": "Хорошо, я позвоню ей прямо сейчас.",
    "lang": "ru"
   },
   {
-   "start": 1850.16,
-   "end": 1852.06,
+   "start": 1850.22,
+   "end": 1852.28,
    "text": "Okay, I'll call her right now.",
    "lang": "en"
   },
   {
-   "start": 1855.9,
-   "end": 1858.76,
+   "start": 1856.6,
+   "end": 1858.92,
    "text": "Это конец шестнадцатого урока.",
    "lang": "ru"
   }
