@@ -1,0 +1,805 @@
+{
+ "id": "II_07",
+ "cut_start": 0.0,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 5.42,
+   "end": 9.42,
+   "ru": "Седьмой урок английского языка по методу доктора Пимслера.",
+   "uz": "Doktor Pimsler usuli boʻyicha ingliz tili, ikkinchi bosqich. Yettinchi dars."
+  },
+  {
+   "start": 55.22,
+   "end": 58.16,
+   "ru": "Сейчас представьте, что вас зовут Мария Рамирес.",
+   "uz": "Endi tasavvur qiling, sizning ismingiz Mariya Ramires."
+  },
+  {
+   "start": 58.7,
+   "end": 61.48,
+   "ru": "Вы случайно встретились с одним своим знакомым.",
+   "uz": "Siz tasodifan bir tanishingiz bilan uchrashib qoldingiz."
+  },
+  {
+   "start": 61.84,
+   "end": 65.7,
+   "ru": "Как он вас поприветствует, называя по фамилии?",
+   "uz": "U kishi familiyangizni aytib sizga qanday salom beradi?"
+  },
+  {
+   "start": 80.04,
+   "end": 82.32,
+   "ru": "К сожалению, вы не помните его имени.",
+   "uz": "Afsuski, siz uning ismini eslay olmaysiz."
+  },
+  {
+   "start": 82.7,
+   "end": 86.78,
+   "ru": "Скажите, что вы сожалеете, и спросите, как его зовут.",
+   "uz": "Uzr soʻrang va uning ismi nima ekanini soʻrang."
+  },
+  {
+   "start": 99.12,
+   "end": 101.46,
+   "ru": "Меня зовут Чарльз Джонсон.",
+   "uz": "Mening ismim Charlz Jonson."
+  },
+  {
+   "start": 114.04,
+   "end": 117.38,
+   "ru": "Ах, да. И как у вас дела, мистер Джонсон?",
+   "uz": "A, ha. Siz qalaysiz, mister Jonson?"
+  },
+  {
+   "start": 131.82,
+   "end": 133.42,
+   "ru": "Неплохо, спасибо.",
+   "uz": "Yomon emas, rahmat."
+  },
+  {
+   "start": 144.08,
+   "end": 146.3,
+   "ru": "У вас есть время для чашки кофе?",
+   "uz": "Bir piyola qahvaga vaqtingiz bormi?"
+  },
+  {
+   "start": 156.52,
+   "end": 159.68,
+   "ru": "Сейчас нет, но чуть позже будет.",
+   "uz": "Hozir yoʻq, lekin biroz keyinroq."
+  },
+  {
+   "start": 170.94,
+   "end": 174.24,
+   "ru": "Он предлагает, почему бы нам не пойти?",
+   "uz": "U taklif qiladi: nega bormaymiz?"
+  },
+  {
+   "start": 186.9,
+   "end": 189.34,
+   "ru": "Почему бы нам не пойти в кафе-сад?",
+   "uz": "Nega bogʻ kafesiga bormaymiz?"
+  },
+  {
+   "start": 202.22,
+   "end": 202.84,
+   "ru": "В пять?",
+   "uz": "Soat beshdami?"
+  },
+  {
+   "start": 210.32,
+   "end": 211.8,
+   "ru": "Мы можем выпить пиво.",
+   "uz": "Biz pivo ichishimiz mumkin."
+  },
+  {
+   "start": 224.46,
+   "end": 225.82,
+   "ru": "или бокал вина.",
+   "uz": "yoki bir qadah vino."
+  },
+  {
+   "start": 235.28,
+   "end": 237.54,
+   "ru": "Я никогда не пью белое вино.",
+   "uz": "Men hech qachon oq vino ichmayman."
+  },
+  {
+   "start": 247.72,
+   "end": 249.32,
+   "ru": "И мне не нравится пиво.",
+   "uz": "Va menga pivo yoqmaydi."
+  },
+  {
+   "start": 258.14,
+   "end": 259.1,
+   "ru": "Иногда.",
+   "uz": "Baʼzan."
+  },
+  {
+   "start": 277.5,
+   "end": 279.46,
+   "ru": "Иногда я пью красное вино.",
+   "uz": "Baʼzan men qizil vino ichaman."
+  },
+  {
+   "start": 296.96,
+   "end": 299.28,
+   "ru": "Но мне очень нравится кофе.",
+   "uz": "Lekin menga qahva juda yoqadi."
+  },
+  {
+   "start": 309.68,
+   "end": 312.66,
+   "ru": "Он говорит в неформальной форме «Мне тоже».",
+   "uz": "U norasmiy shaklda «Menga ham» deydi."
+  },
+  {
+   "start": 322.88,
+   "end": 325.54,
+   "ru": "Тогда почему бы нам не выпить кофе потом?",
+   "uz": "Unda nega keyinroq qahva ichmaymiz?"
+  },
+  {
+   "start": 337.72,
+   "end": 339.78,
+   "ru": "Иногда я пью красное вино.",
+   "uz": "Baʼzan men qizil vino ichaman."
+  },
+  {
+   "start": 351.08,
+   "end": 352.64,
+   "ru": "И иногда кофе.",
+   "uz": "Va baʼzan qahva."
+  },
+  {
+   "start": 363.82,
+   "end": 365.96,
+   "ru": "Но никогда не пью пива.",
+   "uz": "Lekin hech qachon pivo ichmayman."
+  },
+  {
+   "start": 375.18,
+   "end": 379.68,
+   "ru": "Наступил следующий день. Скажите, коллега.",
+   "uz": "Ertasi kun keldi. Ayting: hamkasb."
+  },
+  {
+   "start": 389.48,
+   "end": 391.58,
+   "ru": "Моя коллега придет в гости.",
+   "uz": "Mening bir hamkasbim mehmonga kelyapti."
+  },
+  {
+   "start": 412.64,
+   "end": 413.82,
+   "ru": "Ваша коллега?",
+   "uz": "Sizning hamkasbingizmi?"
+  },
+  {
+   "start": 427.86,
+   "end": 431.26,
+   "ru": "Да, ее зовут Елена Мартинес.",
+   "uz": "Ha, u ayolning ismi Yelena Martines."
+  },
+  {
+   "start": 450.9,
+   "end": 452.86,
+   "ru": "Она придет со своим мужем.",
+   "uz": "U ayol eri bilan kelyapti."
+  },
+  {
+   "start": 463.24,
+   "end": 465.04,
+   "ru": "Они оба мексиканцы.",
+   "uz": "Ular ikkalasi ham meksikalik."
+  },
+  {
+   "start": 481.14,
+   "end": 481.7,
+   "ru": "Оба.",
+   "uz": "Ikkalasi ham."
+  },
+  {
+   "start": 487.68,
+   "end": 489.74,
+   "ru": "Они оба мексиканцы.",
+   "uz": "Ular ikkalasi ham meksikalik."
+  },
+  {
+   "start": 504.36,
+   "end": 505.46,
+   "ru": "К сожалению,",
+   "uz": "Afsuski,"
+  },
+  {
+   "start": 513.54,
+   "end": 520.76,
+   "ru": "Вы хотите сказать, что уже не видели вашу коллегу целый год. Скажите, я не видел коллегу.",
+   "uz": "Siz hamkasbingizni bir yildan beri koʻrmaganingizni aytmoqchisiz. Ayting: men hamkasbimni koʻrmaganman."
+  },
+  {
+   "start": 536.92,
+   "end": 537.72,
+   "ru": "Уже год.",
+   "uz": "bir yildan beri."
+  },
+  {
+   "start": 545.26,
+   "end": 547.06,
+   "ru": "Я не видел её уже год.",
+   "uz": "Men u ayolni bir yildan beri koʻrmaganman."
+  },
+  {
+   "start": 565.78,
+   "end": 567.6,
+   "ru": "Она и ее муж?",
+   "uz": "U ayol va uning eri?"
+  },
+  {
+   "start": 577.7,
+   "end": 581.02,
+   "ru": "Она и ее муж оба из Мексики.",
+   "uz": "U ayol va uning eri ikkalasi ham Meksikadan."
+  },
+  {
+   "start": 604.16,
+   "end": 606.92,
+   "ru": "Но сейчас они живут в Вашингтоне.",
+   "uz": "Lekin hozir ular Vashingtonda yashaydi."
+  },
+  {
+   "start": 633.96,
+   "end": 636.1,
+   "ru": "Они все еще живут в Вашингтоне.",
+   "uz": "Ular hali ham Vashingtonda yashaydi."
+  },
+  {
+   "start": 646.52,
+   "end": 651.04,
+   "ru": "Сейчас вам нужно сказать, они живут там уже три года.",
+   "uz": "Endi siz «ular u yerda uch yildan beri yashaydi» deyishingiz kerak."
+  },
+  {
+   "start": 681.08,
+   "end": 691.76,
+   "ru": "Обратите внимание, что с for years используется одна из форм have, they've lived, we've been и так далее.",
+   "uz": "Eʼtibor bering, for years bilan have shakllaridan biri ishlatiladi: they've lived, we've been va hokazo."
+  },
+  {
+   "start": 692.54,
+   "end": 695.66,
+   "ru": "Скажите, они живут там уже?",
+   "uz": "Ayting: ular u yerda yashaydi..."
+  },
+  {
+   "start": 710.78,
+   "end": 713.0,
+   "ru": "Они живут там уже три года.",
+   "uz": "Ular u yerda uch yildan beri yashaydi."
+  },
+  {
+   "start": 726.02,
+   "end": 726.74,
+   "ru": "Как долго?",
+   "uz": "Qancha vaqtdan beri?"
+  },
+  {
+   "start": 734.22,
+   "end": 735.88,
+   "ru": "Как долго они живут там?",
+   "uz": "Ular u yerda qancha vaqtdan beri yashaydi?"
+  },
+  {
+   "start": 751.34,
+   "end": 753.42,
+   "ru": "Они живут там уже три года.",
+   "uz": "Ular u yerda uch yildan beri yashaydi."
+  },
+  {
+   "start": 788.74,
+   "end": 791.1,
+   "ru": "Обратите внимание на порядок слов.",
+   "uz": "Soʻzlar tartibiga eʼtibor bering."
+  },
+  {
+   "start": 792.98,
+   "end": 793.46,
+   "ru": "Но!",
+   "uz": "Lekin!"
+  },
+  {
+   "start": 795.24,
+   "end": 799.58,
+   "ru": "Скажите еще раз. Они оба говорят по-английски.",
+   "uz": "Yana bir marta ayting: ular ikkalasi ham inglizcha gapiradi."
+  },
+  {
+   "start": 809.26,
+   "end": 812.1,
+   "ru": "Они всегда говорят со мной по-английски.",
+   "uz": "Ular men bilan doim inglizcha gapiradi."
+  },
+  {
+   "start": 823.34,
+   "end": 825.64,
+   "ru": "Но иногда они говорят по-испански.",
+   "uz": "Lekin baʼzan ular ispancha gapiradi"
+  },
+  {
+   "start": 844.2,
+   "end": 845.36,
+   "ru": "с моими детьми.",
+   "uz": "bolalarim bilan."
+  },
+  {
+   "start": 854.04,
+   "end": 855.84,
+   "ru": "Когда они приехали в Нью-Йорк?",
+   "uz": "Ular Nyu-Yorkka qachon keldi?"
+  },
+  {
+   "start": 867.28,
+   "end": 868.38,
+   "ru": "Сегодня утром.",
+   "uz": "Bugun ertalab."
+  },
+  {
+   "start": 874.72,
+   "end": 877.36,
+   "ru": "Они приехали в Нью-Йорк сегодня утром.",
+   "uz": "Ular Nyu-Yorkka bugun ertalab keldi."
+  },
+  {
+   "start": 888.54,
+   "end": 891.26,
+   "ru": "Они живут в Вашингтоне уже три года.",
+   "uz": "Ular uch yildan beri Vashingtonda yashaydi."
+  },
+  {
+   "start": 914.48,
+   "end": 916.14,
+   "ru": "У вас сегодня много работы?",
+   "uz": "Bugun ishingiz koʻpmi?"
+  },
+  {
+   "start": 932.98,
+   "end": 934.78,
+   "ru": "Нет, у меня немного работы.",
+   "uz": "Yoʻq, ishim koʻp emas."
+  },
+  {
+   "start": 949.96,
+   "end": 952.34,
+   "ru": "У вас есть время для бокала вина?",
+   "uz": "Bir qadah vinoga vaqtingiz bormi?"
+  },
+  {
+   "start": 964.38,
+   "end": 965.82,
+   "ru": "У меня всегда есть время.",
+   "uz": "Menda doim vaqt bor."
+  },
+  {
+   "start": 975.14,
+   "end": 976.42,
+   "ru": "Для бокала вина.",
+   "uz": "Bir qadah vinoga."
+  },
+  {
+   "start": 985.54,
+   "end": 986.2,
+   "ru": "С вами.",
+   "uz": "Siz bilan."
+  },
+  {
+   "start": 993.0,
+   "end": 995.14,
+   "ru": "Тогда почему бы нам не пойти?",
+   "uz": "Unda nega bormaymiz?"
+  },
+  {
+   "start": 1004.08,
+   "end": 1005.16,
+   "ru": "В кафе-сад.",
+   "uz": "Bogʻ kafesiga."
+  },
+  {
+   "start": 1013.32,
+   "end": 1015.58,
+   "ru": "Хорошо, мне нравится кафе-сад.",
+   "uz": "Mayli, menga bogʻ kafesi yoqadi."
+  },
+  {
+   "start": 1028.14,
+   "end": 1029.5,
+   "ru": "Иногда я хожу туда.",
+   "uz": "Baʼzan men u yerga boraman."
+  },
+  {
+   "start": 1050.56,
+   "end": 1052.8,
+   "ru": "Иногда я хожу туда с одним приятелем.",
+   "uz": "Baʼzan men u yerga bir doʻstim bilan boraman."
+  },
+  {
+   "start": 1066.58,
+   "end": 1068.64,
+   "ru": "Обратите внимание, что вы говорите",
+   "uz": "Eʼtibor bering, siz shunday deysiz:"
+  },
+  {
+   "start": 1069.74,
+   "end": 1070.28,
+   "ru": "а не",
+   "uz": "shunday emas:"
+  },
+  {
+   "start": 1073.3,
+   "end": 1077.46,
+   "ru": "используется, когда действие происходит прямо в момент речи.",
+   "uz": "harakat aynan gapirilayotgan paytda sodir boʻlayotganda ishlatiladi."
+  },
+  {
+   "start": 1077.8,
+   "end": 1079.62,
+   "ru": "Но с такими словами, как",
+   "uz": "Lekin shunday soʻzlar bilan, masalan,"
+  },
+  {
+   "start": 1079.76,
+   "end": 1081.58,
+   "ru": "никогда, иногда, всегда",
+   "uz": "hech qachon, baʼzan, doim,"
+  },
+  {
+   "start": 1081.98,
+   "end": 1084.02,
+   "ru": "вы говорите",
+   "uz": "siz shunday deysiz:"
+  },
+  {
+   "start": 1087.14,
+   "end": 1087.88,
+   "ru": "и так далее.",
+   "uz": "va hokazo."
+  },
+  {
+   "start": 1088.52,
+   "end": 1092.74,
+   "ru": "Продолжайте эти две фразы и подумайте, что они означают.",
+   "uz": "Bu ikki iborani tinglang va ular nimani anglatishini oʻylab koʻring."
+  },
+  {
+   "start": 1099.5,
+   "end": 1101.28,
+   "ru": "Я еду в Бостон завтра.",
+   "uz": "Men ertaga Bostonga ketyapman."
+  },
+  {
+   "start": 1112.52,
+   "end": 1114.24,
+   "ru": "Я никогда не езжу в Бостон.",
+   "uz": "Men hech qachon Bostonga bormayman."
+  },
+  {
+   "start": 1125.28,
+   "end": 1126.72,
+   "ru": "Иногда я хожу туда",
+   "uz": "Baʼzan men u yerga boraman"
+  },
+  {
+   "start": 1136.52,
+   "end": 1138.18,
+   "ru": "с одним моим приятелем.",
+   "uz": "bir doʻstim bilan."
+  },
+  {
+   "start": 1146.32,
+   "end": 1148.16,
+   "ru": "Мы оба ходили туда вчера.",
+   "uz": "Kecha ikkalamiz ham u yerga bordik."
+  },
+  {
+   "start": 1165.22,
+   "end": 1168.46,
+   "ru": "Ну а теперь представьте, что вы приехали в Нью-Йорк.",
+   "uz": "Endi esa tasavvur qiling, siz Nyu-Yorkka keldingiz."
+  },
+  {
+   "start": 1169.22,
+   "end": 1179.46,
+   "ru": "Вы с одной своей знакомой, которая предложила вместе подождать автобус, который идет до вашего отеля. Скажите, подруги, что вы не хотите ждать.",
+   "uz": "Siz bir tanishingiz bilan birgasiz, u mehmonxonangizgacha boradigan avtobusni birga kutishni taklif qildi. Dugonangizga kutishni xohlamasligingizni ayting."
+  },
+  {
+   "start": 1189.02,
+   "end": 1191.56,
+   "ru": "Хорошо, мы можем пройтись пешком.",
+   "uz": "Mayli, biz piyoda borishimiz mumkin."
+  },
+  {
+   "start": 1192.44,
+   "end": 1194.28,
+   "ru": "Идти пешком или гулять?",
+   "uz": "Piyoda yurishmi yoki sayr qilishmi?"
+  },
+  {
+   "start": 1206.58,
+   "end": 1209.22,
+   "ru": "Хорошо, мы можем пройтись пешком.",
+   "uz": "Mayli, biz piyoda borishimiz mumkin."
+  },
+  {
+   "start": 1225.06,
+   "end": 1226.52,
+   "ru": "Иногда я хожу пешком.",
+   "uz": "Baʼzan men piyoda yuraman."
+  },
+  {
+   "start": 1239.82,
+   "end": 1241.14,
+   "ru": "А иногда беру такси.",
+   "uz": "Baʼzan esa taksiga oʻtiraman."
+  },
+  {
+   "start": 1242.12,
+   "end": 1244.14,
+   "ru": "Я беру такси.",
+   "uz": "Men taksiga oʻtiraman."
+  },
+  {
+   "start": 1266.14,
+   "end": 1267.56,
+   "ru": "Иногда я беру такси.",
+   "uz": "Baʼzan men taksiga oʻtiraman."
+  },
+  {
+   "start": 1278.58,
+   "end": 1280.32,
+   "ru": "Мы можем пройтись пешком.",
+   "uz": "Biz piyoda borishimiz mumkin."
+  },
+  {
+   "start": 1291.76,
+   "end": 1293.34,
+   "ru": "Или можем взять такси.",
+   "uz": "Yoki taksiga oʻtirishimiz mumkin."
+  },
+  {
+   "start": 1329.68,
+   "end": 1330.32,
+   "ru": "Дома.",
+   "uz": "Uyda."
+  },
+  {
+   "start": 1344.66,
+   "end": 1345.14,
+   "ru": "Дома.",
+   "uz": "Uyda."
+  },
+  {
+   "start": 1356.38,
+   "end": 1361.4,
+   "ru": "В английском как house, так и home означают дом.",
+   "uz": "Ingliz tilida house ham, home ham «uy» degani."
+  },
+  {
+   "start": 1362.06,
+   "end": 1364.44,
+   "ru": "Скажите еще раз, дома.",
+   "uz": "Yana bir marta ayting: uyda."
+  },
+  {
+   "start": 1371.06,
+   "end": 1372.72,
+   "ru": "Мы можем прогуляться.",
+   "uz": "Biz piyoda borishimiz mumkin."
+  },
+  {
+   "start": 1383.92,
+   "end": 1384.96,
+   "ru": "Или взять такси.",
+   "uz": "Yoki taksiga oʻtirishimiz mumkin."
+  },
+  {
+   "start": 1394.88,
+   "end": 1396.6,
+   "ru": "Но моя машина дома.",
+   "uz": "Lekin mening mashinam uyda."
+  },
+  {
+   "start": 1412.1,
+   "end": 1413.52,
+   "ru": "У меня немного времени.",
+   "uz": "Menda vaqt koʻp emas."
+  },
+  {
+   "start": 1422.84,
+   "end": 1423.94,
+   "ru": "Потому что",
+   "uz": "Chunki"
+  },
+  {
+   "start": 1429.84,
+   "end": 1432.66,
+   "ru": "Я собираюсь поужинать с одним коллегой.",
+   "uz": "Men bir hamkasbim bilan kechki ovqat yemoqchiman."
+  },
+  {
+   "start": 1446.6,
+   "end": 1447.68,
+   "ru": "Вашим коллегой?",
+   "uz": "Sizning hamkasbingiz bilanmi?"
+  },
+  {
+   "start": 1458.0,
+   "end": 1459.76,
+   "ru": "Да, коллега из Мексики.",
+   "uz": "Ha, Meksikadan kelgan hamkasb."
+  },
+  {
+   "start": 1497.28,
+   "end": 1498.9,
+   "ru": "О, я его знаю.",
+   "uz": "O, men u kishini taniyman."
+  },
+  {
+   "start": 1508.14,
+   "end": 1510.06,
+   "ru": "По-моему, его жена колумбийка.",
+   "uz": "Menimcha, uning xotini kolumbiyalik."
+  },
+  {
+   "start": 1522.38,
+   "end": 1524.86,
+   "ru": "— Да, а сейчас они живут в Бостоне.",
+   "uz": "Ha, hozir esa ular Bostonda yashaydi."
+  },
+  {
+   "start": 1537.56,
+   "end": 1539.2,
+   "ru": "Они живут там уже два года.",
+   "uz": "Ular u yerda ikki yildan beri yashaydi."
+  },
+  {
+   "start": 1549.2,
+   "end": 1551.98,
+   "ru": "Они оба очень хорошо говорят по-английски.",
+   "uz": "Ular ikkalasi ham inglizcha juda yaxshi gapiradi."
+  },
+  {
+   "start": 1563.32,
+   "end": 1566.1,
+   "ru": "Но иногда мы вместе говорим по-испански.",
+   "uz": "Lekin baʼzan biz birga ispancha gaplashamiz."
+  },
+  {
+   "start": 1580.9,
+   "end": 1582.58,
+   "ru": "Где вы собираетесь поужинать?",
+   "uz": "Qayerda kechki ovqat yemoqchisiz?"
+  },
+  {
+   "start": 1592.78,
+   "end": 1593.3,
+   "ru": "Дома.",
+   "uz": "Uyda."
+  },
+  {
+   "start": 1600.48,
+   "end": 1602.36,
+   "ru": "Иногда мы ходим в ресторан.",
+   "uz": "Baʼzan biz restoranga boramiz."
+  },
+  {
+   "start": 1618.24,
+   "end": 1619.64,
+   "ru": "Но сегодня вечером",
+   "uz": "Lekin bugun kechqurun"
+  },
+  {
+   "start": 1625.98,
+   "end": 1627.86,
+   "ru": "мы собираемся поесть дома.",
+   "uz": "biz uyda ovqat yemoqchimiz."
+  },
+  {
+   "start": 1637.24,
+   "end": 1638.38,
+   "ru": "Будем брать такси?",
+   "uz": "Taksiga oʻtirmoqchimizmi?"
+  },
+  {
+   "start": 1648.3,
+   "end": 1652.98,
+   "ru": "Ваша знакомая передумала. Она говорит, нет, это недалеко.",
+   "uz": "Tanishingiz fikrini oʻzgartirdi. U ayol deydi: yoʻq, bu uzoq emas."
+  },
+  {
+   "start": 1661.6,
+   "end": 1663.12,
+   "ru": "Почему бы нам не прогуляться?",
+   "uz": "Nega piyoda bormaymiz?"
+  },
+  {
+   "start": 1675.8,
+   "end": 1679.34,
+   "ru": "В отеле вы заказываете по бокалу вина в баре.",
+   "uz": "Mehmonxonada siz bardan bir qadahdan vino buyurtma qilasiz."
+  },
+  {
+   "start": 1680.14,
+   "end": 1684.36,
+   "ru": "Пока вы разговариваете и пьете вино, ваша знакомая спрашивает.",
+   "uz": "Siz gaplashib, vino ichib oʻtirganingizda, tanishingiz soʻraydi:"
+  },
+  {
+   "start": 1684.98,
+   "end": 1687.38,
+   "ru": "Вы знаете мою подругу Марию Ортис?",
+   "uz": "Mening dugonam Mariya Ortisni taniysizmi?"
+  },
+  {
+   "start": 1700.16,
+   "end": 1701.86,
+   "ru": "Она приезжает в гости завтра.",
+   "uz": "U ayol ertaga mehmonga kelyapti."
+  },
+  {
+   "start": 1712.5,
+   "end": 1714.5,
+   "ru": "Мария? Да, я ее знаю.",
+   "uz": "Mariyami? Ha, men uni taniyman."
+  },
+  {
+   "start": 1730.26,
+   "end": 1732.62,
+   "ru": "Она живет в Гуадалахаре, не так ли?",
+   "uz": "U Guadalaxarada yashaydi, shunday emasmi?"
+  },
+  {
+   "start": 1746.66,
+   "end": 1748.84,
+   "ru": "Да, она все еще живет там с сыном.",
+   "uz": "Ha, u hali ham oʻgʻli bilan oʻsha yerda yashaydi."
+  },
+  {
+   "start": 1761.72,
+   "end": 1764.36,
+   "ru": "Она не виделась с подругой уже долгое время.",
+   "uz": "U ayol dugonasini ancha vaqtdan beri koʻrmagan."
+  },
+  {
+   "start": 1764.62,
+   "end": 1767.92,
+   "ru": "Она говорит, к сожалению, я ее не видела.",
+   "uz": "U ayol deydi: afsuski, men uni koʻrmaganman."
+  },
+  {
+   "start": 1784.88,
+   "end": 1786.38,
+   "ru": "Уже несколько лет.",
+   "uz": "Bir necha yildan beri."
+  },
+  {
+   "start": 1794.42,
+   "end": 1796.6,
+   "ru": "Но завтра она приезжает в гости.",
+   "uz": "Lekin ertaga u mehmonga kelyapti."
+  },
+  {
+   "start": 1808.44,
+   "end": 1810.92,
+   "ru": "И завтра у меня нет много работы.",
+   "uz": "Va ertaga mening ishim koʻp emas."
+  },
+  {
+   "start": 1823.0,
+   "end": 1825.3,
+   "ru": "Это конец седьмого урока.",
+   "uz": "Yettinchi dars tugadi."
+  }
+ ]
+}

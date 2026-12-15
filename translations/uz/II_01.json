@@ -1,0 +1,919 @@
+{
+ "id": "II_01",
+ "cut_start": 0.0,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 2.5,
+   "end": 8.2,
+   "ru": "Первый урок английского по методу доктора Пимслера. Второй уровень.",
+   "uz": "Doktor Pimsler usuli boʻyicha ingliz tili, ikkinchi bosqich. Birinchi dars."
+  },
+  {
+   "start": 56.68,
+   "end": 57.7,
+   "ru": "Слово.",
+   "uz": "Soʻz."
+  },
+  {
+   "start": 67.4,
+   "end": 68.42,
+   "ru": "то слово?",
+   "uz": "Oʻsha soʻz?"
+  },
+  {
+   "start": 80.7,
+   "end": 83.28,
+   "ru": "Что означает то слово?",
+   "uz": "Oʻsha soʻz nima degani?"
+  },
+  {
+   "start": 99.08,
+   "end": 104.58,
+   "ru": "А теперь представьте, что вы разговариваете с одной знакомой американкой.",
+   "uz": "Endi bir tanish amerikalik ayol bilan gaplashayotganingizni tasavvur qiling."
+  },
+  {
+   "start": 104.82,
+   "end": 106.4,
+   "ru": "Спросите, как у нее дела?",
+   "uz": "Undan qalaysiz, deb soʻrang."
+  },
+  {
+   "start": 114.18,
+   "end": 116.58,
+   "ru": "Отлично, спасибо. Как у вас?",
+   "uz": "Ajoyib, rahmat. Siz-chi?"
+  },
+  {
+   "start": 132.36,
+   "end": 133.18,
+   "ru": "Неплохо.",
+   "uz": "Yomon emas."
+  },
+  {
+   "start": 145.12,
+   "end": 146.28,
+   "ru": "Как долго?",
+   "uz": "Qancha vaqt?"
+  },
+  {
+   "start": 155.22,
+   "end": 156.96,
+   "ru": "Как долго вы здесь находитесь?",
+   "uz": "Bu yerga kelganingizga qancha boʻldi?"
+  },
+  {
+   "start": 173.3,
+   "end": 174.36,
+   "ru": "Мы здесь.",
+   "uz": "Biz shu yerdamiz."
+  },
+  {
+   "start": 180.98,
+   "end": 182.22,
+   "ru": "со вчерашнего дня.",
+   "uz": "kechadan beri."
+  },
+  {
+   "start": 195.46,
+   "end": 196.74,
+   "ru": "Мы приехали.",
+   "uz": "Biz keldik."
+  },
+  {
+   "start": 208.06,
+   "end": 209.2,
+   "ru": "Вчера утром.",
+   "uz": "Kecha ertalab."
+  },
+  {
+   "start": 221.24,
+   "end": 223.5,
+   "ru": "Она не расслышала то, что вы сказали.",
+   "uz": "U ayol aytganingizni eshitmay qoldi."
+  },
+  {
+   "start": 223.88,
+   "end": 226.26,
+   "ru": "Как она спросит вас, когда вы приехали?",
+   "uz": "U sizdan qachon kelganingizni qanday soʻraydi?"
+  },
+  {
+   "start": 240.62,
+   "end": 242.6,
+   "ru": "Мы приехали вчера утром.",
+   "uz": "Biz kecha ertalab keldik."
+  },
+  {
+   "start": 254.3,
+   "end": 255.74,
+   "ru": "Мы находимся здесь.",
+   "uz": "Biz shu yerdamiz."
+  },
+  {
+   "start": 263.66,
+   "end": 266.66,
+   "ru": "Один день. Используйте число.",
+   "uz": "Bir kun. Sonni ishlating."
+  },
+  {
+   "start": 278.92,
+   "end": 280.92,
+   "ru": "Мы здесь со вчерашнего дня.",
+   "uz": "Biz kechadan beri shu yerdamiz."
+  },
+  {
+   "start": 293.0,
+   "end": 295.82,
+   "ru": "Как она спросит, нравится ли вам Нью-Йорк?",
+   "uz": "U ayol sizdan Nyu-York yoqadimi, deb qanday soʻraydi?"
+  },
+  {
+   "start": 309.54,
+   "end": 311.56,
+   "ru": "Кратко ответьте, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 326.68,
+   "end": 329.78,
+   "ru": "Сколько времени вы собираетесь здесь пробыть?",
+   "uz": "Bu yerda qancha vaqt qolmoqchisiz?"
+  },
+  {
+   "start": 344.98,
+   "end": 346.2,
+   "ru": "Одну неделю.",
+   "uz": "Bir haftaga."
+  },
+  {
+   "start": 356.46,
+   "end": 358.28,
+   "ru": "Чем вы занимались вчера?",
+   "uz": "Kecha nima qildingiz?"
+  },
+  {
+   "start": 373.2,
+   "end": 373.98,
+   "ru": "Я купил.",
+   "uz": "Men sotib oldim"
+  },
+  {
+   "start": 384.02,
+   "end": 385.36,
+   "ru": "много вещей.",
+   "uz": "koʻp narsa."
+  },
+  {
+   "start": 397.24,
+   "end": 399.84,
+   "ru": "Я купил американскую газету.",
+   "uz": "Men Amerika gazetasini sotib oldim."
+  },
+  {
+   "start": 411.16,
+   "end": 412.58,
+   "ru": "кое-что выпить,",
+   "uz": "ichishga nimadir,"
+  },
+  {
+   "start": 419.58,
+   "end": 422.3,
+   "ru": "и немного вина для моей жены.",
+   "uz": "va xotinim uchun biroz vino."
+  },
+  {
+   "start": 432.9,
+   "end": 435.64,
+   "ru": "Я купил немного вина для неё.",
+   "uz": "Men u ayol uchun biroz vino sotib oldim."
+  },
+  {
+   "start": 449.38,
+   "end": 450.04,
+   "ru": "А вы?",
+   "uz": "Siz-chi?"
+  },
+  {
+   "start": 455.84,
+   "end": 456.84,
+   "ru": "Купили что-нибудь?",
+   "uz": "Biror narsa sotib oldingizmi?"
+  },
+  {
+   "start": 457.76,
+   "end": 460.66,
+   "ru": "Помните, как будет по-английски «что-нибудь»?",
+   "uz": "Inglizcha «biror narsa» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 474.64,
+   "end": 477.0,
+   "ru": "Скажите, что ничего не купили.",
+   "uz": "Hech narsa sotib olmaganingizni ayting."
+  },
+  {
+   "start": 498.28,
+   "end": 499.64,
+   "ru": "Я ничего не купил.",
+   "uz": "Men hech narsa sotib olmadim."
+  },
+  {
+   "start": 507.78,
+   "end": 511.52,
+   "ru": "Это сокращение от did not.",
+   "uz": "Bu did not soʻzlarining qisqartmasi."
+  },
+  {
+   "start": 512.12,
+   "end": 515.86,
+   "ru": "А сейчас попробуйте сказать, мне ничего не хотелось.",
+   "uz": "Endi aytib koʻring: men hech narsa xohlamadim."
+  },
+  {
+   "start": 528.66,
+   "end": 530.84,
+   "ru": "Нам ничего не хотелось.",
+   "uz": "Biz hech narsa xohlamadik."
+  },
+  {
+   "start": 542.68,
+   "end": 544.68,
+   "ru": "И мы ничего не купили.",
+   "uz": "Va biz hech narsa sotib olmadik."
+  },
+  {
+   "start": 559.66,
+   "end": 561.68,
+   "ru": "Мы купили много вещей.",
+   "uz": "Biz koʻp narsa sotib oldik."
+  },
+  {
+   "start": 578.22,
+   "end": 580.48,
+   "ru": "Мы приехали вчера утром.",
+   "uz": "Biz kecha ertalab keldik."
+  },
+  {
+   "start": 592.38,
+   "end": 594.02,
+   "ru": "и купили много вещей.",
+   "uz": "va koʻp narsa sotib oldik."
+  },
+  {
+   "start": 605.98,
+   "end": 607.86,
+   "ru": "Мы ничего не купили.",
+   "uz": "Biz hech narsa sotib olmadik."
+  },
+  {
+   "start": 616.12,
+   "end": 619.1,
+   "ru": "Но мы пообедали в одном хорошем ресторане.",
+   "uz": "Lekin biz bir yaxshi restoranda ovqatlandik."
+  },
+  {
+   "start": 619.78,
+   "end": 621.74,
+   "ru": "Помните, как сказать «доброе утро»?",
+   "uz": "«Xayrli tong» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 631.9,
+   "end": 633.34,
+   "ru": "Хороший ресторан.",
+   "uz": "Yaxshi restoran."
+  },
+  {
+   "start": 648.5,
+   "end": 650.56,
+   "ru": "А так будет «Мы обедали».",
+   "uz": "«Biz ovqatlandik» esa mana bunday aytiladi."
+  },
+  {
+   "start": 663.46,
+   "end": 667.54,
+   "ru": "Не перепутайте. Это слово звучит как цифра «эйт».",
+   "uz": "Adashtirmang. Bu soʻz eight, yaʼni «sakkiz» soni kabi eshitiladi."
+  },
+  {
+   "start": 668.3,
+   "end": 671.12,
+   "ru": "Скажите еще раз. Мы обедали.",
+   "uz": "Yana bir marta ayting: biz ovqatlandik."
+  },
+  {
+   "start": 678.78,
+   "end": 682.08,
+   "ru": "Мы обедали в одном хорошем ресторане.",
+   "uz": "Biz bir yaxshi restoranda ovqatlandik."
+  },
+  {
+   "start": 700.52,
+   "end": 702.4,
+   "ru": "Вы обедали в хорошем ресторане?",
+   "uz": "Yaxshi restoranda ovqatlandingizmi?"
+  },
+  {
+   "start": 723.54,
+   "end": 726.64,
+   "ru": "Можете угадать, как кратко сказать «да»?",
+   "uz": "Qisqa qilib «ha» deb qanday aytilishini topa olasizmi?"
+  },
+  {
+   "start": 736.5,
+   "end": 740.32,
+   "ru": "А теперь постарайтесь кратко ответить «нет».",
+   "uz": "Endi qisqa qilib «yoʻq» deb javob berishga harakat qiling."
+  },
+  {
+   "start": 753.38,
+   "end": 756.12,
+   "ru": "Мы обедали в одном хорошем ресторане.",
+   "uz": "Biz bir yaxshi restoranda ovqatlandik."
+  },
+  {
+   "start": 766.62,
+   "end": 767.9,
+   "ru": "Вчера утром.",
+   "uz": "Kecha ertalab."
+  },
+  {
+   "start": 780.58,
+   "end": 782.4,
+   "ru": "Вы говорили по-английски?",
+   "uz": "Inglizcha gapirdingizmi?"
+  },
+  {
+   "start": 796.3,
+   "end": 798.86,
+   "ru": "Нет, мы не говорили по-английски.",
+   "uz": "Yoʻq, biz inglizcha gapirmadik."
+  },
+  {
+   "start": 813.32,
+   "end": 814.48,
+   "ru": "Мы обедали.",
+   "uz": "Biz ovqatlandik."
+  },
+  {
+   "start": 820.28,
+   "end": 822.74,
+   "ru": "В одном хорошем ресторане.",
+   "uz": "Bir yaxshi restoranda."
+  },
+  {
+   "start": 835.4,
+   "end": 837.72,
+   "ru": "Но мы не говорили по-английски.",
+   "uz": "Lekin biz inglizcha gapirmadik."
+  },
+  {
+   "start": 852.28,
+   "end": 859.66,
+   "ru": "А теперь представьте, что вы женщина, которая приехала в Нью-Йорк со своим мужем и двумя дочками.",
+   "uz": "Endi tasavvur qiling: siz eringiz va ikki qizingiz bilan Nyu-Yorkka kelgan ayolsiz."
+  },
+  {
+   "start": 860.22,
+   "end": 865.58,
+   "ru": "Вы гуляли по улице и вдруг случайно столкнулись со старым знакомым.",
+   "uz": "Siz koʻchada sayr qilib yurgan edingiz va toʻsatdan eski tanishingizni uchratib qoldingiz."
+  },
+  {
+   "start": 866.46,
+   "end": 868.6,
+   "ru": "Послушайте, что он скажет.",
+   "uz": "U nima deyishini tinglang."
+  },
+  {
+   "start": 873.28,
+   "end": 876.06,
+   "ru": "Скажите, что вы собираетесь кое-что купить.",
+   "uz": "Nimadir sotib olmoqchi ekaningizni ayting."
+  },
+  {
+   "start": 889.84,
+   "end": 891.54,
+   "ru": "Кое-что для моего мужа.",
+   "uz": "Erim uchun nimadir."
+  },
+  {
+   "start": 900.08,
+   "end": 902.72,
+   "ru": "Я собираюсь кое-что купить для него.",
+   "uz": "Men u kishi uchun nimadir sotib olmoqchiman."
+  },
+  {
+   "start": 914.56,
+   "end": 916.8,
+   "ru": "И кое-что для моей дочери.",
+   "uz": "Va qizim uchun nimadir."
+  },
+  {
+   "start": 917.48,
+   "end": 918.66,
+   "ru": "Моя дочь.",
+   "uz": "Mening qizim."
+  },
+  {
+   "start": 929.92,
+   "end": 930.86,
+   "ru": "Моя дочь.",
+   "uz": "Mening qizim."
+  },
+  {
+   "start": 936.16,
+   "end": 938.2,
+   "ru": "Кое-что для моей дочери.",
+   "uz": "Qizim uchun nimadir."
+  },
+  {
+   "start": 954.28,
+   "end": 957.04,
+   "ru": "Слушайте, что он спросит прямо сейчас.",
+   "uz": "U hozir nima deb soʻrashini tinglang."
+  },
+  {
+   "start": 960.76,
+   "end": 965.72,
+   "ru": "Как вы уже знаете, в разговорной речи стараются избегать повторов.",
+   "uz": "Bilganingizdek, soʻzlashuvda takrorlardan qochishga harakat qilinadi."
+  },
+  {
+   "start": 967.14,
+   "end": 973.38,
+   "ru": "Он не стал повторять существительное daughter, а вместо него он сказал one.",
+   "uz": "U daughter soʻzini takrorlamadi, uning oʻrniga one dedi."
+  },
+  {
+   "start": 996.86,
+   "end": 998.68,
+   "ru": "Большая или маленькая?",
+   "uz": "Kattasimi yoki kichkinasimi?"
+  },
+  {
+   "start": 1009.9,
+   "end": 1011.24,
+   "ru": "Моя дочь Мария.",
+   "uz": "Qizim Mariya."
+  },
+  {
+   "start": 1022.56,
+   "end": 1023.4,
+   "ru": "Старшая.",
+   "uz": "Kattasi."
+  },
+  {
+   "start": 1040.28,
+   "end": 1043.24,
+   "ru": "Ваше произношение похоже на произношение диктора?",
+   "uz": "Talaffuzingiz diktornikiga oʻxshayaptimi?"
+  },
+  {
+   "start": 1043.86,
+   "end": 1045.46,
+   "ru": "Обратите внимание, что",
+   "uz": "Eʼtibor bering,"
+  },
+  {
+   "start": 1045.74,
+   "end": 1048.26,
+   "ru": "звучит как",
+   "uz": "kabi eshitiladi"
+  },
+  {
+   "start": 1048.6,
+   "end": 1052.72,
+   "ru": "Перед словом, которое начинается на гласный звук.",
+   "uz": "Unli tovush bilan boshlanadigan soʻz oldidan."
+  },
+  {
+   "start": 1053.28,
+   "end": 1055.36,
+   "ru": "Скажите «старшая».",
+   "uz": "«Kattasi» deb ayting."
+  },
+  {
+   "start": 1067.18,
+   "end": 1069.14,
+   "ru": "Я купила кое-что для младшей.",
+   "uz": "Men kichkinasi uchun nimadir sotib oldim."
+  },
+  {
+   "start": 1084.54,
+   "end": 1085.44,
+   "ru": "вчера утром.",
+   "uz": "kecha ertalab."
+  },
+  {
+   "start": 1092.56,
+   "end": 1095.68,
+   "ru": "Я купила кое-что для нее вчера утром.",
+   "uz": "Men kecha ertalab u qiz uchun nimadir sotib oldim."
+  },
+  {
+   "start": 1109.68,
+   "end": 1114.02,
+   "ru": "Спросите по-английски. Ваша старшая дочь говорит по-английски?",
+   "uz": "Inglizcha soʻrang: katta qizingiz inglizcha gapiradimi?"
+  },
+  {
+   "start": 1114.84,
+   "end": 1118.12,
+   "ru": "Обратите внимание на порядок слов в предложении.",
+   "uz": "Gapdagi soʻzlar tartibiga eʼtibor bering."
+  },
+  {
+   "start": 1138.82,
+   "end": 1142.6,
+   "ru": "Да, она говорит по-английски очень хорошо.",
+   "uz": "Ha, u qiz inglizcha juda yaxshi gapiradi."
+  },
+  {
+   "start": 1155.36,
+   "end": 1157.78,
+   "ru": "Ваш муж тоже говорит по-английски?",
+   "uz": "Eringiz ham inglizcha gapiradimi?"
+  },
+  {
+   "start": 1169.22,
+   "end": 1170.7,
+   "ru": "И похожий вопрос.",
+   "uz": "Va shunga oʻxshash savol."
+  },
+  {
+   "start": 1176.54,
+   "end": 1180.12,
+   "ru": "Продолжайте и повторите два последних слова.",
+   "uz": "Davom eting va oxirgi ikki soʻzni takrorlang."
+  },
+  {
+   "start": 1190.44,
+   "end": 1191.88,
+   "ru": "Вы уже использовали",
+   "uz": "Siz allaqachon ishlatgansiz:"
+  },
+  {
+   "start": 1192.26,
+   "end": 1196.0,
+   "ru": "чтобы давать ответ в отрицательной форме.",
+   "uz": "inkor shaklida javob berish uchun."
+  },
+  {
+   "start": 1196.34,
+   "end": 1198.48,
+   "ru": "Также вы использовали слова",
+   "uz": "Shuningdek, siz bu soʻzlarni ham ishlatgansiz:"
+  },
+  {
+   "start": 1201.5,
+   "end": 1202.8,
+   "ru": "И некоторые другие.",
+   "uz": "Va yana baʼzilarini."
+  },
+  {
+   "start": 1203.32,
+   "end": 1205.26,
+   "ru": "в значении не так ли",
+   "uz": "«shunday emasmi» maʼnosida"
+  },
+  {
+   "start": 1205.82,
+   "end": 1207.12,
+   "ru": "или правда",
+   "uz": "yoki «toʻgʻrimi»."
+  },
+  {
+   "start": 1208.04,
+   "end": 1211.72,
+   "ru": "Скажите, ваш муж говорит по-английски.",
+   "uz": "Ayting: eringiz inglizcha gapiradi."
+  },
+  {
+   "start": 1223.74,
+   "end": 1225.9,
+   "ru": "Ваш муж говорит по-английски?",
+   "uz": "Eringiz inglizcha gapiradimi?"
+  },
+  {
+   "start": 1237.88,
+   "end": 1240.7,
+   "ru": "Ваш муж говорит по-английски, не так ли?",
+   "uz": "Eringiz inglizcha gapiradi, shunday emasmi?"
+  },
+  {
+   "start": 1266.92,
+   "end": 1269.38,
+   "ru": "Нет, он не говорит по-английски.",
+   "uz": "Yoʻq, u kishi inglizcha gapirmaydi."
+  },
+  {
+   "start": 1285.48,
+   "end": 1286.66,
+   "ru": "Вчера утром",
+   "uz": "Kecha ertalab"
+  },
+  {
+   "start": 1293.56,
+   "end": 1296.18,
+   "ru": "Мы ели в одном хорошем ресторане.",
+   "uz": "Biz bir yaxshi restoranda ovqatlandik."
+  },
+  {
+   "start": 1305.36,
+   "end": 1306.96,
+   "ru": "С американскими друзьями.",
+   "uz": "Amerikalik doʻstlar bilan."
+  },
+  {
+   "start": 1317.62,
+   "end": 1319.8,
+   "ru": "но они не говорили по-английски.",
+   "uz": "lekin ular inglizcha gapirmadi."
+  },
+  {
+   "start": 1334.66,
+   "end": 1335.68,
+   "ru": "С моим мужем.",
+   "uz": "erim bilan."
+  },
+  {
+   "start": 1342.24,
+   "end": 1344.5,
+   "ru": "Они не говорили с ним по-английски.",
+   "uz": "Ular u kishi bilan inglizcha gapirmadi."
+  },
+  {
+   "start": 1358.12,
+   "end": 1359.1,
+   "ru": "Ваша дочь.",
+   "uz": "Qizingiz."
+  },
+  {
+   "start": 1367.56,
+   "end": 1370.46,
+   "ru": "Ваша дочь живет в Бостоне, не так ли?",
+   "uz": "Qizingiz Bostonda yashaydi, shunday emasmi?"
+  },
+  {
+   "start": 1387.54,
+   "end": 1388.32,
+   "ru": "Старшая?",
+   "uz": "Kattasimi?"
+  },
+  {
+   "start": 1398.2,
+   "end": 1400.36,
+   "ru": "Как бы вы ответили кратко, что да?",
+   "uz": "Qisqa qilib «ha» deb qanday javob berardingiz?"
+  },
+  {
+   "start": 1410.86,
+   "end": 1412.72,
+   "ru": "Она живет там с друзьями.",
+   "uz": "U qiz u yerda doʻstlari bilan yashaydi."
+  },
+  {
+   "start": 1423.5,
+   "end": 1425.42,
+   "ru": "Мексиканские друзья.",
+   "uz": "Meksikalik doʻstlar."
+  },
+  {
+   "start": 1437.78,
+   "end": 1443.82,
+   "ru": "А сейчас ваш знакомый хочет узнать, где вы остановились.",
+   "uz": "Endi tanishingiz qayerda toʻxtaganingizni bilmoqchi."
+  },
+  {
+   "start": 1444.2,
+   "end": 1446.72,
+   "ru": "Он спрашивает, где находится ваш отель?",
+   "uz": "U mehmonxonangiz qayerda, deb soʻrayapti."
+  },
+  {
+   "start": 1455.0,
+   "end": 1456.06,
+   "ru": "На Парк Авеню.",
+   "uz": "Park prospektida."
+  },
+  {
+   "start": 1469.74,
+   "end": 1471.24,
+   "ru": "Вам нравится отель?",
+   "uz": "Mehmonxona sizga yoqadimi?"
+  },
+  {
+   "start": 1481.36,
+   "end": 1483.3,
+   "ru": "Вам нравится отель, не так ли?",
+   "uz": "Mehmonxona sizga yoqadi, shunday emasmi?"
+  },
+  {
+   "start": 1502.22,
+   "end": 1504.1,
+   "ru": "Обратите внимание, что",
+   "uz": "Eʼtibor bering,"
+  },
+  {
+   "start": 1505.8,
+   "end": 1507.78,
+   "ru": "похоже по звучанию на",
+   "uz": "oʻxshab eshitiladi:"
+  },
+  {
+   "start": 1509.72,
+   "end": 1511.1,
+   "ru": "Спросите еще раз.",
+   "uz": "Yana bir marta soʻrang."
+  },
+  {
+   "start": 1511.68,
+   "end": 1513.44,
+   "ru": "Вам нравится отель, не так ли?",
+   "uz": "Mehmonxona sizga yoqadi, shunday emasmi?"
+  },
+  {
+   "start": 1528.44,
+   "end": 1529.58,
+   "ru": "Он неплохой.",
+   "uz": "Yomon emas."
+  },
+  {
+   "start": 1540.8,
+   "end": 1542.8,
+   "ru": "Ванная комната большая.",
+   "uz": "Vannaxona katta."
+  },
+  {
+   "start": 1550.58,
+   "end": 1551.86,
+   "ru": "Вы ели в отеле?",
+   "uz": "Mehmonxonada ovqatlandingizmi?"
+  },
+  {
+   "start": 1566.88,
+   "end": 1568.4,
+   "ru": "Да, вчера мы там ели.",
+   "uz": "Ha, kecha biz u yerda ovqatlandik."
+  },
+  {
+   "start": 1568.74,
+   "end": 1574.16,
+   "ru": "В английском языке указание времени обычно ставится в конец предложения.",
+   "uz": "Ingliz tilida vaqt odatda gap oxirida aytiladi."
+  },
+  {
+   "start": 1589.34,
+   "end": 1590.54,
+   "ru": "Ресторан хороший.",
+   "uz": "Restoran yaxshi."
+  },
+  {
+   "start": 1603.12,
+   "end": 1604.68,
+   "ru": "И не слишком дорогой.",
+   "uz": "Va haddan tashqari qimmat emas."
+  },
+  {
+   "start": 1614.38,
+   "end": 1617.14,
+   "ru": "Правда или в самом деле?",
+   "uz": "Rostdanmi yoki haqiqatanmi?"
+  },
+  {
+   "start": 1626.72,
+   "end": 1629.52,
+   "ru": "Как долго вы собираетесь пробыть в Нью-Йорке?",
+   "uz": "Nyu-Yorkda qancha vaqt qolmoqchisiz?"
+  },
+  {
+   "start": 1643.84,
+   "end": 1645.84,
+   "ru": "Мой муж собирается уехать.",
+   "uz": "Erim ketmoqchi."
+  },
+  {
+   "start": 1656.36,
+   "end": 1657.46,
+   "ru": "Завтра утром.",
+   "uz": "Ertaga ertalab."
+  },
+  {
+   "start": 1674.86,
+   "end": 1677.72,
+   "ru": "Он собирается уехать завтра утром.",
+   "uz": "U kishi ertaga ertalab ketmoqchi."
+  },
+  {
+   "start": 1694.6,
+   "end": 1696.38,
+   "ru": "С нашей старшей дочерью.",
+   "uz": "katta qizimiz bilan."
+  },
+  {
+   "start": 1708.96,
+   "end": 1711.24,
+   "ru": "Они вместе едут в Бостон.",
+   "uz": "Ular birga Bostonga ketyapti."
+  },
+  {
+   "start": 1730.0,
+   "end": 1731.62,
+   "ru": "У вас есть машина, не так ли?",
+   "uz": "Sizda mashina bor, shunday emasmi?"
+  },
+  {
+   "start": 1743.94,
+   "end": 1746.08,
+   "ru": "Кратко ответьте, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 1756.64,
+   "end": 1758.54,
+   "ru": "У нас маленькая машина.",
+   "uz": "Bizda kichkina mashina bor."
+  },
+  {
+   "start": 1766.24,
+   "end": 1768.14,
+   "ru": "И Бостон не так уж далеко.",
+   "uz": "Va Boston haddan tashqari uzoq emas."
+  },
+  {
+   "start": 1777.56,
+   "end": 1779.32,
+   "ru": "Я останусь здесь.",
+   "uz": "Men shu yerda qolmoqchiman."
+  },
+  {
+   "start": 1792.28,
+   "end": 1793.14,
+   "ru": "с младшей.",
+   "uz": "kichkinasi bilan."
+  },
+  {
+   "start": 1800.0,
+   "end": 1803.32,
+   "ru": "Мы собираемся остаться здесь на несколько недель.",
+   "uz": "Biz bu yerda bir necha hafta qolmoqchimiz."
+  },
+  {
+   "start": 1815.08,
+   "end": 1816.4,
+   "ru": "И завтра утром.",
+   "uz": "Va ertaga ertalab"
+  },
+  {
+   "start": 1824.2,
+   "end": 1826.5,
+   "ru": "Мы планируем много всего посмотреть.",
+   "uz": "Biz koʻp narsani koʻrmoqchimiz."
+  },
+  {
+   "start": 1836.62,
+   "end": 1839.4,
+   "ru": "Сейчас я пойду что-нибудь купить.",
+   "uz": "Hozir men nimadir sotib olmoqchiman."
+  },
+  {
+   "start": 1849.44,
+   "end": 1851.22,
+   "ru": "Для нашей старшей дочери.",
+   "uz": "Katta qizimiz uchun."
+  },
+  {
+   "start": 1858.78,
+   "end": 1860.0,
+   "ru": "И куплю газету.",
+   "uz": "Va gazeta sotib olmoqchiman."
+  },
+  {
+   "start": 1870.48,
+   "end": 1871.74,
+   "ru": "Попрощайтесь с ним.",
+   "uz": "U kishi bilan xayrlashing."
+  },
+  {
+   "start": 1878.96,
+   "end": 1880.92,
+   "ru": "Это конец первого урока.",
+   "uz": "Birinchi dars tugadi."
+  },
+  {
+   "start": 1881.38,
+   "end": 1882.82,
+   "ru": "На сегодня это все.",
+   "uz": "Bugunga shu."
+  },
+  {
+   "start": 1883.34,
+   "end": 1887.38,
+   "ru": "Все. Завтра, когда вы будете готовы, мы начнем второй урок.",
+   "uz": "Hammasi shu. Ertaga, tayyor boʻlganingizda, ikkinchi darsni boshlaymiz."
+  }
+ ]
+}
