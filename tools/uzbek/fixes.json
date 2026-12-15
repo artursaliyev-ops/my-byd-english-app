@@ -532,5 +532,75 @@
    "text": "По-моему.",
    "before": "Say,"
   }
+ ],
+ "III_25": [
+  {
+   "start": 995.84,
+   "end": 996.84,
+   "lang": "ru",
+   "text": "История.",
+   "before": "Say,"
+  },
+  {
+   "start": 1587.0,
+   "ok": true
+  }
+ ],
+ "III_21": [
+  {
+   "start": 1782.06,
+   "lang": "ru",
+   "text": "Скажите: несколько лет назад."
+  }
+ ],
+ "III_26": [
+  {
+   "start": 959.68,
+   "lang": "ru",
+   "text": "Скажите ещё раз: парковка."
+  }
+ ],
+ "III_27": [
+  {
+   "start": 168.52,
+   "lang": "ru",
+   "text": "В Holiday Inn."
+  },
+  {
+   "start": 201.52,
+   "lang": "ru",
+   "text": "В Holiday Inn."
+  },
+  {
+   "start": 293.42,
+   "lang": "ru",
+   "text": "В Holiday Inn."
+  },
+  {
+   "start": 390.48,
+   "end": 391.84,
+   "lang": "en",
+   "text": "Do you remember how to say?",
+   "after": "Нести."
+  }
+ ],
+ "III_30": [
+  {
+   "start": 359.94,
+   "end": 360.56,
+   "lang": "en",
+   "text": "good luck?",
+   "before": "Что значит"
+  },
+  {
+   "start": 550.52,
+   "lang": "ru",
+   "text": "Она говорит: да, есть один прямо за углом."
+  },
+  {
+   "start": 1767.48,
+   "lang": "ru",
+   "text": "Курс окончен."
+  }
  ]
 }
