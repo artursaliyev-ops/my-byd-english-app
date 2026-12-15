@@ -42,15 +42,22 @@ def cut_failures(taken, quiet, joins):
     return out
 
 
-def uncovered(spans, taken, segments, cut_start):
-    """Phrases of the original that stay in the lesson but lie under no English line."""
+def uncovered(spans, taken, segments, cut_start, step=0.01):
+    """Stretches (≥ 0.25 s) of the original's phrases that stay in the lesson but lie under no English line.
+    A phrase may be partly cut and partly English: only what neither covers counts."""
+    known = sorted([tuple(c) for c in taken.values()] + [(s["start"], s["end"]) for s in segments if s["lang"] == "en"])
     out = []
     for a, b in spans:
-        if a < cut_start or any(x - 0.1 <= a and b <= y + 0.1 for x, y in taken.values()):
-            continue
-        over = sum(max(0.0, min(b, s["end"]) - max(a, s["start"])) for s in segments if s["lang"] == "en")
-        if b - a >= 0.25 and over < 0.5 * (b - a):
-            out.append((a, b))
+        a, run = max(a, cut_start), None
+        for k in range(int(round((b - a) / step)) + 1):
+            t = a + k * step
+            free = t < b and not any(x - 0.1 <= t <= y + 0.1 for x, y in known)
+            if free and run is None:
+                run = t
+            elif not free and run is not None:
+                if t - run >= 0.25:
+                    out.append((round(run, 2), round(t, 2)))
+                run = None
     return out
 
 

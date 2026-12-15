@@ -103,8 +103,15 @@ class Repair(unittest.TestCase):
 
     def test_fix_changes_the_line_and_settles_the_doubt(self):
         S, log = [line(5, 6, "ru", "Русский.")], [dict(action="unsure", start=5, end=6, lang="ru", text="Русский.")]
-        left = repair.apply_fixes(S, log, [dict(start=5.0, lang="en", text="Russian.")])
+        left = repair.apply_fixes(S, [], log, [dict(start=5.0, lang="en", text="Russian.")])
         self.assertEqual((left, S[0]["lang"], S[0]["text"]), ([], "en", "Russian."))
+
+    def test_fix_splits_a_line(self):
+        S = [line(5, 7, "en", "Thanks."), line(8, 9, "en", "Yes.")]
+        heard = [dict(start=5, end=5.5), dict(start=6, end=7), dict(start=8, end=9)]
+        repair.apply_fixes(S, heard, [], [dict(start=5, end=5.5, lang="ru", text="а не")])
+        self.assertEqual([(s["start"], s["end"], s["lang"], s["text"]) for s in S],
+                         [(5, 5.5, "ru", "а не"), (6, 7, "en", "Thanks."), (8, 9, "en", "Yes.")])
 
 
 class Lesson(unittest.TestCase):
@@ -165,6 +172,10 @@ class Checks(unittest.TestCase):
     def test_speech_left_outside_the_lines(self):
         S = [line(0, 1, "en"), line(2, 3, "ru")]
         self.assertEqual(check.uncovered([(0, 1), (2, 3), (4, 5)], {1: (1.9, 3.1)}, S, 0), [(4, 5)])
+
+    def test_phrase_partly_cut_and_partly_english_is_covered(self):
+        S = [line(0, 3, "ru"), line(3, 4, "en"), line(5, 5.5, "en")]
+        self.assertEqual(check.uncovered([(0, 4), (5, 7)], {0: (0, 3)}, S, 0), [(5.61, 7.0)])
 
     def test_kept_phrase_that_sounds_russian(self):
         heard = [dict(start=1, end=2, lang="en", raw=-2), dict(start=3, end=4, lang="ru", raw=-4)]

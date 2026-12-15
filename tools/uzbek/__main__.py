@@ -89,7 +89,7 @@ def do_repair(lid: str, again: bool):
         known = {f"{a:.2f}": x for (a, _), x in zip(P, ear.hear(P))}
         save(cache, known)
     segments, heard, log = repair.repair(whisper["segments"], P, ear, [known[f"{a:.2f}"] for a, _ in P])
-    unsure = repair.apply_fixes(segments, log, fixes(lid))
+    unsure = repair.apply_fixes(segments, heard, log, fixes(lid))
     save(WORK / "repair" / f"{lid}.json", dict(heard=heard, log=log))
 
     old = load(TRANSLATIONS / f"{lid}.json", dict(lines=[]))["lines"]

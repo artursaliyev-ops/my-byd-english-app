@@ -4,1606 +4,1715 @@
  "duration": 1767.16,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 126,
+ "repaired": true,
  "segments": [
   {
-   "start": 2.82,
-   "end": 7.1,
-   "text": "Американский английский язык по методу доктора Пимслера.",
+   "start": 0.14,
+   "end": 16.5,
+   "text": "Американский английский язык по методу доктора Пимслера. Урок номер пять. Слушайте этот разговор.",
    "lang": "ru"
   },
   {
-   "start": 7.18,
-   "end": 10.98,
-   "text": "Урок номер пять. Слушайте этот разговор.",
-   "lang": "ru"
-  },
-  {
-   "start": 11.58,
-   "end": 12.78,
-   "text": "Miss, Miss.",
-   "lang": "en"
-  },
-  {
-   "start": 13.12,
-   "end": 13.8,
-   "text": "Yes, sir?",
-   "lang": "en"
-  },
-  {
-   "start": 14.0,
-   "end": 16.2,
-   "text": "Where is East 52nd Street, please?",
-   "lang": "en"
-  },
-  {
-   "start": 16.46,
-   "end": 17.44,
+   "start": 16.82,
+   "end": 17.64,
    "text": "It's over there.",
    "lang": "en"
   },
   {
-   "start": 18.26,
-   "end": 25.76,
-   "text": "В конце разговора вы слышали",
+   "start": 18.04,
+   "end": 22.76,
+   "text": "And Park Avenue? It's here, sir. Thank you, miss. You're welcome. Goodbye, sir.",
+   "lang": "en"
+  },
+  {
+   "start": 23.5,
+   "end": 25.94,
+   "text": "В конце разговора вы слышали.",
    "lang": "ru"
   },
   {
-   "start": 25.76,
-   "end": 29.62,
+   "start": 26.5,
+   "end": 27.24,
+   "text": "You're welcome.",
+   "lang": "en"
+  },
+  {
+   "start": 27.62,
+   "end": 29.68,
    "text": "что означает «на здоровье».",
    "lang": "ru"
   },
   {
-   "start": 30.0,
-   "end": 31.48,
+   "start": 30.28,
+   "end": 31.7,
    "text": "Слушайте еще раз.",
    "lang": "ru"
   },
   {
-   "start": 31.48,
-   "end": 33.14,
+   "start": 32.3,
+   "end": 32.76,
    "text": "Miss, Miss",
    "lang": "en"
   },
   {
-   "start": 33.14,
-   "end": 34.16,
+   "start": 33.04,
+   "end": 34.3,
    "text": "Yes, sir",
    "lang": "en"
   },
   {
-   "start": 34.16,
-   "end": 36.78,
+   "start": 34.9,
+   "end": 37.02,
    "text": "Where is East 52nd Street, please?",
    "lang": "en"
   },
   {
-   "start": 36.98,
-   "end": 37.94,
+   "start": 37.36,
+   "end": 38.2,
    "text": "It's over there",
    "lang": "en"
   },
   {
-   "start": 37.94,
-   "end": 39.26,
+   "start": 38.6,
+   "end": 39.58,
    "text": "And Park Avenue?",
    "lang": "en"
   },
   {
-   "start": 39.52,
-   "end": 40.58,
+   "start": 39.92,
+   "end": 40.8,
    "text": "It's here, sir",
    "lang": "en"
   },
   {
-   "start": 40.58,
-   "end": 41.64,
+   "start": 41.2,
+   "end": 41.88,
    "text": "Thank you, Miss",
    "lang": "en"
   },
   {
-   "start": 41.64,
-   "end": 42.54,
+   "start": 42.22,
+   "end": 42.7,
    "text": "You're welcome",
    "lang": "en"
   },
   {
-   "start": 42.54,
-   "end": 43.52,
+   "start": 43.0,
+   "end": 43.7,
    "text": "Goodbye, sir",
    "lang": "en"
   },
   {
-   "start": 44.04,
-   "end": 47.54,
+   "start": 44.44,
+   "end": 47.66,
    "text": "Помните, как поздороваться с кем-нибудь по-английски?",
    "lang": "ru"
   },
   {
-   "start": 51.98,
-   "end": 52.82,
+   "start": 49.98,
+   "end": 50.4,
    "text": "Hello?",
    "lang": "en"
   },
   {
-   "start": 55.3,
-   "end": 57.9,
+   "start": 52.72,
+   "end": 53.16,
+   "text": "Hello?",
+   "lang": "en"
+  },
+  {
+   "start": 55.48,
+   "end": 58.06,
    "text": "Спросите, вы понимаете по-русски?",
    "lang": "ru"
   },
   {
-   "start": 61.28,
-   "end": 62.92,
+   "start": 61.9,
+   "end": 63.28,
    "text": "Do you understand Russian?",
    "lang": "en"
   },
   {
-   "start": 66.76,
-   "end": 67.62,
+   "start": 67.12,
+   "end": 67.88,
    "text": "Отвечайте.",
    "lang": "ru"
   },
   {
-   "start": 67.8,
-   "end": 69.8,
+   "start": 68.32,
+   "end": 69.98,
    "text": "Я немного говорю по-русски.",
    "lang": "ru"
   },
   {
-   "start": 73.52,
-   "end": 75.4,
+   "start": 74.16,
+   "end": 75.62,
    "text": "I speak Russian a little.",
    "lang": "en"
   },
   {
-   "start": 78.36,
-   "end": 80.42,
+   "start": 79.76,
+   "end": 80.8,
    "text": "Не очень хорошо.",
    "lang": "ru"
   },
   {
-   "start": 83.36,
-   "end": 84.68,
+   "start": 83.94,
+   "end": 84.98,
    "text": "Not very well.",
    "lang": "en"
   },
   {
-   "start": 86.84,
-   "end": 89.02,
+   "start": 88.12,
+   "end": 89.46,
    "text": "Я немного понимаю.",
    "lang": "ru"
   },
   {
-   "start": 92.2,
-   "end": 93.94,
+   "start": 92.9,
+   "end": 94.14,
    "text": "I understand a little.",
    "lang": "en"
   },
   {
-   "start": 94.98,
-   "end": 98.46,
+   "start": 97.58,
+   "end": 98.78,
    "text": "И я немного говорю.",
    "lang": "ru"
   },
   {
-   "start": 101.44,
-   "end": 104.24,
+   "start": 101.9,
+   "end": 103.1,
+   "text": "And I speak a little.",
+   "lang": "en"
+  },
+  {
+   "start": 106.22,
+   "end": 106.7,
    "text": "А вы?",
    "lang": "ru"
   },
   {
-   "start": 104.24,
-   "end": 106.5,
+   "start": 108.9,
+   "end": 109.46,
    "text": "And you?",
    "lang": "en"
   },
   {
-   "start": 110.34,
-   "end": 111.94,
+   "start": 111.64,
+   "end": 112.22,
    "text": "And you?",
    "lang": "en"
   },
   {
-   "start": 112.32,
-   "end": 115.94,
+   "start": 114.42,
+   "end": 116.08,
    "text": "Вы понимаете по-английски?",
    "lang": "ru"
   },
   {
-   "start": 119.1,
-   "end": 121.04,
+   "start": 119.92,
+   "end": 121.34,
    "text": "Do you understand English?",
-   "lang": "ru"
-  },
-  {
-   "start": 121.04,
-   "end": 121.3,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 125.16,
-   "end": 127.92,
+   "start": 125.18,
+   "end": 128.22,
    "text": "Скажите, простите, я не понимаю.",
    "lang": "ru"
   },
   {
-   "start": 132.8,
-   "end": 135.08,
+   "start": 133.48,
+   "end": 135.48,
    "text": "I'm sorry, I don't understand.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 139.98,
-   "end": 141.94,
+   "start": 140.72,
+   "end": 142.02,
    "text": "Я не американец.",
    "lang": "ru"
   },
   {
-   "start": 144.76,
-   "end": 145.76,
+   "start": 145.2,
+   "end": 146.22,
    "text": "I'm not American.",
    "lang": "en"
   },
   {
-   "start": 147.38,
-   "end": 151.06,
+   "start": 149.42,
+   "end": 151.16,
    "text": "И я не понимаю по-английски.",
    "lang": "ru"
   },
   {
-   "start": 154.96,
-   "end": 157.16,
+   "start": 155.7,
+   "end": 157.48,
    "text": "And I don't understand English.",
    "lang": "en"
   },
   {
-   "start": 161.42,
-   "end": 162.24,
+   "start": 162.02,
+   "end": 162.54,
    "text": "And",
    "lang": "en"
   },
   {
-   "start": 166.46,
-   "end": 167.58,
+   "start": 164.58,
+   "end": 165.06,
+   "text": "And",
+   "lang": "en"
+  },
+  {
+   "start": 167.2,
+   "end": 167.84,
    "text": "Простите.",
    "lang": "ru"
   },
   {
-   "start": 169.6,
-   "end": 176.84,
-   "text": "Как сказать, но вы очень хорошо говорите?",
+   "start": 170.54,
+   "end": 171.54,
+   "text": "I'm sorry.",
+   "lang": "en"
+  },
+  {
+   "start": 173.76,
+   "end": 176.92,
+   "text": "Как сказать, но вы очень хорошо говорите.",
    "lang": "ru"
   },
   {
-   "start": 180.58,
-   "end": 182.36,
+   "start": 178.28,
+   "end": 180.16,
+   "text": "Thank you.",
+   "lang": "en"
+  },
+  {
+   "start": 181.14,
+   "end": 182.62,
    "text": "But you speak very well.",
    "lang": "en"
   },
   {
-   "start": 185.9,
-   "end": 188.98,
+   "start": 186.84,
+   "end": 189.22,
    "text": "Как спросить, как вы поживаете?",
    "lang": "ru"
   },
   {
-   "start": 191.0,
-   "end": 192.02,
+   "start": 191.56,
+   "end": 192.22,
    "text": "How are you?",
    "lang": "en"
   },
   {
-   "start": 194.14,
-   "end": 194.96,
+   "start": 194.54,
+   "end": 195.18,
    "text": "How are you?",
    "lang": "en"
   },
   {
-   "start": 197.04,
-   "end": 199.46,
+   "start": 197.4,
+   "end": 199.68,
    "text": "Прекрасно, спасибо. А вы?",
    "lang": "ru"
   },
   {
-   "start": 203.36,
-   "end": 205.54,
+   "start": 204.22,
+   "end": 205.82,
    "text": "fine thanks and you",
    "lang": "en"
   },
   {
-   "start": 209.92,
-   "end": 211.84,
+   "start": 210.36,
+   "end": 212.08,
    "text": "Скажите, извините.",
    "lang": "ru"
   },
   {
-   "start": 214.62,
-   "end": 215.46,
+   "start": 214.88,
+   "end": 215.66,
    "text": "Excuse me.",
    "lang": "en"
   },
   {
-   "start": 217.6,
-   "end": 223.12,
+   "start": 218.48,
+   "end": 223.24,
    "text": "Помните, как сказать Восточная 52-я улица?",
    "lang": "ru"
   },
   {
-   "start": 225.82,
-   "end": 228.36,
+   "start": 227.12,
+   "end": 228.58,
    "text": "East 52nd Street",
    "lang": "en"
   },
   {
-   "start": 228.36,
-   "end": 233.72,
+   "start": 232.46,
+   "end": 233.94,
    "text": "East 52nd Street",
    "lang": "en"
   },
   {
-   "start": 235.68,
-   "end": 240.94,
+   "start": 238.06,
+   "end": 241.12,
    "text": "А сейчас скажите Парковый проспект.",
    "lang": "ru"
   },
   {
-   "start": 242.44,
-   "end": 244.2,
+   "start": 243.72,
+   "end": 244.48,
    "text": "Park Avenue",
    "lang": "en"
   },
   {
-   "start": 246.36,
-   "end": 250.02,
+   "start": 247.1,
+   "end": 250.18,
    "text": "Спросите меня, где Парковый проспект?",
    "lang": "ru"
   },
   {
-   "start": 253.44,
-   "end": 255.14,
+   "start": 254.08,
+   "end": 255.44,
    "text": "Where is Park Avenue?",
    "lang": "en"
   },
   {
-   "start": 258.78,
-   "end": 260.42,
+   "start": 259.36,
+   "end": 260.7,
    "text": "Where is Park Avenue?",
    "lang": "en"
   },
   {
-   "start": 263.88,
-   "end": 265.7,
+   "start": 264.6,
+   "end": 266.38,
    "text": "Скажите, пожалуйста.",
    "lang": "ru"
   },
   {
-   "start": 267.88,
-   "end": 268.68,
+   "start": 268.5,
+   "end": 269.08,
    "text": "Please.",
    "lang": "en"
   },
   {
-   "start": 270.52,
-   "end": 271.32,
+   "start": 271.2,
+   "end": 271.82,
    "text": "Please.",
    "lang": "en"
   },
   {
-   "start": 273.36,
-   "end": 278.68,
+   "start": 274.08,
+   "end": 278.82,
    "text": "Вежливо спросите меня, где восточная 52-я улица?",
    "lang": "ru"
   },
   {
-   "start": 283.52,
-   "end": 286.08,
+   "start": 284.22,
+   "end": 286.4,
    "text": "where is east 52nd street please",
    "lang": "en"
   },
   {
-   "start": 291.2,
-   "end": 293.32,
+   "start": 291.76,
+   "end": 293.6,
    "text": "Скажите, это здесь?",
    "lang": "ru"
   },
   {
-   "start": 293.32,
-   "end": 296.22,
+   "start": 295.8,
+   "end": 296.42,
    "text": "It's here.",
    "lang": "en"
   },
   {
-   "start": 297.46,
-   "end": 298.86,
+   "start": 298.6,
+   "end": 299.28,
    "text": "It's here.",
    "lang": "en"
   },
   {
-   "start": 298.88,
-   "end": 305.8,
-   "text": "А сейчас скажите, восточная 52-я улица здесь.",
+   "start": 301.44,
+   "end": 306.16,
+   "text": "А сейчас скажите, Восточная 52-я улица здесь.",
    "lang": "ru"
   },
   {
-   "start": 311.18,
-   "end": 313.14,
+   "start": 311.48,
+   "end": 313.38,
    "text": "East 52nd Street is here.",
    "lang": "en"
   },
   {
-   "start": 318.46,
-   "end": 320.38,
+   "start": 318.72,
+   "end": 320.64,
    "text": "East 52nd Street is here.",
    "lang": "en"
   },
   {
-   "start": 325.88,
-   "end": 328.0,
+   "start": 325.98,
+   "end": 328.22,
    "text": "Спросите меня, здесь ли это?",
    "lang": "ru"
   },
   {
-   "start": 330.36,
-   "end": 331.36,
-   "text": "Is it here?",
-   "lang": "ru"
-  },
-  {
-   "start": 333.82,
-   "end": 334.64,
+   "start": 330.92,
+   "end": 331.56,
    "text": "Is it here?",
    "lang": "en"
   },
   {
-   "start": 337.6,
-   "end": 339.78,
+   "start": 334.28,
+   "end": 334.92,
+   "text": "Is it here?",
+   "lang": "en"
+  },
+  {
+   "start": 337.64,
+   "end": 340.08,
    "text": "Отвечайте. Нет, это там.",
    "lang": "ru"
   },
   {
-   "start": 343.82,
-   "end": 345.42,
+   "start": 344.18,
+   "end": 345.64,
    "text": "No, it's over there.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 349.24,
-   "end": 350.94,
-   "text": "No, it's over there.",
-   "lang": "ru"
+   "start": 347.92,
+   "end": 348.58,
+   "text": "Thank you.",
+   "lang": "en"
   },
   {
-   "start": 355.36,
-   "end": 357.02,
+   "start": 349.74,
+   "end": 351.22,
+   "text": "No, it's over there.",
+   "lang": "en"
+  },
+  {
+   "start": 355.3,
+   "end": 357.2,
    "text": "Скажите, это не там.",
    "lang": "ru"
   },
   {
-   "start": 360.06,
-   "end": 361.42,
+   "start": 360.48,
+   "end": 361.68,
    "text": "It's not over there",
    "lang": "en"
   },
   {
-   "start": 364.52,
-   "end": 365.88,
+   "start": 364.94,
+   "end": 366.14,
    "text": "It's not over there",
    "lang": "en"
   },
   {
-   "start": 369.42,
-   "end": 370.78,
+   "start": 369.4,
+   "end": 371.06,
    "text": "Скажите, и не здесь.",
    "lang": "ru"
   },
   {
-   "start": 373.24,
-   "end": 374.68,
+   "start": 373.94,
+   "end": 374.9,
    "text": "And not here.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 377.74,
-   "end": 378.62,
+   "start": 377.76,
+   "end": 378.84,
    "text": "And it's not here.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 382.58,
-   "end": 386.24,
+   "start": 382.22,
+   "end": 386.56,
    "text": "Скажите, восточная 52-я улица не здесь?",
    "lang": "ru"
   },
   {
-   "start": 386.24,
-   "end": 386.44,
-   "text": "Peace.",
-   "lang": "en"
-  },
-  {
-   "start": 391.12,
-   "end": 393.68,
+   "start": 391.78,
+   "end": 393.92,
    "text": "East 52-nd Street is not here.",
-   "lang": "ru"
-  },
-  {
-   "start": 398.46,
-   "end": 400.58,
-   "text": "Парковый проспект здесь.",
-   "lang": "ru"
-  },
-  {
-   "start": 400.58,
-   "end": 401.1,
-   "text": "not here.",
    "lang": "en"
   },
   {
-   "start": 406.06,
-   "end": 409.16,
+   "start": 399.12,
+   "end": 401.36,
+   "text": "East 52nd Street is not here.",
+   "lang": "en"
+  },
+  {
+   "start": 406.58,
+   "end": 409.54,
    "text": "Скажите, но парковый проспект здесь.",
    "lang": "ru"
   },
   {
-   "start": 412.18,
-   "end": 414.42,
+   "start": 413.2,
+   "end": 414.66,
    "text": "But Park Avenue is here.",
    "lang": "en"
   },
   {
-   "start": 417.74,
-   "end": 420.02,
+   "start": 418.3,
+   "end": 420.24,
    "text": "Скажите, спасибо, мисс.",
    "lang": "ru"
   },
   {
-   "start": 422.68,
-   "end": 423.62,
+   "start": 423.08,
+   "end": 423.84,
    "text": "Thank you, Miss.",
    "lang": "en"
   },
   {
-   "start": 426.44,
-   "end": 427.14,
+   "start": 426.68,
+   "end": 427.4,
    "text": "Thanks, Miss.",
    "lang": "en"
   },
   {
-   "start": 429.16,
-   "end": 433.16,
+   "start": 430.0,
+   "end": 433.28,
    "text": "Помните, как сказать по-английски «пожалуйста»?",
    "lang": "ru"
   },
   {
-   "start": 433.16,
-   "end": 435.92,
+   "start": 435.66,
+   "end": 436.28,
    "text": "Please",
    "lang": "en"
   },
   {
-   "start": 437.68,
-   "end": 443.66,
+   "start": 438.66,
+   "end": 443.82,
    "text": "Это слово следует использовать только спрашивая или прося о чем-то.",
    "lang": "ru"
   },
   {
-   "start": 443.74,
-   "end": 452.86,
+   "start": 444.3,
+   "end": 452.9,
    "text": "А в качестве общепринятого ответа на «спасибо» в английском языке служит выражение «на здоровье».",
    "lang": "ru"
   },
   {
-   "start": 453.68,
-   "end": 455.2,
+   "start": 453.46,
+   "end": 455.26,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 455.2,
-   "end": 480.5,
-   "text": "You're welcome. Welcome. Come. Come. Well. Well. Welcome. You're. You're welcome. You're welcome.",
-   "lang": "ru"
+   "start": 456.16,
+   "end": 456.92,
+   "text": "You're welcome.",
+   "lang": "en"
   },
   {
-   "start": 482.06,
-   "end": 485.94,
+   "start": 459.44,
+   "end": 459.94,
+   "text": "Welcome.",
+   "lang": "en"
+  },
+  {
+   "start": 461.88,
+   "end": 462.28,
+   "text": "Come.",
+   "lang": "en"
+  },
+  {
+   "start": 464.28,
+   "end": 464.78,
+   "text": "Come.",
+   "lang": "en"
+  },
+  {
+   "start": 466.86,
+   "end": 467.3,
+   "text": "Well?",
+   "lang": "en"
+  },
+  {
+   "start": 469.3,
+   "end": 469.68,
+   "text": "Well?",
+   "lang": "en"
+  },
+  {
+   "start": 471.66,
+   "end": 472.2,
+   "text": "Welcome.",
+   "lang": "en"
+  },
+  {
+   "start": 474.38,
+   "end": 474.88,
+   "text": "Your",
+   "lang": "en"
+  },
+  {
+   "start": 476.98,
+   "end": 477.64,
+   "text": "You're welcome.",
+   "lang": "en"
+  },
+  {
+   "start": 480.1,
+   "end": 480.8,
+   "text": "You're welcome.",
+   "lang": "en"
+  },
+  {
+   "start": 483.28,
+   "end": 486.06,
    "text": "Как сказать по-английски «на здоровье»?",
    "lang": "ru"
   },
   {
-   "start": 487.86,
-   "end": 488.84,
+   "start": 488.4,
+   "end": 489.08,
    "text": "You're welcome.",
    "lang": "en"
   },
   {
-   "start": 490.94,
-   "end": 491.88,
+   "start": 491.42,
+   "end": 492.14,
    "text": "You're welcome.",
    "lang": "en"
   },
   {
-   "start": 493.88,
-   "end": 497.86,
+   "start": 494.48,
+   "end": 497.96,
    "text": "Спросите, где восточная 52-я улица?",
    "lang": "ru"
   },
   {
-   "start": 501.74,
-   "end": 503.82,
+   "start": 502.32,
+   "end": 504.06,
    "text": "Where is East 52nd Street?",
-   "lang": "ru"
-  },
-  {
-   "start": 503.82,
-   "end": 504.0,
-   "text": "Street.",
    "lang": "en"
   },
   {
-   "start": 508.36,
-   "end": 511.68,
+   "start": 508.4,
+   "end": 511.74,
    "text": "Слушайте, как ответить «Я не знаю»?",
    "lang": "ru"
   },
   {
-   "start": 511.94,
-   "end": 512.76,
+   "start": 512.18,
+   "end": 512.92,
    "text": "I don't know.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 513.56,
-   "end": 515.3,
+   "start": 513.68,
+   "end": 515.34,
    "text": "Повторяйте вслед за диктором.",
    "lang": "ru"
   },
   {
-   "start": 515.6,
-   "end": 516.8,
+   "start": 516.22,
+   "end": 517.0,
    "text": "I don't know.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 519.46,
-   "end": 520.08,
+   "start": 519.98,
+   "end": 520.48,
    "text": "No.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 522.1,
-   "end": 522.72,
+   "start": 522.62,
+   "end": 523.08,
    "text": "No.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 524.84,
-   "end": 525.62,
+   "start": 525.22,
+   "end": 525.88,
    "text": "Don't know.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 527.86,
-   "end": 529.14,
+   "start": 528.52,
+   "end": 529.38,
    "text": "I don't know.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 532.28,
-   "end": 539.34,
+   "start": 532.32,
+   "end": 539.68,
    "text": "Заключительный звук в слове don't почти исчезает, и слова практически сливаются в одно.",
    "lang": "ru"
   },
   {
-   "start": 539.94,
-   "end": 544.78,
+   "start": 540.28,
+   "end": 545.02,
    "text": "Повторяйте вслед за диктором, стараясь точно копировать его произношение.",
    "lang": "ru"
   },
   {
-   "start": 545.18,
-   "end": 546.18,
+   "start": 545.66,
+   "end": 546.4,
    "text": "I don't know.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 548.46,
-   "end": 549.86,
+   "start": 549.3,
+   "end": 550.1,
    "text": "I don't know.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 552.16,
-   "end": 554.92,
+   "start": 553.0,
+   "end": 555.2,
    "text": "А как сказать я знаю?",
    "lang": "ru"
   },
   {
-   "start": 557.86,
-   "end": 558.24,
-   "text": "I know.",
-   "lang": "ru"
-  },
-  {
-   "start": 561.24,
-   "end": 561.48,
+   "start": 557.88,
+   "end": 558.56,
    "text": "I know.",
    "lang": "en"
   },
   {
-   "start": 564.34,
-   "end": 568.14,
+   "start": 561.2,
+   "end": 561.88,
+   "text": "I know.",
+   "lang": "en"
+  },
+  {
+   "start": 564.56,
+   "end": 568.3,
    "text": "Попробуйте вежливо спросить, где Парковая улица.",
    "lang": "ru"
   },
   {
-   "start": 572.04,
-   "end": 573.98,
+   "start": 572.66,
+   "end": 574.3,
    "text": "Where is Park Street, please?",
-   "lang": "ru"
-  },
-  {
-   "start": 573.98,
-   "end": 574.24,
-   "text": "Please?",
    "lang": "en"
   },
   {
-   "start": 578.52,
-   "end": 580.48,
+   "start": 578.68,
+   "end": 580.76,
    "text": "Отвечайте. Я не знаю.",
    "lang": "ru"
   },
   {
-   "start": 582.9,
-   "end": 584.04,
-   "text": "I don't know.",
-   "lang": "ru"
-  },
-  {
-   "start": 586.36,
-   "end": 587.46,
+   "start": 583.52,
+   "end": 584.28,
    "text": "I don't know.",
    "lang": "en"
   },
   {
-   "start": 590.32,
-   "end": 592.9,
+   "start": 587.06,
+   "end": 587.86,
+   "text": "I don't know.",
+   "lang": "en"
+  },
+  {
+   "start": 590.64,
+   "end": 593.22,
    "text": "Скажите, а, я знаю.",
    "lang": "ru"
   },
   {
-   "start": 596.08,
-   "end": 596.7,
-   "text": "I know.",
-   "lang": "en"
-  },
-  {
-   "start": 596.7,
-   "end": 597.44,
+   "start": 596.62,
+   "end": 597.6,
    "text": "Ah, I know.",
    "lang": "en"
   },
   {
-   "start": 600.54,
-   "end": 601.9,
+   "start": 600.98,
+   "end": 602.08,
    "text": "Ah, I know.",
    "lang": "en"
   },
   {
-   "start": 605.16,
-   "end": 607.02,
+   "start": 605.48,
+   "end": 607.22,
    "text": "Скажите, это там?",
    "lang": "ru"
   },
   {
-   "start": 609.78,
-   "end": 610.86,
+   "start": 610.18,
+   "end": 611.14,
    "text": "It's over there.",
    "lang": "en"
   },
   {
-   "start": 614.04,
-   "end": 615.24,
+   "start": 614.1,
+   "end": 615.72,
    "text": "Скажите спасибо.",
    "lang": "ru"
   },
   {
-   "start": 617.88,
-   "end": 618.34,
+   "start": 618.02,
+   "end": 618.48,
    "text": "Thank you.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 620.72,
-   "end": 623.1,
+   "start": 620.78,
+   "end": 623.44,
    "text": "Что она скажет в ответ на ваше спасибо?",
    "lang": "ru"
   },
   {
-   "start": 625.4,
-   "end": 626.66,
-   "text": "You're welcome.",
-   "lang": "ru"
-  },
-  {
-   "start": 629.14,
-   "end": 630.04,
+   "start": 626.22,
+   "end": 626.86,
    "text": "You're welcome.",
    "lang": "en"
   },
   {
-   "start": 632.74,
-   "end": 634.74,
+   "start": 629.66,
+   "end": 630.28,
+   "text": "You're welcome.",
+   "lang": "en"
+  },
+  {
+   "start": 633.06,
+   "end": 634.98,
    "text": "Скажите, я знаю.",
    "lang": "ru"
   },
   {
-   "start": 637.24,
-   "end": 637.62,
+   "start": 637.32,
+   "end": 637.9,
    "text": "I know.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 640.28,
-   "end": 642.84,
+   "start": 640.22,
+   "end": 643.3,
    "text": "Сейчас попробуйте сказать, вы знаете.",
    "lang": "ru"
   },
   {
-   "start": 644.68,
-   "end": 646.02,
-   "text": "You know.",
-   "lang": "ru"
-  },
-  {
-   "start": 647.9,
-   "end": 648.98,
+   "start": 645.64,
+   "end": 646.28,
    "text": "You know.",
    "lang": "en"
   },
   {
-   "start": 651.12,
-   "end": 653.44,
+   "start": 648.6,
+   "end": 649.26,
+   "text": "You know.",
+   "lang": "en"
+  },
+  {
+   "start": 651.58,
+   "end": 653.7,
    "text": "Спросите, вы понимаете?",
    "lang": "ru"
   },
   {
-   "start": 656.3,
-   "end": 658.0,
+   "start": 657.32,
+   "end": 658.44,
    "text": "Do you understand?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 660.96,
-   "end": 664.82,
+   "start": 662.06,
+   "end": 665.18,
    "text": "А сейчас попробуйте спросить, вы знаете?",
    "lang": "ru"
   },
   {
-   "start": 666.7,
-   "end": 668.22,
+   "start": 667.78,
+   "end": 668.44,
    "text": "Do you know?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 669.96,
-   "end": 671.44,
+   "start": 671.04,
+   "end": 671.68,
    "text": "Do you know?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 674.12,
-   "end": 677.06,
+   "start": 674.28,
+   "end": 677.3,
    "text": "Сейчас скажите. Нет, я не знаю.",
    "lang": "ru"
   },
   {
-   "start": 680.7,
-   "end": 682.18,
+   "start": 681.14,
+   "end": 682.36,
    "text": "No, I don't know.",
    "lang": "en"
   },
   {
-   "start": 685.82,
-   "end": 687.38,
+   "start": 686.22,
+   "end": 687.58,
    "text": "No, I don't know.",
    "lang": "en"
   },
   {
-   "start": 691.4,
-   "end": 692.98,
+   "start": 691.44,
+   "end": 693.18,
    "text": "Скажите. Это не там.",
    "lang": "ru"
   },
   {
-   "start": 696.56,
-   "end": 697.94,
+   "start": 696.96,
+   "end": 698.28,
    "text": "It's not over there.",
    "lang": "en"
   },
   {
-   "start": 702.0,
-   "end": 702.9,
+   "start": 702.08,
+   "end": 703.48,
    "text": "Скажите. Спасибо.",
    "lang": "ru"
   },
   {
-   "start": 705.32,
-   "end": 706.04,
+   "start": 705.76,
+   "end": 706.2,
    "text": "Thank you.",
    "lang": "en"
   },
   {
-   "start": 708.08,
-   "end": 708.64,
+   "start": 708.5,
+   "end": 709.04,
    "text": "Thanks.",
    "lang": "en"
   },
   {
-   "start": 709.94,
-   "end": 712.02,
+   "start": 711.38,
+   "end": 712.12,
    "text": "На здоровье.",
    "lang": "ru"
   },
   {
-   "start": 714.52,
-   "end": 715.42,
+   "start": 715.04,
+   "end": 715.64,
    "text": "You're welcome.",
    "lang": "en"
   },
   {
-   "start": 718.04,
-   "end": 718.94,
+   "start": 718.54,
+   "end": 719.18,
    "text": "You're welcome.",
    "lang": "en"
   },
   {
-   "start": 721.08,
-   "end": 726.18,
+   "start": 722.1,
+   "end": 726.34,
    "text": "А сейчас мы поучимся, как по-английски попросить что-нибудь.",
    "lang": "ru"
   },
   {
-   "start": 726.86,
-   "end": 729.98,
+   "start": 726.82,
+   "end": 730.04,
    "text": "Вначале нам нужно выучить выражение «я хочу».",
    "lang": "ru"
   },
   {
-   "start": 729.98,
-   "end": 732.14,
+   "start": 730.52,
+   "end": 732.22,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 734.04,
-   "end": 735.96,
-   "text": "Слушайте и повторяйте.",
-   "lang": "ru"
-  },
-  {
-   "start": 736.52,
-   "end": 737.18,
-   "text": "I want.",
-   "lang": "ru"
-  },
-  {
-   "start": 738.84,
-   "end": 746.46,
-   "text": "want want want I want",
+   "start": 732.7,
+   "end": 733.72,
+   "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 748.5,
-   "end": 751.46,
+   "start": 734.42,
+   "end": 736.08,
+   "text": "Слушайте и повторяйте.",
+   "lang": "ru"
+  },
+  {
+   "start": 736.78,
+   "end": 737.46,
+   "text": "I want.",
+   "lang": "en"
+  },
+  {
+   "start": 740.2,
+   "end": 740.74,
+   "text": "Want.",
+   "lang": "en"
+  },
+  {
+   "start": 743.18,
+   "end": 743.74,
+   "text": "Want.",
+   "lang": "en"
+  },
+  {
+   "start": 746.12,
+   "end": 746.84,
+   "text": "I want.",
+   "lang": "en"
+  },
+  {
+   "start": 749.38,
+   "end": 751.34,
    "text": "Скажите «Я хочу».",
    "lang": "ru"
   },
   {
-   "start": 753.72,
-   "end": 754.44,
+   "start": 754.04,
+   "end": 754.78,
    "text": "I want.",
    "lang": "en"
   },
   {
-   "start": 755.12,
-   "end": 759.54,
+   "start": 757.48,
+   "end": 759.68,
    "text": "Как сказать «Вы хотите»?",
    "lang": "ru"
   },
   {
-   "start": 761.52,
-   "end": 762.66,
+   "start": 762.22,
+   "end": 762.92,
    "text": "You want.",
    "lang": "en"
   },
   {
-   "start": 764.86,
-   "end": 765.96,
+   "start": 765.48,
+   "end": 766.18,
    "text": "You want.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 768.56,
-   "end": 770.42,
+   "start": 768.72,
+   "end": 770.74,
    "text": "Скажите, я хочу.",
    "lang": "ru"
   },
   {
-   "start": 772.88,
-   "end": 773.9,
+   "start": 773.5,
+   "end": 774.26,
    "text": "I want.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 776.82,
-   "end": 778.62,
+   "start": 777.0,
+   "end": 778.96,
    "text": "Скажите, я знаю.",
    "lang": "ru"
   },
   {
-   "start": 780.74,
-   "end": 781.66,
+   "start": 781.32,
+   "end": 781.94,
    "text": "I know.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 784.06,
-   "end": 786.0,
+   "start": 784.3,
+   "end": 786.3,
    "text": "Скажите, я не знаю.",
    "lang": "ru"
   },
   {
-   "start": 789.02,
-   "end": 790.3,
+   "start": 789.62,
+   "end": 790.58,
    "text": "I don't know.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 792.68,
-   "end": 797.08,
+   "start": 793.9,
+   "end": 796.96,
    "text": "Сейчас попробуйте сказать «Я не хочу».",
    "lang": "ru"
   },
   {
-   "start": 798.96,
-   "end": 805.18,
-   "text": "I don't want I don't want",
+   "start": 800.24,
+   "end": 801.24,
+   "text": "I don't want.",
    "lang": "en"
   },
   {
-   "start": 806.3,
-   "end": 810.7,
+   "start": 804.48,
+   "end": 805.52,
+   "text": "I don't want.",
+   "lang": "en"
+  },
+  {
+   "start": 808.76,
+   "end": 810.82,
    "text": "Как сказать «Вы хотите»?",
    "lang": "ru"
   },
   {
-   "start": 812.54,
-   "end": 814.26,
+   "start": 813.78,
+   "end": 814.6,
    "text": "you want",
    "lang": "en"
   },
   {
-   "start": 816.3,
-   "end": 819.62,
+   "start": 817.56,
+   "end": 819.78,
    "text": "Как спросить «Вы хотите»?",
    "lang": "ru"
   },
   {
-   "start": 821.92,
-   "end": 823.12,
-   "text": "Do you want?",
-   "lang": "ru"
-  },
-  {
-   "start": 825.62,
-   "end": 826.7,
+   "start": 822.6,
+   "end": 823.36,
    "text": "Do you want?",
    "lang": "en"
   },
   {
-   "start": 829.92,
-   "end": 834.52,
+   "start": 826.18,
+   "end": 826.96,
+   "text": "Do you want?",
+   "lang": "en"
+  },
+  {
+   "start": 829.78,
+   "end": 834.72,
    "text": "Вообще, спрашивая о чем-то, принято делать это более вежливо,",
    "lang": "ru"
   },
   {
-   "start": 834.62,
-   "end": 843.18,
+   "start": 835.2,
+   "end": 843.58,
    "text": "поэтому вам в подобных случаях гораздо чаще придется говорить, что вы хотели бы, чем вы хотите.",
    "lang": "ru"
   },
   {
-   "start": 843.98,
-   "end": 846.04,
+   "start": 844.18,
+   "end": 846.1,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 846.72,
-   "end": 847.32,
+   "start": 846.74,
+   "end": 847.54,
    "text": "You would like.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 847.32,
-   "end": 847.52,
+   "start": 850.2,
+   "end": 850.62,
    "text": "Like.",
    "lang": "en"
   },
   {
-   "start": 849.82,
-   "end": 850.3,
+   "start": 852.64,
+   "end": 853.1,
    "text": "Like.",
    "lang": "en"
   },
   {
-   "start": 851.02,
-   "end": 861.18,
-   "text": "Like. Would. Would like. You would like.",
-   "lang": "ru"
+   "start": 855.14,
+   "end": 855.56,
+   "text": "Wood",
+   "lang": "en"
   },
   {
-   "start": 864.3,
+   "start": 857.52,
+   "end": 858.12,
+   "text": "Would like.",
+   "lang": "en"
+  },
+  {
+   "start": 860.52,
+   "end": 861.38,
+   "text": "You would like.",
+   "lang": "en"
+  },
+  {
+   "start": 864.24,
    "end": 866.5,
    "text": "Скажите, вы хотели бы...",
    "lang": "ru"
   },
   {
-   "start": 868.1,
-   "end": 870.24,
+   "start": 869.26,
+   "end": 870.12,
    "text": "You would like...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 871.68,
+   "start": 872.88,
    "end": 873.74,
    "text": "You would like...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 875.2,
-   "end": 880.08,
+   "start": 876.5,
+   "end": 880.16,
    "text": "Вы хотели бы поесть. Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 880.12,
-   "end": 881.1,
+   "start": 880.58,
+   "end": 881.14,
    "text": "Поесть",
    "lang": "ru"
   },
   {
-   "start": 881.1,
-   "end": 882.14,
+   "start": 881.78,
+   "end": 882.36,
    "text": "To eat.",
    "lang": "en"
   },
   {
-   "start": 884.18,
-   "end": 884.78,
+   "start": 884.64,
+   "end": 885.02,
    "text": "Eat.",
    "lang": "en"
   },
   {
-   "start": 886.54,
-   "end": 887.14,
+   "start": 887.0,
+   "end": 887.4,
    "text": "Eat.",
    "lang": "en"
   },
   {
-   "start": 888.74,
-   "end": 889.34,
-   "text": "To.",
+   "start": 889.32,
+   "end": 889.74,
+   "text": "2.",
    "lang": "en"
   },
   {
-   "start": 891.04,
-   "end": 891.96,
+   "start": 891.66,
+   "end": 892.24,
    "text": "To eat.",
    "lang": "en"
   },
   {
-   "start": 893.76,
-   "end": 896.18,
+   "start": 894.54,
+   "end": 896.1,
    "text": "Скажите «поесть».",
    "lang": "ru"
   },
   {
-   "start": 897.62,
-   "end": 899.02,
-   "text": "Поесть",
-   "lang": "ru"
+   "start": 898.62,
+   "end": 899.22,
+   "text": "to eat.",
+   "lang": "en"
   },
   {
-   "start": 900.88,
-   "end": 904.88,
+   "start": 901.74,
+   "end": 904.74,
    "text": "Попробуйте сказать «Вы хотели бы поесть».",
    "lang": "ru"
   },
   {
-   "start": 907.78,
-   "end": 908.9,
+   "start": 908.08,
+   "end": 909.08,
    "text": "You would like to eat.",
    "lang": "en"
   },
   {
-   "start": 910.3,
-   "end": 916.34,
+   "start": 912.42,
+   "end": 916.4,
    "text": "Вот как сказать «Вы хотели бы что-нибудь поесть».",
    "lang": "ru"
   },
   {
-   "start": 916.34,
-   "end": 917.64,
+   "start": 916.86,
+   "end": 917.9,
    "text": "Только слушайте.",
    "lang": "ru"
   },
   {
-   "start": 920.5,
-   "end": 923.02,
+   "start": 918.64,
+   "end": 920.5,
+   "text": "You would like to have something to eat.",
+   "lang": "en"
+  },
+  {
+   "start": 921.24,
+   "end": 923.1,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 923.04,
-   "end": 924.06,
+   "start": 923.52,
+   "end": 924.34,
    "text": "Что-нибудь.",
    "lang": "ru"
   },
   {
-   "start": 924.06,
-   "end": 925.14,
+   "start": 925.1,
+   "end": 925.82,
    "text": "Something.",
    "lang": "en"
   },
   {
-   "start": 927.06,
-   "end": 928.46,
+   "start": 928.3,
+   "end": 928.82,
    "text": "Thing.",
    "lang": "en"
   },
   {
-   "start": 929.74,
-   "end": 942.24,
-   "text": "Thing. Some. Some. Something. Something.",
-   "lang": "ru"
+   "start": 930.94,
+   "end": 931.44,
+   "text": "Sing.",
+   "lang": "en"
+  },
+  {
+   "start": 933.44,
+   "end": 934.0,
+   "text": "Some.",
+   "lang": "en"
+  },
+  {
+   "start": 936.1,
+   "end": 936.68,
+   "text": "Some.",
+   "lang": "en"
+  },
+  {
+   "start": 938.84,
+   "end": 939.54,
+   "text": "Something.",
+   "lang": "en"
+  },
+  {
+   "start": 942.0,
+   "end": 942.72,
+   "text": "Something.",
+   "lang": "en"
   },
   {
    "start": 945.34,
-   "end": 947.78,
+   "end": 947.8,
    "text": "Скажите еще раз «что-нибудь».",
    "lang": "ru"
   },
   {
-   "start": 949.28,
-   "end": 950.68,
+   "start": 950.32,
+   "end": 951.0,
    "text": "Something.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 953.58,
-   "end": 955.96,
+   "start": 953.54,
+   "end": 955.98,
    "text": "Скажите «что-нибудь поесть».",
    "lang": "ru"
   },
   {
-   "start": 959.2,
-   "end": 960.38,
+   "start": 959.48,
+   "end": 960.6,
    "text": "Something to eat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 964.0,
-   "end": 965.68,
+   "start": 964.1,
+   "end": 965.8,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 965.9,
-   "end": 968.26,
+   "start": 966.36,
+   "end": 968.46,
    "text": "Вы хотели бы что-нибудь поесть.",
    "lang": "ru"
   },
   {
-   "start": 968.7,
-   "end": 970.7,
-   "text": "You would like to have something to eat.",
-   "lang": "ru"
-  },
-  {
-   "start": 975.14,
-   "end": 975.72,
-   "text": "Have.",
-   "lang": "ru"
-  },
-  {
-   "start": 977.64,
-   "end": 978.58,
-   "text": "To have.",
-   "lang": "ru"
-  },
-  {
-   "start": 980.88,
-   "end": 981.7,
-   "text": "To have.",
-   "lang": "ru"
-  },
-  {
-   "start": 984.04,
-   "end": 985.64,
-   "text": "To have something to eat.",
-   "lang": "ru"
-  },
-  {
-   "start": 988.98,
-   "end": 990.94,
+   "start": 969.22,
+   "end": 970.9,
    "text": "You would like to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 996.82,
-   "end": 999.64,
+   "start": 975.58,
+   "end": 975.98,
+   "text": "Have.",
+   "lang": "en"
+  },
+  {
+   "start": 978.18,
+   "end": 978.88,
+   "text": "To have.",
+   "lang": "en"
+  },
+  {
+   "start": 981.38,
+   "end": 981.98,
+   "text": "To have.",
+   "lang": "en"
+  },
+  {
+   "start": 984.58,
+   "end": 985.86,
+   "text": "To have something to eat.",
+   "lang": "en"
+  },
+  {
+   "start": 989.4,
+   "end": 991.14,
+   "text": "You would like to have something to eat.",
+   "lang": "en"
+  },
+  {
+   "start": 996.0,
+   "end": 999.82,
    "text": "Вы бы хотели что-нибудь поесть?",
    "lang": "ru"
   },
   {
-   "start": 1000.24,
-   "end": 1006.32,
-   "text": "Вы бы хотели что-нибудь поесть?",
-   "lang": "ru"
+   "start": 1004.72,
+   "end": 1006.52,
+   "text": "You would like to have something to eat.",
+   "lang": "en"
   },
   {
-   "start": 1007.38,
-   "end": 1013.7,
+   "start": 1011.42,
+   "end": 1013.78,
    "text": "Сейчас слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 1014.32,
-   "end": 1015.42,
+   "start": 1014.38,
+   "end": 1015.36,
    "text": "Вы хотели бы...",
    "lang": "ru"
   },
   {
-   "start": 1015.42,
-   "end": 1016.62,
-   "text": "Would you like?",
-   "lang": "ru"
-  },
-  {
-   "start": 1019.22,
-   "end": 1020.14,
+   "start": 1016.08,
+   "end": 1016.86,
    "text": "Would you like?",
    "lang": "en"
   },
   {
-   "start": 1022.84,
-   "end": 1026.22,
+   "start": 1019.68,
+   "end": 1020.38,
+   "text": "Would you like?",
+   "lang": "en"
+  },
+  {
+   "start": 1022.98,
+   "end": 1026.56,
    "text": "Обратите внимание на вопросительный порядок слов.",
    "lang": "ru"
   },
   {
-   "start": 1027.24,
-   "end": 1028.36,
+   "start": 1027.32,
+   "end": 1028.42,
    "text": "Попробуйте спросить.",
    "lang": "ru"
   },
   {
-   "start": 1028.54,
-   "end": 1030.8,
+   "start": 1029.0,
+   "end": 1030.98,
    "text": "Вы хотели бы что-нибудь поесть?",
    "lang": "ru"
   },
   {
-   "start": 1035.84,
-   "end": 1037.74,
+   "start": 1036.36,
+   "end": 1037.94,
    "text": "Would you like to have something to eat?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1042.74,
-   "end": 1044.68,
+   "start": 1043.3,
+   "end": 1044.84,
    "text": "Would you like to have something to eat?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1049.3,
-   "end": 1056.66,
+   "start": 1050.22,
+   "end": 1056.8,
    "text": "В быстрой речи звуки в соседних словах часто сливаются, образуя новые сочетания.",
    "lang": "ru"
   },
   {
-   "start": 1057.3,
-   "end": 1065.68,
+   "start": 1057.32,
+   "end": 1065.74,
    "text": "Так, в сочетании «would you» звук «я» в начале второго слова произносится как «ja».",
    "lang": "ru"
   },
   {
-   "start": 1066.26,
-   "end": 1071.04,
+   "start": 1066.36,
+   "end": 1071.24,
    "text": "Повторяйте вслед за диктором, стараясь точно копировать его произношение.",
    "lang": "ru"
   },
   {
-   "start": 1071.58,
-   "end": 1073.3,
+   "start": 1072.02,
+   "end": 1073.46,
    "text": "Would you like to have something to eat?",
    "lang": "en"
   },
   {
-   "start": 1077.34,
-   "end": 1077.88,
+   "start": 1077.6,
+   "end": 1078.1,
    "text": "Would you?",
    "lang": "en"
   },
   {
-   "start": 1080.1,
-   "end": 1081.78,
+   "start": 1080.52,
+   "end": 1081.94,
    "text": "Would you like to have something to eat?",
    "lang": "en"
   },
   {
-   "start": 1084.9,
-   "end": 1090.14,
+   "start": 1086.44,
+   "end": 1090.3,
    "text": "Вы хотите сказать ему, что вы хотели бы что-нибудь поесть?",
    "lang": "ru"
   },
   {
-   "start": 1090.9,
-   "end": 1093.9,
+   "start": 1090.92,
+   "end": 1093.66,
    "text": "Попробуйте сказать «Я хотела бы».",
    "lang": "ru"
   },
   {
-   "start": 1095.62,
-   "end": 1097.12,
+   "start": 1096.48,
+   "end": 1097.24,
    "text": "I would like.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1099.92,
-   "end": 1100.48,
+   "start": 1100.06,
+   "end": 1100.68,
    "text": "Would like.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1102.54,
-   "end": 1112.96,
+   "start": 1103.0,
+   "end": 1113.04,
    "text": "Обратите внимание на разницу между «я хочу» прямым требованием и «я хотела бы» более вежливым способом попросить о чем-то.",
    "lang": "ru"
   },
   {
-   "start": 1113.24,
-   "end": 1115.34,
+   "start": 1113.64,
+   "end": 1115.44,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 1115.66,
-   "end": 1117.58,
+   "start": 1116.02,
+   "end": 1117.78,
    "text": "I want. I would like.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1122.36,
-   "end": 1123.92,
+   "start": 1122.86,
+   "end": 1124.12,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 1124.66,
-   "end": 1125.46,
+   "start": 1124.58,
+   "end": 1125.68,
    "text": "Я хотела бы.",
    "lang": "ru"
   },
   {
-   "start": 1128.12,
-   "end": 1129.16,
+   "start": 1128.64,
+   "end": 1129.42,
    "text": "I would like.",
    "lang": "en"
   },
   {
-   "start": 1132.04,
-   "end": 1133.86,
+   "start": 1132.36,
+   "end": 1134.24,
    "text": "Скажите, я хочу.",
    "lang": "ru"
   },
   {
-   "start": 1133.86,
-   "end": 1137.56,
+   "start": 1137.22,
+   "end": 1137.86,
    "text": "you I want",
    "lang": "en"
   },
   {
-   "start": 1140.44,
-   "end": 1142.28,
+   "start": 1140.86,
+   "end": 1142.62,
    "text": "Скажите, вы хотите.",
    "lang": "ru"
   },
   {
-   "start": 1144.56,
-   "end": 1145.88,
+   "start": 1145.44,
+   "end": 1146.14,
    "text": "You want.",
    "lang": "en"
   },
   {
-   "start": 1148.42,
-   "end": 1151.54,
+   "start": 1148.82,
+   "end": 1151.72,
    "text": "Скажите, я хотела бы поесть.",
    "lang": "ru"
   },
   {
-   "start": 1154.5,
-   "end": 1155.66,
+   "start": 1154.86,
+   "end": 1155.84,
    "text": "I would like to eat.",
    "lang": "en"
   },
   {
-   "start": 1158.6,
-   "end": 1159.84,
+   "start": 1158.98,
+   "end": 1160.02,
    "text": "I would like to eat.",
    "lang": "en"
   },
   {
-   "start": 1162.46,
-   "end": 1166.84,
+   "start": 1163.16,
+   "end": 1167.02,
    "text": "Сейчас скажите, я хотела бы что-нибудь поесть.",
    "lang": "ru"
   },
   {
-   "start": 1171.76,
-   "end": 1173.9,
+   "start": 1172.18,
+   "end": 1174.08,
    "text": "I would like to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 1178.76,
-   "end": 1181.06,
+   "start": 1179.24,
+   "end": 1181.24,
    "text": "I would like to have something to eat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1186.42,
-   "end": 1189.76,
+   "end": 1189.84,
    "text": "Спросите меня, хотел ли бы я что-нибудь поесть?",
    "lang": "ru"
   },
   {
-   "start": 1193.96,
-   "end": 1195.7,
+   "start": 1194.4,
+   "end": 1195.84,
    "text": "Would you like to have something to eat?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1199.9,
-   "end": 1201.8,
+   "start": 1200.4,
+   "end": 1201.96,
    "text": "Would you like to have something to eat?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1205.56,
-   "end": 1209.04,
+   "start": 1206.52,
+   "end": 1209.2,
    "text": "Да, я хотела бы что-нибудь поесть.",
    "lang": "ru"
   },
   {
-   "start": 1214.68,
-   "end": 1217.04,
+   "start": 1215.0,
+   "end": 1217.24,
    "text": "Yes, I would like to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 1221.28,
-   "end": 1228.12,
+   "start": 1223.04,
+   "end": 1228.36,
    "text": "А вот как сказать «Я хотела бы что-нибудь выпить». Только слушайте.",
    "lang": "ru"
   },
   {
-   "start": 1228.88,
-   "end": 1230.66,
+   "start": 1229.28,
+   "end": 1230.94,
    "text": "I would like to have something to drink.",
    "lang": "en"
   },
@@ -1614,584 +1723,608 @@
    "lang": "ru"
   },
   {
-   "start": 1234.34,
-   "end": 1235.18,
+   "start": 1234.82,
+   "end": 1235.42,
    "text": "To drink.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1236.9,
-   "end": 1237.78,
+   "start": 1237.64,
+   "end": 1238.1,
    "text": "Drink.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1239.34,
-   "end": 1240.22,
+   "start": 1240.14,
+   "end": 1240.58,
    "text": "Drink.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1241.72,
-   "end": 1242.94,
+   "start": 1242.62,
+   "end": 1243.26,
    "text": "To drink.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1245.4,
-   "end": 1248.1,
+   "start": 1245.7,
+   "end": 1248.2,
    "text": "Скажите, я хотела бы выпить.",
    "lang": "ru"
   },
   {
-   "start": 1250.86,
-   "end": 1252.54,
+   "start": 1251.7,
+   "end": 1252.8,
    "text": "I would like to drink.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1255.5,
-   "end": 1258.12,
+   "start": 1256.3,
+   "end": 1258.24,
    "text": "Я хотела бы что-нибудь выпить.",
    "lang": "ru"
   },
   {
-   "start": 1262.86,
-   "end": 1265.04,
-   "text": "I would like to have something to drink.",
-   "lang": "ru"
-  },
-  {
-   "start": 1269.94,
-   "end": 1271.88,
+   "start": 1263.4,
+   "end": 1265.24,
    "text": "I would like to have something to drink.",
    "lang": "en"
   },
   {
-   "start": 1277.12,
-   "end": 1278.8,
+   "start": 1267.24,
+   "end": 1268.66,
+   "text": "Thank you.",
+   "lang": "en"
+  },
+  {
+   "start": 1270.4,
+   "end": 1272.1,
+   "text": "I would like to have something to drink.",
+   "lang": "en"
+  },
+  {
+   "start": 1277.24,
+   "end": 1278.86,
    "text": "Сейчас попробуйте спросить.",
    "lang": "ru"
   },
   {
-   "start": 1278.84,
-   "end": 1280.94,
+   "start": 1279.28,
+   "end": 1281.02,
    "text": "Вы хотели бы что-нибудь выпить?",
    "lang": "ru"
   },
   {
-   "start": 1285.36,
-   "end": 1287.32,
+   "start": 1285.86,
+   "end": 1287.52,
    "text": "Would you like to have something to drink?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1291.8,
-   "end": 1294.66,
+   "start": 1292.34,
+   "end": 1294.78,
    "text": "Как ей сказать «я не знаю»?",
    "lang": "ru"
   },
   {
-   "start": 1297.24,
-   "end": 1298.28,
+   "start": 1297.76,
+   "end": 1298.52,
    "text": "I don't know.",
    "lang": "en"
   },
   {
-   "start": 1301.62,
-   "end": 1304.8,
+   "start": 1301.52,
+   "end": 1304.84,
    "text": "Скажите, я хотела бы что-нибудь поесть.",
    "lang": "ru"
   },
   {
-   "start": 1309.62,
-   "end": 1311.64,
+   "start": 1310.02,
+   "end": 1311.86,
    "text": "I would like to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 1316.82,
-   "end": 1320.46,
+   "start": 1317.04,
+   "end": 1320.58,
    "text": "Спросите ее, хотела ли бы она что-нибудь выпить.",
    "lang": "ru"
   },
   {
-   "start": 1325.36,
-   "end": 1327.06,
+   "start": 1325.78,
+   "end": 1327.26,
    "text": "Would you like to have something to drink?",
    "lang": "en"
   },
   {
-   "start": 1332.0,
-   "end": 1333.86,
+   "start": 1332.44,
+   "end": 1334.1,
    "text": "Would you like to have something to drink?",
    "lang": "en"
   },
   {
-   "start": 1339.14,
-   "end": 1340.72,
+   "start": 1339.28,
+   "end": 1341.08,
    "text": "Скажите, нет, спасибо.",
    "lang": "ru"
   },
   {
-   "start": 1343.58,
-   "end": 1344.64,
+   "start": 1344.0,
+   "end": 1344.76,
    "text": "No, thank you.",
    "lang": "en"
   },
   {
-   "start": 1347.26,
-   "end": 1348.12,
+   "start": 1347.66,
+   "end": 1348.5,
    "text": "No, thanks.",
    "lang": "en"
   },
   {
-   "start": 1349.98,
-   "end": 1355.18,
+   "start": 1351.22,
+   "end": 1355.16,
    "text": "Как ей сказать «Но я хотела бы что-нибудь поесть»?",
    "lang": "ru"
   },
   {
-   "start": 1360.0,
-   "end": 1362.1,
+   "start": 1360.36,
+   "end": 1362.28,
    "text": "but I would like to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 1367.32,
-   "end": 1370.28,
+   "start": 1367.48,
+   "end": 1370.38,
    "text": "Спросите, вы хотели бы что-нибудь выпить?",
    "lang": "ru"
   },
   {
-   "start": 1374.22,
-   "end": 1375.88,
+   "start": 1374.58,
+   "end": 1376.1,
    "text": "Would you like to have something to drink?",
    "lang": "en"
   },
   {
-   "start": 1380.2,
-   "end": 1384.66,
+   "start": 1380.28,
+   "end": 1384.88,
    "text": "Скажите, нет, спасибо, но я хотела бы что-нибудь поесть.",
    "lang": "ru"
   },
   {
-   "start": 1390.84,
-   "end": 1393.54,
+   "start": 1391.18,
+   "end": 1393.72,
    "text": "No, thank you, but I would like to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 1399.68,
-   "end": 1402.66,
+   "start": 1400.04,
+   "end": 1402.84,
    "text": "No, thanks, but I would like to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 1406.86,
-   "end": 1411.2,
+   "start": 1409.24,
+   "end": 1411.32,
    "text": "Как сказать «я хочу»?",
    "lang": "ru"
   },
   {
-   "start": 1413.36,
-   "end": 1418.46,
+   "start": 1413.94,
+   "end": 1414.68,
+   "text": "I want.",
+   "lang": "en"
+  },
+  {
+   "start": 1417.28,
+   "end": 1418.62,
    "text": "Я не хочу поесть.",
    "lang": "ru"
   },
   {
-   "start": 1421.82,
-   "end": 1423.38,
+   "start": 1422.24,
+   "end": 1423.58,
    "text": "I don't want to eat.",
    "lang": "en"
   },
   {
-   "start": 1427.04,
-   "end": 1430.12,
+   "start": 1427.2,
+   "end": 1430.22,
    "text": "Скажите, я хотел бы что-нибудь выпить.",
    "lang": "ru"
   },
   {
-   "start": 1434.66,
-   "end": 1436.66,
+   "start": 1435.14,
+   "end": 1436.88,
    "text": "I would like to have something to drink.",
    "lang": "en"
   },
   {
-   "start": 1441.3,
-   "end": 1443.38,
+   "start": 1441.8,
+   "end": 1443.64,
    "text": "I would like to have something to drink.",
    "lang": "en"
   },
   {
-   "start": 1446.36,
-   "end": 1451.52,
+   "start": 1448.26,
+   "end": 1451.66,
    "text": "Вы помните, как поздороваться с женщиной по-английски?",
    "lang": "ru"
   },
   {
-   "start": 1453.8,
-   "end": 1454.96,
+   "start": 1454.36,
+   "end": 1455.04,
    "text": "hello ma'am",
    "lang": "en"
   },
   {
-   "start": 1457.16,
-   "end": 1458.44,
+   "start": 1457.72,
+   "end": 1458.54,
    "text": "hello ma'am",
    "lang": "en"
   },
   {
-   "start": 1460.56,
-   "end": 1463.32,
+   "start": 1461.22,
+   "end": 1463.6,
    "text": "Спросите, как вы поживаете?",
    "lang": "ru"
   },
   {
-   "start": 1465.56,
-   "end": 1466.54,
+   "start": 1466.08,
+   "end": 1466.74,
    "text": "How are you?",
    "lang": "en"
   },
   {
-   "start": 1468.76,
-   "end": 1469.64,
+   "start": 1469.18,
+   "end": 1469.82,
    "text": "How are you?",
    "lang": "en"
   },
   {
-   "start": 1471.74,
-   "end": 1474.86,
+   "start": 1472.62,
+   "end": 1475.2,
    "text": "Отвечайте. Прекрасно, спасибо.",
    "lang": "ru"
   },
   {
-   "start": 1478.32,
-   "end": 1479.44,
+   "start": 1478.7,
+   "end": 1479.78,
    "text": "Fine, thanks.",
    "lang": "en"
   },
   {
-   "start": 1482.86,
-   "end": 1484.24,
+   "start": 1483.3,
+   "end": 1484.5,
    "text": "I'm fine, thanks.",
    "lang": "en"
   },
   {
-   "start": 1487.26,
-   "end": 1491.8,
+   "start": 1488.12,
+   "end": 1491.92,
    "text": "Скажите. Восточная 52-я улица.",
    "lang": "ru"
   },
   {
-   "start": 1495.48,
-   "end": 1496.86,
+   "start": 1495.68,
+   "end": 1497.12,
    "text": "East 52nd Street",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1500.78,
-   "end": 1503.32,
+   "start": 1500.86,
+   "end": 1503.46,
    "text": "Спросите вежливо, где эта улица?",
    "lang": "ru"
   },
   {
-   "start": 1507.88,
-   "end": 1510.26,
+   "start": 1508.38,
+   "end": 1510.54,
    "text": "Where is East 52nd Street, please?",
-   "lang": "ru"
-  },
-  {
-   "start": 1514.94,
-   "end": 1517.5,
-   "text": "Where is East 52nd Street, please?",
-   "lang": "ru"
-  },
-  {
-   "start": 1517.5,
-   "end": 1517.7,
-   "text": "Please.",
    "lang": "en"
   },
   {
-   "start": 1522.58,
-   "end": 1524.5,
+   "start": 1515.48,
+   "end": 1517.8,
+   "text": "Where is East 52nd Street, please?",
+   "lang": "en"
+  },
+  {
+   "start": 1522.74,
+   "end": 1524.88,
    "text": "Спросите, вы знаете?",
    "lang": "ru"
   },
   {
-   "start": 1526.66,
-   "end": 1527.88,
+   "start": 1527.48,
+   "end": 1528.12,
    "text": "Do you know?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1530.52,
-   "end": 1532.2,
+   "start": 1530.7,
+   "end": 1532.46,
    "text": "Спросите, это здесь?",
    "lang": "ru"
   },
   {
-   "start": 1534.38,
-   "end": 1535.58,
+   "start": 1535.14,
+   "end": 1535.78,
    "text": "Is it here?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1538.36,
-   "end": 1538.86,
+   "start": 1538.44,
+   "end": 1539.1,
    "text": "Is it here?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1541.12,
-   "end": 1544.88,
+   "start": 1541.76,
+   "end": 1545.06,
    "text": "Она отвечает, это не здесь, это там.",
    "lang": "ru"
   },
   {
-   "start": 1549.88,
-   "end": 1552.08,
-   "text": "It's not here, it's over there.",
-   "lang": "ru"
-  },
-  {
-   "start": 1557.2,
-   "end": 1559.42,
+   "start": 1550.3,
+   "end": 1552.3,
    "text": "It's not here, it's over there.",
    "lang": "en"
   },
   {
-   "start": 1564.84,
-   "end": 1567.66,
+   "start": 1557.54,
+   "end": 1559.7,
+   "text": "It's not here, it's over there.",
+   "lang": "en"
+  },
+  {
+   "start": 1564.92,
+   "end": 1567.76,
    "text": "Спросите ее, где парковый проспект?",
    "lang": "ru"
   },
   {
-   "start": 1570.74,
-   "end": 1572.2,
+   "start": 1571.28,
+   "end": 1572.46,
    "text": "Where is Park Avenue?",
-   "lang": "ru"
-  },
-  {
-   "start": 1572.2,
-   "end": 1572.36,
-   "text": "you.",
    "lang": "en"
   },
   {
-   "start": 1575.24,
-   "end": 1579.12,
+   "start": 1576.0,
+   "end": 1579.38,
    "text": "Как ей ответить? Простите, я не знаю.",
    "lang": "ru"
   },
   {
-   "start": 1583.2,
-   "end": 1584.94,
+   "start": 1583.74,
+   "end": 1585.12,
    "text": "I'm sorry I don't know",
    "lang": "en"
   },
   {
-   "start": 1588.6,
-   "end": 1596.8,
+   "start": 1587.64,
+   "end": 1588.44,
+   "text": "Thank you.",
+   "lang": "en"
+  },
+  {
+   "start": 1589.46,
+   "end": 1591.0,
+   "text": "I'm sorry, I don't know.",
+   "lang": "en"
+  },
+  {
+   "start": 1595.34,
+   "end": 1597.1,
    "text": "А, да, я знаю.",
    "lang": "ru"
   },
   {
-   "start": 1600.54,
-   "end": 1602.18,
+   "start": 1601.04,
+   "end": 1602.4,
    "text": "Ah, yes, I know.",
    "lang": "en"
   },
   {
-   "start": 1605.42,
-   "end": 1607.48,
-   "text": "А, да, я знаю.",
-   "lang": "ru"
+   "start": 1606.34,
+   "end": 1607.72,
+   "text": "Ah, yes, I know.",
+   "lang": "en"
   },
   {
-   "start": 1611.18,
-   "end": 1612.6,
+   "start": 1611.66,
+   "end": 1613.16,
    "text": "Скажите спасибо.",
    "lang": "ru"
   },
   {
-   "start": 1614.74,
-   "end": 1615.7,
-   "text": "Спасибо.",
-   "lang": "ru"
+   "start": 1615.44,
+   "end": 1615.94,
+   "text": "Thank you.",
+   "lang": "en"
   },
   {
-   "start": 1618.0,
-   "end": 1618.38,
-   "text": "Спасибо.",
-   "lang": "ru"
+   "start": 1618.24,
+   "end": 1618.8,
+   "text": "Thanks.",
+   "lang": "en"
   },
   {
-   "start": 1620.18,
-   "end": 1623.14,
+   "start": 1621.1,
+   "end": 1623.3,
    "text": "Она отвечает. На здоровье.",
    "lang": "ru"
   },
   {
-   "start": 1625.74,
-   "end": 1626.2,
-   "text": "Вы добры.",
-   "lang": "ru"
+   "start": 1625.82,
+   "end": 1626.42,
+   "text": "You're welcome.",
+   "lang": "en"
   },
   {
-   "start": 1627.94,
-   "end": 1629.4,
-   "text": "Вы добры.",
-   "lang": "ru"
+   "start": 1628.96,
+   "end": 1629.6,
+   "text": "You're welcome.",
+   "lang": "en"
   },
   {
-   "start": 1631.3,
-   "end": 1635.78,
+   "start": 1632.12,
+   "end": 1635.98,
    "text": "Как ей сказать вам, что она хотела бы что-нибудь поесть?",
    "lang": "ru"
   },
   {
-   "start": 1640.26,
-   "end": 1642.32,
+   "start": 1640.68,
+   "end": 1642.48,
    "text": "I would like to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 1646.74,
-   "end": 1648.76,
+   "start": 1647.22,
+   "end": 1648.96,
    "text": "I would like to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 1653.44,
-   "end": 1655.28,
+   "start": 1653.7,
+   "end": 1655.62,
    "text": "Спросите ее, где?",
    "lang": "ru"
   },
   {
-   "start": 1655.28,
-   "end": 1660.78,
+   "start": 1657.98,
+   "end": 1658.38,
    "text": "Where? Where?",
    "lang": "en"
   },
   {
-   "start": 1662.88,
-   "end": 1665.46,
+   "start": 1660.72,
+   "end": 1661.14,
+   "text": "Where?",
+   "lang": "en"
+  },
+  {
+   "start": 1663.48,
+   "end": 1665.7,
    "text": "Она отвечает, я не знаю.",
    "lang": "ru"
   },
   {
-   "start": 1667.82,
-   "end": 1668.7,
+   "start": 1668.28,
+   "end": 1668.94,
    "text": "I don't know.",
    "lang": "en"
   },
   {
-   "start": 1671.24,
-   "end": 1674.72,
+   "start": 1671.5,
+   "end": 1674.8,
    "text": "Спросите ее, хотела ли бы она что-нибудь выпить?",
    "lang": "ru"
   },
   {
-   "start": 1679.0,
-   "end": 1680.64,
+   "start": 1679.34,
+   "end": 1680.86,
    "text": "Would you like to have something to drink?",
    "lang": "en"
   },
   {
-   "start": 1684.86,
-   "end": 1687.68,
+   "start": 1685.38,
+   "end": 1688.1,
    "text": "Как ей сказать, нет, спасибо?",
    "lang": "ru"
   },
   {
-   "start": 1690.72,
-   "end": 1691.86,
+   "start": 1691.16,
+   "end": 1692.08,
    "text": "No, thank you.",
    "lang": "en"
   },
   {
-   "start": 1694.48,
-   "end": 1700.54,
+   "start": 1695.1,
+   "end": 1695.94,
+   "text": "No thanks.",
+   "lang": "en"
+  },
+  {
+   "start": 1698.7,
+   "end": 1700.62,
    "text": "Но я хотела бы что-нибудь поесть.",
    "lang": "ru"
   },
   {
-   "start": 1705.12,
-   "end": 1707.28,
+   "start": 1705.5,
+   "end": 1707.5,
    "text": "but I would like to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 1712.24,
-   "end": 1714.54,
+   "start": 1712.38,
+   "end": 1714.82,
    "text": "Слушайте и повторяйте его ответ.",
    "lang": "ru"
   },
   {
-   "start": 1714.54,
-   "end": 1717.0,
+   "start": 1717.1,
+   "end": 1717.68,
    "text": "Okay.",
    "lang": "en"
   },
   {
-   "start": 1718.74,
-   "end": 1720.14,
+   "start": 1719.96,
+   "end": 1720.6,
    "text": "Okay.",
    "lang": "en"
   },
   {
-   "start": 1722.48,
-   "end": 1722.96,
+   "start": 1722.88,
+   "end": 1723.52,
    "text": "Okay.",
    "lang": "en"
   },
   {
-   "start": 1724.9,
-   "end": 1729.98,
+   "start": 1725.78,
+   "end": 1730.28,
    "text": "Сейчас он говорит ей, хорошо, но я не хочу есть.",
    "lang": "ru"
   },
   {
-   "start": 1734.76,
-   "end": 1736.68,
+   "start": 1734.98,
+   "end": 1736.8,
    "text": "Okay, but I don't want to eat.",
    "lang": "en"
   },
   {
-   "start": 1741.58,
-   "end": 1743.34,
+   "start": 1741.52,
+   "end": 1743.54,
    "text": "Okay, but I don't want to eat.",
    "lang": "en"
   },
   {
-   "start": 1746.58,
-   "end": 1750.74,
+   "start": 1748.24,
+   "end": 1750.76,
    "text": "Как ей сказать «До свидания, сэр»?",
    "lang": "ru"
   },
   {
-   "start": 1753.26,
-   "end": 1754.0,
+   "start": 1753.46,
+   "end": 1754.16,
    "text": "Goodbye, sir.",
    "lang": "en"
   },
   {
-   "start": 1756.56,
-   "end": 1757.4,
+   "start": 1756.86,
+   "end": 1757.6,
    "text": "Goodbye, sir.",
    "lang": "en"
   },
   {
-   "start": 1760.02,
-   "end": 1760.46,
+   "start": 1760.28,
+   "end": 1760.88,
    "text": "Goodbye.",
    "lang": "en"
   },
   {
-   "start": 1760.9,
-   "end": 1763.5,
+   "start": 1761.64,
+   "end": 1763.62,
    "text": "Урок номер пять окончен.",
    "lang": "ru"
   }

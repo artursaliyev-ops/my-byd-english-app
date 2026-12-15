@@ -1,0 +1,871 @@
+{
+ "id": "I_06",
+ "cut_start": 0.0,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 0.14,
+   "end": 17.52,
+   "ru": "Американский английский язык по методу доктора Пимслера. Урок номер 6. Слушайте этот разговор.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili. Oltinchi dars. Ushbu suhbatni tinglang."
+  },
+  {
+   "start": 24.8,
+   "end": 33.52,
+   "ru": "В этом разговоре вы слышали слово to, которое означает тоже.",
+   "uz": "Bu suhbatda siz too soʻzini eshitdingiz, u «ham» degani."
+  },
+  {
+   "start": 34.0,
+   "end": 35.46,
+   "ru": "Слушайте еще раз.",
+   "uz": "Yana bir marta tinglang."
+  },
+  {
+   "start": 52.58,
+   "end": 57.08,
+   "ru": "Что нужно ответить по-английски, если кто-то сказал вам спасибо?",
+   "uz": "Agar kimdir sizga rahmat desa, inglizcha nima deb javob berish kerak?"
+  },
+  {
+   "start": 66.1,
+   "end": 68.0,
+   "ru": "Как сказать слово «улица»?",
+   "uz": "«Koʻcha» soʻzi qanday aytiladi?"
+  },
+  {
+   "start": 76.28,
+   "end": 80.1,
+   "ru": "Скажите, восточная 52-я улица.",
+   "uz": "Ayting: Sharqiy ellik ikkinchi koʻcha."
+  },
+  {
+   "start": 89.9,
+   "end": 92.12,
+   "ru": "Спросите, где эта улица?",
+   "uz": "Soʻrang: bu koʻcha qayerda?"
+  },
+  {
+   "start": 112.34,
+   "end": 113.04,
+   "ru": "Это здесь.",
+   "uz": "Bu yerda."
+  },
+  {
+   "start": 123.9,
+   "end": 128.06,
+   "ru": "Скажите ей, что Восточная 52-я улица не там.",
+   "uz": "U ayolga Sharqiy ellik ikkinchi koʻcha u yerda emasligini ayting."
+  },
+  {
+   "start": 142.68,
+   "end": 144.58,
+   "ru": "Скажите «пожалуйста».",
+   "uz": "«Iltimos» deb ayting."
+  },
+  {
+   "start": 153.72,
+   "end": 156.28,
+   "ru": "Спросите, а парковый проспект?",
+   "uz": "Soʻrang: Park prospekti-chi?"
+  },
+  {
+   "start": 169.32,
+   "end": 171.3,
+   "ru": "Отвечайте, это там.",
+   "uz": "Javob bering: u yerda."
+  },
+  {
+   "start": 183.06,
+   "end": 184.96,
+   "ru": "Спросите, здесь ли это?",
+   "uz": "Soʻrang: bu yerdami?"
+  },
+  {
+   "start": 194.76,
+   "end": 197.44,
+   "ru": "Скажите, нет, это не здесь.",
+   "uz": "Ayting: yoʻq, bu yerda emas."
+  },
+  {
+   "start": 210.78,
+   "end": 213.0,
+   "ru": "Скажите спасибо, сэр.",
+   "uz": "Ayting: rahmat, janob."
+  },
+  {
+   "start": 222.62,
+   "end": 224.98,
+   "ru": "Как он ответит на здоровье?",
+   "uz": "U kishi «arzimaydi» deb qanday javob beradi?"
+  },
+  {
+   "start": 231.3,
+   "end": 233.56,
+   "ru": "Спросите, говорю ли я по-русски?",
+   "uz": "Mendan ruschada gapirasizmi, deb soʻrang."
+  },
+  {
+   "start": 241.92,
+   "end": 244.48,
+   "ru": "Сейчас скажите, вы говорите?",
+   "uz": "Endi ayting: siz gapirasiz."
+  },
+  {
+   "start": 251.26,
+   "end": 253.52,
+   "ru": "Вы очень хорошо говорите по-русски.",
+   "uz": "Siz ruschada juda yaxshi gapirasiz."
+  },
+  {
+   "start": 265.04,
+   "end": 266.64,
+   "ru": "Я немного понимаю.",
+   "uz": "Men ozgina tushunaman."
+  },
+  {
+   "start": 275.88,
+   "end": 277.1,
+   "ru": "И я немного говорю.",
+   "uz": "Va men ozgina gapiraman."
+  },
+  {
+   "start": 286.22,
+   "end": 288.3,
+   "ru": "Как сказать «вы хотите»?",
+   "uz": "«Siz xohlaysiz» qanday aytiladi?"
+  },
+  {
+   "start": 294.5,
+   "end": 297.18,
+   "ru": "Сейчас скажите «вы хотели бы».",
+   "uz": "Endi «siz xohlardingiz» deb ayting."
+  },
+  {
+   "start": 308.28,
+   "end": 310.2,
+   "ru": "Скажите что-нибудь.",
+   "uz": "«Biror narsa» deb ayting."
+  },
+  {
+   "start": 315.64,
+   "end": 319.2,
+   "ru": "Спросите ее, хочет ли она что-нибудь поесть.",
+   "uz": "U ayoldan biror narsa yeyishni xohlaysizmi, deb soʻrang."
+  },
+  {
+   "start": 329.96,
+   "end": 333.82,
+   "ru": "А сейчас спросите, хотела ли бы она что-нибудь поесть.",
+   "uz": "Endi undan biror narsa yeyishni xohlarmidingiz, deb soʻrang."
+  },
+  {
+   "start": 350.24,
+   "end": 355.16,
+   "ru": "Повторите это еще раз, стараясь точно копировать произношение диктора.",
+   "uz": "Diktorning talaffuzini aniq takrorlashga harakat qilib, buni yana bir marta ayting."
+  },
+  {
+   "start": 362.26,
+   "end": 365.96,
+   "ru": "Скажите, да, я хотела бы что-нибудь поесть.",
+   "uz": "Ayting: ha, men biror narsa yeyishni xohlardim."
+  },
+  {
+   "start": 379.84,
+   "end": 383.6,
+   "ru": "Слушайте, как можно сказать это несколько иначе?",
+   "uz": "Tinglang, buni biroz boshqacha qanday aytish mumkin."
+  },
+  {
+   "start": 390.2,
+   "end": 395.16,
+   "ru": "Только что вы слышали еще одно сокращение, образованное из слов",
+   "uz": "Hozirgina siz quyidagi soʻzlardan hosil boʻlgan yana bir qisqartmani eshitdingiz:"
+  },
+  {
+   "start": 397.48,
+   "end": 402.62,
+   "ru": "В разговорном английском языке это сокращение используется очень часто.",
+   "uz": "Soʻzlashuv ingliz tilida bu qisqartma juda koʻp ishlatiladi."
+  },
+  {
+   "start": 403.18,
+   "end": 404.66,
+   "ru": "Слушайте еще раз.",
+   "uz": "Yana bir marta tinglang."
+  },
+  {
+   "start": 407.5,
+   "end": 411.24,
+   "ru": "Слушайте и повторяйте обе эти формы вместе.",
+   "uz": "Bu ikki shaklni birga tinglang va takrorlang."
+  },
+  {
+   "start": 423.62,
+   "end": 427.12,
+   "ru": "Используя сокращенную форму, скажите еще раз.",
+   "uz": "Qisqartirilgan shaklni ishlatib, yana bir marta ayting."
+  },
+  {
+   "start": 427.42,
+   "end": 429.86,
+   "ru": "Да, я хотела бы что-нибудь поесть.",
+   "uz": "Ha, men biror narsa yeyishni xohlardim."
+  },
+  {
+   "start": 451.7,
+   "end": 455.1,
+   "ru": "В дальнейшем используйте сокращенную форму.",
+   "uz": "Bundan keyin qisqartirilgan shaklni ishlating,"
+  },
+  {
+   "start": 456.46,
+   "end": 460.3,
+   "ru": "Если только не будет специального указания не делать этого.",
+   "uz": "agar buni qilmaslik haqida alohida koʻrsatma boʻlmasa."
+  },
+  {
+   "start": 460.86,
+   "end": 464.58,
+   "ru": "Сейчас спросите меня, хотел ли бы я что-нибудь выпить?",
+   "uz": "Endi mendan biror narsa ichishni xohlarmidingiz, deb soʻrang."
+  },
+  {
+   "start": 475.86,
+   "end": 477.36,
+   "ru": "Ответьте согласием.",
+   "uz": "Rozilik bilan javob bering."
+  },
+  {
+   "start": 500.94,
+   "end": 502.78,
+   "ru": "Дайте отрицательный ответ.",
+   "uz": "Inkor javob bering."
+  },
+  {
+   "start": 512.46,
+   "end": 515.76,
+   "ru": "Спросите ее, хотела ли бы она что-нибудь поесть?",
+   "uz": "U ayoldan biror narsa yeyishni xohlarmidingiz, deb soʻrang."
+  },
+  {
+   "start": 525.88,
+   "end": 528.38,
+   "ru": "Да, я хотела бы что-нибудь поесть.",
+   "uz": "Ha, men biror narsa yeyishni xohlardim."
+  },
+  {
+   "start": 540.46,
+   "end": 544.7,
+   "ru": "Скажите, нет, спасибо, но я хотела бы что-нибудь выпить.",
+   "uz": "Ayting: yoʻq, rahmat, lekin men biror narsa ichishni xohlardim."
+  },
+  {
+   "start": 568.88,
+   "end": 571.88,
+   "ru": "Скажите, простите, я не понимаю.",
+   "uz": "Ayting: kechirasiz, men tushunmayman."
+  },
+  {
+   "start": 585.96,
+   "end": 588.24,
+   "ru": "Спросите, говорю ли я по-английски.",
+   "uz": "Mendan inglizcha gapirasizmi, deb soʻrang."
+  },
+  {
+   "start": 596.86,
+   "end": 600.68,
+   "ru": "Спросите, где восточная 52-я улица?",
+   "uz": "Soʻrang: Sharqiy ellik ikkinchi koʻcha qayerda?"
+  },
+  {
+   "start": 614.2,
+   "end": 616.4,
+   "ru": "Спросите, вы знаете?",
+   "uz": "Soʻrang: bilasizmi?"
+  },
+  {
+   "start": 625.54,
+   "end": 628.6,
+   "ru": "Ответьте. Простите, я не знаю.",
+   "uz": "Javob bering. Kechirasiz, men bilmayman."
+  },
+  {
+   "start": 643.68,
+   "end": 645.56,
+   "ru": "Скажите, это не здесь.",
+   "uz": "Ayting: bu yerda emas."
+  },
+  {
+   "start": 656.92,
+   "end": 658.62,
+   "ru": "Скажите, и не там.",
+   "uz": "Ayting: u yerda ham emas."
+  },
+  {
+   "start": 659.12,
+   "end": 661.18,
+   "ru": "Дословно, и это не там.",
+   "uz": "Soʻzma-soʻz: va u u yerda emas."
+  },
+  {
+   "start": 676.16,
+   "end": 679.32,
+   "ru": "Спросите, хотела ли бы она что-нибудь поесть?",
+   "uz": "U ayoldan biror narsa yeyishni xohlarmidingiz, deb soʻrang."
+  },
+  {
+   "start": 688.84,
+   "end": 692.5,
+   "ru": "Где вы хотели бы поесть? Слушайте и повторяйте.",
+   "uz": "Qayerda ovqatlanishni xohlardingiz? Tinglang va takrorlang."
+  },
+  {
+   "start": 701.52,
+   "end": 702.78,
+   "ru": "Спросите еще раз.",
+   "uz": "Yana bir marta soʻrang."
+  },
+  {
+   "start": 703.52,
+   "end": 705.14,
+   "ru": "Где вы хотели бы поесть?",
+   "uz": "Qayerda ovqatlanishni xohlardingiz?"
+  },
+  {
+   "start": 713.8,
+   "end": 714.72,
+   "ru": "Она отвечает.",
+   "uz": "U ayol javob beradi."
+  },
+  {
+   "start": 715.12,
+   "end": 715.98,
+   "ru": "В ресторане.",
+   "uz": "Restoranda."
+  },
+  {
+   "start": 716.46,
+   "end": 718.18,
+   "ru": "Начнем со слова ресторан.",
+   "uz": "«Restoran» soʻzidan boshlaymiz."
+  },
+  {
+   "start": 718.8,
+   "end": 720.62,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 746.2,
+   "end": 753.66,
+   "ru": "В английском языке перед словами, обозначающими какой-то, любой предмет, добавляется слово a.",
+   "uz": "Ingliz tilida qandaydir, istalgan bir narsani bildiruvchi soʻzlar oldidan a soʻzi qoʻshiladi."
+  },
+  {
+   "start": 755.12,
+   "end": 757.06,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 766.34,
+   "end": 768.22,
+   "ru": "Повторите это еще раз.",
+   "uz": "Buni yana bir marta takrorlang."
+  },
+  {
+   "start": 776.08,
+   "end": 780.84,
+   "ru": "А вот как сказать в ресторане. Слушайте и повторяйте.",
+   "uz": "«Restoranda» esa mana bunday aytiladi. Tinglang va takrorlang."
+  },
+  {
+   "start": 799.78,
+   "end": 802.44,
+   "ru": "Скажите еще раз. В ресторане.",
+   "uz": "Yana bir marta ayting. Restoranda."
+  },
+  {
+   "start": 809.4,
+   "end": 812.66,
+   "ru": "Спросите ее, где она хотела бы поесть.",
+   "uz": "U ayoldan qayerda ovqatlanishni xohlashini soʻrang."
+  },
+  {
+   "start": 826.48,
+   "end": 828.48,
+   "ru": "Отвечайте. В ресторане.",
+   "uz": "Javob bering. Restoranda."
+  },
+  {
+   "start": 835.6,
+   "end": 839.6,
+   "ru": "Повторяйте это, стараясь точно подражать произношению диктора.",
+   "uz": "Diktorning talaffuziga aniq taqlid qilishga harakat qilib, buni takrorlang."
+  },
+  {
+   "start": 854.32,
+   "end": 856.16,
+   "ru": "Спросите, в ресторане?",
+   "uz": "Soʻrang: restorandami?"
+  },
+  {
+   "start": 866.9,
+   "end": 870.46,
+   "ru": "Он говорит, хорошо, я тоже хотел бы поесть.",
+   "uz": "U kishi aytadi: mayli, men ham ovqatlanishni xohlardim."
+  },
+  {
+   "start": 870.92,
+   "end": 872.76,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 900.16,
+   "end": 901.7,
+   "ru": "Как сказать «тоже»?",
+   "uz": "«Ham» qanday aytiladi?"
+  },
+  {
+   "start": 908.48,
+   "end": 912.9,
+   "ru": "В английском языке это слово обычно стоит в конце предложения.",
+   "uz": "Ingliz tilida bu soʻz odatda gap oxirida turadi."
+  },
+  {
+   "start": 913.5,
+   "end": 917.9,
+   "ru": "Попробуйте сказать «хорошо, я тоже хотела бы что-нибудь поесть».",
+   "uz": "Aytib koʻring: mayli, men ham biror narsa yeyishni xohlardim."
+  },
+  {
+   "start": 943.6,
+   "end": 945.68,
+   "ru": "Слушайте и повторяйте вопрос.",
+   "uz": "Savolni tinglang va takrorlang."
+  },
+  {
+   "start": 946.06,
+   "end": 946.54,
+   "ru": "Когда?",
+   "uz": "Qachon?"
+  },
+  {
+   "start": 954.8,
+   "end": 955.78,
+   "ru": "Спросите меня, когда?",
+   "uz": "Mendan soʻrang: qachon?"
+  },
+  {
+   "start": 956.32,
+   "end": 956.78,
+   "ru": "Когда?",
+   "uz": "Qachon?"
+  },
+  {
+   "start": 961.92,
+   "end": 963.92,
+   "ru": "Скажите, я не знаю.",
+   "uz": "Ayting: men bilmayman."
+  },
+  {
+   "start": 974.6,
+   "end": 977.88,
+   "ru": "Скажите, я тоже хотела бы что-нибудь поесть.",
+   "uz": "Ayting: men ham biror narsa yeyishni xohlardim."
+  },
+  {
+   "start": 990.08,
+   "end": 994.56,
+   "ru": "Вот как сказать «сейчас». Слушайте и повторяйте.",
+   "uz": "«Hozir» mana bunday aytiladi. Tinglang va takrorlang."
+  },
+  {
+   "start": 1004.02,
+   "end": 1005.64,
+   "ru": "Скажите «сейчас».",
+   "uz": "«Hozir» deb ayting."
+  },
+  {
+   "start": 1011.14,
+   "end": 1013.8,
+   "ru": "спросите где вы хотели бы поесть",
+   "uz": "Soʻrang: qayerda ovqatlanishni xohlardingiz?"
+  },
+  {
+   "start": 1022.08,
+   "end": 1023.7,
+   "ru": "спросите когда",
+   "uz": "Soʻrang: qachon?"
+  },
+  {
+   "start": 1031.2,
+   "end": 1035.08,
+   "ru": "сейчас попробуйте спросить когда вы хотели бы поесть",
+   "uz": "Endi soʻrab koʻring: qachon ovqatlanishni xohlardingiz?"
+  },
+  {
+   "start": 1049.12,
+   "end": 1050.88,
+   "ru": "Отвечайте. Сейчас.",
+   "uz": "Javob bering. Hozir."
+  },
+  {
+   "start": 1056.24,
+   "end": 1058.94,
+   "ru": "Скажите. Я тоже хотел бы поесть.",
+   "uz": "Ayting. Men ham ovqatlanishni xohlardim."
+  },
+  {
+   "start": 1067.5,
+   "end": 1070.72,
+   "ru": "Спросите еще раз. Когда вы хотели бы поесть?",
+   "uz": "Yana bir marta soʻrang. Qachon ovqatlanishni xohlardingiz?"
+  },
+  {
+   "start": 1080.12,
+   "end": 1082.5,
+   "ru": "Попробуйте сказать «не сейчас».",
+   "uz": "«Hozir emas» deb aytib koʻring."
+  },
+  {
+   "start": 1094.06,
+   "end": 1098.74,
+   "ru": "Вот как сказать позже. Слушайте и повторяйте.",
+   "uz": "«Keyinroq» mana bunday aytiladi. Tinglang va takrorlang."
+  },
+  {
+   "start": 1117.48,
+   "end": 1119.26,
+   "ru": "Скажите позже.",
+   "uz": "«Keyinroq» deb ayting."
+  },
+  {
+   "start": 1124.7,
+   "end": 1127.48,
+   "ru": "Спросите. Вы хотели бы что-нибудь выпить?",
+   "uz": "Soʻrang. Biror narsa ichishni xohlarmidingiz?"
+  },
+  {
+   "start": 1139.92,
+   "end": 1141.84,
+   "ru": "Скажите. Я не знаю.",
+   "uz": "Ayting. Men bilmayman."
+  },
+  {
+   "start": 1148.02,
+   "end": 1149.58,
+   "ru": "Скажите. Позже.",
+   "uz": "Ayting. Keyinroq."
+  },
+  {
+   "start": 1154.84,
+   "end": 1157.68,
+   "ru": "Сейчас скажите кратко. Нет, спасибо.",
+   "uz": "Endi qisqa qilib ayting. Yoʻq, rahmat."
+  },
+  {
+   "start": 1167.48,
+   "end": 1170.74,
+   "ru": "Нет, спасибо. Но я хотел бы что-нибудь поесть.",
+   "uz": "Yoʻq, rahmat. Lekin men biror narsa yeyishni xohlardim."
+  },
+  {
+   "start": 1200.78,
+   "end": 1202.56,
+   "ru": "И я хотел бы что-нибудь выпить.",
+   "uz": "Va men biror narsa ichishni xohlardim."
+  },
+  {
+   "start": 1214.02,
+   "end": 1215.08,
+   "ru": "Попробуйте спросить.",
+   "uz": "Soʻrab koʻring."
+  },
+  {
+   "start": 1215.7,
+   "end": 1216.9,
+   "ru": "Где вы хотели бы пить?",
+   "uz": "Qayerda ichishni xohlardingiz?"
+  },
+  {
+   "start": 1227.64,
+   "end": 1228.46,
+   "ru": "Отвечайте.",
+   "uz": "Javob bering."
+  },
+  {
+   "start": 1228.86,
+   "end": 1229.68,
+   "ru": "В ресторане.",
+   "uz": "Restoranda."
+  },
+  {
+   "start": 1239.22,
+   "end": 1242.34,
+   "ru": "Спросите, когда вы хотели бы выпить что-нибудь?",
+   "uz": "Soʻrang: qachon biror narsa ichishni xohlardingiz?"
+  },
+  {
+   "start": 1260.84,
+   "end": 1262.74,
+   "ru": "Отвечайте, не сейчас.",
+   "uz": "Javob bering: hozir emas."
+  },
+  {
+   "start": 1272.76,
+   "end": 1274.6,
+   "ru": "Отвечайте позже.",
+   "uz": "Javob bering: keyinroq."
+  },
+  {
+   "start": 1280.96,
+   "end": 1283.54,
+   "ru": "Помните, как спросить «где»?",
+   "uz": "«Qayerda» deb qanday soʻralishini eslaysizmi?"
+  },
+  {
+   "start": 1291.1,
+   "end": 1292.8,
+   "ru": "А как спросить «когда»?",
+   "uz": "«Qachon» deb-chi, qanday soʻraladi?"
+  },
+  {
+   "start": 1300.3,
+   "end": 1304.2,
+   "ru": "Спросите молодую женщину, когда она хотела бы поесть.",
+   "uz": "Yosh ayoldan qachon ovqatlanishni xohlashini soʻrang."
+  },
+  {
+   "start": 1315.02,
+   "end": 1317.24,
+   "ru": "Она отвечает, не сейчас.",
+   "uz": "U ayol javob beradi: hozir emas."
+  },
+  {
+   "start": 1327.52,
+   "end": 1328.08,
+   "ru": "Позже.",
+   "uz": "Keyinroq."
+  },
+  {
+   "start": 1335.58,
+   "end": 1337.92,
+   "ru": "Скажите, позже, пожалуйста.",
+   "uz": "Ayting: keyinroq, iltimos."
+  },
+  {
+   "start": 1348.28,
+   "end": 1350.28,
+   "ru": "Спросите ее, где?",
+   "uz": "Undan soʻrang: qayerda?"
+  },
+  {
+   "start": 1355.18,
+   "end": 1356.76,
+   "ru": "Где вы хотели бы поесть?",
+   "uz": "Qayerda ovqatlanishni xohlardingiz?"
+  },
+  {
+   "start": 1365.76,
+   "end": 1368.2,
+   "ru": "Как ей ответить в ресторане?",
+   "uz": "U ayol «restoranda» deb qanday javob beradi?"
+  },
+  {
+   "start": 1379.94,
+   "end": 1382.78,
+   "ru": "Как сказать «хорошо» в ресторане?",
+   "uz": "«Mayli, restoranda» qanday aytiladi?"
+  },
+  {
+   "start": 1395.54,
+   "end": 1398.94,
+   "ru": "Попробуйте сказать «нет», не в ресторане.",
+   "uz": "Aytib koʻring: yoʻq, restoranda emas."
+  },
+  {
+   "start": 1417.0,
+   "end": 1419.06,
+   "ru": "Она говорит, я не хочу.",
+   "uz": "U ayol aytadi: men xohlamayman."
+  },
+  {
+   "start": 1419.5,
+   "end": 1421.38,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 1443.72,
+   "end": 1448.42,
+   "ru": "Так принято отвечать, имея в виду «я не хочу делать что-то».",
+   "uz": "Biror narsa qilishni xohlamaslikni nazarda tutganda, shunday javob beriladi."
+  },
+  {
+   "start": 1449.04,
+   "end": 1453.62,
+   "ru": "В таком случае слова «есть в ресторане» не произносятся.",
+   "uz": "Bunday holda «restoranda ovqatlanish» soʻzlari aytilmaydi."
+  },
+  {
+   "start": 1454.1,
+   "end": 1459.88,
+   "ru": "Скажите еще раз «я не хочу», имея в виду «я не хочу есть в ресторане».",
+   "uz": "«Restoranda ovqatlanishni xohlamayman» degan maʼnoda yana bir marta «men xohlamayman» deb ayting."
+  },
+  {
+   "start": 1468.54,
+   "end": 1471.72,
+   "ru": "Как ей сказать, что она хотела бы что-нибудь выпить?",
+   "uz": "U ayol biror narsa ichishni xohlashini qanday aytadi?"
+  },
+  {
+   "start": 1482.64,
+   "end": 1486.3,
+   "ru": "Скажите «Хорошо, я тоже хотел бы что-нибудь выпить».",
+   "uz": "Ayting: mayli, men ham biror narsa ichishni xohlardim."
+  },
+  {
+   "start": 1486.94,
+   "end": 1490.14,
+   "ru": "Не забывайте о порядке слов.",
+   "uz": "Soʻzlar tartibini unutmang."
+  },
+  {
+   "start": 1513.5,
+   "end": 1516.6,
+   "ru": "Спросите, когда вы хотели бы выпить что-нибудь?",
+   "uz": "Soʻrang: qachon biror narsa ichishni xohlardingiz?"
+  },
+  {
+   "start": 1528.38,
+   "end": 1530.54,
+   "ru": "Спросите ее, позже?",
+   "uz": "Undan soʻrang: keyinroqmi?"
+  },
+  {
+   "start": 1538.68,
+   "end": 1541.54,
+   "ru": "Как ей ответить «Нет, сейчас»?",
+   "uz": "U ayol «yoʻq, hozir» deb qanday javob beradi?"
+  },
+  {
+   "start": 1552.16,
+   "end": 1555.74,
+   "ru": "Спросите еще раз. Вы хотели бы что-нибудь выпить?",
+   "uz": "Yana bir marta soʻrang. Biror narsa ichishni xohlarmidingiz?"
+  },
+  {
+   "start": 1571.66,
+   "end": 1573.24,
+   "ru": "Слушайте ее ответ.",
+   "uz": "U ayolning javobini tinglang."
+  },
+  {
+   "start": 1575.72,
+   "end": 1579.22,
+   "ru": "Ответ состоит из слов, которые вы уже знаете.",
+   "uz": "Javob siz allaqachon biladigan soʻzlardan iborat."
+  },
+  {
+   "start": 1579.82,
+   "end": 1585.02,
+   "ru": "В данном случае они означают «Да, я хотела бы что-нибудь выпить».",
+   "uz": "Bu holda ular «Ha, men biror narsa ichishni xohlardim» degani."
+  },
+  {
+   "start": 1585.56,
+   "end": 1589.32,
+   "ru": "Что именно вы хотели бы? Обычно ясно из контекста.",
+   "uz": "Aynan nimani xohlashingiz odatda vaziyatdan tushunarli boʻladi."
+  },
+  {
+   "start": 1589.9,
+   "end": 1591.74,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 1604.32,
+   "end": 1610.1,
+   "ru": "Когда это выражение используется в таком значении, не нужно использовать сокращенную форму.",
+   "uz": "Bu ibora shunday maʼnoda ishlatilganda qisqartirilgan shaklni ishlatish shart emas."
+  },
+  {
+   "start": 1610.58,
+   "end": 1612.64,
+   "ru": "Сейчас скажите ей «хорошо».",
+   "uz": "Endi unga «mayli» deb ayting."
+  },
+  {
+   "start": 1620.34,
+   "end": 1624.58,
+   "ru": "Попробуйте сказать «но я хотела бы и поесть что-нибудь тоже».",
+   "uz": "Aytib koʻring: lekin men biror narsa yeyishni ham xohlardim."
+  },
+  {
+   "start": 1637.98,
+   "end": 1647.78,
+   "ru": "Обратите внимание, независимо от того, хотите ли вы сказать «я тоже» или «и поесть тоже», «to» идет в конце предложения.",
+   "uz": "Eʼtibor bering, «men ham» yoki «yeyishni ham» demoqchi boʻlasizmi, baribir too soʻzi gap oxirida turadi."
+  },
+  {
+   "start": 1648.3,
+   "end": 1652.52,
+   "ru": "Скажите еще раз, что поесть что-нибудь вы бы тоже хотели.",
+   "uz": "Biror narsa yeyishni ham xohlashingizni yana bir marta ayting."
+  },
+  {
+   "start": 1665.28,
+   "end": 1668.7,
+   "ru": "Спросите меня, хотел ли бы я что-нибудь поесть?",
+   "uz": "Mendan biror narsa yeyishni xohlarmidingiz, deb soʻrang."
+  },
+  {
+   "start": 1685.5,
+   "end": 1687.9,
+   "ru": "Скажите ей, что вы не хотите.",
+   "uz": "U ayolga xohlamasligingizni ayting."
+  },
+  {
+   "start": 1699.56,
+   "end": 1705.5,
+   "ru": "А какой короткий ответ вы можете дать, имея в виду «Да, я хотел бы что-нибудь поесть»?",
+   "uz": "«Ha, men biror narsa yeyishni xohlardim» degan maʼnoda qanday qisqa javob bera olasiz?"
+  },
+  {
+   "start": 1717.38,
+   "end": 1719.76,
+   "ru": "Сейчас спросите. В ресторане?",
+   "uz": "Endi soʻrang. Restorandami?"
+  },
+  {
+   "start": 1730.48,
+   "end": 1733.4,
+   "ru": "Скажите ей, да, мисс, позже.",
+   "uz": "Unga ayting: ha, miss, keyinroq."
+  },
+  {
+   "start": 1741.68,
+   "end": 1744.02,
+   "ru": "Она отвечает, спасибо, сэр.",
+   "uz": "U ayol javob beradi: rahmat, janob."
+  },
+  {
+   "start": 1750.26,
+   "end": 1752.1,
+   "ru": "Отвечайте. На здоровье.",
+   "uz": "Javob bering. Arzimaydi."
+  },
+  {
+   "start": 1760.76,
+   "end": 1762.76,
+   "ru": "Урок номер шесть окончен.",
+   "uz": "Oltinchi dars tugadi."
+  }
+ ]
+}
