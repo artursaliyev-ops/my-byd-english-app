@@ -1,0 +1,745 @@
+{
+ "id": "III_04",
+ "cut_start": 19.14,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 23.34,
+   "end": 29.62,
+   "ru": "Четвертый урок третьего раздела американского английского языка по методу доктора Пимпслера.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili, uchinchi bosqich. Toʻrtinchi dars."
+  },
+  {
+   "start": 31.96,
+   "end": 39.02,
+   "ru": "Вы услышите, что женщина говорит «Please call me», что означает «Пожалуйста, зовите меня».",
+   "uz": "Siz ayolning «Please call me» deganini eshitasiz, bu «Iltimos, meni shunday atang» degani."
+  },
+  {
+   "start": 63.42,
+   "end": 68.92,
+   "ru": "В Соединенных Штатах в деловой среде принято обращаться друг к другу по фамилии.",
+   "uz": "Qoʻshma Shtatlarda ish muhitida bir-biriga familiya bilan murojaat qilish qabul qilingan."
+  },
+  {
+   "start": 69.1,
+   "end": 73.18,
+   "ru": "Но часто люди просят обращаться к ним по имени, говоря",
+   "uz": "Lekin koʻpincha odamlar oʻzlariga ism bilan murojaat qilishni soʻrab, shunday deydi:"
+  },
+  {
+   "start": 99.62,
+   "end": 101.94,
+   "ru": "Вы с подругой решили поужинать вместе.",
+   "uz": "Siz bir ayol doʻstingiz bilan birga kechki ovqat yeyishga qaror qildingiz."
+  },
+  {
+   "start": 102.3,
+   "end": 107.46,
+   "ru": "Как она скажет вам, мы можем пойти в Роза Мексикана.",
+   "uz": "U ayol sizga «Roza Meksikanoga bora olamiz» deb qanday aytadi?"
+  },
+  {
+   "start": 118.18,
+   "end": 123.9,
+   "ru": "Если вы хотите, вспомните, как будет звучать сокращенная форма, чтобы сказать это.",
+   "uz": "«Agar xohlasangiz» deb aytishning qisqa shakli qanday boʻlishini eslang."
+  },
+  {
+   "start": 142.36,
+   "end": 145.92,
+   "ru": "Что вы скажете в ресторане, поднимая свой бокал вина?",
+   "uz": "Restoranda vino qadahingizni koʻtarib nima deysiz?"
+  },
+  {
+   "start": 166.54,
+   "end": 168.0,
+   "ru": "Я живу в этом городе.",
+   "uz": "Men shu shaharda yashayman."
+  },
+  {
+   "start": 177.24,
+   "end": 178.78,
+   "ru": "Но выросла я в Сиэтле.",
+   "uz": "Lekin men Sietlda katta boʻlganman."
+  },
+  {
+   "start": 199.5,
+   "end": 200.98,
+   "ru": "— А вы? Откуда вы?",
+   "uz": "Siz-chi? Qayerdansiz?"
+  },
+  {
+   "start": 222.8,
+   "end": 224.48,
+   "ru": "Но я вырос в Морелье.",
+   "uz": "Lekin men Moreliyada katta boʻlganman."
+  },
+  {
+   "start": 234.0,
+   "end": 237.68,
+   "ru": "Она вас не расслышала и переспросила, где вы выросли?",
+   "uz": "U ayol sizni eshitmay qoldi va qayta soʻraydi: qayerda katta boʻlgansiz?"
+  },
+  {
+   "start": 253.1,
+   "end": 254.52,
+   "ru": "Я вырос в Морелье.",
+   "uz": "Men Moreliyada katta boʻlganman."
+  },
+  {
+   "start": 263.68,
+   "end": 264.74,
+   "ru": "Какая там погода?",
+   "uz": "U yerda ob-havo qanday?"
+  },
+  {
+   "start": 273.1,
+   "end": 273.76,
+   "ru": "Зимой?",
+   "uz": "Qishda?"
+  },
+  {
+   "start": 299.7,
+   "end": 301.98,
+   "ru": "Какая погода в Морелье зимой?",
+   "uz": "Moreliyada qishda ob-havo qanday?"
+  },
+  {
+   "start": 313.38,
+   "end": 314.64,
+   "ru": "холодно.",
+   "uz": "sovuq."
+  },
+  {
+   "start": 321.44,
+   "end": 322.54,
+   "ru": "Но снег не идет.",
+   "uz": "Lekin qor yogʻmaydi."
+  },
+  {
+   "start": 334.74,
+   "end": 335.6,
+   "ru": "А в Сиэтле?",
+   "uz": "Sietlda-chi?"
+  },
+  {
+   "start": 342.86,
+   "end": 344.28,
+   "ru": "Какая погода в Сиэтле?",
+   "uz": "Sietlda ob-havo qanday?"
+  },
+  {
+   "start": 353.76,
+   "end": 354.28,
+   "ru": "зимой",
+   "uz": "qishda."
+  },
+  {
+   "start": 367.42,
+   "end": 368.5,
+   "ru": "Много дождей.",
+   "uz": "Yomgʻir koʻp yogʻadi."
+  },
+  {
+   "start": 387.2,
+   "end": 389.06,
+   "ru": "И никогда не бывает много снега.",
+   "uz": "Va hech qachon juda koʻp qor yogʻmaydi."
+  },
+  {
+   "start": 409.8,
+   "end": 410.92,
+   "ru": "Почти никогда.",
+   "uz": "Deyarli hech qachon."
+  },
+  {
+   "start": 425.28,
+   "end": 427.44,
+   "ru": "Но было много снега в прошлом месяце.",
+   "uz": "Lekin oʻtgan oy koʻp qor yogʻdi."
+  },
+  {
+   "start": 446.66,
+   "end": 448.76,
+   "ru": "И было много дождей прошлым летом.",
+   "uz": "Va oʻtgan yozda yomgʻir koʻp yogʻdi."
+  },
+  {
+   "start": 458.74,
+   "end": 460.36,
+   "ru": "В Сиэтле часто идет дождь.",
+   "uz": "Sietlda tez-tez yomgʻir yogʻadi."
+  },
+  {
+   "start": 475.46,
+   "end": 477.26,
+   "ru": "Почти никогда не идет снег.",
+   "uz": "Deyarli hech qachon qor yogʻmaydi."
+  },
+  {
+   "start": 486.28,
+   "end": 489.3,
+   "ru": "Сейчас она хочет узнать, кем вы работаете.",
+   "uz": "Endi u ayol sizning kim boʻlib ishlashingizni bilmoqchi."
+  },
+  {
+   "start": 489.62,
+   "end": 492.88,
+   "ru": "Она спрашивает буквально, что вы делаете.",
+   "uz": "U soʻzma-soʻz soʻraydi: nima qilasiz?"
+  },
+  {
+   "start": 503.82,
+   "end": 505.42,
+   "ru": "Я менеджер в банке.",
+   "uz": "Men bankda menejerman."
+  },
+  {
+   "start": 542.02,
+   "end": 543.08,
+   "ru": "Я менеджер.",
+   "uz": "Men menejerman."
+  },
+  {
+   "start": 556.86,
+   "end": 559.7,
+   "ru": "Я работаю менеджером в Банке Мехико.",
+   "uz": "Men Mexiko bankida menejer boʻlib ishlayman."
+  },
+  {
+   "start": 560.38,
+   "end": 566.26,
+   "ru": "Вам не нужно переводить название банка. Попробуйте сказать «Я менеджер в Банке Мехико».",
+   "uz": "Bank nomini tarjima qilishingiz shart emas. «Men Mexiko bankida menejerman» deb aytib koʻring."
+  },
+  {
+   "start": 593.18,
+   "end": 594.86,
+   "ru": "А моя жена – учительница.",
+   "uz": "Xotinim esa oʻqituvchi."
+  },
+  {
+   "start": 615.94,
+   "end": 616.98,
+   "ru": "Чем она хочет?",
+   "uz": "U nimani oʻrgatadi?"
+  },
+  {
+   "start": 634.58,
+   "end": 635.88,
+   "ru": "Чему она обучает?",
+   "uz": "U nimani oʻrgatadi?"
+  },
+  {
+   "start": 642.9,
+   "end": 644.8,
+   "ru": "Она обучает английскому языку.",
+   "uz": "U ayol ingliz tilini oʻrgatadi."
+  },
+  {
+   "start": 666.64,
+   "end": 669.44,
+   "ru": "Скажите, что ваша супруга обучает английскому.",
+   "uz": "Xotiningiz ingliz tilini oʻrgatishini ayting."
+  },
+  {
+   "start": 678.06,
+   "end": 679.8,
+   "ru": "Я менеджер в Банке Мехико.",
+   "uz": "Men Mexiko bankida menejerman."
+  },
+  {
+   "start": 691.62,
+   "end": 692.1,
+   "ru": "Летом",
+   "uz": "Yozda"
+  },
+  {
+   "start": 698.68,
+   "end": 701.14,
+   "ru": "Нам нравится ездить в Соединенные Штаты.",
+   "uz": "Biz Qoʻshma Shtatlarda sayohat qilishni yoqtiramiz."
+  },
+  {
+   "start": 713.3,
+   "end": 716.16,
+   "ru": "Потому что моя жена обучает английскому языку.",
+   "uz": "Chunki xotinim ingliz tilini oʻrgatadi."
+  },
+  {
+   "start": 727.74,
+   "end": 729.18,
+   "ru": "Зимой у нас нет времени.",
+   "uz": "Qishda vaqtimiz koʻp emas."
+  },
+  {
+   "start": 742.34,
+   "end": 744.2,
+   "ru": "У вас есть фотографии вашей семьи?",
+   "uz": "Sizda oilangiz suratlari bormi?"
+  },
+  {
+   "start": 759.74,
+   "end": 761.2,
+   "ru": "Да, я могу показать их вам.",
+   "uz": "Ha, ularni sizga koʻrsata olaman."
+  },
+  {
+   "start": 776.54,
+   "end": 777.54,
+   "ru": "Если вы хотите.",
+   "uz": "Agar xohlasangiz."
+  },
+  {
+   "start": 783.74,
+   "end": 786.24,
+   "ru": "Сейчас вы показываете ей фотографии.",
+   "uz": "Endi siz unga suratlarni koʻrsatyapsiz."
+  },
+  {
+   "start": 786.76,
+   "end": 790.38,
+   "ru": "Указывая на одну из них, вы говорите, «Это моя жена».",
+   "uz": "Ulardan birini koʻrsatib, aytasiz: «Bu mening xotinim»."
+  },
+  {
+   "start": 797.92,
+   "end": 799.3,
+   "ru": "Она выросла в Коста-Рике.",
+   "uz": "U ayol Kosta-Rikada katta boʻlgan."
+  },
+  {
+   "start": 810.94,
+   "end": 814.5,
+   "ru": "Она вас не услышала и переспрашивает, где она выросла?",
+   "uz": "U ayol sizni eshitmadi va qayta soʻraydi: xotiningiz qayerda katta boʻlgan?"
+  },
+  {
+   "start": 830.3,
+   "end": 831.22,
+   "ru": "В Коста-Рике.",
+   "uz": "Kosta-Rikada."
+  },
+  {
+   "start": 838.36,
+   "end": 840.04,
+   "ru": "Она преподает английский язык.",
+   "uz": "U ayol ingliz tilidan dars beradi."
+  },
+  {
+   "start": 851.78,
+   "end": 854.08,
+   "ru": "Вы говорите по-английски очень хорошо.",
+   "uz": "Siz inglizcha juda yaxshi gapirasiz."
+  },
+  {
+   "start": 864.2,
+   "end": 866.2,
+   "ru": "Вы часто ездите в Соединенные Штаты?",
+   "uz": "Qoʻshma Shtatlarga tez-tez kelasizmi?"
+  },
+  {
+   "start": 878.78,
+   "end": 880.22,
+   "ru": "Ответьте кратко, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 887.12,
+   "end": 889.16,
+   "ru": "Мой брат женат на американке.",
+   "uz": "Akam amerikalik ayolga uylangan."
+  },
+  {
+   "start": 896.56,
+   "end": 897.14,
+   "ru": "брат.",
+   "uz": "aka."
+  },
+  {
+   "start": 910.32,
+   "end": 910.94,
+   "ru": "Теперь скажите.",
+   "uz": "Endi ayting."
+  },
+  {
+   "start": 911.16,
+   "end": 912.12,
+   "ru": "Мой брат.",
+   "uz": "Mening akam."
+  },
+  {
+   "start": 921.74,
+   "end": 922.8,
+   "ru": "Он женат.",
+   "uz": "U uylangan."
+  },
+  {
+   "start": 945.32,
+   "end": 946.74,
+   "ru": "Мой брат женат.",
+   "uz": "Akam uylangan."
+  },
+  {
+   "start": 959.06,
+   "end": 960.1,
+   "ru": "На американке.",
+   "uz": "Amerikalik ayolga."
+  },
+  {
+   "start": 976.56,
+   "end": 978.32,
+   "ru": "Он женат на американке.",
+   "uz": "U amerikalik ayolga uylangan."
+  },
+  {
+   "start": 991.66,
+   "end": 993.8,
+   "ru": "Он живет в Нью-Йорке со своей женой.",
+   "uz": "U xotini bilan Nyu-Yorkda yashaydi."
+  },
+  {
+   "start": 1006.0,
+   "end": 1006.66,
+   "ru": "СЕСТРА.",
+   "uz": "OPA."
+  },
+  {
+   "start": 1023.96,
+   "end": 1024.86,
+   "ru": "— Моя сестра.",
+   "uz": "Mening opam."
+  },
+  {
+   "start": 1032.62,
+   "end": 1035.08,
+   "ru": "Моя сестра замужем за мексиканцем.",
+   "uz": "Opam meksikalik erkakka turmushga chiqqan."
+  },
+  {
+   "start": 1060.7,
+   "end": 1062.32,
+   "ru": "Ее муж из Пуэбло.",
+   "uz": "Uning eri Puebladan."
+  },
+  {
+   "start": 1071.72,
+   "end": 1076.32,
+   "ru": "Она замужем уже шесть месяцев. Послушайте и повторите первую часть.",
+   "uz": "U turmushga chiqqaniga olti oy boʻldi. Birinchi qismini tinglang va takrorlang."
+  },
+  {
+   "start": 1098.0,
+   "end": 1100.3,
+   "ru": "Она замужем уже 6 месяцев.",
+   "uz": "U turmushga chiqqaniga olti oy boʻldi."
+  },
+  {
+   "start": 1117.12,
+   "end": 1117.98,
+   "ru": "— Я женат.",
+   "uz": "Men uylanganman."
+  },
+  {
+   "start": 1129.74,
+   "end": 1130.74,
+   "ru": "— Я не замужем.",
+   "uz": "Men turmushga chiqmaganman."
+  },
+  {
+   "start": 1142.42,
+   "end": 1144.98,
+   "ru": "Моя сестра замужем 6 месяцев.",
+   "uz": "Opam turmushga chiqqaniga olti oy boʻldi."
+  },
+  {
+   "start": 1164.56,
+   "end": 1166.0,
+   "ru": "Почти 6 месяцев.",
+   "uz": "Deyarli olti oy."
+  },
+  {
+   "start": 1186.84,
+   "end": 1189.2,
+   "ru": "Она говорит: нет, но она его изучает.",
+   "uz": "U ayol aytadi: yoʻq, lekin u uni oʻrganyapti."
+  },
+  {
+   "start": 1203.78,
+   "end": 1205.06,
+   "ru": "В следующем месяце",
+   "uz": "Kelasi oyda"
+  },
+  {
+   "start": 1210.82,
+   "end": 1212.94,
+   "ru": "они с мужем хотят поехать в Мексику.",
+   "uz": "u eri bilan Meksikaga borishni xohlaydi."
+  },
+  {
+   "start": 1225.9,
+   "end": 1227.28,
+   "ru": "У меня тоже есть брат.",
+   "uz": "Mening ham akam bor."
+  },
+  {
+   "start": 1239.3,
+   "end": 1241.32,
+   "ru": "Он и его жена живут в Сиэтле.",
+   "uz": "U xotini bilan Sietlda yashaydi."
+  },
+  {
+   "start": 1266.52,
+   "end": 1269.54,
+   "ru": "Вы помните, как сказать менеджер в банке?",
+   "uz": "Bank menejeri deb qanday aytishni eslaysizmi?"
+  },
+  {
+   "start": 1281.78,
+   "end": 1283.78,
+   "ru": "Он администратор в Универмаге.",
+   "uz": "U univermagda administrator."
+  },
+  {
+   "start": 1284.34,
+   "end": 1288.4,
+   "ru": "В английском языке менеджер и администратор одно и то же.",
+   "uz": "Ingliz tilida menejer va administrator bir xil soʻz."
+  },
+  {
+   "start": 1311.72,
+   "end": 1313.22,
+   "ru": "Его жена учительница.",
+   "uz": "Uning xotini oʻqituvchi."
+  },
+  {
+   "start": 1321.0,
+   "end": 1322.98,
+   "ru": "Она преподает испанский язык.",
+   "uz": "U ayol ispan tilidan dars beradi."
+  },
+  {
+   "start": 1335.18,
+   "end": 1337.26,
+   "ru": "Но они не хотят оставаться в Сиэтле.",
+   "uz": "Lekin ular Sietlda qolishni xohlamaydi."
+  },
+  {
+   "start": 1347.96,
+   "end": 1349.92,
+   "ru": "Там слишком часто идут дожди.",
+   "uz": "U yerda yomgʻir haddan tashqari koʻp yogʻadi."
+  },
+  {
+   "start": 1365.36,
+   "end": 1367.68,
+   "ru": "В прошлом месяце было много дождей.",
+   "uz": "Oʻtgan oy yomgʻir koʻp yogʻdi."
+  },
+  {
+   "start": 1377.94,
+   "end": 1380.2,
+   "ru": "А зимой почти никогда не бывает снега.",
+   "uz": "Qishda esa deyarli hech qachon qor yogʻmaydi."
+  },
+  {
+   "start": 1392.48,
+   "end": 1394.7,
+   "ru": "У меня есть несколько фотографий моего брата.",
+   "uz": "Menda akamning bir nechta surati bor."
+  },
+  {
+   "start": 1405.46,
+   "end": 1406.36,
+   "ru": "и моей сестры.",
+   "uz": "va opamning."
+  },
+  {
+   "start": 1422.4,
+   "end": 1423.88,
+   "ru": "Вам бы хотелось посмотреть их?",
+   "uz": "Ularni koʻrishni xohlarmidingiz?"
+  },
+  {
+   "start": 1432.76,
+   "end": 1434.42,
+   "ru": "Да, пожалуйста, покажите их мне.",
+   "uz": "Ha, iltimos, ularni menga koʻrsating."
+  },
+  {
+   "start": 1451.0,
+   "end": 1451.98,
+   "ru": "Вот фотографии.",
+   "uz": "Mana suratlar."
+  },
+  {
+   "start": 1478.76,
+   "end": 1480.14,
+   "ru": "Я менеджер в банке.",
+   "uz": "Men bank menejeriman."
+  },
+  {
+   "start": 1493.76,
+   "end": 1494.46,
+   "ru": "Неужели?",
+   "uz": "Rostdanmi?"
+  },
+  {
+   "start": 1500.02,
+   "end": 1503.08,
+   "ru": "Вы помните, как сказать в неформальной форме «я тоже»?",
+   "uz": "Norasmiy tarzda «men ham» deb qanday aytishni eslaysizmi?"
+  },
+  {
+   "start": 1513.54,
+   "end": 1515.2,
+   "ru": "Я менеджер в Банке Мехико.",
+   "uz": "Men Mexiko bankida menejerman."
+  },
+  {
+   "start": 1527.48,
+   "end": 1528.9,
+   "ru": "А мой брат менеджер.",
+   "uz": "Akam esa menejer."
+  },
+  {
+   "start": 1538.52,
+   "end": 1539.26,
+   "ru": "В банке.",
+   "uz": "Bankda."
+  },
+  {
+   "start": 1557.22,
+   "end": 1563.72,
+   "ru": "Теперь представьте, что вы пришли в приемную. Скажите знакомой, «Сожалею, я опоздал».",
+   "uz": "Endi tasavvur qiling, siz qabulxonaga keldingiz. Tanishingizga ayting: «Uzr, men kechikdim»."
+  },
+  {
+   "start": 1571.76,
+   "end": 1578.04,
+   "ru": "Затем вы разговариваете с одной знакомой. Она спрашивает, у вас есть фотографии вашей семьи?",
+   "uz": "Keyin siz bir ayol tanishingiz bilan gaplashasiz. U soʻraydi: sizda oilangiz suratlari bormi?"
+  },
+  {
+   "start": 1589.56,
+   "end": 1590.94,
+   "ru": "Ответьте кратко, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 1598.4,
+   "end": 1600.38,
+   "ru": "Я могу показать их вам, если хотите.",
+   "uz": "Agar xohlasangiz, ularni sizga koʻrsata olaman."
+  },
+  {
+   "start": 1618.24,
+   "end": 1625.2,
+   "ru": "Пока вы показываете фотографии своих детей, вы говорите о том, чем каждый из них занимается.",
+   "uz": "Farzandlaringiz suratlarini koʻrsatar ekansiz, ularning har biri nima bilan shugʻullanishini aytasiz."
+  },
+  {
+   "start": 1625.56,
+   "end": 1628.88,
+   "ru": "Скажите, мой сын Густаво изучает английский язык.",
+   "uz": "Ayting: oʻgʻlim Gustavo ingliz tilini oʻrganyapti."
+  },
+  {
+   "start": 1641.28,
+   "end": 1643.42,
+   "ru": "Моя дочь Моника учительница.",
+   "uz": "Qizim Monika oʻqituvchi."
+  },
+  {
+   "start": 1654.08,
+   "end": 1655.36,
+   "ru": "А моя дочь Беатрис",
+   "uz": "Qizim Beatris esa"
+  },
+  {
+   "start": 1664.52,
+   "end": 1666.28,
+   "ru": "Администратор в универмаге",
+   "uz": "univermagda administrator."
+  },
+  {
+   "start": 1688.0,
+   "end": 1689.56,
+   "ru": "Которая дочь учительница?",
+   "uz": "Qaysi qizingiz oʻqituvchi?"
+  },
+  {
+   "start": 1698.46,
+   "end": 1699.58,
+   "ru": "Моника старшая.",
+   "uz": "Monika, kattasi."
+  },
+  {
+   "start": 1709.3,
+   "end": 1711.06,
+   "ru": "Она преподает английский язык.",
+   "uz": "U ayol ingliz tilidan dars beradi."
+  },
+  {
+   "start": 1718.92,
+   "end": 1719.76,
+   "ru": "И она замужем.",
+   "uz": "Va u turmushga chiqqan."
+  },
+  {
+   "start": 1730.92,
+   "end": 1732.7,
+   "ru": "Она замужем уже три месяца.",
+   "uz": "U turmushga chiqqaniga uch oy boʻldi."
+  },
+  {
+   "start": 1743.06,
+   "end": 1744.82,
+   "ru": "Ее сестра все еще не замужем.",
+   "uz": "Uning singlisi hali turmushga chiqmagan."
+  },
+  {
+   "start": 1760.66,
+   "end": 1765.68,
+   "ru": "Ваша знакомая говорит, что она из Флориды. Вы спрашиваете, вы выросли там?",
+   "uz": "Tanishingiz Floridadan ekanini aytadi. Siz soʻraysiz: u yerda katta boʻlganmisiz?"
+  },
+  {
+   "start": 1773.8,
+   "end": 1775.74,
+   "ru": "Как она кратко ответит, что да.",
+   "uz": "U ayol qisqa qilib «ha» deb qanday javob beradi?"
+  },
+  {
+   "start": 1782.06,
+   "end": 1783.22,
+   "ru": "Мне нравится Флорида.",
+   "uz": "Menga Florida yoqadi."
+  },
+  {
+   "start": 1790.14,
+   "end": 1792.38,
+   "ru": "Потому что здесь не очень холодно зимой.",
+   "uz": "Chunki bu yerda qishda unchalik sovuq emas."
+  },
+  {
+   "start": 1804.4,
+   "end": 1807.14,
+   "ru": "Сейчас у вас обоих в руках бокалы с вином.",
+   "uz": "Endi ikkalangizning qoʻlingizda vino qadahlari bor."
+  },
+  {
+   "start": 1807.4,
+   "end": 1811.24,
+   "ru": "Вы поднимаете свой бокал вина и говорите «Ваше здоровье!»",
+   "uz": "Siz vino qadahingizni koʻtarib aytasiz: «Salomatligingiz uchun!»"
+  },
+  {
+   "start": 1817.08,
+   "end": 1819.04,
+   "ru": "Это конец четвертого урока.",
+   "uz": "Toʻrtinchi dars tugadi."
+  }
+ ]
+}

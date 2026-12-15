@@ -1,0 +1,729 @@
+{
+ "id": "III_07",
+ "cut_start": 19.06,
+ "unsure": [
+  {
+   "action": "unsure",
+   "start": 1244.94,
+   "end": 1246.1,
+   "lang": "ru",
+   "text": "Она говорит, там не так дорого, как в Parker House."
+  }
+ ],
+ "lines": [
+  {
+   "start": 21.3,
+   "end": 27.72,
+   "ru": "седьмой урок третьего уровня американского английского языка по методу доктора Пимслера.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili, uchinchi bosqich. Yettinchi dars."
+  },
+  {
+   "start": 69.48,
+   "end": 73.9,
+   "ru": "Представьте, что вы находитесь в ресторане с одной своей знакомой.",
+   "uz": "Tasavvur qiling, siz bir ayol tanishingiz bilan restorandasiz."
+  },
+  {
+   "start": 74.32,
+   "end": 76.46,
+   "ru": "Официантка подходит к вашему столику.",
+   "uz": "Ofitsiant ayol stolingizga keladi."
+  },
+  {
+   "start": 76.96,
+   "end": 78.62,
+   "ru": "Сейчас ранний вечер.",
+   "uz": "Hozir kechning boshi."
+  },
+  {
+   "start": 79.22,
+   "end": 80.48,
+   "ru": "Как она вас поприветствует?",
+   "uz": "U ayol siz bilan qanday salomlashadi?"
+  },
+  {
+   "start": 90.38,
+   "end": 91.0,
+   "ru": "Вот меню.",
+   "uz": "Mana menyu."
+  },
+  {
+   "start": 100.42,
+   "end": 101.86,
+   "ru": "Вы готовы сделать заказ?",
+   "uz": "Buyurtma qilishga tayyormisiz?"
+  },
+  {
+   "start": 113.46,
+   "end": 114.88,
+   "ru": "Ответьте кратко, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 125.9,
+   "end": 127.36,
+   "ru": "Мы готовы сделать заказ.",
+   "uz": "Biz buyurtma qilishga tayyormiz."
+  },
+  {
+   "start": 134.64,
+   "end": 137.68,
+   "ru": "Для начала нам бы хотелось немного красного вина.",
+   "uz": "Avval biz ozgina qizil vino xohlardik."
+  },
+  {
+   "start": 166.74,
+   "end": 170.98,
+   "ru": "Показывая карту Вин, она говорит, это очень хорошее.",
+   "uz": "Vinolar roʻyxatini koʻrsatib, u ayol aytadi: bu juda yaxshi."
+  },
+  {
+   "start": 183.64,
+   "end": 185.18,
+   "ru": "Но я предпочитаю это.",
+   "uz": "Lekin men buni afzal koʻraman."
+  },
+  {
+   "start": 198.94,
+   "end": 202.34,
+   "ru": "Хорошо, тогда давайте закажем это вино.",
+   "uz": "Yaxshi, unda keling, shu vinoni buyurtma qilaylik."
+  },
+  {
+   "start": 218.82,
+   "end": 219.74,
+   "ru": "И бифштекс.",
+   "uz": "Va bifshteks."
+  },
+  {
+   "start": 229.44,
+   "end": 231.72,
+   "ru": "Официантка спрашивает, бутылку вина?",
+   "uz": "Ofitsiant ayol soʻraydi: bir shisha vinomi?"
+  },
+  {
+   "start": 243.98,
+   "end": 245.3,
+   "ru": "Нет, это слишком много.",
+   "uz": "Yoʻq, bu haddan tashqari koʻp."
+  },
+  {
+   "start": 253.58,
+   "end": 255.32,
+   "ru": "Мы можем заказать полбутылки.",
+   "uz": "Biz yarim shisha buyurtma qila olamiz."
+  },
+  {
+   "start": 255.88,
+   "end": 256.76,
+   "ru": "Полбутылки.",
+   "uz": "Yarim shisha."
+  },
+  {
+   "start": 273.88,
+   "end": 275.7,
+   "ru": "полбутылки вина",
+   "uz": "yarim shisha vino"
+  },
+  {
+   "start": 276.02,
+   "end": 277.46,
+   "ru": "Дословно, половину.",
+   "uz": "Soʻzma-soʻz: yarmi."
+  },
+  {
+   "start": 291.74,
+   "end": 294.26,
+   "ru": "Мы можем заказать полбутылки?",
+   "uz": "Yarim shisha buyurtma qila olamizmi?"
+  },
+  {
+   "start": 304.18,
+   "end": 305.78,
+   "ru": "Как она кратко ответит, да.",
+   "uz": "U ayol qisqa qilib «ha» deb qanday javob beradi?"
+  },
+  {
+   "start": 312.72,
+   "end": 314.48,
+   "ru": "Вы можете заказать полбутылки.",
+   "uz": "Siz yarim shisha buyurtma qila olasiz."
+  },
+  {
+   "start": 323.58,
+   "end": 324.3,
+   "ru": "этого вина",
+   "uz": "shu vinodan"
+  },
+  {
+   "start": 336.62,
+   "end": 339.16,
+   "ru": "немного позже она приносит вам ваше вино.",
+   "uz": "biroz vaqt oʻtib, u ayol sizga vinongizni olib keladi."
+  },
+  {
+   "start": 339.72,
+   "end": 342.42,
+   "ru": "Что вы можете сказать, поднимая ваш бокал?",
+   "uz": "Qadahingizni koʻtarib nima deya olasiz?"
+  },
+  {
+   "start": 353.04,
+   "end": 354.92,
+   "ru": "Где вы научились говорить по-английски?",
+   "uz": "Ingliz tilida gapirishni qayerda oʻrgangansiz?"
+  },
+  {
+   "start": 372.24,
+   "end": 374.44,
+   "ru": "Я выучил английский язык в Мексике.",
+   "uz": "Men ingliz tilini Meksikada oʻrganganman."
+  },
+  {
+   "start": 397.5,
+   "end": 399.5,
+   "ru": "Ну, ваш английский очень хорош.",
+   "uz": "Xoʻsh, ingliz tilingiz juda yaxshi."
+  },
+  {
+   "start": 410.14,
+   "end": 410.58,
+   "ru": "Скажи.",
+   "uz": "Ayting."
+  },
+  {
+   "start": 410.9,
+   "end": 413.68,
+   "ru": "Благодарю. Но английский непростой.",
+   "uz": "Rahmat. Lekin ingliz tili oson emas."
+  },
+  {
+   "start": 426.9,
+   "end": 428.54,
+   "ru": "Я немного говорю по-испански.",
+   "uz": "Men ozgina ispancha gapiraman."
+  },
+  {
+   "start": 437.7,
+   "end": 439.62,
+   "ru": "Я изучала его в университете.",
+   "uz": "Men uni universitetda oʻrganganman."
+  },
+  {
+   "start": 452.7,
+   "end": 455.06,
+   "ru": "Испанский такой же сложный, как и английский.",
+   "uz": "Ispan tili ham ingliz tili kabi qiyin."
+  },
+  {
+   "start": 467.04,
+   "end": 467.9,
+   "ru": "Вы так думаете?",
+   "uz": "Shunday deb oʻylaysizmi?"
+  },
+  {
+   "start": 475.38,
+   "end": 477.48,
+   "ru": "Я думаю, что испанский язык легче.",
+   "uz": "Menimcha, ispan tili osonroq."
+  },
+  {
+   "start": 489.98,
+   "end": 494.78,
+   "ru": "Теперь вы разговариваете о ваших семьях. Она говорит, мой брат инженер.",
+   "uz": "Endi siz oilalaringiz haqida gaplashyapsiz. U ayol aytadi: akam muhandis."
+  },
+  {
+   "start": 503.94,
+   "end": 506.46,
+   "ru": "Он работает в одной большой компании в Сиэтле.",
+   "uz": "U kishi Sietldagi bir katta kompaniyada ishlaydi."
+  },
+  {
+   "start": 518.34,
+   "end": 520.32,
+   "ru": "Я его не видела уже очень давно.",
+   "uz": "Men uni ancha vaqtdan beri koʻrmaganman."
+  },
+  {
+   "start": 533.22,
+   "end": 535.0,
+   "ru": "Мне бы хотелось кусочек торта.",
+   "uz": "Men bir boʻlak tort xohlardim."
+  },
+  {
+   "start": 545.1,
+   "end": 545.54,
+   "ru": "А вы?",
+   "uz": "Siz-chi?"
+  },
+  {
+   "start": 552.2,
+   "end": 553.68,
+   "ru": "Я предпочитаю мороженое.",
+   "uz": "Men muzqaymoqni afzal koʻraman."
+  },
+  {
+   "start": 561.78,
+   "end": 563.76,
+   "ru": "Мне бы хотелось шоколадное мороженое.",
+   "uz": "Men shokoladli muzqaymoq xohlardim."
+  },
+  {
+   "start": 580.66,
+   "end": 585.0,
+   "ru": "Вы делаете свой заказ, а потом говорите. И два кофе, пожалуйста.",
+   "uz": "Siz buyurtma berasiz, keyin aytasiz: va ikkita qahva, iltimos."
+  },
+  {
+   "start": 599.02,
+   "end": 602.2,
+   "ru": "Сейчас вы услышите, как попросить счет.",
+   "uz": "Endi hisobni qanday soʻrashni eshitasiz."
+  },
+  {
+   "start": 618.98,
+   "end": 619.86,
+   "ru": "Попросите счет.",
+   "uz": "Hisobni soʻrang."
+  },
+  {
+   "start": 627.78,
+   "end": 631.6,
+   "ru": "Официантка дала вам счет. Скажите, 60 долларов?",
+   "uz": "Ofitsiant ayol sizga hisobni berdi. Ayting: oltmish dollar."
+  },
+  {
+   "start": 644.44,
+   "end": 651.08,
+   "ru": "В Соединенных Штатах обычно к счету добавляют чаевые в размере 15% от суммы счета.",
+   "uz": "Qoʻshma Shtatlarda odatda hisobga uning summasidan oʻn besh foiz miqdorida choychaqa qoʻshiladi."
+  },
+  {
+   "start": 651.5,
+   "end": 655.08,
+   "ru": "На этот раз вы оставляете 70 долларов.",
+   "uz": "Bu safar siz yetmish dollar qoldirasiz."
+  },
+  {
+   "start": 655.58,
+   "end": 659.34,
+   "ru": "Как только вы собрались уходить, официантка говорит, большое спасибо.",
+   "uz": "Ketmoqchi boʻlganingizda, ofitsiant ayol aytadi: katta rahmat."
+  },
+  {
+   "start": 669.72,
+   "end": 675.8,
+   "ru": "Вы не можете найти свои записи для встречи. Вы хотите спросить у коллеги, не видела ли она их.",
+   "uz": "Uchrashuv uchun yozuvlaringizni topa olmayapsiz. Ayol hamkasbingizdan ularni koʻrgan-koʻrmaganini soʻramoqchisiz."
+  },
+  {
+   "start": 697.52,
+   "end": 698.76,
+   "ru": "Сэй, записи.",
+   "uz": "Ayting: yozuvlar."
+  },
+  {
+   "start": 707.26,
+   "end": 708.66,
+   "ru": "Я ищу свои записи.",
+   "uz": "Men yozuvlarimni qidiryapman."
+  },
+  {
+   "start": 722.76,
+   "end": 723.54,
+   "ru": "Вы видели их?",
+   "uz": "Ularni koʻrdingizmi?"
+  },
+  {
+   "start": 731.6,
+   "end": 733.36,
+   "ru": "— Да, я видел их сегодня утром.",
+   "uz": "Ha, men ularni bugun ertalab koʻrdim."
+  },
+  {
+   "start": 749.66,
+   "end": 751.84,
+   "ru": "Они были на столе в моем офисе.",
+   "uz": "Ular ofisimdagi stol ustida edi."
+  },
+  {
+   "start": 765.74,
+   "end": 767.64,
+   "ru": "Сейчас скажите на столе.",
+   "uz": "Endi «stol ustida» deb ayting."
+  },
+  {
+   "start": 794.08,
+   "end": 794.72,
+   "ru": "Стол.",
+   "uz": "Stol."
+  },
+  {
+   "start": 800.86,
+   "end": 802.02,
+   "ru": "Они были на столе.",
+   "uz": "Ular stol ustida edi."
+  },
+  {
+   "start": 814.8,
+   "end": 816.54,
+   "ru": "Ваши записи были на столе.",
+   "uz": "Yozuvlaringiz stol ustida edi."
+  },
+  {
+   "start": 829.44,
+   "end": 830.46,
+   "ru": "В моем офисе.",
+   "uz": "Ofisimda."
+  },
+  {
+   "start": 836.82,
+   "end": 841.14,
+   "ru": "Она сходила за ними и отдала вам, говоря, вот ваши записи.",
+   "uz": "U ayol borib ularni olib keladi va sizga berib aytadi: mana yozuvlaringiz."
+  },
+  {
+   "start": 853.14,
+   "end": 854.94,
+   "ru": "Я знаю, что это ваши записи.",
+   "uz": "Bular sizning yozuvlaringiz ekanini bilaman."
+  },
+  {
+   "start": 868.7,
+   "end": 870.22,
+   "ru": "Потому что они на испанском.",
+   "uz": "Chunki ular ispancha."
+  },
+  {
+   "start": 878.9,
+   "end": 881.72,
+   "ru": "Да, я всегда пишу на испанском.",
+   "uz": "Ha, men doim ispancha yozaman."
+  },
+  {
+   "start": 894.14,
+   "end": 896.04,
+   "ru": "потому что английский непростой.",
+   "uz": "chunki ingliz tili oson emas."
+  },
+  {
+   "start": 905.84,
+   "end": 907.42,
+   "ru": "Английский язык сложный.",
+   "uz": "Ingliz tili qiyin."
+  },
+  {
+   "start": 916.56,
+   "end": 918.3,
+   "ru": "Испанский язык легче для меня.",
+   "uz": "Men uchun ispan tili osonroq."
+  },
+  {
+   "start": 934.04,
+   "end": 937.86,
+   "ru": "Просматривая свои записи, вы спрашиваете, где они были?",
+   "uz": "Yozuvlaringizni koʻzdan kechirib, soʻraysiz: ular qayerda edi?"
+  },
+  {
+   "start": 949.02,
+   "end": 950.94,
+   "ru": "Они были на столе в моем офисе.",
+   "uz": "Ular ofisimdagi stol ustida edi."
+  },
+  {
+   "start": 967.28,
+   "end": 967.92,
+   "ru": "Под книгой.",
+   "uz": "Kitob ostida."
+  },
+  {
+   "start": 988.72,
+   "end": 989.08,
+   "ru": "Под.",
+   "uz": "Ostida."
+  },
+  {
+   "start": 998.12,
+   "end": 999.96,
+   "ru": "Ваши записи были под книгой.",
+   "uz": "Yozuvlaringiz kitob ostida edi."
+  },
+  {
+   "start": 1010.32,
+   "end": 1011.24,
+   "ru": "Это ваша ручка?",
+   "uz": "Endi u ayol soʻraydi: bu sizning ruchkangizmi?"
+  },
+  {
+   "start": 1031.96,
+   "end": 1032.96,
+   "ru": "Это ваша ручка.",
+   "uz": "Bu sizning ruchkangizmi?"
+  },
+  {
+   "start": 1041.82,
+   "end": 1043.0,
+   "ru": "Да, где она была?",
+   "uz": "Ha, u qayerda edi?"
+  },
+  {
+   "start": 1054.36,
+   "end": 1055.76,
+   "ru": "Рядом с вашими записями.",
+   "uz": "Yozuvlaringiz yonida."
+  },
+  {
+   "start": 1079.86,
+   "end": 1080.82,
+   "ru": "Рядом с.",
+   "uz": "Yonida."
+  },
+  {
+   "start": 1099.7,
+   "end": 1100.16,
+   "ru": "Под.",
+   "uz": "Ostida."
+  },
+  {
+   "start": 1108.98,
+   "end": 1110.12,
+   "ru": "Где была моя ручка?",
+   "uz": "Ruchkam qayerda edi?"
+  },
+  {
+   "start": 1122.2,
+   "end": 1122.82,
+   "ru": "На столе",
+   "uz": "Stol ustida"
+  },
+  {
+   "start": 1133.62,
+   "end": 1135.1,
+   "ru": "рядом с вашими записями.",
+   "uz": "yozuvlaringiz yonida."
+  },
+  {
+   "start": 1146.94,
+   "end": 1148.84,
+   "ru": "А ваши записи были под книгой.",
+   "uz": "Yozuvlaringiz esa kitob ostida edi."
+  },
+  {
+   "start": 1165.28,
+   "end": 1167.26,
+   "ru": "Извините, я сейчас должен идти.",
+   "uz": "Kechirasiz, men hozir ketishim kerak."
+  },
+  {
+   "start": 1179.76,
+   "end": 1180.86,
+   "ru": "У меня скоро встреча.",
+   "uz": "Tez orada uchrashuvim bor."
+  },
+  {
+   "start": 1190.78,
+   "end": 1192.04,
+   "ru": "А я все еще не готов.",
+   "uz": "Men esa hali tayyor emasman."
+  },
+  {
+   "start": 1206.26,
+   "end": 1211.72,
+   "ru": "Как вы скажете официантке в ресторане, что вам бы хотелось полбутылки белого вина?",
+   "uz": "Restoranda ofitsiant ayolga yarim shisha oq vino xohlashingizni qanday aytasiz?"
+  },
+  {
+   "start": 1222.5,
+   "end": 1223.98,
+   "ru": "А как вы попросите счет?",
+   "uz": "Hisobni-chi, qanday soʻraysiz?"
+  },
+  {
+   "start": 1234.22,
+   "end": 1237.1,
+   "ru": "Сейчас вы с коллегой собираетесь поужинать.",
+   "uz": "Endi siz hamkasbingiz bilan kechki ovqat yemoqchisiz."
+  },
+  {
+   "start": 1237.42,
+   "end": 1241.0,
+   "ru": "Она вспомнила об одном ресторане, где ей нравится обедать.",
+   "uz": "U ayol oʻzi tushlik qilishni yoqtiradigan bir restoranni esladi."
+  },
+  {
+   "start": 1241.54,
+   "end": 1246.1,
+   "ru": "Она говорит, там не так дорого, как в Parker House.",
+   "uz": "U ayol aytadi: u yer Parker Xauschalik qimmat emas."
+  },
+  {
+   "start": 1268.8,
+   "end": 1270.9,
+   "ru": "Но у них очень хорошая винная карта.",
+   "uz": "Lekin ularning vinolar roʻyxati juda yaxshi."
+  },
+  {
+   "start": 1287.56,
+   "end": 1288.98,
+   "ru": "И мне нравится их меню.",
+   "uz": "Va menga ularning menyusi ham yoqadi."
+  },
+  {
+   "start": 1312.3,
+   "end": 1314.82,
+   "ru": "Он на площади Копли, рядом с отелем.",
+   "uz": "U Kopli maydonida, mehmonxona yonida."
+  },
+  {
+   "start": 1331.84,
+   "end": 1334.72,
+   "ru": "А, да, он очень хороший.",
+   "uz": "A, ha, u juda yaxshi."
+  },
+  {
+   "start": 1355.88,
+   "end": 1360.54,
+   "ru": "После того, как вы расположились, что говорит официант, подавая вам меню?",
+   "uz": "Joylashib olganingizdan keyin ofitsiant sizga menyuni berayotib nima deydi?"
+  },
+  {
+   "start": 1371.76,
+   "end": 1378.56,
+   "ru": "Ваше коллега немного говорит по-испански, тогда вы спрашиваете. Вам бы хотелось говорить по-испански?",
+   "uz": "Hamkasbingiz ozgina ispancha gapiradi, shuning uchun soʻraysiz: ispancha gaplashishni xohlarmidingiz?"
+  },
+  {
+   "start": 1394.2,
+   "end": 1399.76,
+   "ru": "Используя rather, она отвечает, нет, я предпочитаю говорить по-английски.",
+   "uz": "rather soʻzini ishlatib, u ayol javob beradi: yoʻq, men inglizcha gaplashishni afzal koʻraman."
+  },
+  {
+   "start": 1416.42,
+   "end": 1417.44,
+   "ru": "Это легче для меня.",
+   "uz": "Bu men uchun osonroq."
+  },
+  {
+   "start": 1428.36,
+   "end": 1434.9,
+   "ru": "Пока вы просматриваете меню, вы говорите с коллегой о семье. Скажите, мой сын инженер.",
+   "uz": "Menyuni koʻrib chiqayotib, hamkasbingiz bilan oila haqida gaplashasiz. Ayting: oʻgʻlim muhandis."
+  },
+  {
+   "start": 1444.04,
+   "end": 1446.96,
+   "ru": "Он работает в одной небольшой компании в Монтерее.",
+   "uz": "U kishi Montereydagi bir kichik kompaniyada ishlaydi."
+  },
+  {
+   "start": 1459.38,
+   "end": 1462.84,
+   "ru": "Теперь вы спрашиваете коллегу, что бы она порекомендовала.",
+   "uz": "Endi siz hamkasbingizdan nimani tavsiya qilishini soʻraysiz."
+  },
+  {
+   "start": 1471.12,
+   "end": 1473.64,
+   "ru": "Она говорит, что бифштекс всегда очень хорош.",
+   "uz": "U ayol bifshteks doim juda yaxshi ekanini aytadi."
+  },
+  {
+   "start": 1482.9,
+   "end": 1490.52,
+   "ru": "Вы оба заказываете бифштекс. Затем вы изучаете карту ВИН. Она говорит, я предпочитаю белое вино.",
+   "uz": "Ikkalangiz ham bifshteks buyurtma qilasiz. Keyin vinolar roʻyxatini koʻrib chiqasiz. U ayol aytadi: men oq vinoni afzal koʻraman."
+  },
+  {
+   "start": 1500.04,
+   "end": 1502.18,
+   "ru": "Но с бифштексом красное вино лучше.",
+   "uz": "Lekin bifshteks bilan qizil vino yaxshiroq."
+  },
+  {
+   "start": 1514.44,
+   "end": 1516.62,
+   "ru": "Тогда почему бы нам не заказать?",
+   "uz": "Unda nega … buyurtma qilmaymiz?"
+  },
+  {
+   "start": 1529.2,
+   "end": 1530.78,
+   "ru": "Пол бутылки красного вина.",
+   "uz": "Yarim shisha qizil vino."
+  },
+  {
+   "start": 1553.64,
+   "end": 1556.08,
+   "ru": "Хотелось бы бифштекс.",
+   "uz": "Ha, ikkalamiz ham bifshteks xohlardik."
+  },
+  {
+   "start": 1578.8,
+   "end": 1581.28,
+   "ru": "И нам бы хотелось полбутылки красного вина.",
+   "uz": "Va biz yarim shisha qizil vino xohlardik."
+  },
+  {
+   "start": 1593.1,
+   "end": 1594.4,
+   "ru": "Какое вы порекомендуете?",
+   "uz": "Qaysi birini tavsiya qilasiz?"
+  },
+  {
+   "start": 1611.06,
+   "end": 1612.9,
+   "ru": "Сейчас вы закончили есть.",
+   "uz": "Endi siz ovqatlanib boʻldingiz."
+  },
+  {
+   "start": 1625.64,
+   "end": 1630.42,
+   "ru": "Вы проверяете его и находите ошибку. Скажите официанту, извините.",
+   "uz": "Uni tekshirib, xato topasiz. Ofitsiantga ayting: kechirasiz."
+  },
+  {
+   "start": 1637.16,
+   "end": 1638.28,
+   "ru": "Но счет неправильный.",
+   "uz": "Lekin hisob notoʻgʻri."
+  },
+  {
+   "start": 1651.22,
+   "end": 1653.84,
+   "ru": "Он извиняется и исправляет счет.",
+   "uz": "U kishi uzr soʻraydi va hisobni toʻgʻrilaydi."
+  },
+  {
+   "start": 1654.34,
+   "end": 1657.22,
+   "ru": "Сейчас вам нужно подписать чек из чековой книжки.",
+   "uz": "Endi chek daftarchasidagi chekka imzo qoʻyishingiz kerak."
+  },
+  {
+   "start": 1721.72,
+   "end": 1722.8,
+   "ru": "Они были на столе.",
+   "uz": "Ular stol ustida edi."
+  },
+  {
+   "start": 1736.34,
+   "end": 1737.06,
+   "ru": "Под книгой.",
+   "uz": "Kitob ostida."
+  },
+  {
+   "start": 1746.8,
+   "end": 1748.02,
+   "ru": "и рядом с вашей ручкой.",
+   "uz": "va ruchkangiz yonida."
+  },
+  {
+   "start": 1764.52,
+   "end": 1766.6,
+   "ru": "Это конец седьмого урока.",
+   "uz": "Yettinchi dars tugadi."
+  }
+ ]
+}

@@ -1,0 +1,765 @@
+{
+ "id": "III_08",
+ "cut_start": 19.06,
+ "unsure": [
+  {
+   "action": "unsure",
+   "start": 286.94,
+   "end": 288.04,
+   "lang": "ru",
+   "text": "Она была на столе."
+  }
+ ],
+ "lines": [
+  {
+   "start": 21.82,
+   "end": 28.32,
+   "ru": "восьмой урок третьего уровня американского английского языка по методу доктора Пимслера.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili, uchinchi bosqich. Sakkizinchi dars."
+  },
+  {
+   "start": 63.08,
+   "end": 65.92,
+   "ru": "Вы помните, как попросить счет в ресторане?",
+   "uz": "Restoranda hisobni qanday soʻrashni eslaysizmi?"
+  },
+  {
+   "start": 92.66,
+   "end": 94.6,
+   "ru": "Бокал красного вина, пожалуйста.",
+   "uz": "Bir qadah qizil vino, iltimos."
+  },
+  {
+   "start": 115.7,
+   "end": 118.22,
+   "ru": "Почему бы нам не заказать полбутылки?",
+   "uz": "Nega yarim shisha buyurtma qilmaymiz?"
+  },
+  {
+   "start": 133.7,
+   "end": 135.9,
+   "ru": "Хорошо, и что вы хотите поесть?",
+   "uz": "Yaxshi, nima yeyishni xohlaysiz?"
+  },
+  {
+   "start": 158.5,
+   "end": 161.52,
+   "ru": "Как сказать в неформальной форме, я тоже",
+   "uz": "Norasmiy tarzda «men ham» deb qanday aytiladi?"
+  },
+  {
+   "start": 169.46,
+   "end": 171.78,
+   "ru": "А теперь, как вы позовете официантку?",
+   "uz": "Endi ofitsiant ayolni qanday chaqirasiz?"
+  },
+  {
+   "start": 180.82,
+   "end": 182.3,
+   "ru": "мы готовы сделать заказ.",
+   "uz": "biz buyurtma qilishga tayyormiz."
+  },
+  {
+   "start": 190.36,
+   "end": 193.28,
+   "ru": "Нам бы хотелось полбутылки красного вина.",
+   "uz": "Biz yarim shisha qizil vino xohlardik."
+  },
+  {
+   "start": 204.12,
+   "end": 205.54,
+   "ru": "Какое вы порекомендуете?",
+   "uz": "Qaysi birini tavsiya qilasiz?"
+  },
+  {
+   "start": 220.98,
+   "end": 223.66,
+   "ru": "Она показывает в карту ВИН и говорит.",
+   "uz": "U ayol vinolar roʻyxatini koʻrsatib aytadi:"
+  },
+  {
+   "start": 224.22,
+   "end": 225.5,
+   "ru": "Это очень хорошее.",
+   "uz": "Bu juda yaxshi."
+  },
+  {
+   "start": 233.24,
+   "end": 236.7,
+   "ru": "Тогда нам бы хотелось полбутылки этого вина.",
+   "uz": "Unda biz shu vinodan yarim shisha xohlardik."
+  },
+  {
+   "start": 248.38,
+   "end": 250.48,
+   "ru": "И нам обоим хотелось бы бифштекс.",
+   "uz": "Va ikkalamiz ham bifshteks xohlardik."
+  },
+  {
+   "start": 259.48,
+   "end": 262.48,
+   "ru": "Когда вы закончите обед, как вы попросите счет?",
+   "uz": "Ovqatni tugatgach, hisobni qanday soʻraysiz?"
+  },
+  {
+   "start": 274.98,
+   "end": 276.16,
+   "ru": "Вы видели мою ручку?",
+   "uz": "Ruchkamni koʻrdingizmi?"
+  },
+  {
+   "start": 286.94,
+   "end": 288.04,
+   "ru": "Она была на столе.",
+   "uz": "U stol ustida edi."
+  },
+  {
+   "start": 298.94,
+   "end": 300.26,
+   "ru": "Рядом с моими записями.",
+   "uz": "Yozuvlarim yonida."
+  },
+  {
+   "start": 311.62,
+   "end": 313.42,
+   "ru": "Или под моими записями.",
+   "uz": "Yoki yozuvlarim ostida."
+  },
+  {
+   "start": 326.12,
+   "end": 328.14,
+   "ru": "Но сейчас моей ручки здесь нет.",
+   "uz": "Lekin hozir ruchkam bu yerda yoʻq."
+  },
+  {
+   "start": 336.62,
+   "end": 338.14,
+   "ru": "Ее нет ни на столе,",
+   "uz": "U stol ustida ham yoʻq,"
+  },
+  {
+   "start": 346.68,
+   "end": 349.88,
+   "ru": "ни под столом, дословно, или под столом.",
+   "uz": "stol ostida ham, soʻzma-soʻz: yoki stol ostida."
+  },
+  {
+   "start": 364.32,
+   "end": 366.46,
+   "ru": "Она была рядом с моими записями.",
+   "uz": "U yozuvlarim yonida edi."
+  },
+  {
+   "start": 375.3,
+   "end": 377.44,
+   "ru": "А сейчас я не вижу ни моей ручки,",
+   "uz": "Hozir esa men na ruchkamni koʻryapman,"
+  },
+  {
+   "start": 388.04,
+   "end": 389.12,
+   "ru": "Ни моих записей.",
+   "uz": "na yozuvlarimni."
+  },
+  {
+   "start": 401.98,
+   "end": 403.02,
+   "ru": "Они были здесь.",
+   "uz": "Ular shu yerda edi."
+  },
+  {
+   "start": 413.98,
+   "end": 416.06,
+   "ru": "Они были здесь минуту назад.",
+   "uz": "Ular bir daqiqa oldin shu yerda edi."
+  },
+  {
+   "start": 442.46,
+   "end": 444.98,
+   "ru": "Скажите, что они были здесь минуту назад.",
+   "uz": "Ular bir daqiqa oldin shu yerda boʻlganini ayting."
+  },
+  {
+   "start": 453.48,
+   "end": 455.32,
+   "ru": "Это ваши записи?",
+   "uz": "Bular sizning yozuvlaringizmi?"
+  },
+  {
+   "start": 468.72,
+   "end": 470.66,
+   "ru": "Да, где они были?",
+   "uz": "Ha, ular qayerda edi?"
+  },
+  {
+   "start": 484.12,
+   "end": 485.1,
+   "ru": "Минуту назад.",
+   "uz": "Bir daqiqa oldin."
+  },
+  {
+   "start": 495.86,
+   "end": 497.2,
+   "ru": "Они были на этом столе.",
+   "uz": "Ular shu stol ustida edi."
+  },
+  {
+   "start": 505.3,
+   "end": 506.38,
+   "ru": "Это мои записи.",
+   "uz": "Bular mening yozuvlarim."
+  },
+  {
+   "start": 514.4,
+   "end": 516.6,
+   "ru": "Скажите, что они были под газетой.",
+   "uz": "Ular gazeta ostida boʻlganini ayting."
+  },
+  {
+   "start": 525.86,
+   "end": 528.18,
+   "ru": "И здесь также ваша ручка.",
+   "uz": "Mana ruchkangiz ham."
+  },
+  {
+   "start": 536.58,
+   "end": 537.44,
+   "ru": "Где она была?",
+   "uz": "U qayerda edi?"
+  },
+  {
+   "start": 543.6,
+   "end": 545.0,
+   "ru": "Рядом с вашими записями.",
+   "uz": "Yozuvlaringiz yonida."
+  },
+  {
+   "start": 557.38,
+   "end": 562.32,
+   "ru": "Сейчас вы звоните по телефону своей жене, чтобы поговорить о предстоящей поездке.",
+   "uz": "Endi siz boʻlajak safar haqida gaplashish uchun xotiningizga telefon qilasiz."
+  },
+  {
+   "start": 575.0,
+   "end": 577.16,
+   "ru": "Мне бы хотелось обсудить нашу поездку.",
+   "uz": "Safarimizni muhokama qilishni xohlardim."
+  },
+  {
+   "start": 583.34,
+   "end": 586.54,
+   "ru": "Сейчас слушайте и повторяйте первую часть.",
+   "uz": "Endi birinchi qismini tinglang va takrorlang."
+  },
+  {
+   "start": 604.54,
+   "end": 609.22,
+   "ru": "дословно Мне бы хотелось обсудить. Скажите, обсудить.",
+   "uz": "Soʻzma-soʻz: muhokama qilishni xohlardim. «Muhokama qilmoq» deb ayting."
+  },
+  {
+   "start": 625.02,
+   "end": 627.54,
+   "ru": "Мне бы хотелось обсудить нашу поездку.",
+   "uz": "Safarimizni muhokama qilishni xohlardim."
+  },
+  {
+   "start": 643.38,
+   "end": 646.86,
+   "ru": "Скажите еще раз, что вам бы хотелось обсудить вашу поездку.",
+   "uz": "Safaringizni muhokama qilishni xohlashingizni yana bir marta ayting."
+  },
+  {
+   "start": 656.44,
+   "end": 661.14,
+   "ru": "Она соглашается. Она спрашивает. Ты уже забронировал нам номер в отеле?",
+   "uz": "U ayol rozi boʻladi. U soʻraydi: mehmonxonadan bizga allaqachon xona bron qildingizmi?"
+  },
+  {
+   "start": 667.84,
+   "end": 671.22,
+   "ru": "Сейчас слушайте и повторяйте первую часть вопроса.",
+   "uz": "Endi savolning birinchi qismini tinglang va takrorlang."
+  },
+  {
+   "start": 687.44,
+   "end": 689.22,
+   "ru": "Теперь слово бронирование.",
+   "uz": "Endi «bron» soʻzi."
+  },
+  {
+   "start": 717.62,
+   "end": 719.26,
+   "ru": "Бронирование в отеле.",
+   "uz": "Mehmonxonadagi bron."
+  },
+  {
+   "start": 731.54,
+   "end": 733.56,
+   "ru": "Ты уже забронировал нам номер в отеле?",
+   "uz": "Mehmonxonadan bizga allaqachon xona bron qildingizmi?"
+  },
+  {
+   "start": 734.08,
+   "end": 737.34,
+   "ru": "Дословно, ты уже сделал бронирование в отеле?",
+   "uz": "Soʻzma-soʻz: mehmonxona bronini allaqachon qildingizmi?"
+  },
+  {
+   "start": 757.52,
+   "end": 763.42,
+   "ru": "Обратите внимание, что в английском языке есть несколько слов, которые обозначают «уже».",
+   "uz": "Eʼtibor bering, ingliz tilida «allaqachon» maʼnosini bildiradigan bir nechta soʻz bor."
+  },
+  {
+   "start": 763.8,
+   "end": 770.3,
+   "ru": "Вы использовали «yet» раньше в отрицательных предложениях.",
+   "uz": "Siz yet soʻzini avval inkor gaplarda ishlatgansiz."
+  },
+  {
+   "start": 770.5,
+   "end": 777.36,
+   "ru": "Это слово также употребляется в вопросительных предложениях с глаголом have в прошедшем времени.",
+   "uz": "Bu soʻz have feʼli bilan oʻtgan zamondagi soʻroq gaplarda ham ishlatiladi."
+  },
+  {
+   "start": 777.58,
+   "end": 780.96,
+   "ru": "Спросите, ты уже забронировал нам номер в отеле?",
+   "uz": "Soʻrang: mehmonxonadan bizga allaqachon xona bron qildingizmi?"
+  },
+  {
+   "start": 803.16,
+   "end": 805.04,
+   "ru": "Мы должны сделать это скорее.",
+   "uz": "Buni tezroq qilishimiz kerak."
+  },
+  {
+   "start": 820.48,
+   "end": 823.44,
+   "ru": "Мне бы хотелось обсудить нашу поездку.",
+   "uz": "Safarimizni muhokama qilishni xohlardim."
+  },
+  {
+   "start": 839.34,
+   "end": 842.7,
+   "ru": "Ты уже забронировал нам номер в отеле?",
+   "uz": "Mehmonxonadan bizga allaqachon xona bron qildingizmi?"
+  },
+  {
+   "start": 860.92,
+   "end": 862.62,
+   "ru": "Мы должны сделать это скорее.",
+   "uz": "Buni tezroq qilishimiz kerak."
+  },
+  {
+   "start": 870.58,
+   "end": 873.26,
+   "ru": "А так будет, да, я забронировал.",
+   "uz": "Bu esa shunday boʻladi: ha, men bron qildim."
+  },
+  {
+   "start": 896.7,
+   "end": 899.2,
+   "ru": "Как бы вы ответили, да, я это сделал.",
+   "uz": "Ha, men buni qildim, deb qanday javob berardingiz?"
+  },
+  {
+   "start": 909.76,
+   "end": 913.82,
+   "ru": "Она спрашивает еще раз, ты уже забронировал нам номер в отеле?",
+   "uz": "U ayol yana soʻraydi: mehmonxonadan bizga allaqachon xona bron qildingizmi?"
+  },
+  {
+   "start": 925.3,
+   "end": 927.54,
+   "ru": "Нет, все еще нет.",
+   "uz": "Yoʻq, hali yoʻq."
+  },
+  {
+   "start": 940.16,
+   "end": 942.02,
+   "ru": "Я собираюсь сделать это скоро.",
+   "uz": "Men buni tez orada qilmoqchiman."
+  },
+  {
+   "start": 951.26,
+   "end": 953.68,
+   "ru": "Сначала мы должны обсудить нашу поездку.",
+   "uz": "Avval biz safarimizni muhokama qilishimiz kerak."
+  },
+  {
+   "start": 973.06,
+   "end": 976.04,
+   "ru": "А потом я собираюсь забронировать нам номер в отеле.",
+   "uz": "Keyin esa men mehmonxonadan bizga xona bron qilmoqchiman."
+  },
+  {
+   "start": 988.26,
+   "end": 992.98,
+   "ru": "Она удивленно спрашивает, «Ты хочешь снова обсудить нашу поездку?»",
+   "uz": "U ayol hayron boʻlib soʻraydi: «Safarimizni yana muhokama qilishni xohlaysizmi?»"
+  },
+  {
+   "start": 997.14,
+   "end": 1003.48,
+   "ru": "Помните, что американцы часто выражают удивление с помощью прямого порядка слов в предложении.",
+   "uz": "Esda tuting, amerikaliklar hayratni koʻpincha gapdagi toʻgʻri soʻz tartibi bilan ifodalaydi."
+  },
+  {
+   "start": 1003.76,
+   "end": 1008.14,
+   "ru": "Спросите с удивлением, «Ты хочешь обсудить нашу поездку еще раз?»",
+   "uz": "Hayron boʻlib soʻrang: «Safarimizni yana bir marta muhokama qilishni xohlaysizmi?»"
+  },
+  {
+   "start": 1024.38,
+   "end": 1025.98,
+   "ru": "Ответьте кратко, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 1038.16,
+   "end": 1040.12,
+   "ru": "Ты предпочитаешь поехать в Сан-Франциско?",
+   "uz": "San-Fransiskoga borishni afzal koʻrasizmi?"
+  },
+  {
+   "start": 1060.9,
+   "end": 1061.7,
+   "ru": "Или в Сиэтл?",
+   "uz": "Yoki Sietlga?"
+  },
+  {
+   "start": 1070.56,
+   "end": 1072.6,
+   "ru": "Я предпочитаю поехать в Сан-Франциско.",
+   "uz": "Men San-Fransiskoga borishni afzal koʻraman."
+  },
+  {
+   "start": 1084.22,
+   "end": 1086.24,
+   "ru": "Мы ездили туда несколько лет назад.",
+   "uz": "Biz u yerga bir necha yil oldin bordik."
+  },
+  {
+   "start": 1107.06,
+   "end": 1109.04,
+   "ru": "И мне бы хотелось поехать туда снова.",
+   "uz": "Va men u yerga yana borishni xohlardim."
+  },
+  {
+   "start": 1117.04,
+   "end": 1118.8,
+   "ru": "Там много чем можно заняться.",
+   "uz": "U yerda qiladigan ishlar koʻp."
+  },
+  {
+   "start": 1127.14,
+   "end": 1127.82,
+   "ru": "Ты помнишь?",
+   "uz": "Eslaysizmi?"
+  },
+  {
+   "start": 1154.92,
+   "end": 1156.88,
+   "ru": "Ты помнишь о нашем путешествии?",
+   "uz": "Safarimizni eslaysizmi?"
+  },
+  {
+   "start": 1157.34,
+   "end": 1158.6,
+   "ru": "О опускается.",
+   "uz": "remember soʻzidan keyin old koʻmakchi qoʻyilmaydi."
+  },
+  {
+   "start": 1171.46,
+   "end": 1173.12,
+   "ru": "Это было несколько лет назад.",
+   "uz": "Bu bir necha yil oldin edi."
+  },
+  {
+   "start": 1180.72,
+   "end": 1182.6,
+   "ru": "Ты помнишь наше путешествие, не так ли?",
+   "uz": "Safarimizni eslaysiz, shunday emasmi?"
+  },
+  {
+   "start": 1193.56,
+   "end": 1194.36,
+   "ru": "— Да, конечно.",
+   "uz": "Ha, albatta."
+  },
+  {
+   "start": 1201.84,
+   "end": 1206.46,
+   "ru": "Я очень хорошо помню наше путешествие. Будьте внимательны с порядком слов.",
+   "uz": "Men safarimizni juda yaxshi eslayman. Soʻz tartibiga eʼtibor bering."
+  },
+  {
+   "start": 1223.32,
+   "end": 1225.06,
+   "ru": "Сан-Франциско – красивый город.",
+   "uz": "San-Fransisko chiroyli shahar."
+  },
+  {
+   "start": 1238.02,
+   "end": 1239.58,
+   "ru": "Тогда давай поедем туда снова.",
+   "uz": "Unda keling, u yerga yana boraylik."
+  },
+  {
+   "start": 1249.34,
+   "end": 1250.56,
+   "ru": "И давай сделаем.",
+   "uz": "Va keling, … qilaylik."
+  },
+  {
+   "start": 1261.24,
+   "end": 1263.86,
+   "ru": "Давай забронируем номер в отеле поскорее.",
+   "uz": "Keling, mehmonxonadan tezroq xona bron qilaylik."
+  },
+  {
+   "start": 1285.3,
+   "end": 1286.7,
+   "ru": "Какой отель ты предпочитаешь?",
+   "uz": "Qaysi mehmonxonani afzal koʻrasiz?"
+  },
+  {
+   "start": 1295.8,
+   "end": 1296.22,
+   "ru": "Или...",
+   "uz": "Yoki..."
+  },
+  {
+   "start": 1323.08,
+   "end": 1324.12,
+   "ru": "Я предпочитаю...",
+   "uz": "Men afzal koʻraman..."
+  },
+  {
+   "start": 1332.8,
+   "end": 1335.34,
+   "ru": "Вы не расслышали. Скажите, какой?",
+   "uz": "Siz eshitmay qoldingiz. Ayting: qaysi biri?"
+  },
+  {
+   "start": 1346.64,
+   "end": 1349.08,
+   "ru": "Мы останавливались там несколько лет назад.",
+   "uz": "Biz u yerda bir necha yil oldin toʻxtagan edik."
+  },
+  {
+   "start": 1372.64,
+   "end": 1373.66,
+   "ru": "Разве ты не помнишь?",
+   "uz": "Eslamaysizmi?"
+  },
+  {
+   "start": 1385.46,
+   "end": 1386.68,
+   "ru": "Разве ты не помнишь?",
+   "uz": "Eslamaysizmi?"
+  },
+  {
+   "start": 1394.02,
+   "end": 1396.68,
+   "ru": "Мы останавливались там несколько лет назад.",
+   "uz": "Biz u yerda bir necha yil oldin toʻxtagan edik."
+  },
+  {
+   "start": 1405.74,
+   "end": 1408.62,
+   "ru": "Чуть позже вы звоните в ХАЕД.",
+   "uz": "Biroz keyin siz «Xayatt»ga qoʻngʻiroq qilasiz."
+  },
+  {
+   "start": 1409.28,
+   "end": 1411.36,
+   "ru": "Затем вы рассказываете об этом коллеге.",
+   "uz": "Keyin bu haqda hamkasbingizga aytib berasiz."
+  },
+  {
+   "start": 1412.2,
+   "end": 1413.84,
+   "ru": "Ну, я сделал резервирование.",
+   "uz": "Xoʻsh, men bron qildim."
+  },
+  {
+   "start": 1439.7,
+   "end": 1441.38,
+   "ru": "А ты видела мои записи?",
+   "uz": "Mening yozuvlarimni-chi, koʻrdingizmi?"
+  },
+  {
+   "start": 1450.6,
+   "end": 1451.5,
+   "ru": "Сегодня утром.",
+   "uz": "Bugun ertalab."
+  },
+  {
+   "start": 1457.8,
+   "end": 1458.96,
+   "ru": "Они были на этом столе.",
+   "uz": "Ular shu stol ustida edi."
+  },
+  {
+   "start": 1467.66,
+   "end": 1471.06,
+   "ru": "Она приносит бумаги и спрашивает, это ваши записи?",
+   "uz": "U ayol qogʻozlarni olib kelib soʻraydi: bular sizning yozuvlaringizmi?"
+  },
+  {
+   "start": 1483.76,
+   "end": 1485.48,
+   "ru": "Да, где они были?",
+   "uz": "Ha, ular qayerda edi?"
+  },
+  {
+   "start": 1499.86,
+   "end": 1500.96,
+   "ru": "Рядом с этой книгой",
+   "uz": "Anavi kitob yonida"
+  },
+  {
+   "start": 1508.88,
+   "end": 1510.02,
+   "ru": "под вашей газетой",
+   "uz": "gazetangiz ostida"
+  },
+  {
+   "start": 1518.58,
+   "end": 1520.1,
+   "ru": "Благодарю, а сейчас?",
+   "uz": "Rahmat, endi esa?"
+  },
+  {
+   "start": 1529.18,
+   "end": 1530.7,
+   "ru": "Если у вас есть время",
+   "uz": "Agar vaqtingiz boʻlsa"
+  },
+  {
+   "start": 1537.68,
+   "end": 1540.18,
+   "ru": "Мне бы хотелось обсудить сегодняшнюю встречу",
+   "uz": "Bugungi uchrashuvni muhokama qilishni xohlardim"
+  },
+  {
+   "start": 1554.78,
+   "end": 1557.96,
+   "ru": "После работы вы встречаетесь с женой в ресторане.",
+   "uz": "Ishdan keyin siz xotiningiz bilan restoranda uchrashasiz."
+  },
+  {
+   "start": 1559.1,
+   "end": 1562.22,
+   "ru": "Как вам скажет администратор зала, что меню на столике?",
+   "uz": "Zal administratori sizga menyular stolda ekanini qanday aytadi?"
+  },
+  {
+   "start": 1571.9,
+   "end": 1574.74,
+   "ru": "Как он спросит, готовы ли вы сделать заказ.",
+   "uz": "U kishi buyurtma qilishga tayyormisiz, deb qanday soʻraydi?"
+  },
+  {
+   "start": 1592.48,
+   "end": 1594.74,
+   "ru": "Бифштекс очень хорош.",
+   "uz": "Bifshteks juda yaxshi."
+  },
+  {
+   "start": 1606.46,
+   "end": 1609.42,
+   "ru": "Нам бы также хотелось полбутылки красного вина.",
+   "uz": "Biz yarim shisha qizil vino ham xohlardik."
+  },
+  {
+   "start": 1623.1,
+   "end": 1625.54,
+   "ru": "Теперь давай поговорим о нашей поездке.",
+   "uz": "Endi keling, safarimizni muhokama qilaylik."
+  },
+  {
+   "start": 1640.92,
+   "end": 1642.84,
+   "ru": "Мы поедем в Сан-Франциско, не так ли?",
+   "uz": "Biz San-Fransiskoga boryapmiz, shunday emasmi?"
+  },
+  {
+   "start": 1657.52,
+   "end": 1658.9,
+   "ru": "Ответьте кратко, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 1666.22,
+   "end": 1668.34,
+   "ru": "Ты уже забронировал нам номер в отеле?",
+   "uz": "Mehmonxonadan bizga allaqachon xona bron qildingizmi?"
+  },
+  {
+   "start": 1687.62,
+   "end": 1689.62,
+   "ru": "— Да, я забронировал сегодня утром.",
+   "uz": "Ha, men bugun ertalab bron qildim."
+  },
+  {
+   "start": 1710.58,
+   "end": 1713.22,
+   "ru": "Питер Джонсон живет сейчас в Сан-Франциско.",
+   "uz": "Piter Jonson hozir San-Fransiskoda yashaydi."
+  },
+  {
+   "start": 1727.38,
+   "end": 1729.34,
+   "ru": "Может быть, мы сможем навестить Питера?",
+   "uz": "Balki Piterni koʻrgani bora olarmiz."
+  },
+  {
+   "start": 1741.1,
+   "end": 1741.58,
+   "ru": "Кто он?",
+   "uz": "U kim?"
+  },
+  {
+   "start": 1756.32,
+   "end": 1757.08,
+   "ru": "Ты не помнишь?",
+   "uz": "Eslamaysizmi?"
+  },
+  {
+   "start": 1767.2,
+   "end": 1768.7,
+   "ru": "Раньше мы работали вместе.",
+   "uz": "Biz ilgari birga ishlaganmiz."
+  },
+  {
+   "start": 1781.56,
+   "end": 1782.8,
+   "ru": "Несколько лет назад.",
+   "uz": "Bir necha yil oldin."
+  },
+  {
+   "start": 1789.58,
+   "end": 1791.56,
+   "ru": "А, да, теперь я вспоминаю.",
+   "uz": "A, ha, endi esimga tushdi."
+  },
+  {
+   "start": 1800.94,
+   "end": 1804.48,
+   "ru": "После того, как вы закончите, как вы попросите счет?",
+   "uz": "Tugatganingizdan keyin hisobni qanday soʻraysiz?"
+  },
+  {
+   "start": 1811.34,
+   "end": 1813.44,
+   "ru": "Это конец восьмого урока.",
+   "uz": "Sakkizinchi dars tugadi."
+  }
+ ]
+}

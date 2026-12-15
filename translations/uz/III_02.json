@@ -1,0 +1,853 @@
+{
+ "id": "III_02",
+ "cut_start": 0.0,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 2.22,
+   "end": 8.72,
+   "ru": "Второй урок третьего уровня американского английского языка по методу доктора Пимпслера.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili, uchinchi bosqich. Ikkinchi dars."
+  },
+  {
+   "start": 42.72,
+   "end": 47.96,
+   "ru": "Представьте, что вы приехали в Бостон немного позднее, чем вы договорились с коллегой.",
+   "uz": "Tasavvur qiling, siz Bostonga hamkasbingiz bilan kelishganingizdan biroz kechroq keldingiz."
+  },
+  {
+   "start": 48.4,
+   "end": 49.22,
+   "ru": "Как вы скажете?",
+   "uz": "Qanday aytasiz?"
+  },
+  {
+   "start": 49.62,
+   "end": 50.98,
+   "ru": "Извините, я опоздал.",
+   "uz": "Uzr, men kechikdim."
+  },
+  {
+   "start": 63.5,
+   "end": 65.18,
+   "ru": "Она говорит в неформальной форме.",
+   "uz": "U ayol norasmiy tarzda aytadi."
+  },
+  {
+   "start": 65.48,
+   "end": 66.24,
+   "ru": "Все в порядке.",
+   "uz": "Hammasi joyida."
+  },
+  {
+   "start": 76.7,
+   "end": 79.64,
+   "ru": "Как бы она спросила, вы приехали на поезде?",
+   "uz": "U ayol «Poyezdda keldingizmi?» deb qanday soʻrardi?"
+  },
+  {
+   "start": 94.54,
+   "end": 97.64,
+   "ru": "И как она скажет? Вы приехали на поезде.",
+   "uz": "U ayol «Siz poyezdda keldingiz» deb qanday aytadi?"
+  },
+  {
+   "start": 109.9,
+   "end": 111.72,
+   "ru": "Вы приехали на поезде, правда?",
+   "uz": "Siz poyezdda keldingiz, shunday emasmi?"
+  },
+  {
+   "start": 129.4,
+   "end": 130.8,
+   "ru": "Ответьте кратко, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 141.68,
+   "end": 143.86,
+   "ru": "И поезд задержался сегодня утром.",
+   "uz": "Va bugun ertalab poyezd kechikdi."
+  },
+  {
+   "start": 156.3,
+   "end": 158.38,
+   "ru": "Вы приехали сегодня утром, да?",
+   "uz": "Siz bugun ertalab keldingiz, shunday emasmi?"
+  },
+  {
+   "start": 168.0,
+   "end": 170.28,
+   "ru": "Почему бы вам не приехать ко мне домой?",
+   "uz": "Nega mening uyimga kelmaysiz?"
+  },
+  {
+   "start": 178.72,
+   "end": 182.72,
+   "ru": "на кофе с тортом, дословно, немного кофе и торт.",
+   "uz": "qahva va tortga, soʻzma-soʻz: biroz qahva va tort."
+  },
+  {
+   "start": 196.4,
+   "end": 197.82,
+   "ru": "Или приходите поужинать.",
+   "uz": "Yoki kechki ovqatga keling."
+  },
+  {
+   "start": 207.8,
+   "end": 217.84,
+   "ru": "Вы не можете найти ее улицу на карте. Тогда вы просите одну свою знакомую помочь вам. Скажите, вот карта Бостона.",
+   "uz": "Siz uning koʻchasini xaritadan topa olmayapsiz. Shunda bir ayol tanishingizdan yordam soʻraysiz. Ayting: mana Boston xaritasi."
+  },
+  {
+   "start": 226.02,
+   "end": 230.02,
+   "ru": "Вы можете показать мне, где находится улица Бикон?",
+   "uz": "Bikon koʻchasi qayerdaligini menga koʻrsata olasizmi?"
+  },
+  {
+   "start": 247.54,
+   "end": 248.26,
+   "ru": "Да, конечно.",
+   "uz": "Ha, albatta."
+  },
+  {
+   "start": 255.5,
+   "end": 257.1,
+   "ru": "Я могу показать вам на карте.",
+   "uz": "Sizga xaritada koʻrsata olaman."
+  },
+  {
+   "start": 265.74,
+   "end": 269.38,
+   "ru": "Я могу показать вам на карте, где находится улица Бикон.",
+   "uz": "Bikon koʻchasi qayerdaligini sizga xaritada koʻrsata olaman."
+  },
+  {
+   "start": 280.9,
+   "end": 283.24,
+   "ru": "Смотрите, здесь улица Бикон.",
+   "uz": "Qarang, mana Bikon koʻchasi."
+  },
+  {
+   "start": 292.66,
+   "end": 295.36,
+   "ru": "Спасибо. Я еду на улицу Бикон.",
+   "uz": "Rahmat. Men Bikon koʻchasiga boryapman."
+  },
+  {
+   "start": 306.36,
+   "end": 308.74,
+   "ru": "Чтобы поужинать с одной моей подругой.",
+   "uz": "Bir doʻstim bilan kechki ovqat yeyish uchun."
+  },
+  {
+   "start": 348.32,
+   "end": 351.36,
+   "ru": "Вспомните, как вы говорили кратко 120.",
+   "uz": "Bir yuz yigirmani qanday qisqa aytganingizni eslang."
+  },
+  {
+   "start": 351.76,
+   "end": 356.7,
+   "ru": "Скажите еще раз, что она живет в доме номер 140 на улице Бикон.",
+   "uz": "Yana bir marta ayting: u ayol Bikon koʻchasidagi bir yuz qirqinchi uyda yashaydi."
+  },
+  {
+   "start": 369.82,
+   "end": 371.76,
+   "ru": "Как мне доехать до улицы Бикон?",
+   "uz": "Bikon koʻchasiga qanday boraman?"
+  },
+  {
+   "start": 395.72,
+   "end": 399.14,
+   "ru": "Нет, чтобы доехать до улицы Бейкон.",
+   "uz": "Yoʻq, Bikon koʻchasiga borish uchun..."
+  },
+  {
+   "start": 409.1,
+   "end": 410.08,
+   "ru": "Езжайте на метро.",
+   "uz": "Metroda borasiz."
+  },
+  {
+   "start": 422.9,
+   "end": 425.34,
+   "ru": "Сейчас представьте, что вы в Нью-Йорке.",
+   "uz": "Endi tasavvur qiling, siz Nyu-Yorkdasiz."
+  },
+  {
+   "start": 425.86,
+   "end": 427.32,
+   "ru": "Вы опоздали на встречу.",
+   "uz": "Siz uchrashuvga kechikdingiz."
+  },
+  {
+   "start": 427.72,
+   "end": 430.16,
+   "ru": "Скажите, извините, я опоздал.",
+   "uz": "Ayting: uzr, men kechikdim."
+  },
+  {
+   "start": 442.46,
+   "end": 445.62,
+   "ru": "Ваша коллега говорит в неформальной форме. Все в порядке.",
+   "uz": "Hamkasbingiz norasmiy tarzda aytadi: hammasi joyida."
+  },
+  {
+   "start": 456.38,
+   "end": 457.64,
+   "ru": "Вы приехали на такси?",
+   "uz": "Taksida keldingizmi?"
+  },
+  {
+   "start": 470.26,
+   "end": 471.84,
+   "ru": "Вы приехали на такси, не так ли?",
+   "uz": "Siz taksida keldingiz, shunday emasmi?"
+  },
+  {
+   "start": 486.44,
+   "end": 487.96,
+   "ru": "Ответьте кратко, что нет.",
+   "uz": "Qisqa qilib «yoʻq» deb javob bering."
+  },
+  {
+   "start": 499.2,
+   "end": 501.32,
+   "ru": "Я приехал на автобусе.",
+   "uz": "Men avtobusda keldim."
+  },
+  {
+   "start": 508.86,
+   "end": 510.72,
+   "ru": "И автобус опоздал сегодня утром.",
+   "uz": "Va bugun ertalab avtobus kechikdi."
+  },
+  {
+   "start": 521.5,
+   "end": 523.04,
+   "ru": "Извините, я опоздал.",
+   "uz": "Uzr, men kechikdim."
+  },
+  {
+   "start": 530.74,
+   "end": 532.88,
+   "ru": "Она говорит еще раз в неформальной форме.",
+   "uz": "U ayol yana norasmiy tarzda aytadi."
+  },
+  {
+   "start": 533.18,
+   "end": 533.86,
+   "ru": "Все в порядке.",
+   "uz": "Hammasi joyida."
+  },
+  {
+   "start": 539.84,
+   "end": 542.94,
+   "ru": "После работы вы с коллегой вместе ужинаете.",
+   "uz": "Ishdan keyin siz hamkasbingiz bilan birga kechki ovqat yeyapsiz."
+  },
+  {
+   "start": 543.48,
+   "end": 546.28,
+   "ru": "Она поднимает свой бокал вина и говорит.",
+   "uz": "U ayol vino qadahini koʻtarib aytadi:"
+  },
+  {
+   "start": 546.8,
+   "end": 547.44,
+   "ru": "За здоровье.",
+   "uz": "Salomatligingiz uchun!"
+  },
+  {
+   "start": 555.84,
+   "end": 559.48,
+   "ru": "Это распространенный тост, который выражает радость.",
+   "uz": "Bu quvonchni ifodalovchi keng tarqalgan qadah soʻzi."
+  },
+  {
+   "start": 559.9,
+   "end": 561.66,
+   "ru": "Ответьте таким же образом.",
+   "uz": "Xuddi shunday javob bering."
+  },
+  {
+   "start": 568.08,
+   "end": 574.54,
+   "ru": "Сейчас представьте, что вы мексиканка, которая приехала в Соединенные Штаты на конференцию.",
+   "uz": "Endi tasavvur qiling, siz konferensiya uchun Qoʻshma Shtatlarga kelgan meksikalik ayolsiz."
+  },
+  {
+   "start": 574.96,
+   "end": 580.44,
+   "ru": "Только что вам представили одного бизнесмена. Скажите, очень рада с вами познакомиться.",
+   "uz": "Hozirgina sizni bir biznesmen bilan tanishtirishdi. Ayting: tanishganimdan xursandman."
+  },
+  {
+   "start": 592.46,
+   "end": 595.32,
+   "ru": "Откуда вы? Будьте внимательны к порядку слов.",
+   "uz": "Qayerdansiz? Soʻz tartibiga eʼtibor bering."
+  },
+  {
+   "start": 621.06,
+   "end": 622.06,
+   "ru": "Из какого города?",
+   "uz": "Qaysi shahardan?"
+  },
+  {
+   "start": 631.98,
+   "end": 633.44,
+   "ru": "Пуэбло.",
+   "uz": "Puebla."
+  },
+  {
+   "start": 642.46,
+   "end": 643.98,
+   "ru": "Вы американец, не так ли?",
+   "uz": "Siz amerikaliksiz, shunday emasmi?"
+  },
+  {
+   "start": 653.04,
+   "end": 655.42,
+   "ru": "Да, я из Вашингтона, округ Колумбия.",
+   "uz": "Ha, men Vashingtondan, Kolumbiya okrugidanman."
+  },
+  {
+   "start": 678.12,
+   "end": 679.14,
+   "ru": "Довольно холодно.",
+   "uz": "Ancha sovuq."
+  },
+  {
+   "start": 692.1,
+   "end": 694.08,
+   "ru": "В Вашингтоне когда-нибудь шел снег?",
+   "uz": "Endi siz soʻramoqchisiz: Vashingtonda qachondir qor yogʻadimi?"
+  },
+  {
+   "start": 694.58,
+   "end": 695.7,
+   "ru": "Сначала спросите.",
+   "uz": "Avval soʻrang."
+  },
+  {
+   "start": 696.2,
+   "end": 697.18,
+   "ru": "Идет снег?",
+   "uz": "Qor yogʻadimi?"
+  },
+  {
+   "start": 713.16,
+   "end": 714.86,
+   "ru": "Спросите, идет ли снег?",
+   "uz": "Soʻrang: qor yogʻadimi?"
+  },
+  {
+   "start": 727.02,
+   "end": 728.94,
+   "ru": "Выпадал ли когда-нибудь снег?",
+   "uz": "Qachondir qor yogʻadimi?"
+  },
+  {
+   "start": 737.74,
+   "end": 739.84,
+   "ru": "В Вашингтоне когда-нибудь выпадал снег?",
+   "uz": "Vashingtonda qachondir qor yogʻadimi?"
+  },
+  {
+   "start": 757.28,
+   "end": 758.48,
+   "ru": "Идет снег",
+   "uz": "Qor yogʻadi."
+  },
+  {
+   "start": 774.84,
+   "end": 776.56,
+   "ru": "Иногда немного идет снег.",
+   "uz": "Baʼzan ozgina qor yogʻadi."
+  },
+  {
+   "start": 792.32,
+   "end": 795.0,
+   "ru": "В прошлом году выпало немного снега.",
+   "uz": "Oʻtgan yili ozgina qor yogʻdi."
+  },
+  {
+   "start": 829.76,
+   "end": 830.98,
+   "ru": "В прошлом году.",
+   "uz": "Oʻtgan yili."
+  },
+  {
+   "start": 837.34,
+   "end": 838.54,
+   "ru": "Было немного снега.",
+   "uz": "Ozgina qor yogʻdi."
+  },
+  {
+   "start": 850.8,
+   "end": 854.58,
+   "ru": "И было много дождей. Сначала шли дожди.",
+   "uz": "Va yomgʻir koʻp yogʻdi. Avval: yomgʻir yogʻdi."
+  },
+  {
+   "start": 872.62,
+   "end": 874.02,
+   "ru": "Было много дождей.",
+   "uz": "Yomgʻir koʻp yogʻdi."
+  },
+  {
+   "start": 880.6,
+   "end": 884.36,
+   "ru": "Пока не будет предложено говорить иначе, продолжайте говорить",
+   "uz": "Boshqacha aytish soʻralmaguncha, aytishda davom eting:"
+  },
+  {
+   "start": 885.62,
+   "end": 889.98,
+   "ru": "в утвердительных предложениях, когда речь идет о состоянии погоды, и",
+   "uz": "ob-havo haqida gapirganda tasdiq gaplarda, va"
+  },
+  {
+   "start": 892.12,
+   "end": 893.88,
+   "ru": "в отрицательных предложениях.",
+   "uz": "inkor gaplarda."
+  },
+  {
+   "start": 894.12,
+   "end": 897.36,
+   "ru": "Сейчас скажите, в прошлом году было немного снега.",
+   "uz": "Endi ayting: oʻtgan yili ozgina qor yogʻdi."
+  },
+  {
+   "start": 910.78,
+   "end": 912.56,
+   "ru": "И было много дождей.",
+   "uz": "Va yomgʻir koʻp yogʻdi."
+  },
+  {
+   "start": 920.1,
+   "end": 922.12,
+   "ru": "Никогда не выпадает много снега.",
+   "uz": "Hech qachon juda koʻp qor yogʻmaydi."
+  },
+  {
+   "start": 948.42,
+   "end": 950.7,
+   "ru": "Мне бы хотелось съездить в Вашингтон.",
+   "uz": "Men Vashingtonga borishni xohlardim."
+  },
+  {
+   "start": 958.76,
+   "end": 959.5,
+   "ru": "Этим летом.",
+   "uz": "Shu yozda."
+  },
+  {
+   "start": 978.26,
+   "end": 978.78,
+   "ru": "лето",
+   "uz": "yoz"
+  },
+  {
+   "start": 987.72,
+   "end": 990.66,
+   "ru": "Мне бы хотелось съездить в Вашингтон этим летом.",
+   "uz": "Men shu yozda Vashingtonga borishni xohlardim."
+  },
+  {
+   "start": 1001.78,
+   "end": 1003.46,
+   "ru": "В Вашингтоне очень жарко.",
+   "uz": "Vashingtonda juda issiq."
+  },
+  {
+   "start": 1018.28,
+   "end": 1019.8,
+   "ru": "В Вашингтоне очень жарко.",
+   "uz": "Vashingtonda juda issiqmi?"
+  },
+  {
+   "start": 1033.8,
+   "end": 1034.28,
+   "ru": "Летом",
+   "uz": "Yozda"
+  },
+  {
+   "start": 1045.76,
+   "end": 1047.36,
+   "ru": "Дословно, в лето",
+   "uz": "Soʻzma-soʻz: yoz faslida."
+  },
+  {
+   "start": 1048.0,
+   "end": 1050.94,
+   "ru": "Спросите, в Вашингтоне очень жарко летом?",
+   "uz": "Soʻrang: Vashingtonda yozda juda issiqmi?"
+  },
+  {
+   "start": 1061.24,
+   "end": 1063.08,
+   "ru": "Как он ответит кратко, что да?",
+   "uz": "U kishi qisqa qilib «ha» deb qanday javob beradi?"
+  },
+  {
+   "start": 1070.9,
+   "end": 1078.56,
+   "ru": "Хорошо, если не будет сильного снега, в данном случае хорошо и ну одно и то же слово.",
+   "uz": "Xoʻsh, agar juda koʻp qor yogʻmasa. Ingliz tilida «yaxshi» va «xoʻsh» bir xil soʻz bilan aytiladi."
+  },
+  {
+   "start": 1099.92,
+   "end": 1101.54,
+   "ru": "Я могу приехать в январе.",
+   "uz": "Men yanvarda bora olaman."
+  },
+  {
+   "start": 1109.44,
+   "end": 1111.74,
+   "ru": "В Пуэбло никогда не бывает снега.",
+   "uz": "Pueblada hech qachon qor yogʻmaydi."
+  },
+  {
+   "start": 1121.02,
+   "end": 1122.4,
+   "ru": "Но в прошлом январе",
+   "uz": "Lekin oʻtgan yanvarda"
+  },
+  {
+   "start": 1130.3,
+   "end": 1131.58,
+   "ru": "было много дождей.",
+   "uz": "yomgʻir koʻp yogʻdi."
+  },
+  {
+   "start": 1144.08,
+   "end": 1145.16,
+   "ru": "Следующим летом...",
+   "uz": "Kelasi yozda..."
+  },
+  {
+   "start": 1152.1,
+   "end": 1154.42,
+   "ru": "мы с супругой собираемся поехать в Мексику.",
+   "uz": "xotinim va men Meksikaga borishni xohlaymiz."
+  },
+  {
+   "start": 1165.8,
+   "end": 1167.22,
+   "ru": "Нам нравится путешествовать.",
+   "uz": "Biz sayohat qilishni yoqtiramiz."
+  },
+  {
+   "start": 1174.52,
+   "end": 1174.98,
+   "ru": "летом",
+   "uz": "yozda"
+  },
+  {
+   "start": 1187.3,
+   "end": 1188.5,
+   "ru": "Приезжайте в Пуэбло.",
+   "uz": "Pueblaga keling."
+  },
+  {
+   "start": 1200.74,
+   "end": 1202.54,
+   "ru": "В Пуэбло очень жарко летом.",
+   "uz": "Pueblada yozda juda issiqmi?"
+  },
+  {
+   "start": 1211.66,
+   "end": 1214.12,
+   "ru": "Да, но это красивый город.",
+   "uz": "Ha, lekin bu chiroyli shahar."
+  },
+  {
+   "start": 1225.12,
+   "end": 1226.84,
+   "ru": "У меня есть несколько фотографий.",
+   "uz": "Menda bir nechta surat bor."
+  },
+  {
+   "start": 1255.84,
+   "end": 1257.92,
+   "ru": "означает «картинка», «рисунок».",
+   "uz": "«rasm», «surat» degani."
+  },
+  {
+   "start": 1258.4,
+   "end": 1262.96,
+   "ru": "Но очень часто используют это слово, говоря о фотографии.",
+   "uz": "Lekin bu soʻz koʻpincha fotosurat haqida gapirganda ishlatiladi."
+  },
+  {
+   "start": 1263.34,
+   "end": 1265.54,
+   "ru": "Продолжайте говорить.",
+   "uz": "Aytishda davom eting"
+  },
+  {
+   "start": 1265.7,
+   "end": 1268.72,
+   "ru": "когда имейте в виду несколько фотографий,",
+   "uz": "bir nechta suratni nazarda tutganingizda,"
+  },
+  {
+   "start": 1268.9,
+   "end": 1272.68,
+   "ru": "по крайней мере до тех пор, пока вас не попросят говорить иначе.",
+   "uz": "hech boʻlmaganda boshqacha aytish soʻralmaguncha."
+  },
+  {
+   "start": 1273.14,
+   "end": 1276.0,
+   "ru": "Скажите, что у вас есть несколько фотографий.",
+   "uz": "Bir nechta suratingiz borligini ayting."
+  },
+  {
+   "start": 1308.36,
+   "end": 1308.88,
+   "ru": "Конечно.",
+   "uz": "Albatta."
+  },
+  {
+   "start": 1320.48,
+   "end": 1323.98,
+   "ru": "Мне бы хотелось посмотреть ваши фотографии Пуэбла.",
+   "uz": "Men sizning Puebla suratlaringizni koʻrishni xohlardim."
+  },
+  {
+   "start": 1338.8,
+   "end": 1342.0,
+   "ru": "Сначала вы показываете фотографию бульвара Браво.",
+   "uz": "Avval siz Bravo bulvarining suratini koʻrsatasiz."
+  },
+  {
+   "start": 1342.24,
+   "end": 1343.7,
+   "ru": "Скажите, смотрите.",
+   "uz": "Ayting: qarang."
+  },
+  {
+   "start": 1348.56,
+   "end": 1351.3,
+   "ru": "Теперь вы переходите к фотографиям вашей семьи.",
+   "uz": "Endi siz oilangiz suratlariga oʻtasiz."
+  },
+  {
+   "start": 1351.8,
+   "end": 1355.9,
+   "ru": "Вы хотите сказать, а здесь несколько фотографий моей семьи.",
+   "uz": "Siz aytmoqchisiz: mana bu yerda oilamning bir nechta surati."
+  },
+  {
+   "start": 1356.58,
+   "end": 1359.08,
+   "ru": "И здесь несколько фотографий.",
+   "uz": "Mana bir nechta surat."
+  },
+  {
+   "start": 1375.92,
+   "end": 1382.0,
+   "ru": "Обратите внимание, что вы говорите here are, потому что речь идет о нескольких фотографиях.",
+   "uz": "Eʼtibor bering, here are deysiz, chunki gap bir nechta surat haqida ketyapti."
+  },
+  {
+   "start": 1382.44,
+   "end": 1385.54,
+   "ru": "Как бы вы сказали, а здесь фотография.",
+   "uz": "«Mana bir surat» deb qanday aytardingiz?"
+  },
+  {
+   "start": 1403.12,
+   "end": 1405.08,
+   "ru": "Здесь несколько фотографий.",
+   "uz": "Mana bir nechta surat."
+  },
+  {
+   "start": 1412.86,
+   "end": 1415.08,
+   "ru": "Здесь несколько фотографий моей семьи.",
+   "uz": "Mana oilamning bir nechta surati."
+  },
+  {
+   "start": 1424.28,
+   "end": 1426.72,
+   "ru": "Показывая на одну из них, вы говорите",
+   "uz": "Ulardan birini koʻrsatib, aytasiz:"
+  },
+  {
+   "start": 1427.18,
+   "end": 1428.58,
+   "ru": "Это мой сын Томас",
+   "uz": "Bu mening oʻgʻlim Tomas."
+  },
+  {
+   "start": 1437.1,
+   "end": 1438.8,
+   "ru": "Это фотография моего сына",
+   "uz": "Mana oʻgʻlimning surati."
+  },
+  {
+   "start": 1446.94,
+   "end": 1448.94,
+   "ru": "Он изучает английский язык.",
+   "uz": "U ingliz tilini oʻrganyapti."
+  },
+  {
+   "start": 1449.3,
+   "end": 1450.68,
+   "ru": "Он изучает.",
+   "uz": "U oʻrganyapti."
+  },
+  {
+   "start": 1480.86,
+   "end": 1484.64,
+   "ru": "Studying дословно означает «изучает».",
+   "uz": "Studying soʻzma-soʻz «oʻrganyapti» degani."
+  },
+  {
+   "start": 1485.16,
+   "end": 1491.4,
+   "ru": "Но также это слово используют в значении «специализироваться в чем-то».",
+   "uz": "Lekin bu soʻz «biror sohada ixtisoslashmoq» maʼnosida ham ishlatiladi."
+  },
+  {
+   "start": 1491.74,
+   "end": 1494.38,
+   "ru": "Попробуйте сказать «он специализируется в английском языке».",
+   "uz": "«U ingliz tili boʻyicha ixtisoslashyapti» deb aytib koʻring."
+  },
+  {
+   "start": 1508.42,
+   "end": 1509.6,
+   "ru": "Что он изучает?",
+   "uz": "U nimani oʻrganyapti?"
+  },
+  {
+   "start": 1521.06,
+   "end": 1524.48,
+   "ru": "Скажите еще раз, что он специализируется в английском.",
+   "uz": "U ingliz tili boʻyicha ixtisoslashayotganini yana bir marta ayting."
+  },
+  {
+   "start": 1533.06,
+   "end": 1534.58,
+   "ru": "Он ездил в Нью-Йорк со мной.",
+   "uz": "U men bilan Nyu-Yorkka keldi."
+  },
+  {
+   "start": 1548.52,
+   "end": 1549.3,
+   "ru": "Прошлым летом.",
+   "uz": "Oʻtgan yozda."
+  },
+  {
+   "start": 1560.52,
+   "end": 1562.64,
+   "ru": "Он специализируется в английском.",
+   "uz": "U ingliz tili boʻyicha ixtisoslashyapti."
+  },
+  {
+   "start": 1570.3,
+   "end": 1577.38,
+   "ru": "Чуть позже этим же вечером вы ужинаете вместе. Что вы можете сказать, поднимая свой бокал вина?",
+   "uz": "Shu kuni kechroq siz birga kechki ovqat yeyapsiz. Vino qadahingizni koʻtarib nima deyishingiz mumkin?"
+  },
+  {
+   "start": 1586.16,
+   "end": 1596.28,
+   "ru": "Один ваш знакомый ужинает в том же ресторане. Он вас приветствует, а потом приглашает пообедать завтра. Как он скажет? Приходите на обед.",
+   "uz": "Bir tanishingiz shu restoranda kechki ovqat yeyapti. U siz bilan salomlashadi, keyin ertaga tushlikka taklif qiladi. U «Tushlikka keling» deb qanday aytadi?"
+  },
+  {
+   "start": 1606.9,
+   "end": 1611.16,
+   "ru": "После того, как вы приняли предложение, как вы спросите, где он живет?",
+   "uz": "Taklifni qabul qilgach, u qayerda yashashini qanday soʻraysiz?"
+  },
+  {
+   "start": 1619.28,
+   "end": 1622.22,
+   "ru": "Я живу в доме 230 на Парк Авеню.",
+   "uz": "Men Park prospektidagi ikki yuz oʻttizinchi uyda yashayman."
+  },
+  {
+   "start": 1640.02,
+   "end": 1641.96,
+   "ru": "Я могу доехать туда на автобусе?",
+   "uz": "U yerga avtobusda bora olamanmi?"
+  },
+  {
+   "start": 1650.84,
+   "end": 1651.5,
+   "ru": "Да, можете.",
+   "uz": "Ha, bora olasiz."
+  },
+  {
+   "start": 1658.62,
+   "end": 1662.66,
+   "ru": "На следующий день вы немного опоздали. Как вы извинитесь?",
+   "uz": "Ertasi kuni siz biroz kechikdingiz. Qanday uzr soʻraysiz?"
+  },
+  {
+   "start": 1674.62,
+   "end": 1676.2,
+   "ru": "Ответьте кратко, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 1683.4,
+   "end": 1688.2,
+   "ru": "Недавно вы приехали из отпуска. Скажите, что у вас есть несколько фотографий.",
+   "uz": "Yaqinda siz taʼtildan qaytdingiz. Ayting: mana bir nechta surat."
+  },
+  {
+   "start": 1702.6,
+   "end": 1704.44,
+   "ru": "Скажите, что было много дождей.",
+   "uz": "Yomgʻir koʻp yogʻganini ayting."
+  },
+  {
+   "start": 1714.66,
+   "end": 1716.66,
+   "ru": "А вот фотография моего сына.",
+   "uz": "Mana esa oʻgʻlimning surati."
+  },
+  {
+   "start": 1724.94,
+   "end": 1727.98,
+   "ru": "Скажите, что он изучает английский язык в...",
+   "uz": "Ayting: u ingliz tilini oʻrganyapti..."
+  },
+  {
+   "start": 1758.2,
+   "end": 1759.58,
+   "ru": "Но у меня нет побольше.",
+   "uz": "Lekin menda kattarogʻi yoʻq."
+  },
+  {
+   "start": 1772.14,
+   "end": 1774.8,
+   "ru": "Сейчас ваш знакомый поднимает бокал вина.",
+   "uz": "Endi tanishingiz vino qadahini koʻtaradi."
+  },
+  {
+   "start": 1775.22,
+   "end": 1776.5,
+   "ru": "Ответьте на его тост.",
+   "uz": "Uning qadah soʻziga javob bering."
+  },
+  {
+   "start": 1782.78,
+   "end": 1785.06,
+   "ru": "Это конец второго урока.",
+   "uz": "Ikkinchi dars tugadi."
+  }
+ ]
+}
