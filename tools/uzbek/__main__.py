@@ -194,6 +194,7 @@ def do_check(lid: str) -> bool:
                                   capture_output=True, text=True, check=True).stdout)
     if abs(length - uz["duration"]) > 0.2:
         bad.append(f"the mp3 is {length:.1f} s, the transcript says {uz['duration']:.1f} s")
+    bad += check.repeated_lines(S)
     bad += check.order_failures(uz["segments"], uz["duration"])
     quiet = sound.quiet_frames(sound.read(source(lid), lesson.RATE), lesson.RATE)
     bad += check.cut_failures(taken, quiet, [x["at"] for x in rep["log"] if x["action"] == "two languages"])

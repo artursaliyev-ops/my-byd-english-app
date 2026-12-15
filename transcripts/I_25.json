@@ -4,2518 +4,2627 @@
  "duration": 1800.99,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 153,
+ "repaired": true,
  "segments": [
   {
-   "start": 1.9,
-   "end": 7.78,
+   "start": 2.16,
+   "end": 8.3,
    "text": "Американский английский язык по методу доктора Пимслера. Урок номер 25.",
    "lang": "ru"
   },
   {
-   "start": 7.78,
-   "end": 10.02,
+   "start": 8.9,
+   "end": 10.4,
    "text": "Listen to this conversation.",
    "lang": "en"
   },
   {
-   "start": 10.74,
-   "end": 13.68,
+   "start": 10.88,
+   "end": 13.92,
    "text": "Excuse me, miss. Is this the road to Long Island?",
    "lang": "en"
   },
   {
-   "start": 13.92,
-   "end": 17.0,
+   "start": 14.28,
+   "end": 17.2,
    "text": "No, it isn't. The road you want is over there.",
    "lang": "en"
   },
   {
-   "start": 17.28,
-   "end": 19.16,
+   "start": 17.64,
+   "end": 19.6,
    "text": "I'm sorry. I don't understand.",
    "lang": "en"
   },
   {
-   "start": 19.66,
-   "end": 21.66,
+   "start": 20.16,
+   "end": 21.84,
    "text": "Which is the road to Long Island?",
    "lang": "en"
   },
   {
-   "start": 21.86,
-   "end": 25.26,
+   "start": 22.2,
+   "end": 25.52,
    "text": "It's over there. Go straight ahead, then to the left.",
    "lang": "en"
   },
   {
-   "start": 25.5,
-   "end": 27.32,
+   "start": 25.96,
+   "end": 27.52,
    "text": "How far is Long Island?",
    "lang": "en"
   },
   {
-   "start": 27.58,
-   "end": 29.58,
+   "start": 27.84,
+   "end": 29.96,
    "text": "Not far. 30 or 40 miles.",
    "lang": "en"
   },
   {
-   "start": 30.0,
-   "end": 30.62,
-   "text": "Спасибо.",
+   "start": 30.28,
+   "end": 30.82,
+   "text": "Thanks.",
+   "lang": "en"
+  },
+  {
+   "start": 31.06,
+   "end": 31.62,
+   "text": "You're welcome.",
+   "lang": "en"
+  },
+  {
+   "start": 33.0,
+   "end": 34.9,
+   "text": "In English, how do you say...",
+   "lang": "en"
+  },
+  {
+   "start": 35.26,
+   "end": 35.86,
+   "text": "Миля.",
    "lang": "ru"
   },
   {
-   "start": 30.74,
-   "end": 31.48,
-   "text": "Ваше благородие.",
-   "lang": "ru"
+   "start": 37.88,
+   "end": 38.44,
+   "text": "Mile",
+   "lang": "en"
   },
   {
-   "start": 31.96,
-   "end": 35.74,
-   "text": "В английском как вы говорите «миля»?",
-   "lang": "ru"
+   "start": 40.46,
+   "end": 41.06,
+   "text": "Mile",
+   "lang": "en"
   },
   {
-   "start": 37.76,
-   "end": 38.2,
-   "text": "Майл.",
-   "lang": "ru"
+   "start": 43.08,
+   "end": 43.62,
+   "text": "Ask.",
+   "lang": "en"
   },
   {
-   "start": 40.4,
-   "end": 40.8,
-   "text": "Майл.",
-   "lang": "ru"
-  },
-  {
-   "start": 42.5,
-   "end": 43.56,
-   "text": "Спросите.",
-   "lang": "ru"
-  },
-  {
-   "start": 43.56,
-   "end": 44.74,
+   "start": 44.08,
+   "end": 44.88,
    "text": "Сколько миль?",
    "lang": "ru"
   },
   {
-   "start": 47.3,
-   "end": 49.0,
-   "text": "Сколько миль?",
-   "lang": "ru"
+   "start": 48.2,
+   "end": 49.48,
+   "text": "How many miles?",
+   "lang": "en"
   },
   {
-   "start": 51.88,
-   "end": 53.6,
-   "text": "Сколько миль?",
-   "lang": "ru"
+   "start": 52.8,
+   "end": 54.16,
+   "text": "How many miles?",
+   "lang": "en"
   },
   {
-   "start": 57.12,
-   "end": 59.84,
+   "start": 57.48,
+   "end": 60.1,
    "text": "Спросите его, куда он собирается.",
    "lang": "ru"
   },
   {
-   "start": 62.8,
-   "end": 63.96,
+   "start": 63.3,
+   "end": 64.3,
    "text": "Where are you going?",
    "lang": "en"
   },
   {
-   "start": 67.04,
-   "end": 67.58,
+   "start": 67.5,
+   "end": 67.96,
    "text": "Where?",
    "lang": "en"
   },
   {
-   "start": 69.98,
-   "end": 72.14,
+   "start": 70.28,
+   "end": 72.38,
    "text": "Ask which is the road to Long Island.",
    "lang": "en"
   },
   {
-   "start": 76.64,
-   "end": 78.76,
+   "start": 77.12,
+   "end": 79.0,
    "text": "Which is the road to Long Island?",
    "lang": "en"
   },
   {
-   "start": 83.6,
-   "end": 85.9,
+   "start": 83.72,
+   "end": 86.16,
    "text": "Now ask if this is the road to Long Island.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 90.08,
-   "end": 92.26,
+   "start": 90.62,
+   "end": 92.5,
    "text": "Is this the road to Long Island?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 96.82,
-   "end": 99.06,
+   "start": 96.98,
+   "end": 99.34,
    "text": "Попробуйте сказать New York.",
    "lang": "ru"
   },
   {
-   "start": 101.52,
-   "end": 102.46,
+   "start": 102.02,
+   "end": 102.74,
    "text": "New York.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 105.04,
-   "end": 105.62,
+   "start": 105.42,
+   "end": 105.96,
    "text": "York.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 107.82,
-   "end": 108.4,
-   "text": "York.",
-   "lang": "ru"
+   "start": 108.28,
+   "end": 108.82,
+   "text": "York",
+   "lang": "en"
   },
   {
-   "start": 111.06,
-   "end": 111.5,
+   "start": 111.08,
+   "end": 111.78,
    "text": "New York.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 114.64,
-   "end": 117.4,
+   "start": 114.5,
+   "end": 115.7,
+   "text": "Now try to ask",
+   "lang": "en"
+  },
+  {
+   "start": 116.24,
+   "end": 117.58,
    "text": "Это дорога в Нью-Йорк.",
    "lang": "ru"
   },
   {
-   "start": 121.72,
-   "end": 123.8,
+   "start": 122.2,
+   "end": 124.0,
    "text": "Is this the road to New York?",
    "lang": "en"
   },
   {
-   "start": 126.6,
-   "end": 130.68,
+   "start": 128.62,
+   "end": 130.82,
    "text": "По какой дороге можно проехать в Нью-Йорк?",
    "lang": "ru"
   },
   {
-   "start": 135.3,
-   "end": 137.28,
+   "start": 135.72,
+   "end": 137.5,
    "text": "Which is the road to New York?",
    "lang": "en"
   },
   {
-   "start": 140.22,
-   "end": 143.02,
+   "start": 142.4,
+   "end": 143.4,
+   "text": "Do you remember?",
+   "lang": "en"
+  },
+  {
+   "start": 143.9,
+   "end": 144.78,
    "text": "Вы помните?",
    "lang": "ru"
   },
   {
-   "start": 143.02,
-   "end": 146.46,
-   "text": "Do you remember how to...",
+   "start": 145.3,
+   "end": 147.14,
+   "text": "Do you remember how to say...",
    "lang": "en"
   },
   {
-   "start": 146.48,
-   "end": 147.88,
+   "start": 147.46,
+   "end": 147.98,
    "text": "Прямо.",
    "lang": "ru"
   },
   {
-   "start": 150.72,
-   "end": 151.62,
+   "start": 151.06,
+   "end": 151.96,
    "text": "Straight ahead.",
    "lang": "en"
   },
   {
-   "start": 154.6,
-   "end": 155.5,
+   "start": 155.06,
+   "end": 155.88,
    "text": "Now set.",
    "lang": "en"
   },
   {
-   "start": 155.52,
-   "end": 156.92,
+   "start": 156.22,
+   "end": 157.06,
    "text": "Направо.",
    "lang": "ru"
   },
   {
-   "start": 159.28,
-   "end": 160.54,
-   "text": "To the right.",
-   "lang": "ru"
-  },
-  {
-   "start": 163.12,
-   "end": 164.04,
+   "start": 159.9,
+   "end": 160.66,
    "text": "To the right.",
    "lang": "en"
   },
   {
-   "start": 164.44,
-   "end": 165.08,
-   "text": "Say.",
-   "lang": "ru"
+   "start": 163.48,
+   "end": 164.28,
+   "text": "To the right.",
+   "lang": "en"
   },
   {
-   "start": 167.96,
-   "end": 169.24,
+   "start": 167.12,
+   "end": 167.72,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 168.18,
+   "end": 169.34,
    "text": "Поезжайте направо.",
    "lang": "ru"
   },
   {
-   "start": 172.12,
-   "end": 173.56,
+   "start": 172.72,
+   "end": 173.78,
    "text": "Go to the right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 176.7,
-   "end": 177.34,
+   "start": 177.16,
+   "end": 177.76,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 178.2,
-   "end": 180.34,
+   "start": 178.28,
+   "end": 180.58,
    "text": "Дорога, которую вы хотите найти.",
    "lang": "ru"
   },
   {
-   "start": 183.3,
-   "end": 184.88,
+   "start": 183.92,
+   "end": 185.12,
    "text": "The road you want.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 188.46,
-   "end": 189.06,
+   "end": 189.2,
    "text": "Направо.",
    "lang": "ru"
   },
   {
-   "start": 191.94,
-   "end": 193.14,
+   "start": 192.34,
+   "end": 193.36,
    "text": "is to the right.",
    "lang": "en"
   },
   {
-   "start": 196.18,
-   "end": 199.7,
-   "text": "Спросите, направо ли та дорога, которая мне нужна?",
+   "start": 196.5,
+   "end": 197.0,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 197.52,
+   "end": 199.84,
+   "text": "Направа ли та дорога, которая мне нужна?",
    "lang": "ru"
   },
   {
-   "start": 204.14,
-   "end": 206.32,
+   "start": 204.62,
+   "end": 206.58,
    "text": "Is the road I want to the right?",
    "lang": "en"
   },
   {
-   "start": 210.76,
-   "end": 212.04,
+   "start": 211.36,
+   "end": 212.12,
    "text": "Или налево?",
    "lang": "ru"
   },
   {
-   "start": 215.34,
-   "end": 216.46,
+   "start": 215.66,
+   "end": 216.8,
    "text": "or to the left.",
    "lang": "en"
   },
   {
-   "start": 219.9,
-   "end": 222.64,
+   "start": 220.34,
+   "end": 222.88,
    "text": "Спросите его, куда он собирается?",
    "lang": "ru"
   },
   {
-   "start": 226.16,
-   "end": 227.3,
-   "text": "Ask.",
-   "lang": "ru"
-  },
-  {
-   "start": 229.3,
-   "end": 230.7,
+   "start": 226.22,
+   "end": 227.26,
    "text": "Ask.",
    "lang": "en"
   },
   {
-   "start": 230.94,
-   "end": 233.68,
+   "start": 230.58,
+   "end": 231.06,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 231.58,
+   "end": 233.82,
    "text": "По какой дороге можно проехать в Нью-Йорк?",
    "lang": "ru"
   },
   {
-   "start": 238.08,
-   "end": 239.58,
+   "start": 238.5,
+   "end": 240.28,
    "text": "Which is the road to...",
    "lang": "en"
   },
   {
-   "start": 239.6,
-   "end": 240.74,
-   "text": "Say.",
-   "lang": "ru"
-  },
-  {
-   "start": 243.78,
-   "end": 245.18,
+   "start": 244.96,
+   "end": 245.6,
    "text": "Say,",
    "lang": "en"
   },
   {
-   "start": 248.66,
-   "end": 251.58,
-   "text": "Go to the left.",
+   "start": 246.02,
+   "end": 247.26,
+   "text": "Поезжайте налево.",
    "lang": "ru"
   },
   {
-   "start": 254.66,
-   "end": 256.02,
+   "start": 250.62,
+   "end": 251.78,
+   "text": "Go to the left.",
+   "lang": "en"
+  },
+  {
+   "start": 255.14,
+   "end": 256.18,
    "text": "Потом направо.",
    "lang": "ru"
   },
   {
-   "start": 259.48,
-   "end": 261.1,
+   "start": 259.98,
+   "end": 261.28,
    "text": "Then to the right.",
+   "lang": "en"
+  },
+  {
+   "start": 265.06,
+   "end": 265.52,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 266.2,
+   "end": 266.86,
+   "text": "А потом?",
    "lang": "ru"
   },
   {
-   "start": 264.82,
-   "end": 266.52,
-   "text": "Ask. А потом?",
-   "lang": "ru"
-  },
-  {
-   "start": 269.02,
-   "end": 270.04,
+   "start": 269.6,
+   "end": 270.26,
    "text": "And then?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 272.42,
-   "end": 273.4,
+   "start": 273.0,
+   "end": 273.68,
    "text": "And then?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 275.76,
-   "end": 277.04,
+   "start": 276.42,
+   "end": 277.44,
    "text": "А потом прямо.",
    "lang": "ru"
   },
   {
-   "start": 280.98,
-   "end": 282.72,
+   "start": 281.58,
+   "end": 283.0,
    "text": "And then straight ahead.",
-   "lang": "ru"
-  },
-  {
-   "start": 282.72,
-   "end": 282.92,
-   "text": "head.",
    "lang": "en"
   },
   {
-   "start": 286.54,
-   "end": 288.46,
-   "text": "Ask how far it is.",
-   "lang": "ru"
-  },
-  {
-   "start": 288.46,
-   "end": 290.34,
+   "start": 287.16,
+   "end": 288.56,
    "text": "Ask how far it is.",
    "lang": "en"
   },
   {
-   "start": 293.32,
-   "end": 294.94,
+   "start": 289.14,
+   "end": 290.56,
+   "text": "Ask how far it is.",
+   "lang": "en"
+  },
+  {
+   "start": 293.92,
+   "end": 295.08,
    "text": "How far is it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 297.88,
-   "end": 298.64,
-   "text": "Say",
-   "lang": "ru"
+   "start": 298.44,
+   "end": 298.98,
+   "text": "Say.",
+   "lang": "en"
   },
   {
-   "start": 298.64,
-   "end": 300.12,
+   "start": 299.48,
+   "end": 300.36,
    "text": "Это недалеко.",
    "lang": "ru"
   },
   {
-   "start": 302.44,
-   "end": 303.72,
+   "start": 303.06,
+   "end": 304.0,
    "text": "It's not far.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 306.64,
-   "end": 307.62,
+   "start": 306.7,
+   "end": 307.76,
    "text": "Это 70 миль.",
    "lang": "ru"
   },
   {
-   "start": 311.2,
-   "end": 312.82,
-   "text": "It's 70 miles.",
-   "lang": "ru"
-  },
-  {
-   "start": 316.58,
-   "end": 318.42,
+   "start": 311.8,
+   "end": 313.24,
    "text": "It's 70 miles.",
    "lang": "en"
   },
   {
-   "start": 322.0,
-   "end": 325.24,
+   "start": 317.26,
+   "end": 318.82,
+   "text": "It's 70 miles.",
+   "lang": "en"
+  },
+  {
+   "start": 322.82,
+   "end": 325.5,
    "text": "Сейчас скажите семьдесят пять.",
    "lang": "ru"
   },
   {
-   "start": 330.94,
-   "end": 333.16,
-   "text": "Try to say.",
-   "lang": "ru"
+   "start": 328.44,
+   "end": 329.62,
+   "text": "75.",
+   "lang": "en"
   },
   {
-   "start": 333.38,
-   "end": 335.22,
+   "start": 332.56,
+   "end": 333.46,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 334.04,
+   "end": 335.4,
    "text": "Это восемьдесят миль.",
    "lang": "ru"
   },
   {
-   "start": 338.02,
-   "end": 339.54,
+   "start": 338.74,
+   "end": 339.98,
    "text": "It's eighty miles.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 344.68,
-   "end": 349.84,
+   "start": 343.3,
+   "end": 343.78,
+   "text": "80.",
+   "lang": "en"
+  },
+  {
+   "start": 345.82,
+   "end": 349.94,
    "text": "Как сказать «это дорога, которую вы хотите найти»?",
    "lang": "ru"
   },
   {
-   "start": 353.4,
-   "end": 354.7,
+   "start": 353.62,
+   "end": 355.0,
    "text": "That's the road you want.",
    "lang": "en"
   },
   {
-   "start": 358.0,
-   "end": 360.94,
-   "text": "Скажите, «мне нужен бензин».",
+   "start": 358.7,
+   "end": 359.28,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 359.66,
+   "end": 360.82,
+   "text": "Мне нужен бензин.",
    "lang": "ru"
   },
   {
-   "start": 363.42,
-   "end": 364.8,
+   "start": 364.0,
+   "end": 365.28,
    "text": "I need some gas.",
    "lang": "en"
   },
   {
-   "start": 367.58,
-   "end": 369.1,
+   "start": 368.44,
+   "end": 369.38,
    "text": "Сколько он стоит?",
    "lang": "ru"
   },
   {
-   "start": 371.38,
-   "end": 372.58,
+   "start": 371.96,
+   "end": 372.7,
    "text": "How much is it?",
    "lang": "en"
   },
   {
-   "start": 374.84,
-   "end": 375.96,
+   "start": 375.26,
+   "end": 376.1,
    "text": "How much is it?",
    "lang": "en"
   },
   {
-   "start": 378.38,
-   "end": 380.16,
+   "start": 378.88,
+   "end": 380.28,
    "text": "Один доллар за галлон.",
    "lang": "ru"
   },
   {
-   "start": 382.84,
-   "end": 384.9,
+   "start": 383.76,
+   "end": 385.14,
    "text": "$1 per gallon",
    "lang": "en"
   },
   {
-   "start": 384.9,
-   "end": 388.98,
+   "start": 388.58,
+   "end": 389.32,
    "text": "per gallon",
    "lang": "en"
   },
   {
-   "start": 390.52,
-   "end": 392.6,
+   "start": 391.78,
+   "end": 392.9,
    "text": "Но в Нью-Йорке",
    "lang": "ru"
   },
   {
-   "start": 395.64,
-   "end": 397.32,
+   "start": 396.28,
+   "end": 397.5,
    "text": "but in new york",
    "lang": "en"
   },
   {
-   "start": 400.66,
-   "end": 401.94,
+   "start": 400.9,
+   "end": 402.08,
    "text": "бензин дороже.",
    "lang": "ru"
   },
   {
-   "start": 405.08,
-   "end": 407.08,
-   "text": "Газ более дорого.",
-   "lang": "ru"
-  },
-  {
-   "start": 410.4,
-   "end": 414.62,
-   "text": "Помните, как сказать «два доллара за галлон»?",
-   "lang": "ru"
-  },
-  {
-   "start": 417.9,
-   "end": 420.04,
-   "text": "Два доллара за галлон.",
-   "lang": "ru"
-  },
-  {
-   "start": 420.88,
-   "end": 425.96,
-   "text": "Это два доллара за галлон.",
-   "lang": "ru"
-  },
-  {
-   "start": 430.4,
-   "end": 431.68,
-   "text": "Now she says,",
+   "start": 405.9,
+   "end": 407.44,
+   "text": "Gas is more expensive.",
    "lang": "en"
   },
   {
-   "start": 431.94,
-   "end": 433.54,
-   "text": "Do you have a small car?",
+   "start": 411.24,
+   "end": 412.76,
+   "text": "Do you remember how to say...",
    "lang": "en"
   },
   {
-   "start": 437.36,
-   "end": 438.98,
+   "start": 413.26,
+   "end": 414.68,
+   "text": "2 доллара за галлон.",
+   "lang": "ru"
+  },
+  {
+   "start": 418.68,
+   "end": 420.22,
+   "text": "$2 per gallon.",
+   "lang": "en"
+  },
+  {
+   "start": 424.22,
+   "end": 426.14,
+   "text": "It's $2 per gallon.",
+   "lang": "en"
+  },
+  {
+   "start": 430.84,
+   "end": 432.02,
+   "text": "Сейчас она говорит.",
+   "lang": "ru"
+  },
+  {
+   "start": 432.54,
+   "end": 433.92,
+   "text": "У вас маленькая машина.",
+   "lang": "ru"
+  },
+  {
+   "start": 437.96,
+   "end": 439.32,
    "text": "You have a small car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 443.06,
-   "end": 443.66,
+   "start": 443.36,
+   "end": 444.06,
    "text": "Small.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 446.12,
-   "end": 446.72,
+   "start": 446.52,
+   "end": 447.08,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 447.24,
-   "end": 449.1,
+   "start": 447.7,
+   "end": 449.4,
    "text": "Вам нужна машина побольше.",
    "lang": "ru"
   },
   {
-   "start": 452.66,
-   "end": 454.28,
+   "start": 453.2,
+   "end": 454.6,
    "text": "You need a bigger car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 457.84,
-   "end": 459.48,
+   "start": 458.38,
+   "end": 459.82,
    "text": "You need a bigger car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 463.18,
-   "end": 466.78,
+   "start": 463.44,
+   "end": 464.3,
+   "text": "Now say",
+   "lang": "en"
+  },
+  {
+   "start": 464.94,
+   "end": 466.94,
    "text": "Да, у меня большая семья.",
    "lang": "ru"
   },
   {
-   "start": 471.36,
-   "end": 473.36,
+   "start": 471.76,
+   "end": 473.64,
    "text": "Yes, I have a big family.",
    "lang": "en"
   },
   {
-   "start": 475.82,
-   "end": 478.62,
+   "start": 478.46,
+   "end": 479.52,
+   "text": "How do you say?",
+   "lang": "en"
+  },
+  {
+   "start": 479.78,
+   "end": 480.58,
    "text": "Я могу.",
    "lang": "ru"
   },
   {
-   "start": 478.62,
-   "end": 480.24,
-   "text": "How do you say, Yamagu?",
-   "lang": "en"
-  },
-  {
-   "start": 483.04,
-   "end": 483.76,
+   "start": 483.38,
+   "end": 484.18,
    "text": "I can.",
    "lang": "en"
   },
   {
-   "start": 484.52,
-   "end": 487.32,
-   "text": "Я могу.",
-   "lang": "ru"
+   "start": 486.98,
+   "end": 487.76,
+   "text": "I can.",
+   "lang": "en"
   },
   {
-   "start": 489.66,
-   "end": 491.08,
+   "start": 490.42,
+   "end": 491.32,
    "text": "Now ask,",
    "lang": "en"
   },
   {
-   "start": 494.32,
-   "end": 495.32,
-   "text": "Can I?",
+   "start": 491.84,
+   "end": 492.58,
+   "text": "Я могу?",
    "lang": "ru"
   },
   {
-   "start": 497.28,
-   "end": 498.3,
+   "start": 494.96,
+   "end": 495.58,
    "text": "Can I?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 500.58,
-   "end": 501.3,
+   "start": 497.96,
+   "end": 498.6,
+   "text": "Can I?",
+   "lang": "en"
+  },
+  {
+   "start": 500.98,
+   "end": 501.54,
    "text": "Ask.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 501.5,
-   "end": 503.28,
+   "start": 501.98,
+   "end": 503.52,
    "text": "Я могу купить что-нибудь?",
    "lang": "ru"
   },
   {
-   "start": 506.28,
-   "end": 507.76,
+   "start": 506.92,
+   "end": 508.1,
    "text": "Can I buy something?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 510.94,
-   "end": 513.14,
+   "start": 511.52,
+   "end": 513.82,
    "text": "Say that you have $75.",
-   "lang": "ru"
-  },
-  {
-   "start": 513.14,
-   "end": 513.54,
-   "text": "dollars.",
    "lang": "en"
   },
   {
-   "start": 517.94,
-   "end": 520.02,
+   "start": 518.66,
+   "end": 520.64,
    "text": "I have $75.",
-   "lang": "ru"
-  },
-  {
-   "start": 525.42,
-   "end": 525.94,
-   "text": "75.",
-   "lang": "ru"
-  },
-  {
-   "start": 528.82,
-   "end": 530.22,
-   "text": "Sprint",
    "lang": "en"
   },
   {
-   "start": 530.24,
-   "end": 533.06,
+   "start": 525.5,
+   "end": 526.7,
+   "text": "75.",
+   "lang": "en"
+  },
+  {
+   "start": 529.94,
+   "end": 533.32,
    "text": "Спросите, можете ли вы что-нибудь купить в Нью-Йорке?",
    "lang": "ru"
   },
   {
-   "start": 537.1,
-   "end": 539.18,
+   "start": 537.58,
+   "end": 539.38,
    "text": "Can I buy something in New York?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 543.3,
-   "end": 544.58,
+   "start": 543.64,
+   "end": 544.94,
    "text": "Нет, вы не можете.",
    "lang": "ru"
   },
   {
-   "start": 547.06,
-   "end": 548.34,
+   "start": 547.5,
+   "end": 548.4,
    "text": "No, you can't.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 550.48,
-   "end": 551.42,
+   "start": 550.96,
+   "end": 551.62,
    "text": "You can't.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 553.18,
-   "end": 554.08,
+   "start": 553.82,
+   "end": 554.42,
    "text": "Почему?",
    "lang": "ru"
   },
   {
-   "start": 554.36,
-   "end": 555.74,
+   "start": 554.92,
+   "end": 556.1,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 556.56,
-   "end": 556.7,
+   "end": 557.06,
    "text": "Why?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 559.04,
-   "end": 559.32,
+   "start": 559.14,
+   "end": 559.62,
    "text": "Why?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 561.24,
-   "end": 561.78,
+   "start": 561.7,
+   "end": 562.22,
    "text": "Why?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 563.32,
-   "end": 564.52,
+   "start": 564.32,
+   "end": 564.86,
    "text": "Ask.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 564.8,
-   "end": 565.4,
+   "start": 565.22,
+   "end": 565.82,
    "text": "Почему?",
    "lang": "ru"
   },
   {
-   "start": 567.56,
-   "end": 568.14,
+   "start": 567.98,
+   "end": 568.5,
    "text": "Why?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 570.58,
-   "end": 571.2,
+   "start": 570.66,
+   "end": 571.52,
    "text": "Потому что.",
    "lang": "ru"
   },
   {
-   "start": 571.98,
-   "end": 572.84,
+   "start": 572.06,
+   "end": 573.18,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 573.86,
-   "end": 574.14,
+   "start": 573.88,
+   "end": 574.62,
    "text": "Because.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 576.94,
-   "end": 577.16,
+   "start": 576.92,
+   "end": 577.54,
    "text": "Cause.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 579.54,
-   "end": 579.66,
-   "text": "Cause.",
-   "lang": "ru"
+   "start": 579.56,
+   "end": 580.2,
+   "text": "Cause",
+   "lang": "en"
   },
   {
-   "start": 581.1,
-   "end": 582.3,
-   "text": "Be.",
-   "lang": "ru"
-  },
-  {
-   "start": 582.3,
-   "end": 584.84,
+   "start": 582.34,
+   "end": 582.8,
    "text": "B. Because.",
    "lang": "en"
   },
   {
-   "start": 587.26,
-   "end": 589.72,
-   "text": "Потому что…",
+   "start": 584.66,
+   "end": 585.48,
+   "text": "Because.",
+   "lang": "en"
+  },
+  {
+   "start": 587.96,
+   "end": 588.52,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 589.0,
+   "end": 589.82,
+   "text": "Потому что...",
    "lang": "ru"
   },
   {
-   "start": 591.18,
-   "end": 592.58,
+   "start": 592.26,
+   "end": 593.08,
    "text": "because",
    "lang": "en"
   },
   {
-   "start": 595.54,
-   "end": 596.94,
-   "text": "Почему…",
+   "start": 595.5,
+   "end": 596.04,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 596.44,
+   "end": 597.0,
+   "text": "Почему?",
    "lang": "ru"
   },
   {
-   "start": 596.94,
-   "end": 599.38,
+   "start": 599.3,
+   "end": 599.76,
    "text": "Why?",
    "lang": "en"
   },
   {
-   "start": 601.54,
-   "end": 604.8,
-   "text": "Почему? Потому что.",
+   "start": 602.06,
+   "end": 602.58,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 602.96,
+   "end": 605.0,
+   "text": "Почему? Потому что...",
    "lang": "ru"
   },
   {
-   "start": 608.16,
-   "end": 610.92,
+   "start": 609.22,
+   "end": 610.98,
    "text": "Why? Because...",
    "lang": "en"
   },
   {
-   "start": 613.92,
-   "end": 616.72,
+   "start": 615.2,
+   "end": 616.82,
    "text": "Why? Because...",
    "lang": "en"
   },
   {
-   "start": 620.72,
-   "end": 624.42,
+   "start": 621.0,
+   "end": 621.94,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 622.48,
+   "end": 624.64,
    "text": "Потому что мне нужно немного денег.",
    "lang": "ru"
   },
   {
-   "start": 628.74,
-   "end": 630.74,
+   "start": 629.28,
+   "end": 631.0,
    "text": "Because I need some money.",
    "lang": "en"
   },
   {
-   "start": 633.54,
-   "end": 637.36,
+   "start": 635.64,
+   "end": 637.64,
    "text": "Мне нужно 80 долларов.",
    "lang": "ru"
   },
   {
-   "start": 640.64,
-   "end": 642.72,
+   "start": 641.56,
+   "end": 643.06,
    "text": "I need eighty dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 646.24,
-   "end": 647.16,
+   "start": 646.98,
+   "end": 647.46,
    "text": "Eighty.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 649.52,
-   "end": 650.86,
+   "start": 649.58,
+   "end": 651.04,
    "text": "А магазины закрыты.",
    "lang": "ru"
   },
   {
-   "start": 651.28,
-   "end": 652.2,
+   "start": 651.58,
+   "end": 652.32,
    "text": "Магазины.",
    "lang": "ru"
   },
   {
-   "start": 652.82,
-   "end": 653.64,
+   "start": 652.9,
+   "end": 654.0,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 654.04,
-   "end": 655.2,
+   "start": 654.72,
+   "end": 655.58,
    "text": "The stores.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 657.9,
-   "end": 658.82,
+   "start": 658.38,
+   "end": 659.22,
    "text": "Stores.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 661.5,
-   "end": 662.42,
+   "start": 661.98,
+   "end": 662.8,
    "text": "Stores.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 664.96,
-   "end": 665.76,
+   "start": 665.28,
+   "end": 666.24,
    "text": "The stores.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 668.34,
-   "end": 676.96,
+   "start": 668.92,
+   "end": 677.02,
    "text": "Помните, что слово the может относиться не только к одному конкретному предмету, но и к конкретной группе предметов.",
    "lang": "ru"
   },
   {
-   "start": 678.24,
-   "end": 679.26,
+   "start": 677.56,
+   "end": 678.42,
+   "text": "Say again.",
+   "lang": "en"
+  },
+  {
+   "start": 678.74,
+   "end": 679.52,
    "text": "Магазины.",
    "lang": "ru"
   },
   {
-   "start": 681.78,
-   "end": 682.82,
+   "start": 682.44,
+   "end": 683.38,
    "text": "The stores.",
    "lang": "en"
   },
   {
-   "start": 685.7,
-   "end": 686.7,
+   "start": 686.28,
+   "end": 687.12,
    "text": "Now say,",
    "lang": "en"
   },
   {
-   "start": 686.9,
-   "end": 690.36,
+   "start": 687.3,
+   "end": 690.48,
    "text": "Магазин. Имея в виду конкретный магазин.",
    "lang": "ru"
   },
   {
-   "start": 692.0,
-   "end": 693.7,
+   "start": 693.28,
+   "end": 694.1,
    "text": "The Store",
    "lang": "en"
   },
   {
-   "start": 696.12,
-   "end": 697.38,
+   "start": 696.9,
+   "end": 697.74,
    "text": "The store.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 699.8,
-   "end": 700.98,
+   "start": 700.54,
+   "end": 701.48,
    "text": "Say again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 701.56,
-   "end": 702.44,
+   "start": 701.84,
+   "end": 702.7,
    "text": "Магазины.",
    "lang": "ru"
   },
   {
-   "start": 704.66,
-   "end": 706.08,
+   "start": 705.46,
+   "end": 706.38,
    "text": "The stores.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 708.26,
-   "end": 710.66,
+   "start": 709.16,
+   "end": 710.88,
    "text": "А сейчас универмаг.",
    "lang": "ru"
   },
   {
-   "start": 710.94,
-   "end": 713.98,
+   "start": 711.36,
+   "end": 714.1,
    "text": "Слушайте и повторяйте, шаг за шагом.",
    "lang": "ru"
   },
   {
-   "start": 714.12,
-   "end": 715.0,
+   "start": 714.64,
+   "end": 715.36,
    "text": "Department.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 717.82,
-   "end": 717.98,
+   "start": 717.78,
+   "end": 718.28,
    "text": "Ment.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 720.36,
-   "end": 720.56,
+   "start": 720.42,
+   "end": 720.92,
    "text": "Ment.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 723.02,
-   "end": 723.18,
-   "text": "Part.",
-   "lang": "ru"
+   "end": 723.46,
+   "text": "Part",
+   "lang": "en"
   },
   {
-   "start": 723.18,
-   "end": 725.8,
-   "text": "Департмент.",
-   "lang": "ru"
+   "start": 725.46,
+   "end": 726.1,
+   "text": "Apartment.",
+   "lang": "en"
   },
   {
-   "start": 726.0,
-   "end": 727.0,
-   "text": "Д.",
-   "lang": "ru"
+   "start": 728.7,
+   "end": 729.12,
+   "text": "D",
+   "lang": "en"
   },
   {
-   "start": 730.36,
-   "end": 731.76,
-   "text": "Департмент.",
-   "lang": "ru"
+   "start": 731.26,
+   "end": 731.98,
+   "text": "Department.",
+   "lang": "en"
   },
   {
-   "start": 733.58,
-   "end": 735.3,
-   "text": "Департмент-стор.",
-   "lang": "ru"
+   "start": 734.56,
+   "end": 735.62,
+   "text": "Department Store.",
+   "lang": "en"
   },
   {
-   "start": 737.52,
-   "end": 739.2,
+   "start": 738.76,
+   "end": 739.68,
    "text": "Say again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 740.08,
-   "end": 740.66,
+   "end": 740.9,
    "text": "Универмаг.",
    "lang": "ru"
   },
   {
-   "start": 743.44,
-   "end": 745.24,
-   "text": "Департмент-стор.",
-   "lang": "ru"
+   "start": 744.44,
+   "end": 745.54,
+   "text": "Department Store.",
+   "lang": "en"
   },
   {
-   "start": 748.4,
-   "end": 752.04,
+   "start": 749.1,
+   "end": 752.08,
    "text": "Вот как сказать «магазины закрыты».",
    "lang": "ru"
   },
   {
-   "start": 754.18,
-   "end": 755.8,
+   "start": 752.66,
+   "end": 753.78,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 754.6,
+   "end": 756.12,
    "text": "The stores are closed.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 759.96,
-   "end": 760.76,
+   "start": 760.34,
+   "end": 761.04,
    "text": "Closed.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 762.9,
-   "end": 763.7,
+   "start": 763.28,
+   "end": 763.94,
    "text": "Closed.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 765.6,
-   "end": 768.04,
+   "start": 766.2,
+   "end": 768.52,
    "text": "Say that the stores are closed.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 771.64,
-   "end": 773.52,
+   "start": 772.42,
+   "end": 773.98,
    "text": "The stores are closed.",
-   "lang": "ru"
-  },
-  {
-   "start": 773.52,
-   "end": 773.84,
-   "text": "Closed.",
    "lang": "en"
   },
   {
-   "start": 777.24,
-   "end": 780.08,
+   "start": 777.9,
+   "end": 780.64,
    "text": "Say that the department stores are closed.",
-   "lang": "ru"
-  },
-  {
-   "start": 780.08,
-   "end": 780.5,
-   "text": "Closed.",
    "lang": "en"
   },
   {
-   "start": 784.92,
-   "end": 787.52,
+   "start": 785.88,
+   "end": 787.88,
    "text": "The department stores are closed.",
-   "lang": "ru"
-  },
-  {
-   "start": 791.6,
-   "end": 794.72,
-   "text": "The department stores are closed.",
-   "lang": "ru"
-  },
-  {
-   "start": 794.72,
-   "end": 795.06,
-   "text": "Closed.",
    "lang": "en"
   },
   {
-   "start": 799.56,
-   "end": 801.8,
-   "text": "Now ask Почему?",
+   "start": 793.12,
+   "end": 795.18,
+   "text": "The department stores are closed.",
+   "lang": "en"
+  },
+  {
+   "start": 800.42,
+   "end": 801.22,
+   "text": "Now ask.",
+   "lang": "en"
+  },
+  {
+   "start": 801.7,
+   "end": 802.3,
+   "text": "Почему?",
    "lang": "ru"
   },
   {
-   "start": 803.68,
-   "end": 804.64,
+   "start": 804.46,
+   "end": 804.96,
    "text": "Why?",
+   "lang": "en"
+  },
+  {
+   "start": 807.12,
+   "end": 807.72,
+   "text": "Answer",
+   "lang": "en"
+  },
+  {
+   "start": 808.18,
+   "end": 809.02,
+   "text": "Потому что...",
    "lang": "ru"
   },
   {
-   "start": 806.42,
-   "end": 808.74,
-   "text": "Answer Потому что?",
-   "lang": "ru"
-  },
-  {
-   "start": 810.7,
-   "end": 811.66,
-   "text": "Because",
-   "lang": "ru"
-  },
-  {
-   "start": 811.66,
-   "end": 812.08,
+   "start": 811.5,
+   "end": 812.18,
    "text": "Because...",
+   "lang": "en"
+  },
+  {
+   "start": 814.64,
+   "end": 819.6,
+   "text": "Имея в виду конкретные магазины, скажите. Потому что магазины закрыты.",
    "lang": "ru"
   },
   {
-   "start": 823.92,
-   "end": 826.46,
+   "start": 824.88,
+   "end": 826.84,
    "text": "Because the stores are closed.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 831.52,
-   "end": 833.6,
+   "start": 832.12,
+   "end": 834.04,
    "text": "Ask if the stores are closed.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 837.28,
-   "end": 838.92,
-   "text": "Are the stores closed?",
-   "lang": "ru"
-  },
-  {
-   "start": 842.46,
-   "end": 844.3,
+   "start": 837.98,
+   "end": 839.4,
    "text": "Are the stores closed?",
    "lang": "en"
   },
   {
-   "start": 846.98,
-   "end": 849.98,
+   "start": 843.32,
+   "end": 844.84,
+   "text": "Are the stores closed?",
+   "lang": "en"
+  },
+  {
+   "start": 848.38,
+   "end": 850.08,
    "text": "Нет, они открыты.",
    "lang": "ru"
   },
   {
-   "start": 850.0,
-   "end": 853.58,
-   "text": "Нет, они открыты.",
-   "lang": "ru"
+   "start": 850.6,
+   "end": 853.68,
+   "text": "Listen and repeat. No, they're open.",
+   "lang": "en"
   },
   {
-   "start": 856.0,
-   "end": 857.4,
+   "start": 857.24,
+   "end": 857.76,
    "text": "Open",
    "lang": "en"
   },
   {
-   "start": 857.4,
-   "end": 859.02,
-   "text": "Open",
+   "start": 859.74,
+   "end": 860.26,
+   "text": "Open.",
    "lang": "en"
   },
   {
-   "start": 861.18,
-   "end": 862.88,
+   "start": 862.4,
+   "end": 863.4,
    "text": "They're open.",
    "lang": "en"
   },
   {
-   "start": 863.52,
-   "end": 868.06,
-   "text": "Как вы говорите открыты?",
+   "start": 866.14,
+   "end": 867.12,
+   "text": "How do you say?",
+   "lang": "en"
+  },
+  {
+   "start": 867.5,
+   "end": 868.26,
+   "text": "Открыты.",
    "lang": "ru"
   },
   {
-   "start": 868.06,
-   "end": 870.78,
+   "start": 870.58,
+   "end": 871.12,
    "text": "Open.",
    "lang": "en"
   },
   {
-   "start": 872.76,
-   "end": 874.68,
+   "start": 873.46,
+   "end": 874.98,
    "text": "And how do you say?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 875.36,
-   "end": 876.2,
+   "start": 875.58,
+   "end": 876.38,
    "text": "закрыты",
    "lang": "ru"
   },
   {
-   "start": 877.98,
-   "end": 879.38,
+   "start": 878.9,
+   "end": 879.64,
    "text": "Closed.",
    "lang": "en"
   },
   {
-   "start": 881.32,
-   "end": 882.72,
+   "start": 882.16,
+   "end": 882.98,
    "text": "Closed.",
    "lang": "en"
   },
   {
-   "start": 884.26,
-   "end": 887.66,
+   "start": 885.5,
+   "end": 887.92,
    "text": "Ask if the department stores are open.",
-   "lang": "ru"
-  },
-  {
-   "start": 892.3,
-   "end": 894.68,
-   "text": "Are the department stores open?",
-   "lang": "ru"
-  },
-  {
-   "start": 894.68,
-   "end": 894.86,
-   "text": "Open.",
    "lang": "en"
   },
   {
-   "start": 900.5,
-   "end": 902.92,
+   "start": 893.14,
+   "end": 895.02,
+   "text": "Are the department stores open?",
+   "lang": "en"
+  },
+  {
+   "start": 900.24,
+   "end": 900.78,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 901.3,
+   "end": 903.06,
    "text": "Универмаги сейчас открыты.",
    "lang": "ru"
   },
   {
-   "start": 907.22,
-   "end": 909.78,
+   "start": 907.96,
+   "end": 910.1,
    "text": "The department stores are open now.",
    "lang": "en"
   },
   {
-   "start": 914.36,
-   "end": 915.12,
+   "start": 914.98,
+   "end": 915.5,
    "text": "Open.",
    "lang": "en"
   },
   {
-   "start": 916.36,
-   "end": 919.24,
+   "start": 917.28,
+   "end": 919.42,
    "text": "Магазины поменьше закрыты.",
    "lang": "ru"
   },
   {
-   "start": 923.6,
-   "end": 925.8,
+   "start": 924.3,
+   "end": 926.18,
    "text": "The smaller stores are closed.",
    "lang": "en"
   },
   {
-   "start": 930.32,
-   "end": 931.96,
+   "start": 931.04,
+   "end": 932.36,
    "text": "The smaller stores.",
    "lang": "en"
   },
   {
-   "start": 935.08,
-   "end": 936.06,
-   "text": "How do you",
+   "start": 935.68,
+   "end": 936.68,
+   "text": "How do you ask?",
    "lang": "en"
   },
   {
-   "start": 936.16,
-   "end": 937.76,
+   "start": 937.22,
+   "end": 938.04,
    "text": "Который час?",
    "lang": "ru"
   },
   {
-   "start": 940.32,
-   "end": 941.54,
+   "start": 940.84,
+   "end": 941.68,
    "text": "What time is it?",
    "lang": "en"
   },
   {
-   "start": 944.02,
-   "end": 945.2,
+   "start": 944.48,
+   "end": 945.34,
    "text": "What time is it?",
    "lang": "en"
   },
   {
-   "start": 947.96,
-   "end": 949.76,
-   "text": "9 часов.",
+   "start": 948.14,
+   "end": 948.68,
+   "text": "Answer.",
+   "lang": "en"
+  },
+  {
+   "start": 949.08,
+   "end": 950.12,
+   "text": "Девять часов.",
    "lang": "ru"
   },
   {
-   "start": 952.66,
-   "end": 953.9,
+   "start": 953.26,
+   "end": 954.16,
    "text": "Nine o'clock.",
    "lang": "en"
   },
   {
-   "start": 956.6,
-   "end": 958.3,
+   "start": 957.3,
+   "end": 958.54,
    "text": "It's nine o'clock",
-   "lang": "ru"
-  },
-  {
-   "start": 960.9,
-   "end": 963.68,
-   "text": "Ask if the stores are open",
-   "lang": "ru"
-  },
-  {
-   "start": 965.98,
-   "end": 968.64,
-   "text": "Are the stores open?",
-   "lang": "ru"
-  },
-  {
-   "start": 968.64,
-   "end": 968.74,
-   "text": "open.",
    "lang": "en"
   },
   {
-   "start": 972.8,
-   "end": 972.96,
-   "text": "Answer",
+   "start": 962.24,
+   "end": 963.92,
+   "text": "Ask if the stores are open",
+   "lang": "en"
+  },
+  {
+   "start": 967.7,
+   "end": 968.92,
+   "text": "Are the stores open?",
+   "lang": "en"
+  },
+  {
+   "start": 972.72,
+   "end": 973.32,
+   "text": "Answer.",
+   "lang": "en"
+  },
+  {
+   "start": 973.8,
+   "end": 975.54,
+   "text": "Нет, они закрыты.",
    "lang": "ru"
   },
   {
-   "start": 972.96,
-   "end": 975.38,
-   "text": "Нет, они закрыты",
-   "lang": "ru"
-  },
-  {
-   "start": 978.64,
-   "end": 980.54,
+   "start": 979.36,
+   "end": 980.86,
    "text": "No, they're closed.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 983.98,
-   "end": 985.28,
+   "start": 984.68,
+   "end": 985.6,
    "text": "They're closed.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 988.52,
-   "end": 988.76,
-   "text": "Ask",
-   "lang": "ru"
+   "start": 988.54,
+   "end": 989.06,
+   "text": "Ask.",
+   "lang": "en"
   },
   {
-   "start": 988.76,
-   "end": 989.48,
+   "start": 989.42,
+   "end": 990.0,
    "text": "Почему?",
    "lang": "ru"
   },
   {
-   "start": 992.12,
-   "end": 992.38,
+   "start": 992.2,
+   "end": 992.68,
    "text": "Why?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 994.82,
-   "end": 996.08,
+   "start": 994.88,
+   "end": 996.22,
    "text": "Потому что уже поздно.",
    "lang": "ru"
   },
   {
-   "start": 996.84,
-   "end": 997.64,
+   "start": 996.92,
+   "end": 998.04,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 998.72,
-   "end": 999.64,
+   "start": 998.74,
+   "end": 999.88,
    "text": "Because it's late.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1002.2,
-   "end": 1003.06,
-   "text": "Late.",
-   "lang": "ru"
-  },
-  {
-   "start": 1003.06,
-   "end": 1003.3,
+   "start": 1002.88,
+   "end": 1003.42,
    "text": "Late.",
    "lang": "en"
   },
   {
-   "start": 1005.4,
-   "end": 1005.88,
+   "start": 1005.68,
+   "end": 1006.2,
    "text": "Late.",
    "lang": "en"
   },
   {
-   "start": 1007.82,
-   "end": 1008.3,
-   "text": "It.",
+   "start": 1008.28,
+   "end": 1008.82,
+   "text": "It's",
    "lang": "en"
   },
   {
-   "start": 1008.5,
-   "end": 1011.26,
+   "start": 1010.9,
+   "end": 1011.62,
    "text": "It's late.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1011.56,
-   "end": 1017.6,
+   "start": 1014.14,
+   "end": 1017.72,
    "text": "По-английски дословно нужно сказать «это поздно».",
    "lang": "ru"
   },
   {
-   "start": 1018.28,
-   "end": 1019.46,
+   "start": 1018.38,
+   "end": 1019.66,
    "text": "Скажите это еще раз.",
    "lang": "ru"
   },
   {
-   "start": 1022.44,
-   "end": 1022.86,
-   "text": "It's late.",
-   "lang": "ru"
-  },
-  {
-   "start": 1025.36,
-   "end": 1026.18,
+   "start": 1022.42,
+   "end": 1023.14,
    "text": "It's late.",
    "lang": "en"
   },
   {
-   "start": 1026.9,
-   "end": 1031.92,
-   "text": "Try to say «еще не поздно».",
+   "start": 1025.88,
+   "end": 1026.62,
+   "text": "It's late.",
+   "lang": "en"
+  },
+  {
+   "start": 1029.34,
+   "end": 1030.32,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1030.68,
+   "end": 1031.74,
+   "text": "Еще не поздно.",
    "lang": "ru"
   },
   {
-   "start": 1034.44,
-   "end": 1035.66,
+   "start": 1034.88,
+   "end": 1035.94,
    "text": "It's not late.",
    "lang": "en"
   },
   {
-   "start": 1044.78,
-   "end": 1048.06,
+   "start": 1039.1,
+   "end": 1039.9,
+   "text": "Not late.",
+   "lang": "en"
+  },
+  {
+   "start": 1042.48,
+   "end": 1043.6,
+   "text": "It's not late.",
+   "lang": "en"
+  },
+  {
+   "start": 1046.74,
+   "end": 1048.22,
    "text": "Но магазины закрыты.",
    "lang": "ru"
   },
   {
-   "start": 1051.54,
-   "end": 1052.72,
-   "text": "But the storm...",
+   "start": 1052.16,
+   "end": 1053.8,
+   "text": "But the stores are closed.",
    "lang": "en"
   },
   {
-   "start": 1052.74,
-   "end": 1059.8,
-   "text": "Say, New York далеко.",
+   "start": 1057.74,
+   "end": 1058.34,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1058.68,
+   "end": 1060.08,
+   "text": "Нью-Йорк далеко.",
    "lang": "ru"
   },
   {
-   "start": 1062.64,
-   "end": 1064.9,
-   "text": "Нью-Йорк is far.",
-   "lang": "ru"
-  },
-  {
-   "start": 1068.44,
-   "end": 1070.14,
+   "start": 1063.9,
+   "end": 1065.26,
    "text": "New York is far.",
    "lang": "en"
   },
   {
-   "start": 1073.48,
-   "end": 1076.28,
-   "text": "85 миль.",
-   "lang": "ru"
-  },
-  {
-   "start": 1076.28,
-   "end": 1076.86,
-   "text": "you",
+   "start": 1069.08,
+   "end": 1070.52,
+   "text": "New York is far.",
    "lang": "en"
   },
   {
-   "start": 1079.88,
-   "end": 1081.02,
-   "text": "85 miles.",
+   "start": 1073.96,
+   "end": 1074.52,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1074.92,
+   "end": 1076.62,
+   "text": "85 миль.",
    "lang": "ru"
   },
   {
-   "start": 1084.58,
-   "end": 1086.1,
-   "text": "85 миль.",
-   "lang": "ru"
+   "start": 1079.96,
+   "end": 1081.42,
+   "text": "85 miles.",
+   "lang": "en"
+  },
+  {
+   "start": 1084.92,
+   "end": 1086.4,
+   "text": "85 miles.",
+   "lang": "en"
   },
   {
    "start": 1089.9,
-   "end": 1093.9,
-   "text": "Say, 85 миль, а магазины закрыты.",
-   "lang": "ru"
-  },
-  {
-   "start": 1100.36,
-   "end": 1103.5,
-   "text": "85 миль, and the stores are closed.",
-   "lang": "ru"
-  },
-  {
-   "start": 1103.5,
-   "end": 1103.84,
-   "text": "Closed.",
+   "end": 1090.44,
+   "text": "Say.",
    "lang": "en"
   },
   {
-   "start": 1110.18,
-   "end": 1110.9,
-   "text": "Say",
+   "start": 1090.86,
+   "end": 1094.06,
+   "text": "85 миль, а магазины закрыты.",
    "lang": "ru"
   },
   {
-   "start": 1110.9,
-   "end": 1113.58,
+   "start": 1100.92,
+   "end": 1103.96,
+   "text": "85 miles and the stores are closed.",
+   "lang": "en"
+  },
+  {
+   "start": 1110.84,
+   "end": 1111.44,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1111.86,
+   "end": 1113.64,
    "text": "Я хочу кое-что купить.",
    "lang": "ru"
   },
   {
-   "start": 1116.64,
-   "end": 1118.5,
+   "start": 1117.36,
+   "end": 1118.78,
    "text": "I want to buy something.",
-   "lang": "ru"
-  },
-  {
-   "start": 1118.5,
-   "end": 1118.7,
-   "text": "thing.",
    "lang": "en"
   },
   {
-   "start": 1121.96,
-   "end": 1124.42,
+   "start": 1122.52,
+   "end": 1124.52,
    "text": "Мой муж хочет кое-что купить.",
    "lang": "ru"
   },
   {
-   "start": 1125.12,
-   "end": 1125.94,
+   "start": 1125.2,
+   "end": 1126.32,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1127.04,
-   "end": 1128.58,
+   "end": 1129.04,
    "text": "My husband wants to buy something.",
-   "lang": "ru"
-  },
-  {
-   "start": 1128.58,
-   "end": 1128.88,
-   "text": "something.",
    "lang": "en"
   },
   {
-   "start": 1133.5,
-   "end": 1134.08,
+   "start": 1133.86,
+   "end": 1134.5,
    "text": "wants",
-   "lang": "ru"
-  },
-  {
-   "start": 1136.32,
-   "end": 1136.66,
-   "text": "wants",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1136.66,
-   "end": 1140.4,
-   "text": "my husband wants",
-   "lang": "ru"
-  },
-  {
-   "start": 1140.4,
-   "end": 1145.64,
-   "text": "my husband wants to buy something",
-   "lang": "ru"
-  },
-  {
-   "start": 1145.64,
-   "end": 1146.08,
-   "text": "Thank you.",
+   "end": 1137.26,
+   "text": "Wants",
    "lang": "en"
   },
   {
-   "start": 1150.38,
-   "end": 1155.6,
+   "start": 1139.4,
+   "end": 1140.68,
+   "text": "My husband wants...",
+   "lang": "en"
+  },
+  {
+   "start": 1143.98,
+   "end": 1146.0,
+   "text": "my husband wants to buy something",
+   "lang": "en"
+  },
+  {
+   "start": 1150.66,
+   "end": 1155.8,
    "text": "На конце английских эквивалентов слов типа хочет добавляются звуки",
    "lang": "ru"
   },
   {
-   "start": 1155.6,
-   "end": 1156.48,
-   "text": "или",
+   "start": 1156.08,
+   "end": 1157.88,
+   "text": "С или З.",
    "lang": "ru"
   },
   {
-   "start": 1157.9,
-   "end": 1159.16,
+   "start": 1158.16,
+   "end": 1159.36,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 1159.3,
-   "end": 1161.8,
+   "start": 1159.86,
+   "end": 1161.88,
    "text": "Мой муж хочет кое-что купить.",
    "lang": "ru"
   },
   {
-   "start": 1166.12,
-   "end": 1168.28,
+   "start": 1166.7,
+   "end": 1168.7,
    "text": "My husband wants to buy something.",
    "lang": "en"
   },
   {
-   "start": 1172.24,
-   "end": 1177.14,
+   "start": 1173.66,
+   "end": 1177.18,
    "text": "А вы помните, как сказать «я хочу что-нибудь купить»?",
    "lang": "ru"
   },
   {
-   "start": 1180.42,
-   "end": 1181.98,
+   "start": 1180.88,
+   "end": 1182.3,
    "text": "I want to buy something.",
    "lang": "en"
   },
   {
-   "start": 1185.02,
-   "end": 1192.28,
+   "start": 1186.0,
+   "end": 1192.54,
    "text": "Как правило, в английском языке в качестве «что-нибудь» и «кое-что» используется одно и то же слово.",
    "lang": "ru"
   },
   {
-   "start": 1193.5,
-   "end": 1196.1,
+   "start": 1193.12,
+   "end": 1196.16,
    "text": "Скажите мне, что ваш муж тоже хочет кое-что купить.",
    "lang": "ru"
   },
   {
-   "start": 1201.28,
-   "end": 1203.86,
+   "start": 1201.92,
+   "end": 1204.18,
    "text": "My husband wants to buy something, too.",
    "lang": "en"
   },
   {
-   "start": 1208.76,
-   "end": 1209.84,
+   "start": 1209.3,
+   "end": 1210.22,
    "text": "He wants.",
    "lang": "en"
   },
   {
-   "start": 1212.68,
-   "end": 1213.72,
+   "start": 1213.22,
+   "end": 1214.18,
    "text": "Try to say",
    "lang": "en"
   },
   {
-   "start": 1213.82,
-   "end": 1215.46,
+   "start": 1214.62,
+   "end": 1215.92,
    "text": "Ему нужны деньги.",
    "lang": "ru"
   },
   {
-   "start": 1216.34,
-   "end": 1218.32,
+   "start": 1216.3,
+   "end": 1218.58,
    "text": "Или, дословно, немного денег.",
    "lang": "ru"
   },
   {
-   "start": 1221.44,
-   "end": 1223.02,
+   "start": 1222.08,
+   "end": 1223.26,
    "text": "He needs some money.",
    "lang": "en"
   },
   {
-   "start": 1226.46,
-   "end": 1227.1,
+   "start": 1226.78,
+   "end": 1227.38,
    "text": "Needs.",
    "lang": "en"
   },
   {
-   "start": 1227.72,
-   "end": 1234.2,
+   "start": 1229.6,
+   "end": 1230.5,
+   "text": "He needs",
+   "lang": "en"
+  },
+  {
+   "start": 1233.12,
+   "end": 1234.42,
    "text": "He needs some money.",
+   "lang": "en"
+  },
+  {
+   "start": 1237.92,
+   "end": 1238.44,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1238.82,
+   "end": 1239.98,
+   "text": "Что ему нужно?",
    "lang": "ru"
   },
   {
-   "start": 1237.02,
-   "end": 1239.72,
-   "text": "Ask. Что ему нужно?",
-   "lang": "ru"
-  },
-  {
-   "start": 1241.88,
-   "end": 1243.82,
-   "text": "What does he need?",
-   "lang": "ru"
-  },
-  {
-   "start": 1246.6,
-   "end": 1247.86,
+   "start": 1243.04,
+   "end": 1244.06,
    "text": "What does he need?",
    "lang": "en"
   },
   {
-   "start": 1251.38,
-   "end": 1252.14,
+   "start": 1247.08,
+   "end": 1248.16,
+   "text": "What does he need?",
+   "lang": "en"
+  },
+  {
+   "start": 1251.74,
+   "end": 1252.62,
    "text": "Say again.",
    "lang": "en"
   },
   {
-   "start": 1252.36,
-   "end": 1254.04,
+   "start": 1253.1,
+   "end": 1254.46,
    "text": "Ему нужны деньги.",
    "lang": "ru"
   },
   {
-   "start": 1257.34,
-   "end": 1258.76,
+   "start": 1257.96,
+   "end": 1259.28,
    "text": "He needs some money.",
    "lang": "en"
   },
   {
-   "start": 1258.78,
-   "end": 1263.62,
-   "text": "Как вы спросите?",
-   "lang": "ru"
-  },
-  {
-   "start": 1263.62,
-   "end": 1264.8,
-   "text": "Which hour?",
+   "start": 1262.8,
+   "end": 1263.74,
+   "text": "How do you ask?",
    "lang": "en"
   },
   {
-   "start": 1267.06,
-   "end": 1268.52,
-   "text": "What time is it?",
+   "start": 1264.26,
+   "end": 1265.1,
+   "text": "Который час?",
    "lang": "ru"
   },
   {
-   "start": 1271.3,
-   "end": 1272.02,
+   "start": 1267.84,
+   "end": 1268.62,
+   "text": "What time is it?",
+   "lang": "en"
+  },
+  {
+   "start": 1271.38,
+   "end": 1272.18,
    "text": "Уже поздно?",
    "lang": "ru"
   },
   {
-   "start": 1274.18,
-   "end": 1275.42,
+   "start": 1274.94,
+   "end": 1275.62,
    "text": "Is it late?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1278.28,
-   "end": 1278.84,
+   "start": 1278.38,
+   "end": 1279.08,
    "text": "Is it late?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1281.4,
-   "end": 1282.2,
+   "start": 1281.94,
+   "end": 1282.52,
    "text": "Answer.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1283.1,
-   "end": 1284.2,
+   "start": 1283.08,
+   "end": 1284.58,
    "text": "Сейчас десять часов.",
    "lang": "ru"
   },
   {
-   "start": 1287.16,
-   "end": 1288.56,
+   "start": 1287.82,
+   "end": 1288.82,
    "text": "It's ten o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1291.52,
-   "end": 1292.32,
+   "start": 1292.06,
+   "end": 1292.62,
    "text": "Ask.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1292.52,
-   "end": 1293.14,
+   "start": 1292.98,
+   "end": 1293.58,
    "text": "Почему?",
    "lang": "ru"
   },
   {
-   "start": 1293.54,
-   "end": 1294.86,
+   "start": 1294.04,
+   "end": 1294.98,
    "text": "Имею в виду,",
    "lang": "ru"
   },
   {
-   "start": 1294.86,
-   "end": 1296.92,
+   "start": 1295.44,
+   "end": 1297.1,
    "text": "почему вы спрашиваете об этом?",
    "lang": "ru"
   },
   {
-   "start": 1296.92,
-   "end": 1299.4,
+   "start": 1299.32,
+   "end": 1299.86,
    "text": "Why?",
    "lang": "en"
   },
   {
-   "start": 1301.72,
-   "end": 1302.24,
+   "start": 1302.06,
+   "end": 1302.66,
    "text": "Why?",
    "lang": "en"
   },
   {
-   "start": 1303.56,
-   "end": 1307.3,
+   "start": 1304.88,
+   "end": 1307.38,
    "text": "Потому что моя жена хочет кое-что купить.",
    "lang": "ru"
   },
   {
-   "start": 1312.6,
-   "end": 1315.44,
+   "start": 1313.2,
+   "end": 1315.7,
    "text": "because my wife wants to buy something.",
    "lang": "en"
   },
   {
-   "start": 1321.04,
-   "end": 1324.32,
+   "start": 1321.52,
+   "end": 1324.6,
    "text": "Удается ли вам точно копировать произношение диктора?",
    "lang": "ru"
   },
   {
-   "start": 1324.32,
-   "end": 1325.92,
+   "start": 1325.14,
+   "end": 1326.3,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1326.94,
-   "end": 1327.9,
+   "start": 1326.92,
+   "end": 1328.34,
    "text": "My wife wants.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1331.64,
-   "end": 1332.34,
+   "start": 1332.02,
+   "end": 1332.72,
    "text": "Wants.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1335.14,
-   "end": 1336.62,
+   "end": 1336.74,
    "text": "Она хочет кое-что купить.",
    "lang": "ru"
   },
   {
-   "start": 1340.08,
-   "end": 1341.92,
+   "start": 1340.66,
+   "end": 1342.3,
    "text": "She wants to buy something.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1345.56,
-   "end": 1346.78,
+   "start": 1346.24,
+   "end": 1347.22,
    "text": "She wants.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1349.34,
-   "end": 1351.28,
+   "start": 1350.04,
+   "end": 1351.5,
    "text": "Do you remember how to ask?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1351.52,
-   "end": 1353.34,
+   "start": 1352.08,
+   "end": 1353.5,
    "text": "Она хочет кое-что купить?",
    "lang": "ru"
   },
   {
-   "start": 1357.12,
-   "end": 1359.26,
+   "start": 1357.94,
+   "end": 1359.52,
    "text": "Does she want to buy something?",
-   "lang": "ru"
-  },
-  {
-   "start": 1359.26,
-   "end": 1359.98,
-   "text": "Thank you.",
    "lang": "en"
   },
   {
-   "start": 1363.3,
-   "end": 1364.14,
-   "text": "Does",
-   "lang": "ru"
+   "start": 1363.98,
+   "end": 1364.6,
+   "text": "Does.",
+   "lang": "en"
   },
   {
-   "start": 1364.14,
-   "end": 1368.22,
+   "start": 1366.86,
+   "end": 1368.5,
    "text": "Does she want to buy something?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1371.84,
-   "end": 1372.68,
-   "text": "Ask",
-   "lang": "ru"
+   "start": 1372.42,
+   "end": 1372.96,
+   "text": "Ask.",
+   "lang": "en"
   },
   {
-   "start": 1372.68,
-   "end": 1373.56,
+   "start": 1373.4,
+   "end": 1373.9,
    "text": "Где?",
    "lang": "ru"
   },
   {
-   "start": 1375.78,
-   "end": 1376.62,
+   "start": 1376.26,
+   "end": 1376.8,
    "text": "Where?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1378.38,
-   "end": 1379.74,
+   "start": 1379.16,
+   "end": 1380.14,
    "text": "Try to say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1379.74,
-   "end": 1381.34,
+   "start": 1380.56,
+   "end": 1381.5,
    "text": "В универмаге",
    "lang": "ru"
   },
   {
-   "start": 1381.34,
-   "end": 1384.62,
+   "start": 1381.92,
+   "end": 1384.74,
    "text": "имея в виду в каком-нибудь универмаге.",
    "lang": "ru"
   },
   {
-   "start": 1387.84,
-   "end": 1389.64,
-   "text": "In a department store.",
-   "lang": "ru"
-  },
-  {
-   "start": 1393.12,
-   "end": 1394.88,
+   "start": 1388.64,
+   "end": 1389.94,
    "text": "In a department store.",
    "lang": "en"
   },
   {
-   "start": 1397.86,
-   "end": 1400.62,
+   "start": 1393.84,
+   "end": 1395.24,
+   "text": "In a department store.",
+   "lang": "en"
+  },
+  {
+   "start": 1399.14,
+   "end": 1400.86,
    "text": "Ask if the stores are open.",
-   "lang": "ru"
-  },
-  {
-   "start": 1404.58,
-   "end": 1405.68,
-   "text": "Are the stores open?",
-   "lang": "ru"
-  },
-  {
-   "start": 1405.68,
-   "end": 1405.92,
-   "text": "open",
    "lang": "en"
   },
   {
-   "start": 1408.96,
-   "end": 1415.68,
+   "start": 1404.66,
+   "end": 1406.0,
+   "text": "Are the stores open?",
+   "lang": "en"
+  },
+  {
+   "start": 1409.82,
+   "end": 1415.26,
    "text": "Используя слово small, скажите «маленькие магазины закрыты».",
    "lang": "ru"
   },
   {
-   "start": 1419.38,
-   "end": 1421.5,
+   "start": 1420.1,
+   "end": 1421.96,
    "text": "The small stores are closed.",
    "lang": "en"
   },
   {
-   "start": 1425.9,
-   "end": 1428.58,
+   "start": 1426.8,
+   "end": 1428.82,
    "text": "Магазины побольше открыты.",
    "lang": "ru"
   },
   {
-   "start": 1432.48,
-   "end": 1434.42,
+   "start": 1433.1,
+   "end": 1434.7,
    "text": "The bigger stores are open.",
    "lang": "en"
   },
   {
-   "start": 1438.34,
-   "end": 1439.7,
+   "start": 1438.98,
+   "end": 1440.12,
    "text": "The bigger stores.",
    "lang": "en"
   },
   {
-   "start": 1442.9,
-   "end": 1445.18,
+   "start": 1443.68,
+   "end": 1445.36,
    "text": "Универмаги сейчас открыты.",
    "lang": "ru"
   },
   {
-   "start": 1449.56,
-   "end": 1451.24,
-   "text": "The department stores.",
-   "lang": "en"
-  },
-  {
-   "start": 1451.56,
-   "end": 1452.86,
-   "text": "Ask.",
-   "lang": "ru"
-  },
-  {
-   "start": 1456.36,
-   "end": 1457.76,
+   "start": 1450.38,
+   "end": 1452.5,
    "text": "Ask.",
    "lang": "en"
   },
   {
-   "start": 1458.02,
-   "end": 1459.04,
+   "start": 1457.5,
+   "end": 1458.08,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1458.52,
+   "end": 1459.24,
    "text": "А завтра?",
    "lang": "ru"
   },
   {
-   "start": 1460.78,
-   "end": 1462.46,
+   "start": 1462.0,
+   "end": 1462.88,
    "text": "And tomorrow?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1465.2,
-   "end": 1467.42,
+   "start": 1465.64,
+   "end": 1467.56,
    "text": "Завтра они будут закрыты.",
    "lang": "ru"
   },
   {
-   "start": 1467.72,
-   "end": 1469.16,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 1468.34,
+   "end": 1469.46,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 1469.7,
-   "end": 1471.58,
-   "text": "Завтра они закрыты.",
-   "lang": "ru"
+   "start": 1470.22,
+   "end": 1471.72,
+   "text": "Tomorrow they're closed.",
+   "lang": "en"
   },
   {
-   "start": 1475.34,
-   "end": 1476.68,
+   "start": 1476.12,
+   "end": 1477.08,
    "text": "They're closed",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1479.1,
-   "end": 1481.5,
+   "start": 1480.18,
+   "end": 1481.74,
    "text": "Tomorrow they're closed",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1485.02,
-   "end": 1489.16,
+   "start": 1485.86,
+   "end": 1489.36,
    "text": "Чтобы сказать по-английски, что завтра магазины будут закрыты,",
    "lang": "ru"
   },
   {
-   "start": 1489.78,
-   "end": 1493.36,
+   "start": 1489.72,
+   "end": 1493.46,
    "text": "дословно нужно произнести «Завтра они закрыты».",
    "lang": "ru"
   },
   {
-   "start": 1493.9,
-   "end": 1495.04,
+   "start": 1493.94,
+   "end": 1495.24,
    "text": "Скажите это еще раз.",
    "lang": "ru"
   },
   {
    "start": 1499.1,
-   "end": 1500.26,
+   "end": 1500.58,
    "text": "Tomorrow they're closed",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1503.96,
-   "end": 1508.06,
+   "start": 1504.4,
+   "end": 1505.22,
+   "text": "Now say,",
+   "lang": "en"
+  },
+  {
+   "start": 1505.76,
+   "end": 1508.26,
    "text": "Но они будут открыты сегодня вечером.",
    "lang": "ru"
   },
   {
-   "start": 1511.96,
-   "end": 1513.58,
+   "start": 1512.5,
+   "end": 1513.98,
    "text": "But they're open tonight.",
    "lang": "en"
   },
   {
-   "start": 1517.42,
-   "end": 1520.22,
+   "start": 1518.24,
+   "end": 1518.76,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1519.36,
+   "end": 1520.46,
    "text": "Где универмаги?",
    "lang": "ru"
   },
   {
-   "start": 1520.22,
-   "end": 1526.34,
+   "start": 1525.04,
+   "end": 1526.82,
    "text": "you. Where are the department stores?",
    "lang": "en"
   },
   {
-   "start": 1530.9,
-   "end": 1533.02,
+   "start": 1531.38,
+   "end": 1533.26,
    "text": "Скажите, что они недалеко.",
    "lang": "ru"
   },
   {
-   "start": 1536.18,
-   "end": 1537.26,
+   "start": 1536.56,
+   "end": 1537.58,
    "text": "They're not far.",
    "lang": "en"
   },
   {
-   "start": 1540.5,
-   "end": 1541.6,
+   "start": 1540.86,
+   "end": 1541.92,
    "text": "They're not far.",
    "lang": "en"
   },
   {
-   "start": 1544.56,
-   "end": 1546.28,
+   "start": 1545.2,
+   "end": 1546.4,
    "text": "Поезжайте налево.",
    "lang": "ru"
   },
   {
-   "start": 1549.5,
-   "end": 1550.84,
+   "start": 1549.98,
+   "end": 1551.08,
    "text": "Go to the left.",
    "lang": "en"
   },
   {
-   "start": 1554.18,
-   "end": 1555.5,
+   "start": 1554.68,
+   "end": 1555.82,
    "text": "Go to the left.",
    "lang": "en"
   },
   {
-   "start": 1558.16,
-   "end": 1559.84,
+   "start": 1559.26,
+   "end": 1560.22,
    "text": "А потом прямо.",
    "lang": "ru"
   },
   {
-   "start": 1563.5,
-   "end": 1564.98,
+   "start": 1564.26,
+   "end": 1565.62,
    "text": "And then straight.",
    "lang": "en"
   },
   {
-   "start": 1565.16,
-   "end": 1565.84,
-   "text": "Say.",
-   "lang": "ru"
-  },
-  {
-   "start": 1568.74,
-   "end": 1570.14,
+   "start": 1569.64,
+   "end": 1570.28,
    "text": "Say...",
    "lang": "en"
   },
   {
-   "start": 1570.74,
-   "end": 1572.64,
+   "start": 1570.72,
+   "end": 1572.76,
    "text": "Моя жена хочет кое-что купить.",
    "lang": "ru"
   },
   {
-   "start": 1576.78,
-   "end": 1578.94,
+   "start": 1577.4,
+   "end": 1579.34,
    "text": "My wife wants to buy something.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1582.98,
-   "end": 1587.98,
+   "start": 1583.98,
+   "end": 1588.12,
    "text": "В универмаге, имея в виду в каком-нибудь универмаге.",
    "lang": "ru"
   },
   {
-   "start": 1591.28,
-   "end": 1592.84,
+   "start": 1591.86,
+   "end": 1593.16,
    "text": "In a department store.",
    "lang": "en"
   },
   {
-   "start": 1596.22,
-   "end": 1598.02,
+   "start": 1596.9,
+   "end": 1598.08,
    "text": "Что она хочет купить?",
    "lang": "ru"
   },
   {
-   "start": 1601.62,
-   "end": 1603.1,
+   "start": 1601.98,
+   "end": 1603.36,
    "text": "What does she want to buy?",
    "lang": "en"
   },
   {
-   "start": 1606.88,
-   "end": 1607.34,
+   "start": 1607.1,
+   "end": 1607.66,
    "text": "Say",
    "lang": "en"
   },
   {
-   "start": 1607.58,
-   "end": 1609.8,
+   "start": 1608.3,
+   "end": 1609.86,
    "text": "Она хочет кое-что купить.",
    "lang": "ru"
   },
   {
-   "start": 1613.52,
-   "end": 1615.52,
+   "start": 1614.16,
+   "end": 1616.0,
    "text": "She wants to buy something.",
    "lang": "en"
   },
   {
-   "start": 1620.56,
-   "end": 1623.6,
+   "start": 1620.28,
+   "end": 1621.48,
+   "text": "And how do you say...",
+   "lang": "en"
+  },
+  {
+   "start": 1622.04,
+   "end": 1623.74,
    "text": "Ей нужно кое-что купить.",
    "lang": "ru"
   },
   {
-   "start": 1627.82,
-   "end": 1630.0,
+   "start": 1628.52,
+   "end": 1630.46,
    "text": "She needs to buy something.",
    "lang": "en"
   },
   {
-   "start": 1634.6,
-   "end": 1637.88,
+   "start": 1635.24,
+   "end": 1635.8,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1636.32,
+   "end": 1638.0,
    "text": "Что нужно купить вашей жене?",
    "lang": "ru"
   },
   {
-   "start": 1641.96,
-   "end": 1643.84,
+   "start": 1642.4,
+   "end": 1644.18,
    "text": "What does your wife need to buy?",
    "lang": "en"
   },
   {
-   "start": 1648.26,
-   "end": 1650.22,
+   "start": 1648.72,
+   "end": 1650.64,
    "text": "What does your wife need to buy?",
    "lang": "en"
   },
   {
-   "start": 1653.28,
-   "end": 1657.32,
+   "start": 1655.16,
+   "end": 1657.56,
    "text": "Кое-что для нашего маленького мальчика.",
    "lang": "ru"
   },
   {
-   "start": 1662.58,
-   "end": 1664.62,
+   "start": 1662.96,
+   "end": 1664.92,
    "text": "Something for our little boy.",
    "lang": "en"
   },
   {
-   "start": 1669.66,
-   "end": 1673.32,
+   "start": 1670.34,
+   "end": 1673.58,
    "text": "Спросите мужчину, достаточно ли у него денег.",
    "lang": "ru"
   },
   {
-   "start": 1673.32,
-   "end": 1678.92,
-   "text": "Do you have enough money?",
-   "lang": "ru"
-  },
-  {
-   "start": 1682.74,
-   "end": 1684.54,
+   "start": 1677.76,
+   "end": 1679.16,
    "text": "Do you have enough money?",
    "lang": "en"
   },
   {
-   "start": 1684.66,
-   "end": 1691.54,
-   "text": "Answer. У меня 80 долларов.",
+   "start": 1683.34,
+   "end": 1684.84,
+   "text": "Do you have enough money?",
+   "lang": "en"
+  },
+  {
+   "start": 1689.02,
+   "end": 1689.62,
+   "text": "Answer.",
+   "lang": "en"
+  },
+  {
+   "start": 1690.2,
+   "end": 1691.94,
+   "text": "У меня 80 долларов.",
    "lang": "ru"
   },
   {
-   "start": 1695.26,
-   "end": 1697.34,
+   "start": 1696.08,
+   "end": 1697.72,
    "text": "I have 80 dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1701.32,
-   "end": 1704.18,
+   "start": 1701.86,
+   "end": 1704.74,
    "text": "Спросите, 70 или 80?",
    "lang": "ru"
   },
   {
-   "start": 1707.78,
-   "end": 1709.54,
+   "start": 1708.76,
+   "end": 1710.34,
    "text": "70 or",
    "lang": "en"
   },
   {
-   "start": 1709.64,
-   "end": 1717.9,
-   "text": "Say, не 70. У меня 80 долларов.",
+   "start": 1714.36,
+   "end": 1714.96,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1715.38,
+   "end": 1718.22,
+   "text": "Не 70. У меня 80 долларов.",
    "lang": "ru"
   },
   {
-   "start": 1723.88,
-   "end": 1726.74,
+   "start": 1724.64,
+   "end": 1727.4,
    "text": "Not 70. I have $80.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1733.28,
-   "end": 1738.62,
+   "start": 1733.82,
+   "end": 1739.04,
    "text": "Имея в виду эту конкретную сумму, скажите, но этого недостаточно.",
    "lang": "ru"
   },
   {
-   "start": 1742.1,
-   "end": 1743.82,
+   "start": 1742.9,
+   "end": 1744.22,
    "text": "But that's not enough.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1747.72,
-   "end": 1748.78,
+   "start": 1748.1,
+   "end": 1749.18,
    "text": "That's not enough.",
    "lang": "en"
   },
   {
-   "start": 1750.58,
-   "end": 1754.68,
+   "start": 1753.06,
+   "end": 1754.82,
    "text": "В Нью-Йорке дорого.",
    "lang": "ru"
   },
   {
-   "start": 1759.04,
-   "end": 1761.18,
+   "start": 1759.72,
+   "end": 1761.74,
    "text": "In New York, it's expensive.",
    "lang": "en"
   },
   {
-   "start": 1764.02,
-   "end": 1767.38,
+   "start": 1766.66,
+   "end": 1767.54,
    "text": "И моя жена.",
    "lang": "ru"
   },
   {
-   "start": 1770.04,
-   "end": 1771.4,
+   "start": 1770.62,
+   "end": 1771.68,
    "text": "and my wife",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1773.7,
-   "end": 1775.36,
+   "start": 1774.74,
+   "end": 1775.64,
    "text": "try to say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1775.36,
-   "end": 1777.78,
+   "start": 1776.1,
+   "end": 1778.04,
    "text": "моей жене нужно много денег.",
    "lang": "ru"
   },
   {
-   "start": 1782.46,
-   "end": 1785.04,
+   "start": 1783.12,
+   "end": 1785.22,
    "text": "My wife needs a lot of money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1789.62,
-   "end": 1792.52,
+   "start": 1790.28,
+   "end": 1792.72,
    "text": "My wife needs a lot of money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1797.38,
-   "end": 1799.72,
+   "start": 1797.78,
+   "end": 1799.8,
    "text": "Урок 25 окончен.",
    "lang": "ru"
   }

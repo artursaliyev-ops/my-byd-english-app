@@ -18,6 +18,12 @@ def text_failures(lines, segments):
     return out
 
 
+def repeated_lines(segments):
+    """Two neighbouring Russian lines with the same text: one sentence was split and each half kept it all."""
+    return [f"{b['start']}: same text as the line before, “{b['text'][:40]}”" for a, b in zip(segments, segments[1:])
+            if a["lang"] == b["lang"] == "ru" and a["text"] == b["text"] and b["start"] - a["end"] < 1]
+
+
 def order_failures(uz_segments, duration):
     out = [f"{b['start']}: line starts before the one above it ends" for a, b in zip(uz_segments, uz_segments[1:])
            if b["start"] < a["end"] - 0.02]

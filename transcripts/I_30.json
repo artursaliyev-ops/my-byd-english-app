@@ -4,2506 +4,2693 @@
  "duration": 1794.66,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 147,
+ "repaired": true,
  "segments": [
   {
-   "start": 2.1,
-   "end": 5.8,
+   "start": 2.32,
+   "end": 5.94,
    "text": "Американский английский язык по методу доктора Пинслера.",
    "lang": "ru"
   },
   {
-   "start": 6.44,
-   "end": 7.18,
+   "start": 6.42,
+   "end": 7.46,
    "text": "Урок номер 30.",
    "lang": "ru"
   },
   {
-   "start": 7.86,
-   "end": 11.5,
+   "start": 7.96,
+   "end": 12.04,
    "text": "Tatiana and Charles are in a restaurant. Listen to this conversation.",
    "lang": "en"
   },
   {
-   "start": 12.22,
-   "end": 15.36,
+   "start": 12.58,
+   "end": 15.6,
    "text": "Tell me, Tatiana, how long are you going to stay in New York?",
    "lang": "en"
   },
   {
-   "start": 15.72,
-   "end": 18.42,
+   "start": 16.06,
+   "end": 18.72,
    "text": "For a few days. I don't have much time.",
    "lang": "en"
   },
   {
-   "start": 18.76,
-   "end": 19.98,
+   "start": 19.04,
+   "end": 20.14,
    "text": "Do you like New York?",
    "lang": "en"
   },
   {
-   "start": 20.22,
-   "end": 22.96,
+   "start": 20.42,
+   "end": 23.16,
    "text": "Yes, I do. I like New York very much.",
    "lang": "en"
   },
   {
-   "start": 23.24,
-   "end": 24.76,
+   "start": 23.58,
+   "end": 25.12,
    "text": "What are you going to do tomorrow?",
    "lang": "en"
   },
   {
-   "start": 25.46,
-   "end": 28.42,
+   "start": 25.62,
+   "end": 28.82,
    "text": "Tomorrow I'm going to see my friends, Mike and Diane.",
    "lang": "en"
   },
   {
-   "start": 28.92,
-   "end": 29.64,
+   "start": 29.22,
+   "end": 30.06,
    "text": "Listen again.",
    "lang": "en"
   },
   {
-   "start": 30.16,
-   "end": 33.66,
+   "start": 30.52,
+   "end": 33.86,
    "text": "Tell me, Tatiana, how long are you going to stay in New York?",
    "lang": "en"
   },
   {
-   "start": 33.9,
-   "end": 36.56,
+   "start": 34.24,
+   "end": 36.76,
    "text": "For a few days. I don't have much time.",
    "lang": "en"
   },
   {
-   "start": 37.18,
-   "end": 37.96,
+   "start": 37.14,
+   "end": 38.16,
    "text": "Do you like New York?",
    "lang": "en"
   },
   {
-   "start": 38.22,
-   "end": 40.84,
+   "start": 38.4,
+   "end": 41.04,
    "text": "Yes, I do. I like New York very much.",
    "lang": "en"
   },
   {
-   "start": 41.18,
-   "end": 42.66,
+   "start": 41.52,
+   "end": 43.0,
    "text": "What are you going to do tomorrow?",
    "lang": "en"
   },
   {
-   "start": 43.28,
-   "end": 44.68,
-   "text": "Tomorrow I'm going to see my mom.",
+   "start": 43.34,
+   "end": 48.01,
+   "text": "Tomorrow I'm going to see my friends, Mike and Diane. How do you say...",
    "lang": "en"
   },
   {
-   "start": 44.7,
-   "end": 49.26,
-   "text": "How do you say слово in English?",
+   "start": 48.01,
+   "end": 48.68,
+   "text": "Слово.",
    "lang": "ru"
   },
   {
-   "start": 51.34,
-   "end": 51.88,
-   "text": "Word",
-   "lang": "ru"
+   "start": 48.88,
+   "end": 49.62,
+   "text": "in English?",
+   "lang": "en"
   },
   {
-   "start": 51.88,
-   "end": 54.78,
+   "start": 51.7,
+   "end": 52.14,
+   "text": "word",
+   "lang": "en"
+  },
+  {
+   "start": 54.24,
+   "end": 55.04,
    "text": "This word",
+   "lang": "en"
+  },
+  {
+   "start": 57.74,
+   "end": 58.32,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 58.78,
+   "end": 59.54,
+   "text": "Это слово.",
    "lang": "ru"
   },
   {
-   "start": 56.64,
-   "end": 57.88,
-   "text": "Say",
-   "lang": "ru"
-  },
-  {
-   "start": 57.88,
-   "end": 59.22,
-   "text": "Это слово",
-   "lang": "ru"
-  },
-  {
-   "start": 61.6,
-   "end": 63.16,
+   "start": 62.46,
+   "end": 63.32,
    "text": "this word",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 65.12,
-   "end": 66.52,
+   "start": 66.24,
+   "end": 66.82,
    "text": "This",
    "lang": "en"
   },
   {
-   "start": 68.0,
-   "end": 69.82,
+   "start": 69.24,
+   "end": 70.2,
    "text": "This word",
    "lang": "en"
   },
   {
-   "start": 72.24,
-   "end": 76.04,
-   "text": "say Это слово — английское слово.",
+   "start": 73.32,
+   "end": 73.9,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 74.26,
+   "end": 76.32,
+   "text": "Это слово — английское слово.",
    "lang": "ru"
   },
   {
-   "start": 80.32,
-   "end": 82.8,
+   "start": 81.08,
+   "end": 83.02,
    "text": "This word is an English word.",
    "lang": "en"
   },
   {
-   "start": 86.98,
-   "end": 88.68,
+   "start": 87.78,
+   "end": 88.94,
    "text": "An English word.",
    "lang": "en"
   },
   {
-   "start": 91.02,
-   "end": 93.96,
+   "start": 92.18,
+   "end": 92.68,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 93.04,
+   "end": 94.16,
    "text": "Что это означает?",
    "lang": "ru"
   },
   {
-   "start": 96.72,
-   "end": 97.84,
+   "start": 97.18,
+   "end": 98.16,
    "text": "What does it mean?",
    "lang": "en"
   },
   {
-   "start": 104.56,
-   "end": 107.8,
+   "start": 101.18,
+   "end": 102.16,
+   "text": "What does it mean?",
+   "lang": "en"
+  },
+  {
+   "start": 105.16,
+   "end": 106.06,
+   "text": "Try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 106.64,
+   "end": 108.08,
    "text": "Что означает это слово?",
    "lang": "ru"
   },
   {
-   "start": 111.26,
-   "end": 113.08,
-   "text": "What does this word mean?",
-   "lang": "ru"
-  },
-  {
-   "start": 116.68,
-   "end": 118.42,
+   "start": 111.96,
+   "end": 113.36,
    "text": "What does this word mean?",
    "lang": "en"
   },
   {
-   "start": 118.76,
-   "end": 124.54,
-   "text": "Say. Это английское слово.",
+   "start": 117.24,
+   "end": 118.68,
+   "text": "What does this word mean?",
+   "lang": "en"
+  },
+  {
+   "start": 122.52,
+   "end": 123.12,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 123.56,
+   "end": 124.82,
+   "text": "Это английское слово.",
    "lang": "ru"
   },
   {
-   "start": 128.08,
-   "end": 129.5,
+   "start": 128.52,
+   "end": 129.74,
    "text": "It's an English word.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 132.92,
-   "end": 134.42,
+   "start": 133.46,
+   "end": 134.68,
    "text": "It's an English word.",
+   "lang": "en"
+  },
+  {
+   "start": 138.38,
+   "end": 139.26,
+   "text": "Ask again.",
+   "lang": "en"
+  },
+  {
+   "start": 139.74,
+   "end": 140.84,
+   "text": "Что это означает?",
    "lang": "ru"
   },
   {
-   "start": 137.8,
-   "end": 140.66,
-   "text": "Ask again. Что это означает?",
-   "lang": "ru"
-  },
-  {
-   "start": 143.22,
-   "end": 144.7,
-   "text": "What does it mean?",
-   "lang": "ru"
-  },
-  {
-   "start": 147.68,
-   "end": 148.74,
+   "start": 144.0,
+   "end": 144.94,
    "text": "What does it mean?",
    "lang": "en"
   },
   {
-   "start": 149.14,
-   "end": 153.88,
-   "text": "Say. Мы русские.",
+   "start": 148.1,
+   "end": 149.06,
+   "text": "What does it mean?",
+   "lang": "en"
+  },
+  {
+   "start": 152.24,
+   "end": 152.82,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 153.26,
+   "end": 154.08,
+   "text": "Мы русские.",
    "lang": "ru"
   },
   {
-   "start": 155.98,
-   "end": 157.22,
+   "start": 156.68,
+   "end": 157.52,
    "text": "We're Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 159.8,
-   "end": 161.94,
+   "start": 160.12,
+   "end": 162.26,
    "text": "Скажите. Мы здесь уже?",
    "lang": "ru"
   },
   {
-   "start": 164.78,
-   "end": 166.18,
+   "start": 165.44,
+   "end": 166.48,
    "text": "We've been here.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 169.14,
-   "end": 170.42,
+   "start": 169.64,
+   "end": 170.7,
    "text": "We've been here",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 172.92,
-   "end": 174.04,
+   "start": 173.62,
+   "end": 174.38,
    "text": "now say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 174.04,
-   "end": 176.06,
+   "start": 175.1,
+   "end": 176.12,
    "text": "несколько недель",
    "lang": "ru"
   },
   {
-   "start": 178.62,
-   "end": 180.24,
+   "start": 179.24,
+   "end": 180.42,
    "text": "for a few weeks",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 182.98,
-   "end": 183.7,
-   "text": "ask",
-   "lang": "ru"
+   "start": 183.52,
+   "end": 184.06,
+   "text": "Ask.",
+   "lang": "en"
   },
   {
-   "start": 183.7,
-   "end": 184.96,
+   "start": 184.5,
+   "end": 185.18,
    "text": "Как долго?",
    "lang": "ru"
   },
   {
-   "start": 186.88,
-   "end": 187.98,
+   "start": 187.5,
+   "end": 188.18,
    "text": "How long?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 190.08,
-   "end": 191.76,
+   "start": 190.5,
+   "end": 192.04,
    "text": "Сколько времени вы уже здесь?",
    "lang": "ru"
   },
   {
-   "start": 194.96,
-   "end": 196.84,
+   "start": 195.66,
+   "end": 197.1,
    "text": "How long have you been here?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 200.14,
-   "end": 202.0,
+   "start": 200.7,
+   "end": 202.24,
    "text": "How long have you been here?",
+   "lang": "en"
+  },
+  {
+   "start": 205.86,
+   "end": 206.48,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 206.9,
+   "end": 208.7,
+   "text": "Мы здесь уже несколько недель.",
    "lang": "ru"
   },
   {
-   "start": 205.82,
-   "end": 208.64,
-   "text": "Say, Мы здесь уже несколько недель.",
-   "lang": "ru"
-  },
-  {
-   "start": 213.2,
-   "end": 215.36,
+   "start": 213.58,
+   "end": 215.56,
    "text": "We've been here for a few weeks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 220.04,
-   "end": 222.16,
+   "start": 220.46,
+   "end": 222.42,
    "text": "We've been here for a few weeks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 226.86,
-   "end": 228.12,
+   "start": 227.3,
+   "end": 228.52,
    "text": "And how do you say...",
    "lang": "en"
   },
   {
-   "start": 228.14,
-   "end": 230.52,
+   "start": 228.94,
+   "end": 230.82,
    "text": "Мы здесь уже со вчерашнего дня.",
    "lang": "ru"
   },
   {
-   "start": 234.72,
-   "end": 236.54,
+   "start": 235.18,
+   "end": 236.92,
    "text": "We've been here since yesterday.",
    "lang": "en"
   },
   {
-   "start": 240.64,
-   "end": 248.1,
-   "text": "Ask. Насколько времени вы собираетесь остаться?",
+   "start": 241.28,
+   "end": 242.32,
+   "text": "since yesterday.",
+   "lang": "en"
+  },
+  {
+   "start": 245.28,
+   "end": 245.84,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 246.22,
+   "end": 248.36,
+   "text": "Насколько времени вы собираетесь остаться?",
    "lang": "ru"
   },
   {
-   "start": 252.2,
-   "end": 254.24,
-   "text": "How long are you going to stay?",
-   "lang": "ru"
-  },
-  {
-   "start": 258.46,
-   "end": 260.44,
+   "start": 252.8,
+   "end": 254.52,
    "text": "How long are you going to stay?",
    "lang": "en"
   },
   {
-   "start": 264.4,
-   "end": 267.76,
-   "text": "Now say Мы собираемся остаться.",
+   "start": 258.96,
+   "end": 260.74,
+   "text": "How long are you going to stay?",
+   "lang": "en"
+  },
+  {
+   "start": 265.18,
+   "end": 265.98,
+   "text": "Now say,",
+   "lang": "en"
+  },
+  {
+   "start": 266.42,
+   "end": 268.04,
+   "text": "Мы собираемся остаться.",
    "lang": "ru"
   },
   {
-   "start": 271.02,
-   "end": 272.56,
+   "start": 271.62,
+   "end": 272.82,
    "text": "We are going to stay",
-   "lang": "ru"
-  },
-  {
-   "start": 272.56,
-   "end": 272.72,
-   "text": "Okay.",
    "lang": "en"
   },
   {
-   "start": 275.84,
-   "end": 277.32,
+   "start": 276.4,
+   "end": 277.66,
    "text": "на несколько дней.",
    "lang": "ru"
   },
   {
-   "start": 280.46,
-   "end": 281.78,
+   "start": 281.02,
+   "end": 282.1,
    "text": "for a few days.",
+   "lang": "en"
+  },
+  {
+   "start": 285.44,
+   "end": 286.02,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 286.48,
+   "end": 287.38,
+   "text": "На сколько дней?",
    "lang": "ru"
   },
   {
-   "start": 284.94,
-   "end": 287.16,
-   "text": "Ask. На сколько дней?",
-   "lang": "ru"
-  },
-  {
-   "start": 290.3,
-   "end": 291.82,
+   "start": 290.94,
+   "end": 292.12,
    "text": "For how many days?",
+   "lang": "en"
+  },
+  {
+   "start": 295.66,
+   "end": 296.22,
+   "text": "Answer.",
+   "lang": "en"
+  },
+  {
+   "start": 296.66,
+   "end": 297.8,
+   "text": "на несколько дней.",
    "lang": "ru"
   },
   {
-   "start": 295.2,
-   "end": 297.48,
-   "text": "Answer. На несколько дней.",
-   "lang": "ru"
-  },
-  {
-   "start": 300.42,
-   "end": 301.82,
+   "start": 301.04,
+   "end": 302.16,
    "text": "For a few days.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 304.64,
-   "end": 306.22,
+   "start": 305.36,
+   "end": 306.62,
    "text": "У нас немного времени.",
    "lang": "ru"
   },
   {
-   "start": 306.22,
-   "end": 311.88,
-   "text": "We don't have much time.",
-   "lang": "ru"
-  },
-  {
-   "start": 315.64,
-   "end": 317.26,
+   "start": 310.62,
+   "end": 312.02,
    "text": "We don't have much time.",
    "lang": "en"
   },
   {
-   "start": 317.42,
-   "end": 324.02,
-   "text": "Say, мне нравится Америка.",
-   "lang": "ru"
-  },
-  {
-   "start": 326.72,
-   "end": 328.28,
-   "text": "I like America.",
-   "lang": "ru"
-  },
-  {
-   "start": 331.12,
-   "end": 332.66,
-   "text": "I like America.",
-   "lang": "ru"
-  },
-  {
-   "start": 332.66,
-   "end": 332.94,
-   "text": "America.",
+   "start": 316.22,
+   "end": 317.62,
+   "text": "We don't have much time.",
    "lang": "en"
   },
   {
-   "start": 336.22,
-   "end": 338.02,
+   "start": 321.82,
+   "end": 322.44,
+   "text": "Say",
+   "lang": "en"
+  },
+  {
+   "start": 322.88,
+   "end": 324.22,
+   "text": "Мне нравится Америка.",
+   "lang": "ru"
+  },
+  {
+   "start": 327.52,
+   "end": 328.62,
+   "text": "I like America.",
+   "lang": "en"
+  },
+  {
+   "start": 331.94,
+   "end": 333.1,
+   "text": "I like America.",
+   "lang": "en"
+  },
+  {
+   "start": 336.4,
+   "end": 338.3,
    "text": "Ask her if she likes New York.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 341.42,
-   "end": 343.02,
+   "start": 341.96,
+   "end": 343.2,
    "text": "Do you like New York?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 346.76,
-   "end": 347.9,
+   "start": 346.86,
+   "end": 348.08,
    "text": "Do you like New York?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 351.32,
-   "end": 353.48,
+   "start": 351.74,
+   "end": 353.64,
    "text": "Да, мне нравится Нью-Йорк.",
    "lang": "ru"
   },
   {
-   "start": 357.36,
-   "end": 359.04,
+   "start": 357.82,
+   "end": 359.24,
    "text": "Yes, I like New York.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 363.02,
-   "end": 364.72,
+   "start": 363.42,
+   "end": 365.0,
    "text": "Вы собираетесь остаться?",
    "lang": "ru"
   },
   {
-   "start": 367.94,
-   "end": 369.12,
+   "start": 368.32,
+   "end": 369.54,
    "text": "You're going to stay?",
    "lang": "en"
   },
   {
-   "start": 370.3,
-   "end": 373.1,
+   "start": 372.86,
+   "end": 373.54,
    "text": "Как долго?",
    "lang": "ru"
   },
   {
-   "start": 375.06,
-   "end": 376.38,
+   "start": 375.88,
+   "end": 376.58,
    "text": "How long?",
    "lang": "en"
   },
   {
-   "start": 378.82,
-   "end": 379.26,
+   "start": 378.92,
+   "end": 379.62,
    "text": "How long?",
    "lang": "en"
   },
   {
-   "start": 381.22,
-   "end": 382.16,
-   "text": "Try again.",
+   "start": 381.96,
+   "end": 382.88,
+   "text": "Try to ask.",
    "lang": "en"
   },
   {
-   "start": 382.18,
-   "end": 383.8,
+   "start": 383.34,
+   "end": 384.12,
    "text": "Сколько дней?",
    "lang": "ru"
   },
   {
-   "start": 386.64,
-   "end": 387.9,
+   "start": 387.3,
+   "end": 388.36,
    "text": "How many days?",
    "lang": "en"
   },
   {
-   "start": 390.92,
-   "end": 392.1,
+   "start": 391.54,
+   "end": 392.66,
    "text": "How many days?",
    "lang": "en"
   },
   {
-   "start": 393.4,
-   "end": 396.86,
+   "start": 395.84,
+   "end": 397.0,
    "text": "На одну неделю.",
    "lang": "ru"
   },
   {
-   "start": 400.5,
-   "end": 406.8,
-   "text": "Say. Неплохо.",
+   "start": 400.58,
+   "end": 401.64,
+   "text": "for one week.",
+   "lang": "en"
+  },
+  {
+   "start": 405.2,
+   "end": 405.78,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 406.18,
+   "end": 406.86,
+   "text": "Неплохо.",
    "lang": "ru"
   },
   {
-   "start": 408.36,
-   "end": 410.04,
+   "start": 409.64,
+   "end": 410.36,
    "text": "Not bad.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 412.76,
-   "end": 413.8,
+   "start": 413.14,
+   "end": 414.2,
    "text": "That's not bad.",
    "lang": "en"
   },
   {
-   "start": 417.22,
-   "end": 420.16,
+   "start": 417.3,
+   "end": 418.22,
+   "text": "Say again?",
+   "lang": "en"
+  },
+  {
+   "start": 418.62,
+   "end": 420.44,
    "text": "Мы здесь уже со вчерашнего дня.",
    "lang": "ru"
   },
   {
-   "start": 424.34,
-   "end": 426.44,
+   "start": 425.06,
+   "end": 426.76,
    "text": "We've been here since yesterday.",
    "lang": "en"
   },
   {
-   "start": 430.64,
-   "end": 432.08,
+   "start": 431.38,
+   "end": 432.44,
    "text": "Since yesterday.",
    "lang": "en"
   },
   {
-   "start": 434.72,
-   "end": 435.98,
+   "start": 435.4,
+   "end": 436.24,
    "text": "Now ask...",
    "lang": "en"
   },
   {
-   "start": 436.0,
-   "end": 437.74,
+   "start": 436.72,
+   "end": 437.92,
    "text": "Что вы делали вчера?",
    "lang": "ru"
   },
   {
-   "start": 441.26,
-   "end": 443.12,
-   "text": "What did you do yesterday?",
-   "lang": "ru"
-  },
-  {
-   "start": 446.96,
-   "end": 448.68,
+   "start": 441.98,
+   "end": 443.46,
    "text": "What did you do yesterday?",
    "lang": "en"
   },
   {
-   "start": 452.1,
-   "end": 455.9,
+   "start": 447.54,
+   "end": 449.08,
+   "text": "What did you do yesterday?",
+   "lang": "en"
+  },
+  {
+   "start": 453.14,
+   "end": 456.1,
    "text": "Вот как спросить. Вы купили что-нибудь?",
    "lang": "ru"
   },
   {
-   "start": 456.1,
-   "end": 457.3,
+   "start": 456.54,
+   "end": 457.68,
    "text": "Listen and repeat.",
-   "lang": "ru"
-  },
-  {
-   "start": 458.28,
-   "end": 459.18,
-   "text": "Did you buy anything?",
-   "lang": "ru"
-  },
-  {
-   "start": 462.18,
-   "end": 462.9,
-   "text": "Anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 464.96,
-   "end": 465.68,
-   "text": "Anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 467.68,
-   "end": 469.26,
-   "text": "Did you buy anything?",
-   "lang": "ru"
-  },
-  {
-   "start": 469.26,
-   "end": 469.58,
-   "text": "thing",
    "lang": "en"
   },
   {
-   "start": 472.88,
-   "end": 480.72,
+   "start": 458.28,
+   "end": 459.52,
+   "text": "Did you buy anything?",
+   "lang": "en"
+  },
+  {
+   "start": 462.74,
+   "end": 463.32,
+   "text": "Anything.",
+   "lang": "en"
+  },
+  {
+   "start": 465.54,
+   "end": 466.14,
+   "text": "anything.",
+   "lang": "en"
+  },
+  {
+   "start": 468.44,
+   "end": 469.68,
+   "text": "Did you buy anything?",
+   "lang": "en"
+  },
+  {
+   "start": 473.12,
+   "end": 481.18,
    "text": "Задавая такой вопрос, вам нужно использовать слово anything, потому что здесь имеется в виду что-нибудь вообще.",
    "lang": "ru"
   },
   {
-   "start": 481.28,
-   "end": 483.84,
-   "text": "Ask again. Вы купили что-нибудь?",
+   "start": 481.68,
+   "end": 482.52,
+   "text": "Ask again.",
+   "lang": "en"
+  },
+  {
+   "start": 482.86,
+   "end": 484.06,
+   "text": "«Вы купили что-нибудь?»",
    "lang": "ru"
   },
   {
-   "start": 486.84,
-   "end": 488.42,
+   "start": 487.52,
+   "end": 488.82,
    "text": "Did you buy anything?",
+   "lang": "en"
+  },
+  {
+   "start": 492.26,
+   "end": 492.78,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 493.24,
+   "end": 494.08,
+   "text": "Что вы купили?",
    "lang": "ru"
   },
   {
-   "start": 491.88,
-   "end": 493.9,
-   "text": "Ask. Что вы купили?",
-   "lang": "ru"
-  },
-  {
-   "start": 496.38,
-   "end": 497.7,
+   "start": 497.06,
+   "end": 498.0,
    "text": "What did you buy?",
+   "lang": "en"
+  },
+  {
+   "start": 500.96,
+   "end": 501.52,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 502.2,
+   "end": 503.98,
+   "text": "Вы купили американскую газету?",
    "lang": "ru"
   },
   {
-   "start": 500.16,
-   "end": 503.74,
-   "text": "Ask. Вы купили американскую газету?",
-   "lang": "ru"
-  },
-  {
-   "start": 507.84,
-   "end": 510.46,
+   "start": 508.98,
+   "end": 510.9,
    "text": "Did you buy an American newspaper?",
-   "lang": "ru"
-  },
-  {
-   "start": 510.46,
-   "end": 510.68,
-   "text": "paper.",
    "lang": "en"
   },
   {
-   "start": 514.8,
-   "end": 517.0,
+   "start": 515.9,
+   "end": 517.44,
    "text": "An American newspaper.",
-   "lang": "ru"
-  },
-  {
-   "start": 517.0,
-   "end": 517.22,
-   "text": "paper.",
    "lang": "en"
   },
   {
-   "start": 520.5,
-   "end": 523.1,
-   "text": "Answer. Я купила.",
+   "start": 521.4,
+   "end": 522.02,
+   "text": "Answer",
+   "lang": "en"
+  },
+  {
+   "start": 522.42,
+   "end": 523.36,
+   "text": "Я купила...",
    "lang": "ru"
   },
   {
-   "start": 523.1,
-   "end": 526.38,
+   "start": 525.76,
+   "end": 526.44,
    "text": "I bought...",
    "lang": "en"
   },
   {
-   "start": 528.1,
-   "end": 529.44,
+   "start": 528.88,
+   "end": 529.52,
    "text": "I bought...",
    "lang": "en"
   },
   {
-   "start": 530.24,
-   "end": 533.96,
+   "start": 531.94,
+   "end": 534.32,
    "text": "Вот как сказать много всего.",
    "lang": "ru"
   },
   {
-   "start": 534.48,
-   "end": 535.64,
+   "start": 534.92,
+   "end": 535.98,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 535.64,
-   "end": 537.34,
+   "start": 536.58,
+   "end": 537.66,
    "text": "A lot of things.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 540.08,
-   "end": 540.8,
+   "start": 540.6,
+   "end": 541.24,
    "text": "Things.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 543.68,
-   "end": 544.4,
+   "start": 544.18,
+   "end": 544.88,
    "text": "Things.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 547.06,
-   "end": 548.54,
+   "start": 547.8,
+   "end": 548.88,
    "text": "A lot of things.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 551.14,
-   "end": 552.22,
+   "start": 551.7,
+   "end": 552.58,
    "text": "Ask again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 553.08,
-   "end": 554.02,
+   "start": 553.02,
+   "end": 554.24,
    "text": "Вы купили что-нибудь?",
    "lang": "ru"
   },
   {
-   "start": 557.0,
-   "end": 558.6,
+   "start": 557.68,
+   "end": 559.0,
    "text": "Did you buy anything?",
-   "lang": "ru"
-  },
-  {
-   "start": 558.6,
-   "end": 558.84,
-   "text": "Anything?",
    "lang": "en"
   },
   {
-   "start": 561.9,
-   "end": 562.62,
+   "start": 562.42,
+   "end": 563.02,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 562.92,
-   "end": 565.16,
+   "start": 563.34,
+   "end": 565.46,
    "text": "Да, я купила много всего.",
    "lang": "ru"
   },
   {
-   "start": 569.7,
-   "end": 571.78,
+   "start": 570.16,
+   "end": 572.12,
    "text": "Yes, I bought a lot of things.",
    "lang": "en"
   },
   {
-   "start": 574.52,
-   "end": 578.68,
+   "start": 576.82,
+   "end": 578.86,
    "text": "Я купила американскую газету",
    "lang": "ru"
   },
   {
-   "start": 582.84,
-   "end": 584.96,
+   "start": 583.52,
+   "end": 585.42,
    "text": "I bought an American newspaper.",
    "lang": "en"
   },
   {
-   "start": 587.62,
+   "start": 590.08,
    "end": 591.16,
    "text": "для своего мужа.",
    "lang": "ru"
   },
   {
-   "start": 593.32,
-   "end": 594.68,
+   "start": 594.04,
+   "end": 595.0,
    "text": "For my husband",
+   "lang": "en"
+  },
+  {
+   "start": 597.84,
+   "end": 598.46,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 598.92,
+   "end": 600.56,
+   "text": "Я купила газету для него.",
    "lang": "ru"
   },
   {
-   "start": 597.16,
-   "end": 597.92,
-   "text": "Say",
-   "lang": "ru"
-  },
-  {
-   "start": 597.92,
-   "end": 600.34,
-   "text": "Я купила газету для него",
-   "lang": "ru"
-  },
-  {
-   "start": 603.86,
-   "end": 606.1,
+   "start": 604.56,
+   "end": 606.22,
    "text": "I bought a newspaper for him",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 609.64,
-   "end": 610.7,
+   "start": 610.22,
+   "end": 610.84,
    "text": "For him",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 612.3,
-   "end": 613.68,
+   "start": 613.0,
+   "end": 613.88,
    "text": "И я купила",
    "lang": "ru"
   },
   {
-   "start": 616.14,
-   "end": 617.46,
+   "start": 616.76,
+   "end": 617.62,
    "text": "And I bought",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 619.82,
-   "end": 621.26,
+   "start": 620.52,
+   "end": 621.34,
    "text": "Кое-что выпить.",
    "lang": "ru"
   },
   {
-   "start": 624.04,
-   "end": 625.06,
+   "start": 624.28,
+   "end": 625.32,
    "text": "Something to drink",
    "lang": "en"
   },
   {
-   "start": 627.76,
-   "end": 629.34,
-   "text": "Аск, а вы?",
+   "start": 628.24,
+   "end": 628.8,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 629.16,
+   "end": 629.6,
+   "text": "— А вы?",
    "lang": "ru"
   },
   {
-   "start": 631.84,
-   "end": 637.12,
-   "text": "Аск, что вы делали вчера?",
+   "start": 632.12,
+   "end": 632.72,
+   "text": "And you?",
+   "lang": "en"
+  },
+  {
+   "start": 635.22,
+   "end": 635.76,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 636.1,
+   "end": 637.3,
+   "text": "Что вы делали вчера?",
    "lang": "ru"
   },
   {
-   "start": 640.62,
-   "end": 642.18,
+   "start": 641.22,
+   "end": 642.6,
    "text": "What did you do yesterday?",
-   "lang": "ru"
-  },
-  {
-   "start": 642.18,
-   "end": 642.38,
-   "text": "day.",
    "lang": "en"
   },
   {
-   "start": 645.92,
-   "end": 647.12,
+   "start": 646.52,
+   "end": 647.36,
    "text": "What did you do?",
-   "lang": "ru"
-  },
-  {
-   "start": 650.28,
-   "end": 652.32,
-   "text": "Ask. Вы купили что-нибудь?",
-   "lang": "ru"
-  },
-  {
-   "start": 655.64,
-   "end": 656.98,
-   "text": "Did you buy anything?",
-   "lang": "ru"
-  },
-  {
-   "start": 656.98,
-   "end": 657.28,
-   "text": "Anything?",
    "lang": "en"
   },
   {
-   "start": 660.62,
-   "end": 661.2,
-   "text": "Anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 663.46,
-   "end": 664.94,
-   "text": "Did you buy anything?",
-   "lang": "ru"
-  },
-  {
-   "start": 664.94,
-   "end": 665.18,
-   "text": "Anything?",
+   "start": 650.32,
+   "end": 650.86,
+   "text": "Ask.",
    "lang": "en"
   },
   {
-   "start": 668.2,
-   "end": 670.46,
-   "text": "Ask him if he bought a lot of things.",
-   "lang": "ru"
-  },
-  {
-   "start": 674.46,
-   "end": 676.28,
-   "text": "Did you buy a lot of things?",
-   "lang": "ru"
-  },
-  {
-   "start": 680.36,
-   "end": 682.5,
-   "text": "Вы купили что-нибудь для своей жены?",
-   "lang": "ru"
-  },
-  {
-   "start": 687.04,
-   "end": 689.16,
-   "text": "Did you buy anything for your wife?",
-   "lang": "ru"
-  },
-  {
-   "start": 693.88,
-   "end": 695.42,
-   "text": "Вы купили вина для нее?",
-   "lang": "ru"
-  },
-  {
-   "start": 699.62,
-   "end": 701.8,
-   "text": "Did you buy some wine for her?",
-   "lang": "ru"
-  },
-  {
-   "start": 706.1,
-   "end": 707.04,
-   "text": "For her?",
-   "lang": "ru"
-  },
-  {
-   "start": 709.58,
-   "end": 712.12,
-   "text": "Слушайте его краткий отрицательный ответ.",
-   "lang": "ru"
-  },
-  {
-   "start": 712.5,
-   "end": 714.0,
-   "text": "No, I didn't.",
-   "lang": "ru"
-  },
-  {
-   "start": 714.58,
-   "end": 715.62,
-   "text": "No, I didn't.",
-   "lang": "ru"
-  },
-  {
-   "start": 715.62,
-   "end": 716.6,
-   "text": "Now say",
-   "lang": "ru"
-  },
-  {
-   "start": 716.6,
-   "end": 718.56,
-   "text": "Мне ничего не нужно.",
-   "lang": "ru"
-  },
-  {
-   "start": 721.94,
-   "end": 723.48,
-   "text": "I don't need anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 726.92,
-   "end": 728.72,
-   "text": "I don't need anything.",
-   "lang": "en"
-  },
-  {
-   "start": 732.42,
-   "end": 734.32,
-   "text": "Я не собираюсь покупать.",
-   "lang": "ru"
-  },
-  {
-   "start": 737.86,
-   "end": 739.36,
-   "text": "I'm not going to buy.",
-   "lang": "ru"
-  },
-  {
-   "start": 743.04,
-   "end": 746.72,
-   "text": "Try to say, я не собираюсь ничего покупать.",
-   "lang": "ru"
-  },
-  {
-   "start": 751.62,
-   "end": 753.58,
-   "text": "I'm not going to buy anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 758.82,
-   "end": 760.76,
-   "text": "I'm not going to buy anything.",
-   "lang": "en"
-  },
-  {
-   "start": 765.34,
-   "end": 767.88,
-   "text": "Я ничего не хочу покупать.",
-   "lang": "ru"
-  },
-  {
-   "start": 772.36,
-   "end": 774.78,
-   "text": "I don't want to buy anything.",
-   "lang": "en"
-  },
-  {
-   "start": 780.3,
-   "end": 783.96,
-   "text": "Мы ничего не собираемся покупать.",
-   "lang": "ru"
-  },
-  {
-   "start": 788.54,
-   "end": 790.46,
-   "text": "We're not going to buy anything.",
-   "lang": "en"
-  },
-  {
-   "start": 795.3,
-   "end": 797.24,
-   "text": "We're not going to buy anything.",
-   "lang": "en"
-  },
-  {
-   "start": 801.8,
-   "end": 804.16,
-   "text": "Мы ничего не хотим покупать.",
-   "lang": "ru"
-  },
-  {
-   "start": 808.06,
-   "end": 810.16,
-   "text": "We don't want to buy anything.",
-   "lang": "en"
-  },
-  {
-   "start": 813.36,
-   "end": 815.16,
-   "text": "А вы?",
-   "lang": "ru"
-  },
-  {
-   "start": 815.16,
-   "end": 817.9,
-   "text": "and you",
-   "lang": "en"
-  },
-  {
-   "start": 819.22,
-   "end": 821.5,
+   "start": 651.36,
+   "end": 652.52,
    "text": "Вы купили что-нибудь?",
    "lang": "ru"
   },
   {
-   "start": 824.96,
-   "end": 826.42,
-   "text": "Did you buy anything?",
-   "lang": "ru"
-  },
-  {
-   "start": 830.1,
-   "end": 831.58,
+   "start": 656.22,
+   "end": 657.36,
    "text": "Did you buy anything?",
    "lang": "en"
   },
   {
-   "start": 834.94,
-   "end": 838.36,
-   "text": "Try to say Мы купили много всего.",
+   "start": 661.04,
+   "end": 661.68,
+   "text": "Anything.",
+   "lang": "en"
+  },
+  {
+   "start": 664.04,
+   "end": 665.26,
+   "text": "Did you buy anything?",
+   "lang": "en"
+  },
+  {
+   "start": 668.58,
+   "end": 670.78,
+   "text": "Ask him if he bought a lot of things.",
+   "lang": "en"
+  },
+  {
+   "start": 674.96,
+   "end": 676.62,
+   "text": "Did you buy a lot of things?",
+   "lang": "en"
+  },
+  {
+   "start": 680.8,
+   "end": 682.68,
+   "text": "Вы купили что-нибудь для своей жены?",
    "lang": "ru"
   },
   {
-   "start": 842.06,
-   "end": 843.7,
-   "text": "We bought a lot of things.",
+   "start": 687.56,
+   "end": 689.42,
+   "text": "Did you buy anything for your wife?",
+   "lang": "en"
+  },
+  {
+   "start": 694.3,
+   "end": 695.68,
+   "text": "Вы купили вина для нее?",
    "lang": "ru"
   },
   {
-   "start": 847.4,
-   "end": 849.12,
+   "start": 700.34,
+   "end": 701.94,
+   "text": "Did you buy some wine for her?",
+   "lang": "en"
+  },
+  {
+   "start": 706.64,
+   "end": 707.22,
+   "text": "For her?",
+   "lang": "en"
+  },
+  {
+   "start": 709.78,
+   "end": 712.34,
+   "text": "Слушайте его краткий отрицательный ответ.",
+   "lang": "ru"
+  },
+  {
+   "start": 712.98,
+   "end": 714.06,
+   "text": "No, I didn't.",
+   "lang": "en"
+  },
+  {
+   "start": 714.56,
+   "end": 715.68,
+   "text": "No, I didn't.",
+   "lang": "en"
+  },
+  {
+   "start": 716.14,
+   "end": 716.98,
+   "text": "Now say",
+   "lang": "en"
+  },
+  {
+   "start": 717.56,
+   "end": 718.78,
+   "text": "Мне ничего не нужно.",
+   "lang": "ru"
+  },
+  {
+   "start": 722.6,
+   "end": 723.9,
+   "text": "I don't need anything.",
+   "lang": "en"
+  },
+  {
+   "start": 727.72,
+   "end": 729.14,
+   "text": "I don't need anything.",
+   "lang": "en"
+  },
+  {
+   "start": 732.96,
+   "end": 734.42,
+   "text": "Я не собираюсь покупать.",
+   "lang": "ru"
+  },
+  {
+   "start": 738.28,
+   "end": 739.74,
+   "text": "I'm not going to buy.",
+   "lang": "en"
+  },
+  {
+   "start": 743.58,
+   "end": 744.54,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 744.98,
+   "end": 746.82,
+   "text": "Я не собираюсь ничего покупать.",
+   "lang": "ru"
+  },
+  {
+   "start": 752.04,
+   "end": 753.98,
+   "text": "I'm not going to buy anything.",
+   "lang": "en"
+  },
+  {
+   "start": 759.22,
+   "end": 761.14,
+   "text": "I'm not going to buy anything.",
+   "lang": "en"
+  },
+  {
+   "start": 766.38,
+   "end": 767.94,
+   "text": "Я ничего не хочу покупать.",
+   "lang": "ru"
+  },
+  {
+   "start": 773.18,
+   "end": 775.16,
+   "text": "I don't want to buy anything.",
+   "lang": "en"
+  },
+  {
+   "start": 780.42,
+   "end": 781.66,
+   "text": "And how do you say...",
+   "lang": "en"
+  },
+  {
+   "start": 782.2,
+   "end": 784.02,
+   "text": "Мы ничего не собираемся покупать.",
+   "lang": "ru"
+  },
+  {
+   "start": 788.96,
+   "end": 790.84,
+   "text": "We're not going to buy anything.",
+   "lang": "en"
+  },
+  {
+   "start": 795.78,
+   "end": 797.72,
+   "text": "We're not going to buy anything.",
+   "lang": "en"
+  },
+  {
+   "start": 802.68,
+   "end": 804.22,
+   "text": "Мы ничего не хотим покупать.",
+   "lang": "ru"
+  },
+  {
+   "start": 808.68,
+   "end": 810.52,
+   "text": "We don't want to buy anything.",
+   "lang": "en"
+  },
+  {
+   "start": 814.96,
+   "end": 815.44,
+   "text": "А вы?",
+   "lang": "ru"
+  },
+  {
+   "start": 817.64,
+   "end": 818.28,
+   "text": "And you?",
+   "lang": "en"
+  },
+  {
+   "start": 820.48,
+   "end": 821.72,
+   "text": "Вы купили что-нибудь?",
+   "lang": "ru"
+  },
+  {
+   "start": 825.54,
+   "end": 826.82,
+   "text": "Did you buy anything?",
+   "lang": "en"
+  },
+  {
+   "start": 830.64,
+   "end": 831.98,
+   "text": "Did you buy anything?",
+   "lang": "en"
+  },
+  {
+   "start": 835.8,
+   "end": 836.82,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 837.3,
+   "end": 838.68,
+   "text": "Мы купили много всего.",
+   "lang": "ru"
+  },
+  {
+   "start": 842.62,
+   "end": 844.02,
    "text": "We bought a lot of things.",
    "lang": "en"
   },
   {
-   "start": 852.82,
-   "end": 854.96,
+   "start": 847.96,
+   "end": 849.46,
+   "text": "We bought a lot of things.",
+   "lang": "en"
+  },
+  {
+   "start": 853.4,
+   "end": 855.24,
    "text": "Мы здесь уже со вчерашнего дня.",
    "lang": "ru"
   },
   {
-   "start": 854.96,
-   "end": 855.1,
-   "text": "Yeah.",
-   "lang": "en"
-  },
-  {
-   "start": 859.8,
-   "end": 861.78,
+   "start": 860.2,
+   "end": 862.08,
    "text": "We've been here since yesterday.",
-   "lang": "ru"
-  },
-  {
-   "start": 861.78,
-   "end": 861.92,
-   "text": "day.",
    "lang": "en"
   },
   {
-   "start": 866.62,
-   "end": 867.82,
+   "start": 867.06,
+   "end": 868.16,
    "text": "Since yesterday.",
-   "lang": "ru"
-  },
-  {
-   "start": 867.82,
-   "end": 868.0,
-   "text": "day.",
    "lang": "en"
   },
   {
-   "start": 870.92,
-   "end": 873.26,
-   "text": "Say, мы здесь уже два дня.",
+   "start": 871.38,
+   "end": 871.94,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 872.28,
+   "end": 873.52,
+   "text": "Мы здесь уже два дня.",
    "lang": "ru"
   },
   {
-   "start": 877.46,
-   "end": 879.26,
+   "start": 877.88,
+   "end": 879.54,
    "text": "We've been here for two days.",
    "lang": "en"
   },
   {
-   "start": 881.24,
-   "end": 884.96,
+   "start": 883.9,
+   "end": 885.28,
    "text": "И мы купили много всего.",
    "lang": "ru"
   },
   {
-   "start": 889.22,
-   "end": 891.0,
+   "start": 889.68,
+   "end": 891.4,
    "text": "And we bought a lot of things.",
    "lang": "en"
   },
   {
-   "start": 891.02,
-   "end": 892.42,
-   "text": "Когда?",
-   "lang": "ru"
-  },
-  {
-   "start": 895.36,
-   "end": 897.02,
+   "start": 895.82,
+   "end": 897.3,
    "text": "We bought a lot of things.",
    "lang": "en"
   },
   {
-   "start": 900.92,
-   "end": 901.44,
+   "start": 901.34,
+   "end": 901.86,
+   "text": "Когда?",
+   "lang": "ru"
+  },
+  {
+   "start": 904.14,
+   "end": 904.54,
    "text": "When?",
    "lang": "en"
   },
   {
-   "start": 903.7,
-   "end": 904.22,
-   "text": "When?",
-   "lang": "ru"
-  },
-  {
    "start": 906.84,
-   "end": 907.14,
+   "end": 907.34,
    "text": "Вчера.",
    "lang": "ru"
   },
   {
-   "start": 909.86,
-   "end": 910.18,
+   "start": 909.94,
+   "end": 910.62,
    "text": "Yesterday.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 913.2,
-   "end": 913.32,
-   "text": "Yesterday.",
-   "lang": "ru"
-  },
-  {
-   "start": 913.32,
-   "end": 913.68,
+   "start": 913.22,
+   "end": 913.94,
    "text": "yesterday.",
    "lang": "en"
   },
   {
-   "start": 916.5,
-   "end": 916.7,
+   "start": 916.54,
+   "end": 917.14,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 917.28,
-   "end": 918.2,
+   "start": 917.56,
+   "end": 918.28,
    "text": "Неплохо.",
    "lang": "ru"
   },
   {
-   "start": 920.34,
-   "end": 921.52,
+   "start": 921.1,
+   "end": 921.9,
    "text": "Not bad.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 924.74,
-   "end": 927.08,
+   "start": 924.72,
+   "end": 927.22,
    "text": "Вот как сказать, вы приехали.",
    "lang": "ru"
   },
   {
-   "start": 927.16,
-   "end": 928.36,
+   "start": 927.62,
+   "end": 928.72,
    "text": "Listen and repeat.",
-   "lang": "ru"
-  },
-  {
-   "start": 929.32,
-   "end": 929.86,
-   "text": "You arrived.",
-   "lang": "ru"
-  },
-  {
-   "start": 935.92,
-   "end": 937.16,
-   "text": "Вы приехали.",
-   "lang": "ru"
-  },
-  {
-   "start": 937.16,
-   "end": 937.76,
-   "text": "Вы приехали.",
-   "lang": "ru"
-  },
-  {
-   "start": 939.7,
-   "end": 941.48,
-   "text": "Вы приехали.",
-   "lang": "ru"
-  },
-  {
-   "start": 941.54,
-   "end": 947.04,
-   "text": "Как вы говорите, что вы приехали?",
-   "lang": "ru"
-  },
-  {
-   "start": 949.1,
-   "end": 951.38,
-   "text": "Вы приехали.",
-   "lang": "ru"
-  },
-  {
-   "start": 952.0,
-   "end": 955.3,
-   "text": "Вы приехали?",
-   "lang": "ru"
-  },
-  {
-   "start": 955.4,
-   "end": 956.92,
-   "text": "Слушайте и повторяйте.",
-   "lang": "ru"
-  },
-  {
-   "start": 957.08,
-   "end": 958.7,
-   "text": "Вы приехали?",
-   "lang": "ru"
-  },
-  {
-   "start": 961.78,
-   "end": 962.48,
-   "text": "Arrive.",
    "lang": "en"
   },
   {
-   "start": 964.54,
-   "end": 965.78,
+   "start": 929.28,
+   "end": 930.34,
+   "text": "You arrived.",
+   "lang": "en"
+  },
+  {
+   "start": 933.6,
+   "end": 934.4,
+   "text": "arrived",
+   "lang": "en"
+  },
+  {
+   "start": 936.96,
+   "end": 937.8,
+   "text": "Arrived.",
+   "lang": "en"
+  },
+  {
+   "start": 940.38,
+   "end": 941.56,
+   "text": "You arrived.",
+   "lang": "en"
+  },
+  {
+   "start": 944.8,
+   "end": 945.78,
+   "text": "How do you say...",
+   "lang": "en"
+  },
+  {
+   "start": 946.18,
+   "end": 947.2,
+   "text": "Вы приехали.",
+   "lang": "ru"
+  },
+  {
+   "start": 950.28,
+   "end": 951.46,
+   "text": "You arrived.",
+   "lang": "en"
+  },
+  {
+   "start": 954.52,
+   "end": 955.52,
+   "text": "Вы приехали?",
+   "lang": "ru"
+  },
+  {
+   "start": 955.98,
+   "end": 957.12,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 957.76,
+   "end": 958.82,
    "text": "Did you arrive?",
    "lang": "en"
   },
   {
-   "start": 968.52,
-   "end": 971.9,
+   "start": 962.02,
+   "end": 962.74,
+   "text": "Arrive.",
+   "lang": "en"
+  },
+  {
+   "start": 965.18,
+   "end": 966.26,
+   "text": "Did you arrive?",
+   "lang": "en"
+  },
+  {
+   "start": 969.3,
+   "end": 970.46,
+   "text": "Now try to ask,",
+   "lang": "en"
+  },
+  {
+   "start": 970.98,
+   "end": 972.08,
    "text": "Когда вы приехали?",
    "lang": "ru"
   },
   {
-   "start": 974.76,
-   "end": 976.46,
-   "text": "When did you arrive?",
-   "lang": "ru"
-  },
-  {
-   "start": 979.86,
-   "end": 981.24,
+   "start": 975.66,
+   "end": 976.84,
    "text": "When did you arrive?",
    "lang": "en"
   },
   {
-   "start": 984.54,
-   "end": 987.74,
-   "text": "Try to say Мы приехали вчера.",
-   "lang": "ru"
-  },
-  {
-   "start": 990.6,
-   "end": 992.38,
-   "text": "We arrived yesterday.",
-   "lang": "ru"
-  },
-  {
-   "start": 992.38,
-   "end": 992.58,
-   "text": "today.",
+   "start": 980.4,
+   "end": 981.74,
+   "text": "When did you arrive?",
    "lang": "en"
   },
   {
-   "start": 995.42,
-   "end": 997.22,
+   "start": 985.28,
+   "end": 986.28,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 986.64,
+   "end": 987.94,
    "text": "Мы приехали вчера.",
    "lang": "ru"
   },
   {
-   "start": 1012.38,
-   "end": 1014.88,
-   "text": "Did arrive. Arrived.",
-   "lang": "ru"
-  },
-  {
-   "start": 1018.52,
-   "end": 1021.06,
-   "text": "Did arrive. Arrived.",
-   "lang": "ru"
-  },
-  {
-   "start": 1024.76,
-   "end": 1028.14,
-   "text": "Say again. Мы приехали вчера.",
-   "lang": "ru"
-  },
-  {
-   "start": 1031.0,
-   "end": 1032.92,
+   "start": 991.48,
+   "end": 992.82,
    "text": "We arrived yesterday.",
-   "lang": "ru"
-  },
-  {
-   "start": 1032.92,
-   "end": 1033.1,
-   "text": "day.",
    "lang": "en"
   },
   {
-   "start": 1036.06,
-   "end": 1038.98,
+   "start": 996.34,
+   "end": 997.66,
+   "text": "We arrived yesterday.",
+   "lang": "en"
+  },
+  {
+   "start": 1001.18,
+   "end": 1008.74,
+   "text": "Обратите особое внимание на произношение звука «т» на конце слова «arrived». Повторяйте вслед за диктором.",
+   "lang": "ru"
+  },
+  {
+   "start": 1013.22,
+   "end": 1014.96,
+   "text": "Did arrive. Arrived.",
+   "lang": "en"
+  },
+  {
+   "start": 1019.44,
+   "end": 1021.16,
+   "text": "Did arrive. Arrived.",
+   "lang": "en"
+  },
+  {
+   "start": 1025.64,
+   "end": 1026.52,
+   "text": "Say again.",
+   "lang": "en"
+  },
+  {
+   "start": 1027.0,
+   "end": 1028.3,
+   "text": "Мы приехали вчера.",
+   "lang": "ru"
+  },
+  {
+   "start": 1032.0,
+   "end": 1033.3,
+   "text": "We arrived yesterday.",
+   "lang": "en"
+  },
+  {
+   "start": 1037.0,
+   "end": 1039.06,
    "text": "Она уточняет. Вчера утром.",
    "lang": "ru"
   },
   {
-   "start": 1039.68,
-   "end": 1040.26,
+   "start": 1039.7,
+   "end": 1040.68,
    "text": "Yesterday morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1041.32,
-   "end": 1043.14,
-   "text": "Ask. Что это означает?",
-   "lang": "ru"
-  },
-  {
-   "start": 1045.18,
-   "end": 1046.98,
-   "text": "What does that mean?",
-   "lang": "ru"
-  },
-  {
-   "start": 1048.9,
-   "end": 1062.42,
-   "text": "say это означает that means that means вчера утром",
-   "lang": "ru"
-  },
-  {
-   "start": 1062.42,
-   "end": 1063.84,
-   "text": "Listen and repeat.",
-   "lang": "ru"
-  },
-  {
-   "start": 1064.94,
-   "end": 1065.62,
-   "text": "Yesterday morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1068.28,
-   "end": 1069.3,
-   "text": "Morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1070.94,
-   "end": 1071.96,
-   "text": "Morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1074.08,
-   "end": 1075.14,
-   "text": "Yesterday morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1075.14,
-   "end": 1075.34,
-   "text": "Good morning.",
    "lang": "en"
   },
   {
-   "start": 1078.48,
-   "end": 1081.34,
-   "text": "Как вы думаете, как сказать по-английски слово «утро»?",
+   "start": 1041.32,
+   "end": 1041.84,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1042.18,
+   "end": 1043.32,
+   "text": "Что это означает?",
    "lang": "ru"
   },
   {
-   "start": 1083.02,
-   "end": 1084.04,
-   "text": "Morning.",
+   "start": 1046.16,
+   "end": 1047.28,
+   "text": "What does that mean?",
+   "lang": "en"
+  },
+  {
+   "start": 1050.12,
+   "end": 1050.72,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1051.24,
+   "end": 1052.26,
+   "text": "Это означает...",
    "lang": "ru"
   },
   {
-   "start": 1085.78,
-   "end": 1086.8,
-   "text": "Morning.",
-   "lang": "ru"
+   "start": 1054.84,
+   "end": 1055.64,
+   "text": "That means...",
+   "lang": "en"
   },
   {
-   "start": 1088.64,
-   "end": 1089.66,
-   "text": "Say.",
-   "lang": "ru"
+   "start": 1058.2,
+   "end": 1059.02,
+   "text": "That means",
+   "lang": "en"
   },
   {
-   "start": 1089.96,
-   "end": 1091.44,
+   "start": 1061.56,
+   "end": 1062.52,
    "text": "Вчера утром.",
    "lang": "ru"
   },
   {
-   "start": 1094.28,
-   "end": 1095.38,
-   "text": "Yesterday morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1095.38,
-   "end": 1095.52,
-   "text": "Good morning.",
+   "start": 1063.08,
+   "end": 1064.2,
+   "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 1098.4,
-   "end": 1099.06,
-   "text": "Morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1100.82,
-   "end": 1103.6,
-   "text": "Ask again. Когда вы приехали?",
-   "lang": "ru"
-  },
-  {
-   "start": 1106.56,
-   "end": 1107.94,
-   "text": "When did you arrive?",
-   "lang": "ru"
-  },
-  {
-   "start": 1111.2,
-   "end": 1113.9,
-   "text": "Here's how to say сегодня утром.",
-   "lang": "ru"
-  },
-  {
-   "start": 1113.92,
-   "end": 1115.18,
-   "text": "Listen and repeat.",
-   "lang": "ru"
-  },
-  {
-   "start": 1115.64,
-   "end": 1116.62,
-   "text": "This morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1118.9,
-   "end": 1119.56,
-   "text": "This.",
-   "lang": "ru"
-  },
-  {
-   "start": 1121.2,
-   "end": 1122.5,
-   "text": "This morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1124.58,
-   "end": 1127.4,
-   "text": "Say again. Сегодня утром.",
-   "lang": "ru"
-  },
-  {
-   "start": 1129.34,
-   "end": 1130.56,
-   "text": "This morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1133.4,
-   "end": 1135.16,
-   "text": "Say. Вчера утром.",
-   "lang": "ru"
-  },
-  {
-   "start": 1137.64,
-   "end": 1138.92,
+   "start": 1064.92,
+   "end": 1065.98,
    "text": "Yesterday morning.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1141.66,
-   "end": 1142.52,
+   "start": 1069.08,
+   "end": 1069.64,
    "text": "Morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1071.8,
+   "end": 1072.34,
+   "text": "Morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1074.5,
+   "end": 1075.52,
+   "text": "Yesterday morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1078.5,
+   "end": 1081.48,
+   "text": "Как вы думаете, как сказать по-английски слово «утро»?",
    "lang": "ru"
   },
   {
-   "start": 1144.0,
-   "end": 1146.72,
-   "text": "Now say. Доброе утро.",
+   "start": 1083.76,
+   "end": 1084.32,
+   "text": "Morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1086.6,
+   "end": 1087.22,
+   "text": "Morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1089.5,
+   "end": 1090.08,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1090.68,
+   "end": 1091.58,
+   "text": "Вчера утром.",
    "lang": "ru"
   },
   {
-   "start": 1148.54,
-   "end": 1149.7,
-   "text": "Good morning.",
-   "lang": "ru"
+   "start": 1094.72,
+   "end": 1095.72,
+   "text": "Yesterday morning.",
+   "lang": "en"
   },
   {
-   "start": 1152.26,
-   "end": 1154.54,
+   "start": 1098.86,
+   "end": 1099.36,
+   "text": "Morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1101.34,
+   "end": 1102.16,
+   "text": "Ask again.",
+   "lang": "en"
+  },
+  {
+   "start": 1102.64,
+   "end": 1103.72,
    "text": "Когда вы приехали?",
    "lang": "ru"
   },
   {
-   "start": 1157.64,
-   "end": 1158.7,
+   "start": 1107.08,
+   "end": 1108.3,
    "text": "When did you arrive?",
    "lang": "en"
   },
   {
-   "start": 1162.08,
-   "end": 1163.18,
+   "start": 1111.66,
+   "end": 1112.68,
+   "text": "Here's how to say",
+   "lang": "en"
+  },
+  {
+   "start": 1112.9,
+   "end": 1114.02,
+   "text": "Сегодня утром.",
+   "lang": "ru"
+  },
+  {
+   "start": 1114.44,
+   "end": 1115.52,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 1116.12,
+   "end": 1116.86,
+   "text": "This morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1119.46,
+   "end": 1119.88,
+   "text": "This",
+   "lang": "en"
+  },
+  {
+   "start": 1122.0,
+   "end": 1122.72,
+   "text": "This morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1125.3,
+   "end": 1126.14,
+   "text": "Say again?",
+   "lang": "en"
+  },
+  {
+   "start": 1126.42,
+   "end": 1127.5,
+   "text": "Сегодня утром.",
+   "lang": "ru"
+  },
+  {
+   "start": 1130.08,
+   "end": 1130.82,
+   "text": "This morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1133.38,
+   "end": 1133.92,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1134.34,
+   "end": 1135.24,
+   "text": "Вчера утром.",
+   "lang": "ru"
+  },
+  {
+   "start": 1138.26,
+   "end": 1139.28,
+   "text": "Yesterday morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1142.3,
+   "end": 1142.86,
+   "text": "Morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1144.76,
+   "end": 1145.54,
+   "text": "Now say,",
+   "lang": "en"
+  },
+  {
+   "start": 1145.92,
+   "end": 1146.94,
+   "text": "Доброе утро!",
+   "lang": "ru"
+  },
+  {
+   "start": 1149.3,
+   "end": 1149.96,
+   "text": "Good morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1152.32,
+   "end": 1153.2,
+   "text": "How do you ask?",
+   "lang": "en"
+  },
+  {
+   "start": 1153.62,
+   "end": 1154.7,
+   "text": "Когда вы приехали?",
+   "lang": "ru"
+  },
+  {
+   "start": 1158.1,
+   "end": 1159.18,
    "text": "When did you arrive?",
    "lang": "en"
   },
   {
-   "start": 1170.9,
-   "end": 1173.7,
+   "start": 1162.56,
+   "end": 1163.72,
+   "text": "When did you arrive?",
+   "lang": "en"
+  },
+  {
+   "start": 1167.1,
+   "end": 1168.32,
+   "text": "And how do you say...",
+   "lang": "en"
+  },
+  {
+   "start": 1168.46,
+   "end": 1169.56,
    "text": "Вы приехали.",
    "lang": "ru"
   },
   {
-   "start": 1176.44,
-   "end": 1177.52,
+   "start": 1172.78,
+   "end": 1173.84,
    "text": "You arrived.",
    "lang": "en"
   },
   {
-   "start": 1181.04,
-   "end": 1185.02,
+   "start": 1177.06,
+   "end": 1178.12,
+   "text": "You arrived.",
+   "lang": "en"
+  },
+  {
+   "start": 1181.34,
+   "end": 1184.3,
    "text": "Помните, как сказать «Я живу в Нью-Йорке».",
    "lang": "ru"
   },
   {
-   "start": 1186.98,
-   "end": 1188.76,
+   "start": 1187.62,
+   "end": 1188.96,
    "text": "I live in New York.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1191.64,
-   "end": 1192.88,
+   "start": 1192.24,
+   "end": 1193.1,
    "text": "In New York.",
+   "lang": "en"
+  },
+  {
+   "start": 1195.8,
+   "end": 1196.72,
+   "text": "Try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1197.34,
+   "end": 1198.86,
+   "text": "Когда вы приехали в Нью-Йорк?",
    "lang": "ru"
   },
   {
-   "start": 1195.26,
-   "end": 1199.14,
-   "text": "Try to ask «Когда вы приехали в Нью-Йорк?».",
-   "lang": "ru"
-  },
-  {
-   "start": 1199.14,
-   "end": 1202.94,
+   "start": 1199.48,
+   "end": 1202.92,
    "text": "Используйте то же самое слово для передачи значения «в».",
    "lang": "ru"
   },
   {
-   "start": 1206.78,
-   "end": 1208.92,
+   "start": 1207.4,
+   "end": 1209.14,
    "text": "When did you arrive in New York?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1212.88,
-   "end": 1214.04,
+   "start": 1213.38,
+   "end": 1214.3,
    "text": "In New York.",
    "lang": "en"
   },
   {
-   "start": 1216.44,
-   "end": 1218.58,
+   "start": 1216.98,
+   "end": 1218.82,
    "text": "When did you arrive in New York?",
    "lang": "en"
   },
   {
-   "start": 1221.98,
-   "end": 1224.28,
+   "start": 1223.22,
+   "end": 1224.42,
    "text": "Мы приехали вчера.",
    "lang": "ru"
   },
   {
-   "start": 1227.08,
-   "end": 1228.8,
+   "start": 1227.9,
+   "end": 1229.24,
    "text": "We arrived yesterday.",
    "lang": "en"
   },
   {
-   "start": 1231.6,
-   "end": 1234.26,
+   "start": 1232.76,
+   "end": 1234.42,
    "text": "Мы приехали вчера утром.",
    "lang": "ru"
   },
   {
-   "start": 1237.66,
-   "end": 1239.92,
+   "start": 1238.58,
+   "end": 1240.24,
    "text": "We arrived yesterday morning.",
    "lang": "en"
   },
   {
-   "start": 1243.62,
-   "end": 1245.74,
+   "start": 1244.34,
+   "end": 1246.04,
    "text": "We arrived yesterday morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1250.06,
+   "end": 1250.96,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1251.32,
+   "end": 1252.34,
+   "text": "Я приехала.",
    "lang": "ru"
   },
   {
-   "start": 1249.4,
-   "end": 1252.2,
-   "text": "Try to say Я приехала.",
-   "lang": "ru"
-  },
-  {
-   "start": 1254.14,
-   "end": 1255.34,
+   "start": 1254.78,
+   "end": 1255.58,
    "text": "I arrived.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1257.42,
-   "end": 1258.48,
+   "start": 1258.02,
+   "end": 1258.82,
    "text": "I arrived.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1260.66,
-   "end": 1262.64,
+   "start": 1261.28,
+   "end": 1262.78,
    "text": "Я приехала в Нью-Йорк.",
    "lang": "ru"
   },
   {
-   "start": 1265.64,
-   "end": 1267.54,
+   "start": 1266.3,
+   "end": 1267.72,
    "text": "I arrived in New York.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1270.68,
-   "end": 1271.82,
+   "start": 1271.24,
+   "end": 1272.06,
    "text": "In New York",
    "lang": "en"
   },
   {
-   "start": 1272.84,
-   "end": 1275.84,
+   "start": 1274.74,
+   "end": 1276.0,
    "text": "Со своей семьей.",
    "lang": "ru"
   },
   {
-   "start": 1277.94,
-   "end": 1279.12,
+   "start": 1278.48,
+   "end": 1279.42,
    "text": "With my family.",
    "lang": "en"
   },
   {
-   "start": 1281.16,
-   "end": 1283.32,
+   "start": 1281.9,
+   "end": 1283.5,
    "text": "Со своими тремя детьми.",
    "lang": "ru"
   },
   {
-   "start": 1286.24,
-   "end": 1287.9,
+   "start": 1286.88,
+   "end": 1288.2,
    "text": "With my three children.",
    "lang": "en"
   },
   {
-   "start": 1289.4,
-   "end": 1292.48,
+   "start": 1291.54,
+   "end": 1292.58,
    "text": "How do you say...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1292.48,
-   "end": 1294.54,
+   "start": 1293.02,
+   "end": 1294.74,
    "text": "Со своими двумя мальчиками.",
    "lang": "ru"
   },
   {
-   "start": 1297.28,
-   "end": 1298.68,
+   "start": 1297.78,
+   "end": 1298.98,
    "text": "With my two boys.",
    "lang": "en"
   },
   {
-   "start": 1300.84,
-   "end": 1303.62,
+   "start": 1302.02,
+   "end": 1303.7,
    "text": "своей маленькой девочкой",
    "lang": "ru"
   },
   {
-   "start": 1306.06,
-   "end": 1307.58,
+   "start": 1306.78,
+   "end": 1307.86,
    "text": "My Little Girl",
    "lang": "en"
   },
   {
-   "start": 1308.34,
+   "start": 1310.92,
    "end": 1311.88,
    "text": "и своим мужем.",
    "lang": "ru"
   },
   {
-   "start": 1313.34,
-   "end": 1315.26,
+   "start": 1314.56,
+   "end": 1315.52,
    "text": "and my husband",
    "lang": "en"
   },
   {
-   "start": 1315.26,
-   "end": 1318.88,
+   "start": 1318.2,
+   "end": 1319.2,
    "text": "and my husband",
    "lang": "en"
   },
   {
-   "start": 1320.72,
-   "end": 1322.76,
+   "start": 1321.92,
+   "end": 1323.2,
    "text": "Мы приехали вместе.",
    "lang": "ru"
   },
   {
-   "start": 1322.76,
-   "end": 1327.36,
+   "start": 1326.56,
+   "end": 1327.8,
    "text": "We arrived together.",
    "lang": "en"
   },
   {
-   "start": 1330.58,
-   "end": 1332.0,
+   "start": 1331.18,
+   "end": 1332.4,
    "text": "We arrived together.",
-   "lang": "ru"
-  },
-  {
-   "start": 1332.0,
-   "end": 1332.3,
-   "text": "together.",
    "lang": "en"
   },
   {
-   "start": 1335.28,
-   "end": 1336.18,
+   "start": 1335.76,
+   "end": 1336.48,
    "text": "Ask her.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1336.44,
-   "end": 1337.88,
+   "start": 1337.08,
+   "end": 1337.96,
    "text": "В котором часу?",
    "lang": "ru"
   },
   {
-   "start": 1340.24,
-   "end": 1341.58,
+   "start": 1340.8,
+   "end": 1341.74,
    "text": "At what time?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1344.24,
-   "end": 1344.88,
+   "start": 1344.62,
+   "end": 1345.18,
    "text": "Answer.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1345.28,
-   "end": 1347.26,
+   "start": 1345.82,
+   "end": 1347.58,
    "text": "Мы приехали в восемь часов.",
    "lang": "ru"
   },
   {
-   "start": 1351.26,
-   "end": 1353.2,
+   "start": 1351.86,
+   "end": 1353.42,
    "text": "We arrived at eight o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1357.12,
-   "end": 1359.1,
+   "start": 1357.7,
+   "end": 1359.34,
    "text": "We arrived at eight o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1363.44,
-   "end": 1366.32,
+   "start": 1363.58,
+   "end": 1364.2,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1364.62,
+   "end": 1366.42,
    "text": "Я приехала вчера утром.",
    "lang": "ru"
   },
   {
-   "start": 1369.66,
-   "end": 1371.92,
+   "start": 1370.58,
+   "end": 1372.24,
    "text": "I arrived yesterday morning.",
    "lang": "en"
   },
   {
-   "start": 1375.16,
-   "end": 1377.76,
+   "start": 1376.4,
+   "end": 1378.12,
    "text": "Я приехала в девять часов.",
    "lang": "ru"
   },
   {
-   "start": 1381.32,
-   "end": 1383.16,
+   "start": 1381.84,
+   "end": 1383.38,
    "text": "I arrived at 9 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1386.6,
-   "end": 1388.48,
+   "start": 1387.12,
+   "end": 1388.68,
    "text": "I arrived at 9 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1391.04,
-   "end": 1395.52,
+   "start": 1392.42,
+   "end": 1392.94,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1393.32,
+   "end": 1395.64,
    "text": "А вы? Когда вы приехали в Нью-Йорк?",
    "lang": "ru"
   },
   {
-   "start": 1401.08,
-   "end": 1404.02,
+   "start": 1401.56,
+   "end": 1404.24,
    "text": "And you? When did you arrive in New York?",
    "lang": "en"
   },
   {
-   "start": 1409.84,
-   "end": 1411.36,
+   "start": 1410.22,
+   "end": 1412.06,
    "text": "When did you arrive in the US?",
    "lang": "en"
   },
   {
-   "start": 1411.38,
-   "end": 1418.36,
-   "text": "Answer. Сегодня утром.",
-   "lang": "ru"
-  },
-  {
-   "start": 1420.56,
-   "end": 1421.28,
-   "text": "This morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1423.6,
-   "end": 1424.1,
-   "text": "This morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1426.08,
-   "end": 1427.1,
-   "text": "Now say.",
-   "lang": "ru"
-  },
-  {
-   "start": 1428.02,
-   "end": 1429.4,
-   "text": "Мы здесь уже со вчерашнего дня.",
-   "lang": "ru"
-  },
-  {
-   "start": 1433.18,
-   "end": 1435.18,
-   "text": "We've been here since yesterday.",
-   "lang": "ru"
-  },
-  {
-   "start": 1435.18,
-   "end": 1435.32,
-   "text": "day.",
-   "lang": "en"
-  },
-  {
-   "start": 1438.98,
-   "end": 1440.24,
-   "text": "Since yesterday.",
-   "lang": "ru"
-  },
-  {
-   "start": 1442.82,
-   "end": 1444.26,
-   "text": "How do you ask?",
-   "lang": "ru"
-  },
-  {
-   "start": 1444.54,
-   "end": 1446.52,
-   "text": "Когда вы приехали в Америку?",
-   "lang": "ru"
-  },
-  {
-   "start": 1450.56,
-   "end": 1452.58,
-   "text": "When did you arrive in America?",
-   "lang": "ru"
-  },
-  {
-   "start": 1456.72,
-   "end": 1458.76,
-   "text": "When did you arrive in America?",
-   "lang": "en"
-  },
-  {
-   "start": 1459.2,
-   "end": 1465.66,
-   "text": "Answer. Мы приехали вчера.",
-   "lang": "ru"
-  },
-  {
-   "start": 1468.5,
-   "end": 1470.16,
-   "text": "We arrived yesterday.",
-   "lang": "ru"
-  },
-  {
-   "start": 1473.2,
-   "end": 1474.92,
-   "text": "We arrived yesterday.",
-   "lang": "en"
-  },
-  {
-   "start": 1477.56,
-   "end": 1480.1,
-   "text": "Мы собираемся остаться",
-   "lang": "ru"
-  },
-  {
-   "start": 1480.1,
-   "end": 1480.24,
-   "text": "Sir?",
-   "lang": "en"
-  },
-  {
-   "start": 1483.26,
-   "end": 1484.42,
-   "text": "We're going to stay.",
-   "lang": "en"
-  },
-  {
-   "start": 1485.84,
-   "end": 1489.04,
-   "text": "на одну неделю",
-   "lang": "ru"
-  },
-  {
-   "start": 1489.04,
-   "end": 1492.88,
-   "text": "на одну неделю",
-   "lang": "ru"
-  },
-  {
-   "start": 1492.88,
-   "end": 1497.72,
-   "text": "а потом мы собираемся уехать.",
-   "lang": "ru"
-  },
-  {
-   "start": 1501.88,
-   "end": 1503.94,
-   "text": "And then we're going to leave.",
-   "lang": "ru"
-  },
-  {
-   "start": 1508.28,
-   "end": 1510.22,
-   "text": "And then we're going to leave.",
-   "lang": "en"
-  },
-  {
-   "start": 1514.14,
-   "end": 1517.0,
-   "text": "How do you say завтра?",
-   "lang": "ru"
-  },
-  {
-   "start": 1519.22,
-   "end": 1519.82,
-   "text": "Tomorrow.",
-   "lang": "ru"
-  },
-  {
-   "start": 1522.14,
-   "end": 1526.28,
-   "text": "Now try to say Мы собираемся уехать завтра утром.",
-   "lang": "ru"
-  },
-  {
-   "start": 1531.0,
-   "end": 1533.38,
-   "text": "We're going to leave tomorrow morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1538.18,
-   "end": 1539.42,
-   "text": "Tomorrow morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1542.12,
-   "end": 1544.42,
-   "text": "We're going to leave tomorrow morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1548.82,
-   "end": 1550.98,
-   "text": "Ask her if she likes New York.",
-   "lang": "ru"
-  },
-  {
-   "start": 1553.6,
-   "end": 1555.18,
-   "text": "Do you like New York?",
-   "lang": "ru"
-  },
-  {
-   "start": 1557.9,
-   "end": 1559.76,
-   "text": "Say that yes, you do.",
-   "lang": "ru"
-  },
-  {
-   "start": 1562.28,
-   "end": 1563.42,
-   "text": "Yes, I do.",
-   "lang": "en"
-  },
-  {
-   "start": 1565.92,
-   "end": 1567.56,
-   "text": "Yes, I like New York.",
-   "lang": "en"
-  },
-  {
-   "start": 1569.52,
-   "end": 1572.48,
-   "text": "Но у нас немного времени.",
-   "lang": "ru"
-  },
-  {
-   "start": 1576.26,
-   "end": 1578.26,
-   "text": "But we don't have much time.",
-   "lang": "en"
-  },
-  {
-   "start": 1580.98,
-   "end": 1584.26,
-   "text": "А мы собираемся уехать.",
-   "lang": "ru"
-  },
-  {
-   "start": 1587.5,
-   "end": 1588.98,
-   "text": "and we're going to leave.",
-   "lang": "en"
-  },
-  {
-   "start": 1592.66,
-   "end": 1593.78,
-   "text": "Завтра утром.",
-   "lang": "ru"
-  },
-  {
-   "start": 1596.12,
-   "end": 1597.26,
-   "text": "Tomorrow morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1599.78,
-   "end": 1600.92,
-   "text": "Tomorrow morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 1603.46,
-   "end": 1605.34,
-   "text": "Ask her if she bought anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 1605.34,
-   "end": 1605.64,
-   "text": "thing.",
-   "lang": "en"
-  },
-  {
-   "start": 1608.78,
-   "end": 1610.22,
-   "text": "Did you buy anything?",
-   "lang": "ru"
-  },
-  {
-   "start": 1610.22,
-   "end": 1610.44,
-   "text": "Anything?",
-   "lang": "en"
-  },
-  {
-   "start": 1613.64,
-   "end": 1616.58,
-   "text": "How does she say that she bought a lot of things?",
-   "lang": "ru"
-  },
-  {
-   "start": 1620.16,
-   "end": 1621.56,
-   "text": "I bought a lot of things.",
-   "lang": "ru"
-  },
-  {
-   "start": 1624.8,
-   "end": 1625.94,
-   "text": "A lot of things.",
-   "lang": "en"
-  },
-  {
-   "start": 1628.54,
-   "end": 1630.08,
-   "text": "I bought a lot of things.",
-   "lang": "en"
-  },
-  {
-   "start": 1633.16,
-   "end": 1635.0,
-   "text": "Ask her what she bought.",
-   "lang": "ru"
-  },
-  {
-   "start": 1637.76,
-   "end": 1638.96,
-   "text": "What did you buy?",
-   "lang": "ru"
-  },
-  {
-   "start": 1640.98,
-   "end": 1642.38,
+   "start": 1416.32,
+   "end": 1416.94,
    "text": "Answer",
    "lang": "en"
   },
   {
-   "start": 1642.78,
-   "end": 1644.46,
-   "text": "Answer. Американскую газету.",
+   "start": 1417.36,
+   "end": 1418.5,
+   "text": "Сегодня утром.",
    "lang": "ru"
   },
   {
-   "start": 1647.66,
-   "end": 1649.04,
-   "text": "An American newspaper.",
-   "lang": "ru"
-  },
-  {
-   "start": 1649.04,
-   "end": 1649.26,
-   "text": "paper.",
+   "start": 1420.74,
+   "end": 1421.42,
+   "text": "This morning.",
    "lang": "en"
   },
   {
-   "start": 1652.34,
-   "end": 1654.1,
-   "text": "Для моего мужа.",
-   "lang": "ru"
-  },
-  {
-   "start": 1656.12,
-   "end": 1657.26,
-   "text": "For my husband.",
+   "start": 1423.66,
+   "end": 1424.34,
+   "text": "This morning.",
    "lang": "en"
   },
   {
-   "start": 1660.14,
-   "end": 1662.72,
-   "text": "Я купила газету для него.",
-   "lang": "ru"
-  },
-  {
-   "start": 1665.74,
-   "end": 1668.3,
-   "text": "I bought a newspaper for him.",
+   "start": 1426.64,
+   "end": 1427.48,
+   "text": "Now say.",
    "lang": "en"
   },
   {
-   "start": 1671.84,
-   "end": 1672.76,
-   "text": "For him.",
+   "start": 1428.0,
+   "end": 1429.64,
+   "text": "Мы здесь уже со вчерашнего дня.",
+   "lang": "ru"
+  },
+  {
+   "start": 1433.68,
+   "end": 1435.5,
+   "text": "We've been here since yesterday.",
    "lang": "en"
   },
   {
-   "start": 1674.16,
-   "end": 1676.38,
-   "text": "И я купила кое-что.",
-   "lang": "ru"
-  },
-  {
-   "start": 1679.26,
-   "end": 1681.06,
-   "text": "And I bought something",
-   "lang": "ru"
-  },
-  {
-   "start": 1683.58,
-   "end": 1685.74,
-   "text": "для своей подруги.",
-   "lang": "ru"
-  },
-  {
-   "start": 1687.6,
-   "end": 1688.96,
-   "text": "For my friend.",
-   "lang": "ru"
-  },
-  {
-   "start": 1690.98,
-   "end": 1693.18,
-   "text": "I bought something for my friend.",
-   "lang": "ru"
-  },
-  {
-   "start": 1693.18,
-   "end": 1693.6,
-   "text": "End",
+   "start": 1439.54,
+   "end": 1440.62,
+   "text": "Since yesterday.",
    "lang": "en"
   },
   {
-   "start": 1697.24,
-   "end": 1699.12,
-   "text": "Я купила кое-что для нее.",
-   "lang": "ru"
-  },
-  {
-   "start": 1699.12,
-   "end": 1699.22,
-   "text": "you.",
+   "start": 1443.48,
+   "end": 1444.46,
+   "text": "How do you ask?",
    "lang": "en"
   },
   {
-   "start": 1702.2,
-   "end": 1704.1,
-   "text": "I bought something for her.",
+   "start": 1445.08,
+   "end": 1446.58,
+   "text": "Когда вы приехали в Америку?",
    "lang": "ru"
   },
   {
-   "start": 1706.62,
-   "end": 1708.2,
-   "text": "for her",
+   "start": 1451.04,
+   "end": 1452.86,
+   "text": "When did you arrive in America?",
    "lang": "en"
   },
   {
-   "start": 1709.8,
-   "end": 1712.82,
+   "start": 1457.32,
+   "end": 1459.1,
+   "text": "When did you arrive in America?",
+   "lang": "en"
+  },
+  {
+   "start": 1463.56,
+   "end": 1464.16,
+   "text": "Answer.",
+   "lang": "en"
+  },
+  {
+   "start": 1464.64,
+   "end": 1465.88,
+   "text": "Мы приехали вчера.",
+   "lang": "ru"
+  },
+  {
+   "start": 1469.34,
+   "end": 1470.58,
+   "text": "We arrived yesterday.",
+   "lang": "en"
+  },
+  {
+   "start": 1474.06,
+   "end": 1475.34,
+   "text": "We arrived yesterday.",
+   "lang": "en"
+  },
+  {
+   "start": 1478.8,
+   "end": 1480.34,
+   "text": "Мы собираемся остаться",
+   "lang": "ru"
+  },
+  {
+   "start": 1483.6,
+   "end": 1484.76,
+   "text": "We're going to stay.",
+   "lang": "en"
+  },
+  {
+   "start": 1488.02,
+   "end": 1489.12,
+   "text": "на одну неделю",
+   "lang": "ru"
+  },
+  {
+   "start": 1492.08,
+   "end": 1493.06,
+   "text": "for one week",
+   "lang": "en"
+  },
+  {
+   "start": 1496.02,
+   "end": 1497.8,
+   "text": "а потом мы собираемся уехать.",
+   "lang": "ru"
+  },
+  {
+   "start": 1502.38,
+   "end": 1504.18,
+   "text": "And then we're going to leave.",
+   "lang": "en"
+  },
+  {
+   "start": 1508.76,
+   "end": 1510.5,
+   "text": "And then we're going to leave.",
+   "lang": "en"
+  },
+  {
+   "start": 1515.1,
+   "end": 1516.2,
+   "text": "How do you say",
+   "lang": "en"
+  },
+  {
+   "start": 1516.6,
+   "end": 1517.2,
+   "text": "завтра?",
+   "lang": "ru"
+  },
+  {
+   "start": 1519.62,
+   "end": 1520.24,
+   "text": "Tomorrow.",
+   "lang": "en"
+  },
+  {
+   "start": 1522.66,
+   "end": 1523.76,
+   "text": "Now try to say,",
+   "lang": "en"
+  },
+  {
+   "start": 1524.3,
+   "end": 1526.46,
    "text": "Мы собираемся уехать завтра утром.",
    "lang": "ru"
   },
   {
-   "start": 1716.82,
-   "end": 1718.48,
+   "start": 1531.52,
+   "end": 1533.62,
+   "text": "We're going to leave tomorrow morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1538.68,
+   "end": 1539.66,
+   "text": "Tomorrow morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1542.64,
+   "end": 1544.68,
+   "text": "We're going to leave tomorrow morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1549.34,
+   "end": 1551.3,
+   "text": "Ask her if she likes New York.",
+   "lang": "en"
+  },
+  {
+   "start": 1554.24,
+   "end": 1555.38,
+   "text": "Do you like New York?",
+   "lang": "en"
+  },
+  {
+   "start": 1558.32,
+   "end": 1560.06,
+   "text": "Say that yes, you do.",
+   "lang": "en"
+  },
+  {
+   "start": 1562.74,
+   "end": 1563.7,
+   "text": "Yes, I do.",
+   "lang": "en"
+  },
+  {
+   "start": 1566.36,
+   "end": 1567.78,
+   "text": "Yes, I like New York.",
+   "lang": "en"
+  },
+  {
+   "start": 1571.32,
+   "end": 1572.82,
+   "text": "Но у нас немного времени.",
+   "lang": "ru"
+  },
+  {
+   "start": 1576.9,
+   "end": 1578.56,
+   "text": "But we don't have much time.",
+   "lang": "en"
+  },
+  {
+   "start": 1582.82,
+   "end": 1584.32,
+   "text": "А мы собираемся уехать.",
+   "lang": "ru"
+  },
+  {
+   "start": 1587.9,
+   "end": 1589.3,
+   "text": "and we're going to leave.",
+   "lang": "en"
+  },
+  {
+   "start": 1592.84,
+   "end": 1593.84,
+   "text": "Завтра утром.",
+   "lang": "ru"
+  },
+  {
+   "start": 1596.56,
+   "end": 1597.54,
+   "text": "Tomorrow morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1600.26,
+   "end": 1601.24,
+   "text": "Tomorrow morning.",
+   "lang": "en"
+  },
+  {
+   "start": 1603.92,
+   "end": 1605.8,
+   "text": "Ask her if she bought anything.",
+   "lang": "en"
+  },
+  {
+   "start": 1609.38,
+   "end": 1610.66,
+   "text": "Did you buy anything?",
+   "lang": "en"
+  },
+  {
+   "start": 1614.22,
+   "end": 1616.96,
+   "text": "How does she say that she bought a lot of things?",
+   "lang": "en"
+  },
+  {
+   "start": 1620.44,
+   "end": 1621.82,
+   "text": "I bought a lot of things.",
+   "lang": "en"
+  },
+  {
+   "start": 1625.28,
+   "end": 1626.3,
+   "text": "A lot of things.",
+   "lang": "en"
+  },
+  {
+   "start": 1628.96,
+   "end": 1630.4,
+   "text": "I bought a lot of things.",
+   "lang": "en"
+  },
+  {
+   "start": 1633.9,
+   "end": 1635.32,
+   "text": "Ask her what she bought.",
+   "lang": "en"
+  },
+  {
+   "start": 1638.3,
+   "end": 1639.24,
+   "text": "What did you buy?",
+   "lang": "en"
+  },
+  {
+   "start": 1642.2,
+   "end": 1642.8,
+   "text": "Answer",
+   "lang": "en"
+  },
+  {
+   "start": 1643.24,
+   "end": 1644.76,
+   "text": "Американскую газету.",
+   "lang": "ru"
+  },
+  {
+   "start": 1648.18,
+   "end": 1649.54,
+   "text": "An American newspaper.",
+   "lang": "en"
+  },
+  {
+   "start": 1653.06,
+   "end": 1654.16,
+   "text": "Для моего мужа.",
+   "lang": "ru"
+  },
+  {
+   "start": 1656.68,
+   "end": 1657.6,
+   "text": "For my husband.",
+   "lang": "en"
+  },
+  {
+   "start": 1660.24,
+   "end": 1660.86,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1661.42,
+   "end": 1662.96,
+   "text": "Я купила газету для него.",
+   "lang": "ru"
+  },
+  {
+   "start": 1666.84,
+   "end": 1668.46,
+   "text": "I bought a newspaper for him.",
+   "lang": "en"
+  },
+  {
+   "start": 1672.34,
+   "end": 1673.02,
+   "text": "For him.",
+   "lang": "en"
+  },
+  {
+   "start": 1675.2,
+   "end": 1676.62,
+   "text": "И я купила кое-что.",
+   "lang": "ru"
+  },
+  {
+   "start": 1679.92,
+   "end": 1681.34,
+   "text": "And I bought something",
+   "lang": "en"
+  },
+  {
+   "start": 1684.58,
+   "end": 1685.76,
+   "text": "для своей подруги.",
+   "lang": "ru"
+  },
+  {
+   "start": 1688.22,
+   "end": 1689.16,
+   "text": "For my friend.",
+   "lang": "en"
+  },
+  {
+   "start": 1691.62,
+   "end": 1693.44,
+   "text": "I bought something for my friend.",
+   "lang": "en"
+  },
+  {
+   "start": 1697.86,
+   "end": 1699.38,
+   "text": "Я купила кое-что для нее.",
+   "lang": "ru"
+  },
+  {
+   "start": 1702.86,
+   "end": 1704.3,
+   "text": "I bought something for her.",
+   "lang": "en"
+  },
+  {
+   "start": 1707.8,
+   "end": 1708.44,
+   "text": "for her",
+   "lang": "en"
+  },
+  {
+   "start": 1710.78,
+   "end": 1712.88,
+   "text": "Мы собираемся уехать завтра утром.",
+   "lang": "ru"
+  },
+  {
+   "start": 1717.32,
+   "end": 1719.32,
    "text": "We are going to leave tomorrow.",
    "lang": "en"
   },
   {
-   "start": 1718.56,
-   "end": 1727.68,
+   "start": 1723.76,
+   "end": 1727.92,
    "text": "А сейчас слушайте этот разговор. Он должен быть понятен для вас.",
    "lang": "ru"
   },
   {
-   "start": 1727.68,
-   "end": 1729.4,
+   "start": 1728.48,
+   "end": 1729.6,
    "text": "Hello. How are you?",
    "lang": "en"
   },
   {
-   "start": 1730.02,
-   "end": 1731.54,
+   "start": 1730.18,
+   "end": 1731.82,
    "text": "Fine, thanks. And you?",
    "lang": "en"
   },
   {
-   "start": 1731.92,
-   "end": 1733.02,
+   "start": 1732.28,
+   "end": 1733.28,
    "text": "I'm fine, too.",
    "lang": "en"
   },
   {
-   "start": 1733.62,
-   "end": 1735.42,
+   "start": 1734.0,
+   "end": 1735.66,
    "text": "When did you arrive in New York?",
    "lang": "en"
   },
   {
-   "start": 1735.78,
-   "end": 1739.98,
+   "start": 1736.14,
+   "end": 1740.34,
    "text": "My wife and I arrived yesterday, and tomorrow we're going to Washington.",
    "lang": "en"
   },
   {
-   "start": 1740.44,
-   "end": 1743.36,
+   "start": 1740.82,
+   "end": 1743.64,
    "text": "Then, would you and your wife like to have dinner with me tonight?",
    "lang": "en"
   },
   {
-   "start": 1743.86,
-   "end": 1746.04,
+   "start": 1744.18,
+   "end": 1746.2,
    "text": "Yes, we would. At what time?",
    "lang": "en"
   },
   {
-   "start": 1746.26,
-   "end": 1747.32,
+   "start": 1746.52,
+   "end": 1747.56,
    "text": "At 8 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1747.9,
-   "end": 1750.84,
+   "start": 1748.16,
+   "end": 1751.14,
    "text": "Okay, at 8 o'clock. Thank you very much.",
    "lang": "en"
   },
   {
-   "start": 1751.18,
-   "end": 1753.0,
+   "start": 1751.58,
+   "end": 1753.38,
    "text": "You're welcome. See you tonight.",
    "lang": "en"
   },
   {
-   "start": 1753.38,
-   "end": 1754.04,
-   "text": "See you.",
+   "start": 1753.72,
+   "end": 1754.52,
+   "text": "See you tonight.",
    "lang": "en"
   },
   {
-   "start": 1754.06,
-   "end": 1756.9,
+   "start": 1755.36,
+   "end": 1756.96,
    "text": "Урок номер 30 окончен.",
    "lang": "ru"
   },
   {
-   "start": 1756.92,
-   "end": 1762.56,
+   "start": 1757.46,
+   "end": 1762.72,
    "text": "Это был заключительный урок из курса американского английского языка по методу доктора Пимслера.",
    "lang": "ru"
   },
   {
-   "start": 1762.56,
-   "end": 1771.84,
+   "start": 1763.36,
+   "end": 1772.14,
    "text": "Если вы еще не приступили к работе над упражнениями для чтения, параллельно с освоением уроков основного курса, тогда вы можете начать выполнять их сейчас.",
    "lang": "ru"
   },
   {
-   "start": 1773.04,
-   "end": 1776.4,
+   "start": 1773.0,
+   "end": 1776.62,
    "text": "Для этого вам понадобится прилагаемый сборник упражнений для чтения.",
    "lang": "ru"
   },
   {
-   "start": 1777.22,
-   "end": 1782.06,
+   "start": 1777.2,
+   "end": 1782.34,
    "text": "Все необходимые указания вы получите по ходу работы над каждым из упражнений.",
    "lang": "ru"
   },
   {
-   "start": 1783.12,
-   "end": 1788.24,
+   "start": 1783.06,
+   "end": 1788.52,
    "text": "Для того, чтобы продолжить изучение выбранного вами языка, пожалуйста, свяжитесь с нами.",
    "lang": "ru"
   },
   {
-   "start": 1788.24,
-   "end": 1793.56,
+   "start": 1789.08,
+   "end": 1793.9,
    "text": "Этот курс был подготовлен и выпущен компанией Simon & Schuster Audio.",
    "lang": "ru"
   }

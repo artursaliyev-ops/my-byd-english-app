@@ -1,0 +1,829 @@
+{
+ "id": "I_23",
+ "cut_start": 0.0,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 2.1,
+   "end": 7.9,
+   "ru": "Американский английский язык по методу доктора Пимпслера. Урок номер 23.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili. Yigirma uchinchi dars."
+  },
+  {
+   "start": 35.24,
+   "end": 35.98,
+   "ru": "Машина.",
+   "uz": "Mashina."
+  },
+  {
+   "start": 40.76,
+   "end": 42.4,
+   "ru": "В машине.",
+   "uz": "Mashinada."
+  },
+  {
+   "start": 49.64,
+   "end": 50.46,
+   "ru": "В семье.",
+   "uz": "Oilada."
+  },
+  {
+   "start": 62.44,
+   "end": 63.64,
+   "ru": "В нашей семье.",
+   "uz": "Bizning oilamizda."
+  },
+  {
+   "start": 72.08,
+   "end": 73.22,
+   "ru": "Сколько человек?",
+   "uz": "Necha kishi?"
+  },
+  {
+   "start": 86.06,
+   "end": 87.34,
+   "ru": "В вашей семье.",
+   "uz": "Sizning oilangizda."
+  },
+  {
+   "start": 95.82,
+   "end": 97.84,
+   "ru": "Сколько человек в вашей семье?",
+   "uz": "Oilangizda necha kishi bor?"
+  },
+  {
+   "start": 111.32,
+   "end": 112.26,
+   "ru": "Пять человек.",
+   "uz": "Besh kishi."
+  },
+  {
+   "start": 119.94,
+   "end": 124.42,
+   "ru": "В нашей семье пять человек. Не забывайте о порядке слов.",
+   "uz": "Bizning oilamizda besh kishi. Soʻz tartibini unutmang."
+  },
+  {
+   "start": 137.4,
+   "end": 138.88,
+   "ru": "У нас трое детей.",
+   "uz": "Bizning uchta bolamiz bor."
+  },
+  {
+   "start": 146.8,
+   "end": 149.04,
+   "ru": "Один мальчик и две девочки.",
+   "uz": "Bitta oʻgʻil bola va ikkita qiz bola."
+  },
+  {
+   "start": 167.66,
+   "end": 169.72,
+   "ru": "Девочки здесь, в Америке.",
+   "uz": "Qizlar shu yerda, Amerikada."
+  },
+  {
+   "start": 181.68,
+   "end": 182.36,
+   "ru": "С нами",
+   "uz": "Biz bilan."
+  },
+  {
+   "start": 188.42,
+   "end": 190.72,
+   "ru": "Наш маленький мальчик в России.",
+   "uz": "Bizning kichkina oʻgʻlimiz Rossiyada."
+  },
+  {
+   "start": 202.08,
+   "end": 202.68,
+   "ru": "Правда?",
+   "uz": "Rostdanmi?"
+  },
+  {
+   "start": 208.4,
+   "end": 210.0,
+   "ru": "Наша семья большая.",
+   "uz": "Bizning oilamiz katta."
+  },
+  {
+   "start": 220.92,
+   "end": 222.32,
+   "ru": "У нас большая семья.",
+   "uz": "Bizning katta oilamiz bor."
+  },
+  {
+   "start": 234.16,
+   "end": 235.76,
+   "ru": "У нас небольшая семья.",
+   "uz": "Bizning oilamiz katta emas."
+  },
+  {
+   "start": 236.08,
+   "end": 239.78,
+   "ru": "Дословно по-английски это должно будет звучать так.",
+   "uz": "Inglizcha soʻzma-soʻz bu mana bunday aytiladi."
+  },
+  {
+   "start": 240.12,
+   "end": 241.6,
+   "ru": "У нас нет большой семьи.",
+   "uz": "Bizning katta oilamiz yoʻq."
+  },
+  {
+   "start": 258.98,
+   "end": 260.82,
+   "ru": "Мы хотим большую семью.",
+   "uz": "Biz katta oila xohlaymiz."
+  },
+  {
+   "start": 275.22,
+   "end": 276.6,
+   "ru": "Но мы можем подождать.",
+   "uz": "Lekin biz kuta olamiz."
+  },
+  {
+   "start": 288.78,
+   "end": 291.08,
+   "ru": "В нашей семье три человека.",
+   "uz": "Bizning oilamizda uch kishi."
+  },
+  {
+   "start": 301.98,
+   "end": 303.48,
+   "ru": "У нас маленькая семья.",
+   "uz": "Bizning kichkina oilamiz bor."
+  },
+  {
+   "start": 326.42,
+   "end": 330.68,
+   "ru": "Слова small, little переводятся одинаково.",
+   "uz": "small va little soʻzlari bir xil tarjima qilinadi."
+  },
+  {
+   "start": 330.98,
+   "end": 331.68,
+   "ru": "Маленький.",
+   "uz": "Kichkina."
+  },
+  {
+   "start": 332.06,
+   "end": 334.54,
+   "ru": "Но они используются в различном контексте.",
+   "uz": "Lekin ular turli vaziyatlarda ishlatiladi."
+  },
+  {
+   "start": 335.02,
+   "end": 337.02,
+   "ru": "Говоря о семье или о машине,",
+   "uz": "Oila yoki mashina haqida gapirganda,"
+  },
+  {
+   "start": 337.38,
+   "end": 340.36,
+   "ru": "американцы используют слово small.",
+   "uz": "amerikaliklar small soʻzini ishlatadi."
+  },
+  {
+   "start": 340.66,
+   "end": 343.46,
+   "ru": "Скажите еще раз, что у вас маленькая семья?",
+   "uz": "Yana bir marta kichkina oilangiz borligini ayting."
+  },
+  {
+   "start": 353.98,
+   "end": 355.82,
+   "ru": "И у нас маленькая машина.",
+   "uz": "Va bizning kichkina mashinamiz bor."
+  },
+  {
+   "start": 370.08,
+   "end": 372.06,
+   "ru": "Спросите, где туалет?",
+   "uz": "Soʻrang: hojatxona qayerda?"
+  },
+  {
+   "start": 380.2,
+   "end": 380.84,
+   "ru": "Это там.",
+   "uz": "Bu ana u yerda."
+  },
+  {
+   "start": 389.32,
+   "end": 391.3,
+   "ru": "Да, мы можем подождать.",
+   "uz": "Ha, biz kuta olamiz."
+  },
+  {
+   "start": 402.42,
+   "end": 404.2,
+   "ru": "Как сказать по-английски?",
+   "uz": "Inglizcha qanday aytiladi?"
+  },
+  {
+   "start": 406.94,
+   "end": 407.66,
+   "ru": "бензин?",
+   "uz": "benzin?"
+  },
+  {
+   "start": 415.86,
+   "end": 417.54,
+   "ru": "У вас достаточно бензина?",
+   "uz": "Sizda yetarlicha benzin bormi?"
+  },
+  {
+   "start": 427.64,
+   "end": 428.54,
+   "ru": "пять галлонов.",
+   "uz": "besh gallon."
+  },
+  {
+   "start": 435.38,
+   "end": 436.6,
+   "ru": "Этого достаточно.",
+   "uz": "Bu yetarli."
+  },
+  {
+   "start": 443.5,
+   "end": 444.06,
+   "ru": "Правда?",
+   "uz": "Rostdanmi?"
+  },
+  {
+   "start": 464.6,
+   "end": 465.4,
+   "ru": "Подождите.",
+   "uz": "Kuting."
+  },
+  {
+   "start": 472.36,
+   "end": 473.94,
+   "ru": "У меня 30 долларов.",
+   "uz": "Menda oʻttiz dollar bor."
+  },
+  {
+   "start": 484.9,
+   "end": 487.42,
+   "ru": "И я хотел бы 20 галлонов бензина.",
+   "uz": "Va men yigirma gallon benzin xohlardim."
+  },
+  {
+   "start": 501.44,
+   "end": 503.28,
+   "ru": "Моя машина слишком большая.",
+   "uz": "Mening mashinam haddan tashqari katta."
+  },
+  {
+   "start": 524.16,
+   "end": 526.68,
+   "ru": "Попробуйте дать короткий положительный ответ.",
+   "uz": "Qisqa ijobiy javob berib koʻring."
+  },
+  {
+   "start": 536.96,
+   "end": 538.72,
+   "ru": "Я хочу маленькую машину.",
+   "uz": "Men kichkina mashina xohlayman."
+  },
+  {
+   "start": 552.36,
+   "end": 554.1,
+   "ru": "Я хочу машину поменьше.",
+   "uz": "Men kichikroq mashina xohlayman."
+  },
+  {
+   "start": 576.86,
+   "end": 579.38,
+   "ru": "Я хочу машину поменьше.",
+   "uz": "Men kichikroq mashina xohlayman."
+  },
+  {
+   "start": 589.54,
+   "end": 591.96,
+   "ru": "Помните, как сказать дороже?",
+   "uz": "«Qimmatroq» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 604.06,
+   "end": 612.26,
+   "ru": "При образовании сравнительной формы в английском языке к длинным словам, как, например, «дорогой», нужно добавлять слово «дорогой».",
+   "uz": "Ingliz tilida qiyosiy daraja yasashda «qimmat» kabi uzun soʻzlarga more soʻzini qoʻshish kerak."
+  },
+  {
+   "start": 615.16,
+   "end": 622.88,
+   "ru": "В случае же с более короткими словами, вроде small, к концу слова добавляется звук r.",
+   "uz": "small kabi qisqaroq soʻzlarda esa soʻz oxiriga r tovushi qoʻshiladi."
+  },
+  {
+   "start": 624.54,
+   "end": 627.78,
+   "ru": "Скажите еще раз, что вы хотите машину поменьше.",
+   "uz": "Yana bir marta kichikroq mashina xohlashingizni ayting."
+  },
+  {
+   "start": 643.58,
+   "end": 645.18,
+   "ru": "У вас достаточно бензина?",
+   "uz": "Sizda yetarlicha benzin bormi?"
+  },
+  {
+   "start": 654.06,
+   "end": 657.36,
+   "ru": "Пожалуйста, дайте мне 16 галлонов бензина.",
+   "uz": "Iltimos, menga oʻn olti gallon benzin bering."
+  },
+  {
+   "start": 672.02,
+   "end": 672.74,
+   "ru": "Подождите.",
+   "uz": "Kuting."
+  },
+  {
+   "start": 677.74,
+   "end": 679.88,
+   "ru": "Дайте мне 10 галлонов бензина.",
+   "uz": "Menga oʻn gallon benzin bering."
+  },
+  {
+   "start": 690.62,
+   "end": 694.06,
+   "ru": "Помните, как спросить, где парковый проспект?",
+   "uz": "Park prospekti qayerdaligini qanday soʻrashni eslaysizmi?"
+  },
+  {
+   "start": 706.44,
+   "end": 709.08,
+   "ru": "Попробуйте спросить, куда вы собираетесь?",
+   "uz": "Qayerga bormoqchisiz, deb soʻrab koʻring."
+  },
+  {
+   "start": 718.68,
+   "end": 725.26,
+   "ru": "Обратите внимание, что по-английски «где» и «куда» обозначаются одним и тем же словом.",
+   "uz": "Eʼtibor bering, inglizchada «qayerda» va «qayerga» bitta soʻz bilan aytiladi."
+  },
+  {
+   "start": 725.66,
+   "end": 726.78,
+   "ru": "Спросите еще раз.",
+   "uz": "Yana bir marta soʻrang."
+  },
+  {
+   "start": 727.12,
+   "end": 728.24,
+   "ru": "Куда вы собираетесь?",
+   "uz": "Qayerga bormoqchisiz?"
+  },
+  {
+   "start": 736.4,
+   "end": 738.2,
+   "ru": "Я собираюсь на Лонг-Айленд.",
+   "uz": "Men Long-Aylendga bormoqchiman."
+  },
+  {
+   "start": 748.2,
+   "end": 749.18,
+   "ru": "Сколько миль?",
+   "uz": "Necha mil?"
+  },
+  {
+   "start": 762.42,
+   "end": 764.04,
+   "ru": "Сколько миль до Лонг-Айленда?",
+   "uz": "Long-Aylendgacha necha mil?"
+  },
+  {
+   "start": 776.82,
+   "end": 777.78,
+   "ru": "Это далеко.",
+   "uz": "Bu uzoq."
+  },
+  {
+   "start": 794.32,
+   "end": 795.28,
+   "ru": "Это далеко.",
+   "uz": "Bu uzoq."
+  },
+  {
+   "start": 824.74,
+   "end": 825.78,
+   "ru": "Я не знаю.",
+   "uz": "Men bilmayman."
+  },
+  {
+   "start": 831.6,
+   "end": 835.6,
+   "ru": "Семьдесят миль. Попробуйте сказать слово «семьдесят».",
+   "uz": "Yetmish mil. «Yetmish» soʻzini aytib koʻring."
+  },
+  {
+   "start": 846.48,
+   "end": 847.58,
+   "ru": "70 миль.",
+   "uz": "Yetmish mil."
+  },
+  {
+   "start": 855.74,
+   "end": 856.86,
+   "ru": "Семнадцать миль.",
+   "uz": "Oʻn yetti mil."
+  },
+  {
+   "start": 866.86,
+   "end": 867.88,
+   "ru": "Семьдесят три.",
+   "uz": "Yetmish uch."
+  },
+  {
+   "start": 875.42,
+   "end": 876.52,
+   "ru": "75.",
+   "uz": "Yetmish besh."
+  },
+  {
+   "start": 885.5,
+   "end": 887.4,
+   "ru": "Нет, 71.",
+   "uz": "Yoʻq, yetmish bir."
+  },
+  {
+   "start": 897.62,
+   "end": 898.46,
+   "ru": "Подождите.",
+   "uz": "Kuting."
+  },
+  {
+   "start": 904.24,
+   "end": 906.02,
+   "ru": "Вы говорите слишком быстро.",
+   "uz": "Siz haddan tashqari tez gapirasiz."
+  },
+  {
+   "start": 916.42,
+   "end": 917.72,
+   "ru": "74.",
+   "uz": "Yetmish toʻrt."
+  },
+  {
+   "start": 926.76,
+   "end": 928.22,
+   "ru": "64.",
+   "uz": "Oltmish toʻrt."
+  },
+  {
+   "start": 936.94,
+   "end": 938.5,
+   "ru": "Лонг-Айленд далеко.",
+   "uz": "Long-Aylend uzoq."
+  },
+  {
+   "start": 952.88,
+   "end": 954.58,
+   "ru": "У вас достаточно бензина?",
+   "uz": "Sizda yetarlicha benzin bormi?"
+  },
+  {
+   "start": 963.5,
+   "end": 965.92,
+   "ru": "Дайте короткий утвердительный ответ.",
+   "uz": "Qisqa ijobiy javob bering."
+  },
+  {
+   "start": 976.18,
+   "end": 978.94,
+   "ru": "Скажите, что у вас маленькая машина.",
+   "uz": "Sizda kichkina mashina borligini ayting."
+  },
+  {
+   "start": 988.86,
+   "end": 990.7,
+   "ru": "Я хочу машину побольше.",
+   "uz": "Men kattaroq mashina xohlayman."
+  },
+  {
+   "start": 1003.14,
+   "end": 1005.72,
+   "ru": "А как сказать «но это дороже»?",
+   "uz": "«Lekin bu qimmatroq» qanday aytiladi?"
+  },
+  {
+   "start": 1018.28,
+   "end": 1021.32,
+   "ru": "Помните, как спросить, куда вы собираетесь?",
+   "uz": "Qayerga bormoqchisiz, deb qanday soʻrashni eslaysizmi?"
+  },
+  {
+   "start": 1031.66,
+   "end": 1036.1,
+   "ru": "Сейчас она хочет спросить, по какой дороге можно проехать на Лонг-Айленд.",
+   "uz": "Endi u ayol Long-Aylendga qaysi yoʻldan borish mumkinligini soʻramoqchi."
+  },
+  {
+   "start": 1040.24,
+   "end": 1042.98,
+   "ru": "Сначала выучим слово «дорога».",
+   "uz": "Avval «yoʻl» soʻzini oʻrganamiz."
+  },
+  {
+   "start": 1053.62,
+   "end": 1058.78,
+   "ru": "В английском языке существует много слов для обозначения различного рода автодорог.",
+   "uz": "Ingliz tilida turli avtomobil yoʻllarini bildiradigan koʻp soʻzlar bor."
+  },
+  {
+   "start": 1059.14,
+   "end": 1066.8,
+   "ru": "Спрашивая или объясняя, как проехать в то или иное место, вам чаще всего придется использовать слово «road».",
+   "uz": "Biror joyga qanday borishni soʻraganda yoki tushuntirganda, koʻpincha road soʻzini ishlatasiz."
+  },
+  {
+   "start": 1067.1,
+   "end": 1069.28,
+   "ru": "Скажите еще раз «дорога».",
+   "uz": "Yana bir marta «yoʻl» deb ayting."
+  },
+  {
+   "start": 1078.3,
+   "end": 1079.8,
+   "ru": "Дорога на Лонг-Айленд.",
+   "uz": "Long-Aylendga boradigan yoʻl."
+  },
+  {
+   "start": 1093.88,
+   "end": 1098.04,
+   "ru": "Вот как спросить, по какой дороге можно проехать на Лонг-Айленд.",
+   "uz": "Long-Aylendga qaysi yoʻldan borish mumkinligini mana bunday soʻraysiz."
+  },
+  {
+   "start": 1122.04,
+   "end": 1126.64,
+   "ru": "По-английски дословно нужно спросить, какая дорога на Лонг-Айленд?",
+   "uz": "Inglizcha soʻzma-soʻz «Long-Aylendga boradigan yoʻl qaysi?» deb soʻrash kerak."
+  },
+  {
+   "start": 1128.14,
+   "end": 1130.56,
+   "ru": "По какой дороге можно проехать на Лонг-Айленд?",
+   "uz": "Long-Aylendga qaysi yoʻldan borsa boʻladi?"
+  },
+  {
+   "start": 1147.0,
+   "end": 1147.94,
+   "ru": "Это далеко.",
+   "uz": "Bu uzoq."
+  },
+  {
+   "start": 1163.72,
+   "end": 1164.56,
+   "ru": "Сколько миль?",
+   "uz": "Necha mil?"
+  },
+  {
+   "start": 1178.42,
+   "end": 1179.48,
+   "ru": "Семьдесят пять.",
+   "uz": "Yetmish besh."
+  },
+  {
+   "start": 1187.48,
+   "end": 1189.98,
+   "ru": "По какой дороге можно проехать на Лонг-Айленд?",
+   "uz": "Long-Aylendga qaysi yoʻldan borsa boʻladi?"
+  },
+  {
+   "start": 1209.2,
+   "end": 1210.0,
+   "ru": "Это прямо.",
+   "uz": "Bu toʻgʻri oldinda."
+  },
+  {
+   "start": 1243.88,
+   "end": 1244.66,
+   "ru": "Это прямо.",
+   "uz": "Bu toʻgʻri oldinda."
+  },
+  {
+   "start": 1253.28,
+   "end": 1254.08,
+   "ru": "Подождите.",
+   "uz": "Kuting."
+  },
+  {
+   "start": 1259.7,
+   "end": 1261.58,
+   "ru": "Эта дорога не на Лонг-Айленд.",
+   "uz": "Bu yoʻl Long-Aylendga emas."
+  },
+  {
+   "start": 1261.94,
+   "end": 1266.58,
+   "ru": "По-английски дословно вам придется сказать, это не дорога на Лонг-Айленд.",
+   "uz": "Inglizcha soʻzma-soʻz «bu Long-Aylendga boradigan yoʻl emas» deyishingiz kerak."
+  },
+  {
+   "start": 1288.06,
+   "end": 1289.72,
+   "ru": "Дорога на Лонг-Айленд.",
+   "uz": "Long-Aylendga boradigan yoʻl."
+  },
+  {
+   "start": 1298.76,
+   "end": 1300.62,
+   "ru": "Дорога на Лонг-Айленд там.",
+   "uz": "Long-Aylendga boradigan yoʻl ana u yerda."
+  },
+  {
+   "start": 1314.26,
+   "end": 1315.6,
+   "ru": "Прямо?",
+   "uz": "Toʻgʻri oldindami?"
+  },
+  {
+   "start": 1325.74,
+   "end": 1326.9,
+   "ru": "Да, прямо.",
+   "uz": "Ha, toʻgʻri oldinda."
+  },
+  {
+   "start": 1355.24,
+   "end": 1358.46,
+   "ru": "Пожалуйста, дайте мне 16 галлонов бензина.",
+   "uz": "Iltimos, menga oʻn olti gallon benzin bering."
+  },
+  {
+   "start": 1376.88,
+   "end": 1378.16,
+   "ru": "Большое спасибо!",
+   "uz": "Katta rahmat!"
+  },
+  {
+   "start": 1385.94,
+   "end": 1387.22,
+   "ru": "Как ей нужно ответить?",
+   "uz": "U ayol qanday javob berishi kerak?"
+  },
+  {
+   "start": 1397.58,
+   "end": 1398.42,
+   "ru": "Подождите.",
+   "uz": "Kuting."
+  },
+  {
+   "start": 1404.14,
+   "end": 1405.32,
+   "ru": "Куда вы собираетесь?",
+   "uz": "Qayerga bormoqchisiz?"
+  },
+  {
+   "start": 1415.8,
+   "end": 1417.2,
+   "ru": "Long Island далеко?",
+   "uz": "Long-Aylend uzoqmi?"
+  },
+  {
+   "start": 1431.84,
+   "end": 1434.16,
+   "ru": "Нет, недалеко.",
+   "uz": "Yoʻq, uzoq emas."
+  },
+  {
+   "start": 1446.38,
+   "end": 1447.7,
+   "ru": "78 миль.",
+   "uz": "Yetmish sakkiz mil."
+  },
+  {
+   "start": 1459.26,
+   "end": 1460.74,
+   "ru": "Это дорога на Лонг-Айленд.",
+   "uz": "Bu Long-Aylendga boradigan yoʻlmi?"
+  },
+  {
+   "start": 1495.5,
+   "end": 1497.02,
+   "ru": "Это дорога на Лонг-Айленд.",
+   "uz": "Bu Long-Aylendga boradigan yoʻlmi?"
+  },
+  {
+   "start": 1513.02,
+   "end": 1514.86,
+   "ru": "Эта дорога не на Лонг-Айленд.",
+   "uz": "Bu yoʻl Long-Aylendga emas."
+  },
+  {
+   "start": 1529.78,
+   "end": 1534.6,
+   "ru": "слова this и that достаточно близки по значению.",
+   "uz": "this va that soʻzlari maʼnosi jihatidan ancha yaqin."
+  },
+  {
+   "start": 1535.0,
+   "end": 1540.0,
+   "ru": "Они часто используются для выделения того или иного предмета из общего ряда.",
+   "uz": "Ular koʻpincha biror narsani boshqalar orasidan ajratib koʻrsatish uchun ishlatiladi."
+  },
+  {
+   "start": 1540.26,
+   "end": 1543.56,
+   "ru": "Спросите еще раз, на Лонг-Айленд ли эта дорога?",
+   "uz": "Yana bir marta soʻrang: bu Long-Aylendga boradigan yoʻlmi?"
+  },
+  {
+   "start": 1555.26,
+   "end": 1557.8,
+   "ru": "По какой дороге можно проехать на Лонг-Айленд?",
+   "uz": "Long-Aylendga qaysi yoʻldan borsa boʻladi?"
+  },
+  {
+   "start": 1569.4,
+   "end": 1571.28,
+   "ru": "Дорога на Лонг-Айленд прямо.",
+   "uz": "Long-Aylendga boradigan yoʻl toʻgʻri oldinda."
+  },
+  {
+   "start": 1585.68,
+   "end": 1587.7,
+   "ru": "Скажите, что у вас маленькая машина.",
+   "uz": "Sizda kichkina mashina borligini ayting."
+  },
+  {
+   "start": 1597.9,
+   "end": 1599.82,
+   "ru": "Наши дети вместе с нами.",
+   "uz": "Bolalarimiz biz bilan birga."
+  },
+  {
+   "start": 1616.38,
+   "end": 1618.32,
+   "ru": "И я хотел бы машину побольше.",
+   "uz": "Va men kattaroq mashina xohlardim."
+  },
+  {
+   "start": 1630.36,
+   "end": 1631.9,
+   "ru": "Но Лонг-Айленд недалеко.",
+   "uz": "Lekin Long-Aylend uzoq emas."
+  },
+  {
+   "start": 1642.72,
+   "end": 1646.8,
+   "ru": "Допустим, что вы со своей семьей едете на Лонг-Айленд.",
+   "uz": "Tasavvur qiling, siz oilangiz bilan Long-Aylendga ketyapsiz."
+  },
+  {
+   "start": 1647.16,
+   "end": 1652.02,
+   "ru": "Вы останавливаетесь для того, чтобы заправить машину и уточнить маршрут.",
+   "uz": "Mashinaga benzin quyish va yoʻlni aniqlashtirish uchun toʻxtaysiz."
+  },
+  {
+   "start": 1652.4,
+   "end": 1657.36,
+   "ru": "На вопрос работника бензоколонки ответьте, что вы хотели бы 5 галлонов бензина.",
+   "uz": "Benzin quyish shoxobchasi xodimining savoliga besh gallon benzin xohlashingizni aytib javob bering."
+  },
+  {
+   "start": 1677.3,
+   "end": 1679.84,
+   "ru": "По какой дороге можно проехать на Лонг-Айленд?",
+   "uz": "Long-Aylendga qaysi yoʻldan borsa boʻladi?"
+  },
+  {
+   "start": 1691.36,
+   "end": 1694.98,
+   "ru": "Сейчас спросите его, на Лонг-Айленде ли эта дорога?",
+   "uz": "Endi undan soʻrang: bu Long-Aylendga boradigan yoʻlmi?"
+  },
+  {
+   "start": 1716.12,
+   "end": 1718.74,
+   "ru": "Спросите, сколько миль до Лонг-Айленда?",
+   "uz": "Soʻrang: Long-Aylendgacha necha mil?"
+  },
+  {
+   "start": 1734.16,
+   "end": 1735.3,
+   "ru": "Поблагодарите его.",
+   "uz": "Unga rahmat ayting."
+  },
+  {
+   "start": 1742.68,
+   "end": 1747.64,
+   "ru": "Он заметил детей в вашей машине. Как он скажет, у вас большая семья?",
+   "uz": "U mashinangizda bolalarni koʻrdi. U «Sizning katta oilangiz bor» deb qanday aytadi?"
+  },
+  {
+   "start": 1758.0,
+   "end": 1760.6,
+   "ru": "Да, в нашей семье семь человек.",
+   "uz": "Ha, bizning oilamizda yetti kishi."
+  },
+  {
+   "start": 1782.56,
+   "end": 1783.8,
+   "ru": "Попрощайтесь с ним.",
+   "uz": "U bilan xayrlashing."
+  }
+ ]
+}

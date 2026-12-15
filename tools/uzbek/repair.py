@@ -201,15 +201,20 @@ def repair(segments, P, ear, raw):
 
 def apply_fixes(segments, heard, log, fixes):
     """A person's corrections (fixes.json): {"start", and "lang"/"text" to change, or "ok" to accept}.
-    With "end", the line is split there and only its first part changes."""
+    With "end", only the stretch start..end of the line changes: the line is split around it, and
+    "before"/"after" give the text of what is left on either side (otherwise it keeps the old text)."""
     for f in fixes:
         s = next((s for s in segments if s["start"] - 0.05 <= f["start"] < s["end"]), None)
         if s is None:
             raise SystemExit(f"fixes.json: no line at {f['start']}")
-        if "end" in f and f["end"] < s["end"]:      # only the first part of the line is meant
+        if "end" in f and f["end"] < s["end"] - 0.05:
             rest = next(x["start"] for x in heard if x["start"] >= f["end"] - 0.05)
-            segments.insert(segments.index(s) + 1, {**s, "start": rest})
+            segments.insert(segments.index(s) + 1, {**s, "start": rest, "text": f.get("after", s["text"])})
             s["end"] = f["end"]
+        if f["start"] > s["start"] + 0.05:
+            stop = max(x["end"] for x in heard if x["end"] <= f["start"] + 0.05)
+            segments.insert(segments.index(s), {**s, "end": stop, "text": f.get("before", s["text"])})
+            s["start"] = f["start"]
         s.update({k: f[k] for k in ("lang", "text") if k in f})
     settled = lambda x: any(x["start"] - 0.05 <= f["start"] < x["end"] for f in fixes)
     return [x for x in log if x["action"] == "unsure" and not settled(x)]

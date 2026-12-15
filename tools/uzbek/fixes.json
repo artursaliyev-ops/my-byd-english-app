@@ -56,5 +56,105 @@
    "start": 814.2,
    "ok": true
   }
+ ],
+ "I_23": [
+  {
+   "start": 1209.2,
+   "end": 1210.0,
+   "lang": "ru",
+   "text": "Это прямо.",
+   "after": "Listen and repeat. It's straight ahead."
+  }
+ ],
+ "I_26": [
+  {
+   "start": 508.58,
+   "text": "-ing."
+  }
+ ],
+ "I_27": [
+  {
+   "start": 394.22,
+   "lang": "ru",
+   "text": "Девяносто."
+  },
+  {
+   "start": 392.8,
+   "text": "Now try to say"
+  },
+  {
+   "start": 1193.08,
+   "text": "Мы хотели бы увидеть нашу подругу"
+  },
+  {
+   "start": 1195.28,
+   "text": "Мэри."
+  }
+ ],
+ "I_28": [
+  {
+   "start": 22.92,
+   "end": 23.64,
+   "lang": "ru",
+   "text": "вместо",
+   "before": "Hello. Thanks a lot.",
+   "after": "Thank you very much."
+  },
+  {
+   "start": 290.32,
+   "lang": "en",
+   "text": "100."
+  },
+  {
+   "start": 293.58,
+   "end": 294.22,
+   "lang": "en",
+   "text": "Say,",
+   "after": "У меня ничего нет."
+  },
+  {
+   "start": 299.1,
+   "lang": "en"
+  },
+  {
+   "start": 16.6,
+   "text": "Вы услышите, как дикторы говорят друг другу «Hi» вместо"
+  },
+  {
+   "start": 1741.34,
+   "text": "Слово"
+  },
+  {
+   "start": 1742.22,
+   "lang": "en",
+   "text": "Shoot."
+  }
+ ],
+ "I_29": [
+  {
+   "start": 244.02,
+   "lang": "ru",
+   "text": "Двести."
+  },
+  {
+   "start": 242.86,
+   "text": "How do you say"
+  }
+ ],
+ "I_30": [
+  {
+   "start": 48.01,
+   "end": 48.68,
+   "text": "Слово.",
+   "after": "in English?"
+  },
+  {
+   "start": 48.88,
+   "lang": "en"
+  },
+  {
+   "start": 1643.24,
+   "text": "Американскую газету."
+  }
  ]
 }

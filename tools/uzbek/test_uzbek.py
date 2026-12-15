@@ -114,6 +114,13 @@ class Repair(unittest.TestCase):
                          [(5, 5.5, "ru", "а не"), (6, 7, "en", "Thanks."), (8, 9, "en", "Yes.")])
 
 
+    def test_fix_takes_a_piece_out_of_the_middle(self):
+        S = [line(1, 4, "en", "Hello. Вместо. Thank you.")]
+        heard = [dict(start=1, end=1.5), dict(start=2, end=2.5), dict(start=3, end=4)]
+        repair.apply_fixes(S, heard, [], [dict(start=2, end=2.5, lang="ru", text="вместо", before="Hello.", after="Thank you.")])
+        self.assertEqual([(s["start"], s["end"], s["lang"], s["text"]) for s in S],
+                         [(1, 1.5, "en", "Hello."), (2, 2.5, "ru", "вместо"), (3, 4, "en", "Thank you.")])
+
 class Lesson(unittest.TestCase):
     def setUp(self):
         # English 0-1, Russian 2-3, pause, English 5-6, Russian 6.1-7, end 8
@@ -162,6 +169,10 @@ class Checks(unittest.TestCase):
         self.assertEqual(len(check.text_failures([dict(start=1, ru="Да", uz=None)], S)), 1)
         self.assertEqual(len(check.text_failures([dict(start=1, ru="Да", uz="Да")], S)), 1)
         self.assertEqual(len(check.text_failures([dict(start=1, ru="Нет", uz="Ha")], S)), 1)
+
+    def test_sentence_kept_whole_in_both_halves(self):
+        S = [line(1, 2, "ru", "Мы хотим."), line(2.2, 2.6, "ru", "Мы хотим."), line(9, 10, "ru", "Мы хотим.")]
+        self.assertEqual(len(check.repeated_lines(S)), 1)
 
     def test_cut_through_speech(self):
         q = sound.quiet_frames(np.concatenate([hush(1), tone(2), hush(1)]), RATE)
