@@ -4,2152 +4,2225 @@
  "duration": 1792.55,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 143,
+ "repaired": true,
  "segments": [
   {
-   "start": 4.0,
-   "end": 8.54,
+   "start": 4.32,
+   "end": 8.64,
    "text": "Тридцатый урок английского языка по методу доктора Пимслера.",
    "lang": "ru"
   },
   {
-   "start": 8.54,
-   "end": 10.12,
+   "start": 9.1,
+   "end": 10.46,
    "text": "Listen to this conversation.",
    "lang": "en"
   },
   {
-   "start": 29.8,
-   "end": 31.82,
-   "text": "Нет. Может, в следующий weekend.",
-   "lang": "ru"
+   "start": 11.92,
+   "end": 28.24,
+   "text": "Susan, what are you doing this weekend? Not much, why? Would you like to have dinner with me on Saturday? I'm sorry, Saturday night I'm going to the movies with some friends. Well, maybe on Sunday? On Sunday I have a lot to do. I want to write some letters and I have to go into town.",
+   "lang": "en"
   },
   {
-   "start": 32.1,
-   "end": 32.9,
-   "text": "Спасибо большое.",
-   "lang": "ru"
+   "start": 28.62,
+   "end": 32.04,
+   "text": "Is Friday evening better? No. Maybe next weekend.",
+   "lang": "en"
   },
   {
-   "start": 34.74,
-   "end": 35.44,
-   "text": "Слушайте снова.",
-   "lang": "ru"
+   "start": 32.46,
+   "end": 33.24,
+   "text": "Thanks a lot.",
+   "lang": "en"
   },
   {
-   "start": 37.02,
-   "end": 38.8,
-   "text": "Сусан, что ты делаешь в этот weekend?",
-   "lang": "ru"
+   "start": 35.08,
+   "end": 35.8,
+   "text": "Listen again.",
+   "lang": "en"
   },
   {
-   "start": 39.06,
-   "end": 40.1,
-   "text": "Не много. Почему?",
-   "lang": "ru"
+   "start": 37.22,
+   "end": 39.08,
+   "text": "Susan, what are you doing this weekend?",
+   "lang": "en"
   },
   {
-   "start": 40.36,
-   "end": 41.98,
-   "text": "Хочешь, чтобы я был с тобой на вечеринке?",
-   "lang": "ru"
+   "start": 39.42,
+   "end": 40.32,
+   "text": "Not much, why?",
+   "lang": "en"
   },
   {
-   "start": 42.6,
-   "end": 46.54,
-   "text": "Я прошу прощения. В вечеринку я пойду в фильмы с друзьями.",
-   "lang": "ru"
+   "start": 40.7,
+   "end": 42.74,
+   "text": "Would you like to have dinner with me on Saturday?",
+   "lang": "en"
   },
   {
-   "start": 46.6,
-   "end": 48.2,
-   "text": "Ну, может, в субботу?",
-   "lang": "ru"
+   "start": 43.14,
+   "end": 46.72,
+   "text": "I'm sorry. Saturday night I'm going to the movies with some friends.",
+   "lang": "en"
   },
   {
-   "start": 48.32,
-   "end": 53.32,
-   "text": "В субботу у меня много чего делать. Я хочу написать некоторые слова, и я должна идти в город.",
-   "lang": "ru"
+   "start": 47.04,
+   "end": 48.36,
+   "text": "Well, maybe on Sunday?",
+   "lang": "en"
   },
   {
-   "start": 53.98,
-   "end": 54.94,
-   "text": "Вечеринка лучше?",
-   "lang": "ru"
+   "start": 48.72,
+   "end": 53.56,
+   "text": "On Sunday I have a lot to do. I want to write some letters and I have to go into town.",
+   "lang": "en"
   },
   {
-   "start": 55.16,
-   "end": 57.16,
-   "text": "Нет. Может, в следующий weekend.",
-   "lang": "ru"
+   "start": 53.94,
+   "end": 55.24,
+   "text": "Is Friday evening better?",
+   "lang": "en"
   },
   {
-   "start": 57.46,
-   "end": 58.18,
-   "text": "Спасибо большое.",
-   "lang": "ru"
+   "start": 55.58,
+   "end": 57.34,
+   "text": "No. Maybe next weekend.",
+   "lang": "en"
   },
   {
-   "start": 60.0,
-   "end": 62.9,
+   "start": 57.78,
+   "end": 58.56,
+   "text": "Thanks a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 60.24,
+   "end": 63.0,
    "text": "Вы помните, как поприветствовать кого-либо вечером?",
    "lang": "ru"
   },
   {
-   "start": 65.42,
-   "end": 66.38,
+   "start": 66.0,
+   "end": 66.6,
    "text": "Good evening.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 68.94,
-   "end": 69.86,
+   "start": 69.54,
+   "end": 70.12,
    "text": "Good evening.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 72.4,
-   "end": 75.32,
+   "start": 73.04,
+   "end": 75.46,
    "text": "А что вы говорите, когда прощаетесь вечером?",
    "lang": "ru"
   },
   {
-   "start": 78.22,
-   "end": 79.12,
+   "start": 78.7,
+   "end": 79.4,
    "text": "Good night.",
-   "lang": "ru"
-  },
-  {
-   "start": 81.7,
-   "end": 82.68,
-   "text": "Good night.",
-   "lang": "ru"
-  },
-  {
-   "start": 85.28,
-   "end": 87.76,
-   "text": "Now you're in Boston at a friend's place.",
-   "lang": "ru"
-  },
-  {
-   "start": 87.76,
-   "end": 90.66,
-   "text": "How does she ask if you'd like something to drink?",
-   "lang": "ru"
-  },
-  {
-   "start": 90.66,
-   "end": 90.82,
-   "text": "drink.",
    "lang": "en"
   },
   {
-   "start": 95.24,
-   "end": 96.86,
+   "start": 82.24,
+   "end": 82.94,
+   "text": "Good night.",
+   "lang": "en"
+  },
+  {
+   "start": 85.86,
+   "end": 88.02,
+   "text": "Now you're in Boston at a friend's place.",
+   "lang": "en"
+  },
+  {
+   "start": 88.66,
+   "end": 90.88,
+   "text": "How does she ask if you'd like something to drink?",
+   "lang": "en"
+  },
+  {
+   "start": 95.72,
+   "end": 97.04,
    "text": "Would you like something to drink?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 100.9,
-   "end": 103.38,
+   "start": 101.24,
+   "end": 103.58,
    "text": "Say that yes, you'd like some water, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 109.72,
-   "end": 111.96,
+   "start": 110.14,
+   "end": 112.22,
    "text": "Yes, I'd like some water, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 116.72,
-   "end": 120.0,
+   "start": 117.46,
+   "end": 117.9,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 118.3,
+   "end": 120.12,
    "text": "У вас есть минеральная вода?",
    "lang": "ru"
   },
   {
-   "start": 124.08,
-   "end": 126.18,
+   "start": 124.76,
+   "end": 126.38,
    "text": "Do you have any mineral water?",
    "lang": "en"
   },
   {
-   "start": 130.4,
-   "end": 131.08,
-   "text": "Any",
+   "start": 130.92,
+   "end": 131.26,
+   "text": "Any.",
    "lang": "en"
   },
   {
-   "start": 131.08,
-   "end": 135.48,
+   "start": 134.04,
+   "end": 135.66,
    "text": "Do you have any mineral water?",
    "lang": "en"
   },
   {
-   "start": 139.5,
-   "end": 141.7,
+   "start": 140.08,
+   "end": 141.96,
    "text": "Она кратко отвечает, что нет.",
    "lang": "ru"
   },
   {
-   "start": 144.46,
-   "end": 145.92,
+   "start": 145.12,
+   "end": 145.94,
    "text": "No, I don't.",
    "lang": "en"
   },
   {
-   "start": 148.38,
-   "end": 152.96,
+   "start": 149.02,
+   "end": 153.02,
    "text": "Прошу прощения, у меня ее нету. Дословно, нет никакой.",
    "lang": "ru"
   },
   {
-   "start": 157.22,
-   "end": 159.14,
+   "start": 157.62,
+   "end": 159.32,
    "text": "I'm sorry, I don't have any",
    "lang": "en"
   },
   {
-   "start": 162.42,
-   "end": 165.26,
+   "start": 163.92,
+   "end": 165.6,
    "text": "У меня нет ее прямо сейчас.",
    "lang": "ru"
   },
   {
-   "start": 169.08,
-   "end": 170.96,
+   "start": 169.74,
+   "end": 171.12,
    "text": "I don't have any right now.",
    "lang": "en"
   },
   {
-   "start": 174.68,
-   "end": 175.3,
-   "text": "Now, I'm going to go to the library.",
+   "start": 175.08,
+   "end": 176.02,
+   "text": "Now she says,",
    "lang": "en"
   },
   {
-   "start": 175.32,
-   "end": 177.46,
+   "start": 176.3,
+   "end": 177.82,
    "text": "Давайте поедем в центр.",
    "lang": "ru"
   },
   {
-   "start": 181.1,
-   "end": 182.62,
+   "start": 181.6,
+   "end": 182.74,
    "text": "Let's go into town.",
    "lang": "en"
   },
   {
-   "start": 186.86,
-   "end": 188.02,
+   "start": 186.64,
+   "end": 187.12,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 187.5,
+   "end": 188.36,
    "text": "Прямо сейчас?",
    "lang": "ru"
   },
   {
-   "start": 188.02,
-   "end": 188.34,
-   "text": "Just...",
-   "lang": "en"
-  },
-  {
-   "start": 191.08,
-   "end": 191.88,
+   "start": 191.52,
+   "end": 192.16,
    "text": "Right now?",
    "lang": "en"
   },
   {
-   "start": 194.96,
-   "end": 198.16,
+   "start": 195.28,
+   "end": 196.08,
+   "text": "She answers.",
+   "lang": "en"
+  },
+  {
+   "start": 196.34,
+   "end": 198.32,
    "text": "Почему бы нам не поехать в полдень?",
    "lang": "ru"
   },
   {
-   "start": 201.32,
-   "end": 202.7,
+   "start": 201.72,
+   "end": 202.98,
    "text": "Why don't we go at noon?",
    "lang": "en"
   },
   {
-   "start": 205.64,
-   "end": 209.06,
+   "start": 206.36,
+   "end": 209.24,
    "text": "Или, может быть, за несколько минут до полудня.",
    "lang": "ru"
   },
   {
-   "start": 213.4,
-   "end": 216.0,
+   "start": 214.12,
+   "end": 216.16,
    "text": "Or maybe a few minutes before noon?",
    "lang": "en"
   },
   {
-   "start": 220.54,
-   "end": 221.66,
+   "start": 221.1,
+   "end": 221.94,
    "text": "Before noon.",
    "lang": "en"
   },
   {
-   "start": 223.92,
-   "end": 226.14,
+   "start": 225.04,
+   "end": 226.2,
    "text": "Мы можем пообедать.",
    "lang": "ru"
   },
   {
-   "start": 228.7,
-   "end": 230.0,
+   "start": 229.26,
+   "end": 230.28,
    "text": "We can have lunch",
    "lang": "en"
   },
   {
-   "start": 231.66,
-   "end": 235.18,
+   "start": 233.44,
+   "end": 235.26,
    "text": "А я могу купить минеральную воду.",
    "lang": "ru"
   },
   {
-   "start": 239.92,
-   "end": 242.1,
+   "start": 240.38,
+   "end": 242.26,
    "text": "And I can buy some mineral water.",
    "lang": "en"
   },
   {
-   "start": 247.04,
-   "end": 248.32,
+   "start": 247.5,
+   "end": 248.5,
    "text": "Some mineral water.",
    "lang": "en"
   },
   {
-   "start": 251.6,
-   "end": 255.3,
+   "start": 252.28,
+   "end": 255.4,
    "text": "По дороге в город вы говорите «В воскресенье».",
    "lang": "ru"
   },
   {
-   "start": 257.22,
-   "end": 259.16,
+   "start": 258.54,
+   "end": 259.46,
    "text": "On Sunday",
    "lang": "en"
   },
   {
-   "start": 259.16,
-   "end": 263.02,
+   "start": 262.42,
+   "end": 263.34,
    "text": "On Sunday",
    "lang": "en"
   },
   {
-   "start": 264.06,
-   "end": 267.38,
+   "start": 266.3,
+   "end": 267.42,
    "text": "Я еду в Нью-Йорк.",
    "lang": "ru"
   },
   {
-   "start": 270.84,
-   "end": 272.02,
+   "start": 271.0,
+   "end": 272.2,
    "text": "I'm going to New York.",
    "lang": "en"
   },
   {
-   "start": 274.96,
-   "end": 277.18,
+   "start": 275.6,
+   "end": 277.26,
    "text": "Чтобы увидеться с коллегами.",
    "lang": "ru"
   },
   {
-   "start": 280.7,
-   "end": 281.64,
-   "text": "To see some",
+   "start": 281.12,
+   "end": 282.46,
+   "text": "to see some colleagues.",
    "lang": "en"
   },
   {
-   "start": 281.78,
-   "end": 289.12,
+   "start": 286.56,
+   "end": 289.22,
    "text": "У нас встречи в понедельник и во вторник.",
    "lang": "ru"
   },
   {
-   "start": 289.16,
-   "end": 291.08,
+   "start": 289.52,
+   "end": 291.24,
    "text": "Дословно, и вторник.",
    "lang": "ru"
   },
   {
-   "start": 296.12,
-   "end": 299.18,
+   "start": 296.92,
+   "end": 299.52,
    "text": "We have meetings on Monday and Tuesday.",
    "lang": "en"
   },
   {
-   "start": 304.46,
-   "end": 306.54,
+   "start": 305.22,
+   "end": 306.94,
    "text": "On Monday and Tuesday.",
    "lang": "en"
   },
   {
-   "start": 310.76,
-   "end": 311.8,
-   "text": "Your friend?",
+   "start": 311.48,
+   "end": 312.44,
+   "text": "Your friend says.",
    "lang": "en"
   },
   {
-   "start": 311.92,
-   "end": 313.88,
-   "text": "Перед вашей поездкой?",
+   "start": 312.66,
+   "end": 313.94,
+   "text": "Перед вашей поездкой...",
    "lang": "ru"
   },
   {
-   "start": 317.08,
-   "end": 318.3,
+   "start": 317.52,
+   "end": 318.48,
    "text": "Before your trip",
    "lang": "en"
   },
   {
-   "start": 321.08,
-   "end": 327.86,
+   "start": 321.94,
+   "end": 322.82,
+   "text": "Before your trip,",
+   "lang": "en"
+  },
+  {
+   "start": 326.32,
+   "end": 328.22,
    "text": "Может, мы могли бы поужинать вместе?",
    "lang": "ru"
   },
   {
-   "start": 332.4,
-   "end": 334.34,
+   "start": 332.92,
+   "end": 334.56,
    "text": "Maybe we can have dinner together.",
    "lang": "en"
   },
   {
-   "start": 338.78,
-   "end": 339.38,
+   "start": 339.2,
+   "end": 339.66,
    "text": "Say.",
    "lang": "en"
   },
   {
-   "start": 340.14,
-   "end": 340.78,
+   "start": 340.1,
+   "end": 340.8,
    "text": "Сожалею.",
    "lang": "ru"
   },
   {
-   "start": 343.34,
-   "end": 344.38,
+   "start": 343.82,
+   "end": 344.62,
    "text": "I'm sorry.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 346.92,
-   "end": 349.2,
+   "start": 347.52,
+   "end": 349.5,
    "text": "Но у меня на самом деле нет времени.",
    "lang": "ru"
   },
   {
-   "start": 349.2,
-   "end": 349.3,
-   "text": "me.",
-   "lang": "en"
-  },
-  {
-   "start": 353.34,
-   "end": 355.18,
+   "start": 353.9,
+   "end": 355.5,
    "text": "But I really don't have time.",
-   "lang": "ru"
-  },
-  {
-   "start": 355.18,
-   "end": 355.42,
-   "text": "time.",
    "lang": "en"
   },
   {
-   "start": 359.3,
-   "end": 361.0,
+   "start": 359.84,
+   "end": 361.36,
    "text": "Мне нужно многое сделать.",
    "lang": "ru"
   },
   {
-   "start": 361.0,
-   "end": 366.08,
+   "start": 365.1,
+   "end": 366.38,
    "text": "deal with. I have a lot to do.",
    "lang": "en"
   },
   {
-   "start": 369.9,
+   "start": 370.16,
    "end": 371.14,
    "text": "До воскресенья.",
    "lang": "ru"
   },
   {
-   "start": 372.96,
-   "end": 374.8,
+   "start": 374.1,
+   "end": 375.06,
    "text": "Before Sunday",
    "lang": "en"
   },
   {
-   "start": 377.66,
-   "end": 378.9,
-   "text": "Она спрашивает.",
-   "lang": "ru"
+   "start": 378.24,
+   "end": 379.02,
+   "text": "She asks.",
+   "lang": "en"
   },
   {
-   "start": 379.22,
-   "end": 382.2,
+   "start": 379.42,
+   "end": 382.46,
    "text": "Ну, тогда вы можете прийти в четверг во второй половине дня?",
    "lang": "ru"
   },
   {
-   "start": 382.2,
-   "end": 382.38,
-   "text": "Yeah.",
-   "lang": "en"
-  },
-  {
-   "start": 388.34,
-   "end": 390.98,
+   "start": 388.86,
+   "end": 391.38,
    "text": "Well then, can you come Thursday afternoon?",
    "lang": "en"
   },
   {
-   "start": 397.66,
-   "end": 402.72,
-   "text": "Afternoon. Can you come Thursday afternoon?",
-   "lang": "ru"
-  },
-  {
-   "start": 402.72,
-   "end": 402.94,
-   "text": "noon?",
+   "start": 397.86,
+   "end": 398.52,
+   "text": "afternoon",
    "lang": "en"
   },
   {
-   "start": 406.86,
-   "end": 407.9,
-   "text": "For coffee?",
+   "start": 401.32,
+   "end": 403.04,
+   "text": "Can you come Thursday afternoon?",
+   "lang": "en"
+  },
+  {
+   "start": 407.48,
+   "end": 408.08,
+   "text": "На кофе.",
    "lang": "ru"
   },
   {
-   "start": 410.82,
-   "end": 411.9,
+   "start": 411.54,
+   "end": 412.1,
    "text": "For coffee?",
    "lang": "en"
   },
   {
-   "start": 414.38,
-   "end": 417.16,
+   "start": 415.14,
+   "end": 417.38,
    "text": "Can you come Thursday afternoon for coffee?",
-   "lang": "ru"
-  },
-  {
-   "start": 422.34,
-   "end": 425.16,
-   "text": "Say that yes, Thursday afternoon is fine.",
-   "lang": "ru"
-  },
-  {
-   "start": 432.14,
-   "end": 434.48,
-   "text": "Yes, Thursday afternoon is fine.",
-   "lang": "ru"
-  },
-  {
-   "start": 434.48,
-   "end": 434.76,
-   "text": "Fine.",
    "lang": "en"
   },
   {
-   "start": 439.94,
-   "end": 443.12,
-   "text": "Now you arrive at the store. Try to say...",
-   "lang": "ru"
+   "start": 422.94,
+   "end": 425.52,
+   "text": "Say that yes, Thursday afternoon is fine.",
+   "lang": "en"
   },
   {
-   "start": 443.12,
-   "end": 445.3,
+   "start": 432.5,
+   "end": 434.84,
+   "text": "Yes, Thursday afternoon is fine.",
+   "lang": "en"
+  },
+  {
+   "start": 440.5,
+   "end": 443.1,
+   "text": "Now you arrive at the store. Try to say...",
+   "lang": "en"
+  },
+  {
+   "start": 443.52,
+   "end": 445.54,
    "text": "Почему бы мне не купить минеральной воды?",
    "lang": "ru"
   },
   {
-   "start": 449.72,
-   "end": 452.22,
+   "start": 450.48,
+   "end": 452.38,
    "text": "Why don't I buy the mineral water?",
    "lang": "en"
   },
   {
-   "start": 456.78,
-   "end": 459.2,
+   "start": 457.46,
+   "end": 459.36,
    "text": "Why don't I buy the mineral water?",
    "lang": "en"
   },
   {
-   "start": 463.92,
-   "end": 467.22,
+   "start": 464.46,
+   "end": 467.52,
    "text": "Another day you're speaking with a colleague, she said you're a good friend.",
    "lang": "en"
   },
   {
-   "start": 467.24,
-   "end": 468.78,
+   "start": 467.84,
+   "end": 468.98,
    "text": "Пожалуйста, извините.",
    "lang": "ru"
   },
   {
-   "start": 471.7,
-   "end": 473.22,
+   "start": 472.48,
+   "end": 473.38,
    "text": "Please excuse me.",
    "lang": "en"
   },
   {
-   "start": 475.36,
-   "end": 478.84,
+   "start": 477.02,
+   "end": 479.04,
    "text": "Я должна уйти через несколько минут.",
    "lang": "ru"
   },
   {
-   "start": 483.14,
-   "end": 484.98,
+   "start": 483.64,
+   "end": 485.24,
    "text": "I have to leave in a few minutes.",
    "lang": "en"
   },
   {
-   "start": 488.46,
-   "end": 490.34,
+   "start": 489.8,
+   "end": 490.5,
    "text": "В полдень.",
    "lang": "ru"
   },
   {
-   "start": 493.16,
-   "end": 493.88,
+   "start": 493.56,
+   "end": 494.2,
    "text": "At noon.",
    "lang": "en"
   },
   {
-   "start": 495.38,
-   "end": 498.76,
+   "start": 497.2,
+   "end": 498.84,
    "text": "Я должна сходить в банк.",
    "lang": "ru"
   },
   {
-   "start": 502.46,
-   "end": 504.0,
+   "start": 502.84,
+   "end": 504.18,
    "text": "I have to go to the bank.",
    "lang": "en"
   },
   {
-   "start": 506.52,
-   "end": 509.58,
+   "start": 508.16,
+   "end": 509.82,
    "text": "Потому что мне нужны деньги.",
    "lang": "ru"
   },
   {
-   "start": 513.02,
-   "end": 514.62,
+   "start": 513.44,
+   "end": 514.82,
    "text": "Because I need some money.",
    "lang": "en"
   },
   {
-   "start": 516.64,
-   "end": 520.02,
+   "start": 518.4,
+   "end": 520.16,
    "text": "На мою поездку в Филадельфию.",
    "lang": "ru"
   },
   {
-   "start": 524.32,
-   "end": 525.9,
+   "start": 524.8,
+   "end": 526.3,
    "text": "For my trip to Philadelphia",
    "lang": "en"
   },
   {
-   "start": 528.92,
-   "end": 532.52,
+   "start": 530.66,
+   "end": 532.7,
    "text": "Я еду в Филадельфию на этих выходных.",
    "lang": "ru"
   },
   {
-   "start": 537.3,
-   "end": 539.84,
+   "start": 538.02,
+   "end": 540.1,
    "text": "I'm going to Philadelphia this weekend.",
    "lang": "en"
   },
   {
-   "start": 545.06,
-   "end": 545.84,
+   "start": 545.58,
+   "end": 546.08,
    "text": "Weekend",
    "lang": "en"
   },
   {
-   "start": 548.92,
-   "end": 551.38,
+   "start": 549.14,
+   "end": 549.64,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 550.1,
+   "end": 551.56,
    "text": "Вы туда полетите, не так ли?",
    "lang": "ru"
   },
   {
-   "start": 555.04,
-   "end": 556.68,
+   "start": 555.48,
+   "end": 556.82,
    "text": "You're flying there, aren't you?",
    "lang": "en"
   },
   {
-   "start": 560.3,
-   "end": 563.22,
+   "start": 560.8,
+   "end": 561.52,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 561.78,
+   "end": 563.44,
    "text": "Нет, мне не нравится летать.",
    "lang": "ru"
   },
   {
-   "start": 567.62,
-   "end": 569.36,
+   "start": 567.96,
+   "end": 569.56,
    "text": "No, I don't like to fly.",
    "lang": "en"
   },
   {
-   "start": 573.4,
-   "end": 575.98,
+   "start": 574.2,
+   "end": 576.16,
    "text": "Я предпочитаю ездить на поезде.",
    "lang": "ru"
   },
   {
-   "start": 579.82,
-   "end": 581.24,
+   "start": 580.22,
+   "end": 581.44,
    "text": "I'd rather take the train.",
    "lang": "en"
   },
   {
-   "start": 585.1,
-   "end": 588.54,
+   "start": 585.42,
+   "end": 588.7,
    "text": "Сейчас вы разговариваете с одной знакомой американкой.",
    "lang": "ru"
   },
   {
-   "start": 589.26,
-   "end": 592.2,
+   "start": 589.32,
+   "end": 592.3,
    "text": "Она и ее муж хотят пригласить вас на ужин.",
    "lang": "ru"
   },
   {
-   "start": 592.82,
-   "end": 595.84,
+   "start": 592.84,
+   "end": 595.92,
    "text": "Она спрашивает, у вас есть время на этих выходных?",
    "lang": "ru"
   },
   {
-   "start": 599.58,
-   "end": 601.26,
+   "start": 600.02,
+   "end": 601.5,
    "text": "Do you have time this weekend?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 605.16,
-   "end": 605.84,
+   "start": 605.6,
+   "end": 606.08,
    "text": "Answer.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 606.04,
-   "end": 607.32,
+   "start": 606.48,
+   "end": 607.54,
    "text": "К сожалению, нет.",
    "lang": "ru"
   },
   {
-   "start": 611.16,
-   "end": 612.36,
+   "start": 611.36,
+   "end": 612.66,
    "text": "Unfortunately, not.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 616.24,
-   "end": 617.5,
+   "start": 616.52,
+   "end": 617.82,
    "text": "Unfortunately, not.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 620.96,
-   "end": 622.44,
+   "start": 621.64,
+   "end": 622.64,
    "text": "В эти выходные.",
    "lang": "ru"
   },
   {
-   "start": 625.12,
-   "end": 626.24,
+   "start": 625.7,
+   "end": 626.56,
    "text": "This weekend.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 628.42,
-   "end": 631.64,
+   "start": 629.64,
+   "end": 631.94,
    "text": "Мы собираемся навестить наших детей.",
    "lang": "ru"
   },
   {
-   "start": 636.32,
-   "end": 638.04,
+   "start": 636.72,
+   "end": 638.32,
    "text": "We're going to visit our children.",
    "lang": "en"
   },
   {
-   "start": 642.1,
-   "end": 645.62,
-   "text": "А на следующих выходных?",
+   "start": 643.22,
+   "end": 644.0,
+   "text": "She asks.",
+   "lang": "en"
+  },
+  {
+   "start": 644.42,
+   "end": 645.72,
+   "text": "А на следующих выходных...",
    "lang": "ru"
   },
   {
-   "start": 648.7,
-   "end": 650.26,
+   "start": 649.36,
+   "end": 650.5,
    "text": "And next weekend?",
    "lang": "en"
   },
   {
-   "start": 653.16,
-   "end": 656.42,
+   "start": 654.24,
+   "end": 656.66,
    "text": "В следующие выходные подойдет.",
    "lang": "ru"
   },
   {
-   "start": 660.18,
-   "end": 661.14,
-   "text": "Next weekend.",
+   "start": 660.58,
+   "end": 662.08,
+   "text": "Next weekend is fine.",
    "lang": "en"
   },
   {
-   "start": 661.4,
-   "end": 668.7,
+   "start": 666.24,
+   "end": 667.04,
+   "text": "She asks.",
+   "lang": "en"
+  },
+  {
+   "start": 667.32,
+   "end": 668.84,
    "text": "Может, в воскресенье вечером?",
    "lang": "ru"
   },
   {
-   "start": 668.74,
-   "end": 672.44,
+   "start": 669.16,
+   "end": 672.42,
    "text": "Используйте менее конкретную форму для слова «вечер».",
    "lang": "ru"
   },
   {
-   "start": 675.62,
-   "end": 677.06,
-   "text": "Maybe Sunday night?",
-   "lang": "ru"
-  },
-  {
-   "start": 680.02,
-   "end": 681.74,
+   "start": 676.04,
+   "end": 677.26,
    "text": "Maybe Sunday night?",
    "lang": "en"
   },
   {
-   "start": 684.2,
-   "end": 686.0,
+   "start": 680.8,
+   "end": 682.0,
+   "text": "Maybe Sunday night?",
+   "lang": "en"
+  },
+  {
+   "start": 685.5,
+   "end": 686.36,
    "text": "В 7 часов?",
    "lang": "ru"
   },
   {
-   "start": 686.0,
-   "end": 686.18,
-   "text": "off.",
+   "start": 690.02,
+   "end": 691.12,
+   "text": "At 7 o'clock?",
    "lang": "en"
   },
   {
-   "start": 689.36,
-   "end": 690.9,
-   "text": "At 7 o'clock?",
-   "lang": "ru"
-  },
-  {
-   "start": 694.14,
-   "end": 696.04,
+   "start": 694.78,
+   "end": 696.24,
    "text": "Maybe Sunday night at 7?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 700.08,
-   "end": 700.82,
+   "start": 700.6,
+   "end": 701.08,
    "text": "Answer?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 701.04,
-   "end": 702.52,
+   "start": 701.36,
+   "end": 703.0,
    "text": "Да, отлично, большое спасибо.",
    "lang": "ru"
   },
   {
-   "start": 708.82,
-   "end": 711.46,
+   "start": 709.28,
+   "end": 711.76,
    "text": "Yes, that's fine. Thank you very much.",
    "lang": "en"
   },
   {
-   "start": 716.06,
-   "end": 720.08,
+   "start": 717.74,
+   "end": 720.3,
    "text": "Вы хотите узнать, как доехать до их дома?",
    "lang": "ru"
   },
   {
-   "start": 721.12,
-   "end": 724.38,
+   "start": 720.66,
+   "end": 721.06,
+   "text": "Слышь!",
+   "lang": "ru"
+  },
+  {
+   "start": 721.52,
+   "end": 724.4,
    "text": "Послушайте и повторите первую часть вопроса.",
    "lang": "ru"
   },
   {
-   "start": 725.16,
-   "end": 726.42,
+   "start": 725.74,
+   "end": 726.7,
    "text": "How do I get?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 730.2,
-   "end": 730.4,
+   "start": 730.14,
+   "end": 730.66,
    "text": "Get",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 731.8,
-   "end": 732.8,
-   "text": "Get",
-   "lang": "ru"
-  },
-  {
-   "start": 733.4,
-   "end": 734.0,
+   "start": 733.68,
+   "end": 734.2,
    "text": "get",
    "lang": "en"
   },
   {
-   "start": 736.88,
-   "end": 738.18,
+   "start": 737.5,
+   "end": 738.44,
    "text": "How do I get?",
    "lang": "en"
   },
   {
-   "start": 741.22,
-   "end": 744.84,
-   "text": "Как я доберусь до вашего дома?",
-   "lang": "ru"
-  },
-  {
-   "start": 748.84,
-   "end": 750.64,
-   "text": "Как я приеду к вашему месту?",
-   "lang": "ru"
-  },
-  {
-   "start": 754.62,
-   "end": 755.76,
-   "text": "To your place.",
+   "start": 741.92,
+   "end": 742.82,
+   "text": "Try to ask.",
    "lang": "en"
   },
   {
-   "start": 758.84,
-   "end": 760.64,
+   "start": 743.2,
+   "end": 745.02,
+   "text": "Как я доберусь до вашего дома?»",
+   "lang": "ru"
+  },
+  {
+   "start": 749.32,
+   "end": 750.84,
    "text": "How do I get to your place?",
    "lang": "en"
   },
   {
-   "start": 764.72,
-   "end": 768.04,
-   "text": "Она говорит, что вы поедете на метро, не так ли?",
+   "start": 755.18,
+   "end": 756.14,
+   "text": "To your place.",
+   "lang": "en"
+  },
+  {
+   "start": 759.42,
+   "end": 760.96,
+   "text": "How do I get to your place?",
+   "lang": "en"
+  },
+  {
+   "start": 765.3,
+   "end": 766.0,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 766.36,
+   "end": 768.12,
+   "text": "Вы поедете на метро, не так ли?",
    "lang": "ru"
   },
   {
-   "start": 768.38,
-   "end": 771.06,
+   "start": 768.44,
+   "end": 771.1,
    "text": "Помните, что речь идет о следующих выходных.",
    "lang": "ru"
   },
   {
-   "start": 775.38,
-   "end": 777.76,
-   "text": "You're coming by subway, aren't you?",
-   "lang": "ru"
-  },
-  {
-   "start": 782.36,
-   "end": 784.58,
+   "start": 775.96,
+   "end": 777.88,
    "text": "You're coming by subway, aren't you?",
    "lang": "en"
   },
   {
-   "start": 789.3,
-   "end": 790.68,
+   "start": 782.78,
+   "end": 784.7,
+   "text": "You're coming by subway, aren't you?",
+   "lang": "en"
+  },
+  {
+   "start": 789.5,
+   "end": 790.78,
    "text": "Доезжаете на метро?",
    "lang": "ru"
   },
   {
-   "start": 793.8,
-   "end": 794.56,
+   "start": 793.88,
+   "end": 794.86,
    "text": "Take the subway.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 798.28,
-   "end": 799.36,
+   "start": 798.22,
+   "end": 799.44,
    "text": "До площади Копли.",
    "lang": "ru"
   },
   {
-   "start": 801.94,
-   "end": 803.34,
+   "start": 802.62,
+   "end": 803.64,
    "text": "To Copley Square.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 806.0,
-   "end": 808.64,
+   "start": 806.8,
+   "end": 808.76,
    "text": "Идете по улице Бикон.",
    "lang": "ru"
   },
   {
-   "start": 812.08,
-   "end": 813.54,
+   "start": 812.68,
+   "end": 813.7,
    "text": "Go to Beacon Street",
    "lang": "en"
   },
   {
-   "start": 817.04,
-   "end": 817.94,
+   "start": 817.48,
+   "end": 818.18,
    "text": "Beacon Street",
    "lang": "en"
   },
   {
-   "start": 821.04,
-   "end": 823.22,
+   "start": 821.74,
+   "end": 823.24,
    "text": "Затем поверните налево.",
    "lang": "ru"
   },
   {
-   "start": 826.16,
-   "end": 827.66,
+   "start": 826.66,
+   "end": 827.82,
    "text": "Then go to the left",
    "lang": "en"
   },
   {
-   "start": 830.44,
-   "end": 832.92,
+   "start": 831.14,
+   "end": 832.98,
    "text": "Мы живем на улице Бикон.",
    "lang": "ru"
   },
   {
-   "start": 835.88,
-   "end": 837.4,
+   "start": 836.4,
+   "end": 837.56,
    "text": "We live on Beacon Street.",
    "lang": "en"
   },
   {
-   "start": 840.26,
-   "end": 845.1,
+   "start": 841.28,
+   "end": 845.18,
    "text": "Наш адрес №157 на улице Бикон.",
    "lang": "ru"
   },
   {
-   "start": 852.02,
-   "end": 856.32,
-   "text": "Наш адрес 157 Бекон-стрит.",
-   "lang": "ru"
+   "start": 853.3,
+   "end": 856.44,
+   "text": "Our address is 157 Beacon Street.",
+   "lang": "en"
   },
   {
-   "start": 864.2,
-   "end": 865.56,
+   "start": 864.48,
+   "end": 865.78,
    "text": "157",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 868.84,
-   "end": 873.16,
-   "text": "Наш адрес 157 Бекон-стрит.",
-   "lang": "ru"
+   "start": 870.14,
+   "end": 873.28,
+   "text": "Our address is 157 Beacon Street.",
+   "lang": "en"
   },
   {
-   "start": 880.56,
-   "end": 883.8,
+   "start": 881.1,
+   "end": 883.84,
    "text": "Может быть, вы слышали эту более короткую форму?",
    "lang": "ru"
   },
   {
-   "start": 884.38,
-   "end": 884.64,
+   "start": 884.48,
+   "end": 884.9,
    "text": "Listen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 885.0,
-   "end": 888.02,
+   "start": 885.58,
+   "end": 888.16,
    "text": "Our address is 157 Beacon Street.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 888.54,
-   "end": 889.56,
+   "start": 889.04,
+   "end": 889.8,
    "text": "Now ask.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 889.82,
-   "end": 892.42,
+   "start": 890.12,
+   "end": 892.54,
    "text": "Но как я доеду до улицы Биком?",
    "lang": "ru"
   },
   {
-   "start": 897.02,
-   "end": 899.16,
+   "start": 897.6,
+   "end": 899.38,
    "text": "But how do I get to Beacon Street?",
-   "lang": "ru"
-  },
-  {
-   "start": 899.16,
-   "end": 899.32,
-   "text": "Street.",
    "lang": "en"
   },
   {
-   "start": 903.52,
-   "end": 905.28,
-   "text": "Как я приезжаю на улицу Бикон?",
-   "lang": "ru"
-  },
-  {
-   "start": 905.28,
-   "end": 905.62,
-   "text": "Street.",
+   "start": 904.2,
+   "end": 905.8,
+   "text": "How do I get to Beacon Street?",
    "lang": "en"
   },
   {
-   "start": 909.62,
-   "end": 910.64,
-   "text": "Она говорит,",
-   "lang": "ru"
+   "start": 910.24,
+   "end": 910.98,
+   "text": "She says.",
+   "lang": "en"
   },
   {
-   "start": 910.82,
-   "end": 912.12,
+   "start": 911.26,
+   "end": 912.28,
    "text": "О, простите.",
    "lang": "ru"
   },
   {
-   "start": 915.4,
-   "end": 917.0,
-   "text": "О, я извиняюсь.",
-   "lang": "ru"
+   "start": 916.08,
+   "end": 917.1,
+   "text": "Oh, I'm sorry.",
+   "lang": "en"
   },
   {
-   "start": 920.28,
-   "end": 921.26,
-   "text": "Пробуйте сказать,",
-   "lang": "ru"
+   "start": 920.76,
+   "end": 921.58,
+   "text": "Try to say",
+   "lang": "en"
   },
   {
-   "start": 921.52,
-   "end": 923.9,
+   "start": 921.92,
+   "end": 923.98,
    "text": "Чтобы доехать до улицы Бикон?",
    "lang": "ru"
   },
   {
-   "start": 927.2,
-   "end": 929.06,
-   "text": "Чтобы доехать до улицы Бикон?",
-   "lang": "ru"
+   "start": 927.88,
+   "end": 929.2,
+   "text": "to get to Beacon Street.",
+   "lang": "en"
   },
   {
-   "start": 932.42,
-   "end": 934.14,
+   "start": 933.04,
+   "end": 934.36,
    "text": "To get to Beacon Street",
    "lang": "en"
   },
   {
-   "start": 937.7,
-   "end": 941.36,
-   "text": "Сначала вам нужно попасть на улицу Дартмэс.",
+   "start": 938.24,
+   "end": 940.7,
+   "text": "Сначала вам нужно попасть на улицу.",
    "lang": "ru"
   },
   {
-   "start": 945.36,
-   "end": 947.16,
+   "start": 941.04,
+   "end": 941.64,
+   "text": "Dartmouth.",
+   "lang": "en"
+  },
+  {
+   "start": 945.9,
+   "end": 947.34,
    "text": "First, take Dartmouth Street.",
    "lang": "en"
   },
   {
-   "start": 951.38,
-   "end": 952.46,
+   "start": 951.94,
+   "end": 952.64,
    "text": "Dartmouth Street",
    "lang": "en"
   },
   {
-   "start": 955.6,
-   "end": 958.58,
+   "start": 956.06,
+   "end": 958.88,
    "text": "Улица Бикон находится прямо.",
    "lang": "ru"
   },
   {
-   "start": 962.52,
-   "end": 963.94,
+   "start": 962.8,
+   "end": 964.22,
    "text": "Beacon Street is straight ahead.",
    "lang": "en"
   },
   {
-   "start": 967.28,
-   "end": 968.84,
+   "start": 968.26,
+   "end": 968.96,
    "text": "Вот карта.",
    "lang": "ru"
   },
   {
-   "start": 968.86,
-   "end": 969.94,
+   "start": 969.24,
+   "end": 970.14,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 971.22,
-   "end": 971.78,
+   "end": 971.94,
    "text": "Here's a map.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 974.54,
-   "end": 975.32,
+   "start": 975.18,
+   "end": 975.46,
    "text": "Map.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 977.22,
-   "end": 978.0,
+   "start": 977.86,
+   "end": 978.24,
    "text": "Map.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 980.24,
-   "end": 981.32,
+   "start": 980.82,
+   "end": 981.54,
    "text": "Here's a map.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 984.1,
-   "end": 984.88,
+   "start": 984.72,
+   "end": 985.2,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 985.12,
-   "end": 986.64,
+   "start": 985.5,
+   "end": 986.78,
    "text": "Вот карта Бостона.",
    "lang": "ru"
   },
   {
-   "start": 986.74,
-   "end": 987.76,
+   "start": 987.04,
+   "end": 988.02,
    "text": "Of Boston.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 992.08,
-   "end": 993.36,
+   "start": 992.3,
+   "end": 993.54,
    "text": "Here's a map of Boston.",
    "lang": "en"
   },
   {
-   "start": 1000.6,
-   "end": 1004.2,
+   "start": 997.78,
+   "end": 999.02,
+   "text": "Here's a map of Boston.",
+   "lang": "en"
+  },
+  {
+   "start": 1003.18,
+   "end": 1004.3,
    "text": "Я могу вам показать.",
    "lang": "ru"
   },
   {
-   "start": 1004.34,
-   "end": 1017.62,
-   "text": "Я могу вам показать.",
-   "lang": "ru"
+   "start": 1004.78,
+   "end": 1005.64,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 1019.8,
-   "end": 1021.06,
+   "start": 1006.84,
+   "end": 1007.68,
    "text": "I can show you.",
    "lang": "en"
   },
   {
-   "start": 1023.96,
-   "end": 1024.5,
+   "start": 1010.86,
+   "end": 1011.3,
+   "text": "Show.",
+   "lang": "en"
+  },
+  {
+   "start": 1013.94,
+   "end": 1014.4,
+   "text": "show.",
+   "lang": "en"
+  },
+  {
+   "start": 1017.04,
+   "end": 1017.62,
+   "text": "show you",
+   "lang": "en"
+  },
+  {
+   "start": 1020.28,
+   "end": 1021.14,
+   "text": "I can show you.",
+   "lang": "en"
+  },
+  {
+   "start": 1024.3,
+   "end": 1024.8,
    "text": "Say",
    "lang": "en"
   },
   {
-   "start": 1025.1,
-   "end": 1025.68,
+   "start": 1025.02,
+   "end": 1025.86,
    "text": "Показать.",
    "lang": "ru"
   },
   {
-   "start": 1028.24,
+   "start": 1028.38,
    "end": 1028.82,
-   "text": "Показать.",
+   "text": "show.",
+   "lang": "en"
+  },
+  {
+   "start": 1031.42,
+   "end": 1032.04,
+   "text": "to show",
+   "lang": "en"
+  },
+  {
+   "start": 1034.62,
+   "end": 1035.1,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1035.4,
+   "end": 1036.74,
+   "text": "Я могу показать вам...",
    "lang": "ru"
   },
   {
-   "start": 1031.28,
-   "end": 1031.86,
-   "text": "Показать.",
-   "lang": "ru"
-  },
-  {
-   "start": 1032.0,
-   "end": 1032.02,
-   "text": "Показать.",
-   "lang": "ru"
-  },
-  {
-   "start": 1034.58,
-   "end": 1036.56,
-   "text": "Я могу показать вам.",
-   "lang": "ru"
-  },
-  {
-   "start": 1039.56,
-   "end": 1040.96,
+   "start": 1040.14,
+   "end": 1041.08,
    "text": "I can show you.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1043.84,
-   "end": 1045.24,
+   "start": 1044.42,
+   "end": 1045.38,
    "text": "I can show you.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1048.1,
-   "end": 1049.28,
+   "start": 1048.64,
+   "end": 1049.4,
    "text": "На карте.",
    "lang": "ru"
   },
   {
-   "start": 1051.1,
-   "end": 1052.64,
-   "text": "On the map.",
-   "lang": "ru"
+   "start": 1050.0,
+   "end": 1050.94,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 1055.54,
-   "end": 1056.38,
+   "start": 1052.06,
+   "end": 1052.72,
    "text": "On the map.",
    "lang": "en"
   },
   {
-   "start": 1059.56,
-   "end": 1062.04,
+   "start": 1055.94,
+   "end": 1056.56,
+   "text": "On the map.",
+   "lang": "en"
+  },
+  {
+   "start": 1059.52,
+   "end": 1060.0,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1060.4,
+   "end": 1062.24,
    "text": "Вы можете показать мне улицу?",
    "lang": "ru"
   },
   {
-   "start": 1065.22,
-   "end": 1066.9,
+   "start": 1065.78,
+   "end": 1067.16,
    "text": "Can you show me the street?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1070.26,
-   "end": 1071.88,
+   "start": 1070.82,
+   "end": 1072.2,
    "text": "Can you show me the street?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1075.24,
-   "end": 1076.4,
+   "start": 1075.8,
+   "end": 1076.44,
    "text": "На карте.",
    "lang": "ru"
   },
   {
-   "start": 1079.44,
-   "end": 1080.26,
+   "start": 1079.8,
+   "end": 1080.36,
    "text": "On the map?",
    "lang": "en"
   },
   {
-   "start": 1081.9,
-   "end": 1085.88,
+   "start": 1083.7,
+   "end": 1085.96,
    "text": "Вы можете показать мне улицу на карте?",
    "lang": "ru"
   },
   {
-   "start": 1085.88,
-   "end": 1092.26,
+   "start": 1090.56,
+   "end": 1092.46,
    "text": "Can you show me the street on the map?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1096.86,
-   "end": 1098.94,
+   "start": 1097.26,
+   "end": 1099.26,
    "text": "Say that this map is pretty small.",
-   "lang": "ru"
-  },
-  {
-   "start": 1098.94,
-   "end": 1099.12,
-   "text": "all.",
    "lang": "en"
   },
   {
-   "start": 1103.22,
-   "end": 1105.08,
+   "start": 1103.64,
+   "end": 1105.44,
    "text": "This map is pretty small.",
-   "lang": "ru"
-  },
-  {
-   "start": 1105.08,
-   "end": 1105.3,
-   "text": "all.",
    "lang": "en"
   },
   {
-   "start": 1109.38,
-   "end": 1112.1,
-   "text": "She says, Раньше у нас была побольше.",
+   "start": 1109.88,
+   "end": 1110.56,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1110.84,
+   "end": 1112.32,
+   "text": "Раньше у нас была побольше.",
    "lang": "ru"
   },
   {
-   "start": 1112.56,
-   "end": 1113.8,
+   "start": 1112.98,
+   "end": 1114.1,
    "text": "Try to say this.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1117.78,
-   "end": 1119.74,
+   "start": 1118.28,
+   "end": 1119.82,
    "text": "I used to have a bigger one.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1123.48,
-   "end": 1124.6,
+   "start": 1124.04,
+   "end": 1124.8,
    "text": "A bigger one",
    "lang": "en"
   },
   {
-   "start": 1124.92,
-   "end": 1129.36,
+   "start": 1127.98,
+   "end": 1129.52,
    "text": "I used to have a bigger one.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1133.16,
-   "end": 1134.24,
+   "start": 1133.62,
+   "end": 1134.42,
    "text": "Try to ask.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1134.42,
-   "end": 1136.34,
+   "start": 1134.82,
+   "end": 1136.54,
    "text": "Как мы доедем до вашего дома?",
    "lang": "ru"
   },
   {
-   "start": 1140.1,
-   "end": 1141.8,
+   "start": 1140.58,
+   "end": 1142.14,
    "text": "How do we get to your place?",
+   "lang": "en"
+  },
+  {
+   "start": 1146.28,
+   "end": 1147.88,
+   "text": "How do we get to your place?",
+   "lang": "en"
+  },
+  {
+   "start": 1151.84,
+   "end": 1153.6,
+   "text": "Вы можете показать мне на карте?",
    "lang": "ru"
   },
   {
-   "start": 1145.76,
-   "end": 1147.54,
-   "text": "How do we get to your place?",
-   "lang": "ru"
-  },
-  {
-   "start": 1151.58,
-   "end": 1153.32,
+   "start": 1157.52,
+   "end": 1158.88,
    "text": "Can you show me on the map?",
    "lang": "en"
   },
   {
-   "start": 1162.22,
-   "end": 1167.4,
-   "text": "Вы можете показать мне на карте, где находится ваша улица?",
+   "start": 1162.66,
+   "end": 1163.52,
+   "text": "Try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1163.9,
+   "end": 1167.5,
+   "text": "Вы можете показать мне на карте, где находится ваша улица.",
    "lang": "ru"
   },
   {
-   "start": 1173.06,
-   "end": 1175.76,
+   "start": 1173.54,
+   "end": 1175.94,
    "text": "Can you show me on the map where your street is?",
    "lang": "en"
   },
   {
-   "start": 1181.26,
-   "end": 1183.16,
+   "start": 1181.72,
+   "end": 1184.14,
    "text": "Can you show me on the map where your street is?",
    "lang": "en"
   },
   {
-   "start": 1183.18,
-   "end": 1191.18,
-   "text": "Она говорит, смотрите.",
-   "lang": "ru"
+   "start": 1189.92,
+   "end": 1190.62,
+   "text": "She says.",
+   "lang": "en"
   },
   {
-   "start": 1191.78,
-   "end": 1192.6,
+   "start": 1191.06,
+   "end": 1191.7,
    "text": "Смотрите.",
    "lang": "ru"
   },
   {
-   "start": 1192.6,
-   "end": 1197.04,
+   "start": 1192.36,
+   "end": 1194.6,
    "text": "and repeat. Look. Look.",
    "lang": "en"
   },
   {
-   "start": 1198.94,
-   "end": 1204.98,
+   "start": 1196.96,
+   "end": 1197.32,
+   "text": "Look.",
+   "lang": "en"
+  },
+  {
+   "start": 1199.54,
+   "end": 1205.28,
    "text": "Показывая на карте, она говорит вам, смотрите, площадь Копли расположена здесь.",
    "lang": "ru"
   },
   {
-   "start": 1209.52,
-   "end": 1211.62,
+   "start": 1209.86,
+   "end": 1211.8,
    "text": "Look, Copley Square is here.",
    "lang": "en"
   },
   {
-   "start": 1221.66,
-   "end": 1224.52,
+   "start": 1216.34,
+   "end": 1218.28,
+   "text": "Look, Copley Square is here.",
+   "lang": "en"
+  },
+  {
+   "start": 1222.84,
+   "end": 1224.8,
    "text": "И смотрите, мы живем здесь.",
    "lang": "ru"
   },
   {
-   "start": 1228.26,
-   "end": 1230.0,
+   "start": 1228.78,
+   "end": 1230.2,
    "text": "And look, we live here.",
    "lang": "en"
   },
   {
-   "start": 1233.5,
-   "end": 1235.76,
+   "start": 1234.04,
+   "end": 1234.48,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1234.84,
+   "end": 1235.98,
    "text": "О да, я вижу.",
    "lang": "ru"
   },
   {
-   "start": 1239.4,
-   "end": 1241.0,
+   "start": 1239.84,
+   "end": 1241.12,
    "text": "Oh yes, I see it.",
    "lang": "en"
   },
   {
-   "start": 1244.18,
-   "end": 1247.42,
+   "start": 1244.8,
+   "end": 1247.64,
    "text": "Сейчас представьте, что вас зовут Педро Торрес.",
    "lang": "ru"
   },
   {
-   "start": 1247.56,
-   "end": 1253.06,
+   "start": 1247.96,
+   "end": 1253.18,
    "text": "Вы находитесь на общественном собрании, и сейчас около девяти часов вечера.",
    "lang": "ru"
   },
   {
-   "start": 1253.14,
-   "end": 1256.58,
+   "start": 1253.66,
+   "end": 1256.64,
    "text": "Вы обращаетесь к одной женщине, с которой не знакомы.",
    "lang": "ru"
   },
   {
-   "start": 1256.64,
-   "end": 1259.0,
+   "start": 1257.16,
+   "end": 1259.26,
    "text": "Как вы ее поприветствуете в этот час?",
    "lang": "ru"
   },
   {
-   "start": 1261.54,
-   "end": 1262.56,
+   "start": 1262.1,
+   "end": 1262.82,
    "text": "Good evening.",
    "lang": "en"
   },
   {
-   "start": 1264.9,
-   "end": 1265.86,
+   "start": 1265.44,
+   "end": 1266.16,
    "text": "Good evening.",
    "lang": "en"
   },
   {
-   "start": 1268.3,
-   "end": 1270.32,
+   "start": 1268.78,
+   "end": 1270.76,
    "text": "Say that your name is Pedro Torres.",
    "lang": "en"
   },
   {
-   "start": 1275.22,
-   "end": 1276.98,
+   "start": 1275.72,
+   "end": 1277.34,
    "text": "My name is Pedro Torres.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1281.18,
-   "end": 1283.86,
+   "start": 1281.66,
+   "end": 1284.24,
    "text": "Good evening, Mr. Torres. I'm Nancy Johnson.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1284.66,
-   "end": 1286.82,
+   "start": 1284.96,
+   "end": 1287.0,
    "text": "Answer her. Answer her.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1291.92,
-   "end": 1293.62,
+   "start": 1292.26,
+   "end": 1293.9,
    "text": "Pleased to meet you, Ms. Johnson.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1298.0,
-   "end": 1299.8,
+   "start": 1298.32,
+   "end": 1300.06,
    "text": "Pleased to meet you, Ms. Johnson.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1303.84,
-   "end": 1309.9,
+   "start": 1304.56,
+   "end": 1310.02,
    "text": "Вы немного поговорили, а потом спрашиваете, как долго вы будете здесь, в Бостоне?",
    "lang": "ru"
   },
   {
-   "start": 1314.62,
-   "end": 1316.9,
+   "start": 1315.16,
+   "end": 1317.22,
    "text": "How long are you staying here in Boston?",
    "lang": "en"
   },
   {
-   "start": 1321.86,
-   "end": 1322.58,
-   "text": "She said,",
+   "start": 1322.28,
+   "end": 1322.98,
+   "text": "She says,",
    "lang": "en"
   },
   {
-   "start": 1322.6,
-   "end": 1324.56,
+   "start": 1323.44,
+   "end": 1324.8,
    "text": "До следующей пятницы.",
    "lang": "ru"
   },
   {
-   "start": 1327.4,
-   "end": 1329.28,
+   "start": 1328.5,
+   "end": 1329.6,
    "text": "Until next Friday.",
    "lang": "en"
   },
   {
-   "start": 1332.88,
-   "end": 1335.78,
+   "start": 1333.28,
+   "end": 1335.86,
    "text": "Я полечу обратно в пятницу после полудня.",
    "lang": "ru"
   },
   {
-   "start": 1339.98,
-   "end": 1342.42,
+   "start": 1340.62,
+   "end": 1342.76,
    "text": "I'm flying back Friday afternoon.",
-   "lang": "ru"
-  },
-  {
-   "start": 1342.42,
-   "end": 1342.66,
-   "text": "noon.",
    "lang": "en"
   },
   {
-   "start": 1346.92,
-   "end": 1348.3,
+   "start": 1347.44,
+   "end": 1348.48,
    "text": "Перед выходными.",
    "lang": "ru"
   },
   {
-   "start": 1351.34,
-   "end": 1352.74,
+   "start": 1351.98,
+   "end": 1353.0,
    "text": "Before the weekend.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1355.84,
-   "end": 1360.46,
+   "start": 1356.62,
+   "end": 1360.56,
    "text": "Во время вашей беседы вы узнали, что она увлекается теннисом.",
    "lang": "ru"
   },
   {
-   "start": 1360.52,
-   "end": 1361.58,
+   "start": 1360.84,
+   "end": 1361.76,
    "text": "Спросите ее.",
    "lang": "ru"
   },
   {
-   "start": 1370.62,
-   "end": 1373.16,
+   "start": 1362.14,
+   "end": 1365.02,
+   "text": "В воскресенье вечером вы бы хотели поиграть в теннис?",
+   "lang": "ru"
+  },
+  {
+   "start": 1371.0,
+   "end": 1373.5,
    "text": "Sunday afternoon, would you like to play tennis?",
    "lang": "en"
   },
   {
-   "start": 1378.66,
-   "end": 1381.0,
+   "start": 1379.48,
+   "end": 1381.14,
    "text": "с моей супругой и со мной,",
    "lang": "ru"
   },
   {
-   "start": 1384.14,
-   "end": 1385.62,
+   "start": 1384.6,
+   "end": 1385.82,
    "text": "With my wife and me?",
    "lang": "en"
   },
   {
-   "start": 1387.52,
-   "end": 1390.3,
+   "start": 1389.16,
+   "end": 1390.26,
    "text": "и с одним нашим другом.",
    "lang": "ru"
   },
   {
-   "start": 1393.08,
-   "end": 1394.38,
+   "start": 1393.52,
+   "end": 1394.62,
    "text": "And a friend of ours?",
    "lang": "en"
   },
   {
-   "start": 1397.26,
-   "end": 1398.48,
+   "start": 1397.8,
+   "end": 1398.78,
    "text": "A friend of ours.",
    "lang": "en"
   },
   {
-   "start": 1401.26,
-   "end": 1404.52,
+   "start": 1402.02,
+   "end": 1404.54,
    "text": "И, может, чуть позже мы могли бы поужинать?",
    "lang": "ru"
   },
   {
-   "start": 1408.46,
-   "end": 1410.58,
+   "start": 1408.96,
+   "end": 1410.8,
    "text": "And maybe later we can have dinner",
    "lang": "en"
   },
   {
-   "start": 1414.36,
-   "end": 1415.96,
+   "start": 1415.08,
+   "end": 1416.18,
    "text": "В Паркер-хаус",
    "lang": "ru"
   },
   {
-   "start": 1418.64,
-   "end": 1420.22,
+   "start": 1419.38,
+   "end": 1420.56,
    "text": "At the Parker House",
    "lang": "en"
   },
   {
-   "start": 1420.22,
-   "end": 1424.72,
+   "start": 1423.82,
+   "end": 1425.02,
    "text": "At the Parker House",
    "lang": "en"
   },
   {
-   "start": 1426.86,
-   "end": 1430.22,
+   "start": 1428.38,
+   "end": 1430.38,
    "text": "У них очень хорошая винная карта.",
    "lang": "ru"
   },
   {
-   "start": 1434.42,
-   "end": 1436.36,
+   "start": 1434.86,
+   "end": 1436.64,
    "text": "They have a very good wine list.",
    "lang": "en"
   },
   {
-   "start": 1440.04,
-   "end": 1442.72,
-   "text": "Она принимает ваше приглашение.",
-   "lang": "ru"
-  },
-  {
-   "start": 1442.76,
-   "end": 1444.66,
+   "start": 1441.0,
+   "end": 1444.74,
    "text": "А сейчас вам нужно идти.",
    "lang": "ru"
   },
   {
-   "start": 1445.96,
-   "end": 1447.36,
+   "start": 1445.22,
+   "end": 1447.4,
    "text": "Прощайтесь с ней вечером.",
    "lang": "ru"
   },
   {
-   "start": 1450.22,
-   "end": 1450.52,
+   "start": 1450.2,
+   "end": 1450.78,
    "text": "Good night.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1452.98,
-   "end": 1454.18,
+   "start": 1453.56,
+   "end": 1454.44,
    "text": "Good night, Nancy.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1457.02,
-   "end": 1459.34,
+   "start": 1457.58,
+   "end": 1459.52,
    "text": "Good night. See you on Sunday.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1459.66,
-   "end": 1462.98,
+   "start": 1460.08,
+   "end": 1463.16,
    "text": "Сейчас другой день. Вы хотите купить марки.",
    "lang": "ru"
   },
   {
-   "start": 1463.28,
-   "end": 1465.94,
+   "start": 1463.48,
+   "end": 1466.06,
    "text": "Спросите прохожего, вы можете мне помочь?",
    "lang": "ru"
   },
   {
-   "start": 1469.0,
-   "end": 1470.22,
+   "start": 1469.52,
+   "end": 1470.38,
    "text": "Can you help me?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1473.02,
-   "end": 1475.56,
+   "start": 1473.62,
+   "end": 1475.74,
    "text": "Как я могу доехать до почты отсюда?",
    "lang": "ru"
   },
   {
-   "start": 1480.8,
-   "end": 1483.12,
+   "start": 1481.24,
+   "end": 1483.34,
    "text": "How do I get to the post office from here?",
    "lang": "en"
   },
   {
-   "start": 1488.52,
-   "end": 1490.86,
+   "start": 1488.96,
+   "end": 1491.06,
    "text": "How do I get to the post office from here?",
    "lang": "en"
   },
   {
-   "start": 1495.4,
-   "end": 1498.68,
+   "start": 1496.66,
+   "end": 1498.72,
    "text": "Вы можете показать мне на этой карте.",
    "lang": "ru"
   },
   {
-   "start": 1502.62,
-   "end": 1504.36,
+   "start": 1503.1,
+   "end": 1504.5,
    "text": "Can you show me on this map?",
    "lang": "en"
   },
   {
-   "start": 1508.32,
-   "end": 1510.0,
+   "start": 1508.76,
+   "end": 1510.18,
    "text": "Can you show me on this map?",
    "lang": "en"
   },
   {
-   "start": 1512.04,
-   "end": 1515.64,
+   "start": 1514.44,
+   "end": 1515.66,
    "text": "Где находится почта?",
    "lang": "ru"
   },
   {
-   "start": 1515.64,
-   "end": 1520.92,
+   "start": 1519.88,
+   "end": 1521.22,
    "text": "Where the post office is?",
-   "lang": "ru"
-  },
-  {
-   "start": 1520.92,
-   "end": 1521.16,
-   "text": "is?",
    "lang": "en"
   },
   {
-   "start": 1524.68,
-   "end": 1527.92,
+   "start": 1525.26,
+   "end": 1528.22,
    "text": "Can you show me on this map where the post office is?",
+   "lang": "en"
+  },
+  {
+   "start": 1535.02,
+   "end": 1535.76,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1535.94,
+   "end": 1538.38,
+   "text": "Смотрите, идите по этой улице.",
    "lang": "ru"
   },
   {
-   "start": 1534.5,
-   "end": 1538.32,
-   "text": "She says, смотрите, идите по этой улице.",
-   "lang": "ru"
-  },
-  {
-   "start": 1542.44,
-   "end": 1544.16,
+   "start": 1542.92,
+   "end": 1544.34,
    "text": "Look, take this street.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1547.96,
-   "end": 1549.04,
+   "start": 1548.94,
+   "end": 1549.38,
    "text": "Listen.",
    "lang": "en"
   },
   {
-   "start": 1549.32,
-   "end": 1550.4,
+   "start": 1550.04,
+   "end": 1550.78,
    "text": "You can't...",
    "lang": "en"
   },
   {
-   "start": 1550.5,
-   "end": 1553.38,
+   "start": 1551.46,
+   "end": 1553.42,
    "text": "Она говорит, вы не ошибетесь.",
    "lang": "ru"
   },
   {
-   "start": 1554.08,
-   "end": 1556.12,
+   "start": 1554.62,
+   "end": 1556.34,
    "text": "Сейчас давайте перейдем к чтению.",
    "lang": "ru"
   },
   {
-   "start": 1556.24,
-   "end": 1563.88,
+   "start": 1556.62,
+   "end": 1563.92,
    "text": "Если вы хотите заняться этим прямо сейчас, достаньте вашу книгу для чтения и откройте ее на странице с 30-м уроком.",
    "lang": "ru"
   },
   {
-   "start": 1564.06,
-   "end": 1566.8,
+   "start": 1564.28,
+   "end": 1566.94,
    "text": "Прочитайте упражнение номер 1 вслух.",
    "lang": "ru"
   },
   {
-   "start": 1571.12,
-   "end": 1573.94,
+   "start": 1571.94,
+   "end": 1574.24,
    "text": "The gnome wrestled with the new",
    "lang": "en"
   },
   {
-   "start": 1578.58,
-   "end": 1582.82,
+   "start": 1579.42,
+   "end": 1583.1,
    "text": "Вы помните, как произносится сочетание D-G-E?",
    "lang": "ru"
   },
   {
-   "start": 1583.28,
-   "end": 1585.34,
+   "start": 1583.68,
+   "end": 1585.58,
    "text": "Прочитайте упражнение 2.",
    "lang": "ru"
   },
   {
-   "start": 1588.4,
-   "end": 1589.9,
+   "start": 1589.08,
+   "end": 1590.28,
    "text": "You be the judge.",
    "lang": "en"
   },
   {
-   "start": 1593.24,
-   "end": 1593.92,
+   "start": 1593.66,
+   "end": 1594.3,
    "text": "Judge.",
    "lang": "en"
   },
   {
-   "start": 1596.52,
-   "end": 1599.86,
+   "start": 1597.04,
+   "end": 1599.98,
    "text": "Обратите внимание, что буква И немая.",
    "lang": "ru"
   },
   {
    "start": 1600.48,
-   "end": 1604.24,
+   "end": 1604.34,
    "text": "Она не меняет краткий гласный звук U на долгий.",
    "lang": "ru"
   },
   {
-   "start": 1605.64,
-   "end": 1608.98,
+   "start": 1604.66,
+   "end": 1609.08,
    "text": "когда буква И стоит после двух согласных.",
    "lang": "ru"
   },
   {
    "start": 1609.66,
-   "end": 1611.96,
+   "end": 1612.1,
    "text": "Помня об этом, прочитайте номер 3.",
    "lang": "ru"
   },
   {
-   "start": 1615.88,
-   "end": 1617.46,
+   "start": 1616.24,
+   "end": 1617.84,
    "text": "Rinse the dishes please.",
    "lang": "en"
   },
   {
-   "start": 1621.5,
-   "end": 1622.56,
-   "text": "4.",
-   "lang": "ru"
-  },
-  {
-   "start": 1624.68,
-   "end": 1625.68,
-   "text": "Cuatro",
+   "start": 1622.06,
+   "end": 1622.72,
+   "text": "Rinse.",
    "lang": "en"
   },
   {
-   "start": 1629.16,
-   "end": 1630.84,
+   "start": 1625.42,
+   "end": 1625.94,
+   "text": "Четыре.",
+   "lang": "ru"
+  },
+  {
+   "start": 1629.78,
+   "end": 1631.42,
    "text": "That's a big expense.",
    "lang": "en"
   },
   {
-   "start": 1634.16,
-   "end": 1641.86,
+   "start": 1635.1,
+   "end": 1642.0,
    "text": "4. В некоторых словах вместо краткого гласного звука произносится долгий гласный звук.",
    "lang": "ru"
   },
   {
-   "start": 1642.02,
-   "end": 1645.56,
+   "start": 1642.36,
+   "end": 1645.66,
    "text": "Это можно заметить в некоторых односложных словах.",
    "lang": "ru"
   },
   {
-   "start": 1645.66,
-   "end": 1650.18,
+   "start": 1646.34,
+   "end": 1650.38,
    "text": "В упражнениях с пятого по восьмое представлены некоторые из них.",
    "lang": "ru"
   },
   {
-   "start": 1650.4,
-   "end": 1651.96,
+   "start": 1650.64,
+   "end": 1652.24,
    "text": "Прочитайте номер пять.",
    "lang": "ru"
   },
   {
-   "start": 1654.96,
-   "end": 1657.0,
+   "start": 1655.9,
+   "end": 1657.26,
    "text": "How old is your daughter?",
    "lang": "en"
   },
   {
-   "start": 1660.24,
-   "end": 1661.08,
+   "start": 1660.84,
+   "end": 1661.34,
    "text": "Old",
    "lang": "en"
   },
   {
-   "start": 1663.06,
-   "end": 1664.46,
+   "start": 1664.04,
+   "end": 1664.66,
    "text": "Шесть.",
    "lang": "ru"
   },
   {
-   "start": 1667.44,
-   "end": 1669.12,
+   "start": 1668.08,
+   "end": 1669.38,
    "text": "My tea is cold.",
    "lang": "en"
   },
   {
-   "start": 1671.86,
-   "end": 1673.26,
+   "start": 1672.72,
+   "end": 1673.24,
    "text": "Семь.",
    "lang": "ru"
   },
   {
-   "start": 1676.76,
-   "end": 1678.64,
+   "start": 1677.36,
+   "end": 1678.88,
    "text": "We both like ice cream.",
    "lang": "en"
   },
   {
-   "start": 1682.7,
-   "end": 1683.34,
+   "start": 1683.12,
+   "end": 1683.44,
    "text": "Both",
    "lang": "en"
   },
   {
-   "start": 1684.58,
-   "end": 1685.98,
-   "text": "Восемь.",
+   "start": 1686.18,
+   "end": 1686.76,
+   "text": "8",
    "lang": "ru"
   },
   {
-   "start": 1685.98,
-   "end": 1692.84,
-   "text": "8. I have to go to the post office.",
+   "start": 1691.28,
+   "end": 1693.14,
+   "text": "I have to go to the post office.",
    "lang": "en"
   },
   {
-   "start": 1696.2,
-   "end": 1705.16,
+   "start": 1697.56,
+   "end": 1705.28,
    "text": "Вы уже знаете много правил и понимаете, что в английском языке существует большое количество исключений из этих правил.",
    "lang": "ru"
   },
   {
-   "start": 1705.26,
-   "end": 1712.9,
+   "start": 1705.58,
+   "end": 1713.2,
    "text": "По мере того, как будет расти ваш словарный запас, эти исключения будут причинять вам все меньше и меньше неудобств.",
    "lang": "ru"
   },
   {
-   "start": 1713.6,
-   "end": 1716.68,
+   "start": 1713.7,
+   "end": 1716.94,
    "text": "Прочитайте упражнение номер 9.",
    "lang": "ru"
   },
   {
-   "start": 1721.08,
-   "end": 1724.08,
+   "start": 1722.2,
+   "end": 1724.32,
    "text": "What time is it? It's one o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1729.46,
-   "end": 1730.14,
+   "start": 1729.64,
+   "end": 1730.24,
    "text": "Десять.",
    "lang": "ru"
   },
   {
-   "start": 1733.68,
-   "end": 1735.54,
+   "start": 1734.3,
+   "end": 1735.88,
    "text": "Two beers, please, miss.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1739.76,
-   "end": 1740.44,
+   "start": 1739.94,
+   "end": 1740.48,
    "text": "Одиннадцать.",
    "lang": "ru"
   },
   {
-   "start": 1746.3,
-   "end": 1749.42,
+   "start": 1746.9,
+   "end": 1749.7,
    "text": "Today is Tuesday. Tomorrow is Wednesday.",
-   "lang": "ru"
-  },
-  {
-   "start": 1749.42,
-   "end": 1749.58,
-   "text": "day.",
    "lang": "en"
   },
   {
-   "start": 1755.4,
-   "end": 1756.8,
+   "start": 1756.04,
+   "end": 1756.82,
    "text": "Двенадцать.",
    "lang": "ru"
   },
   {
-   "start": 1761.12,
-   "end": 1763.62,
+   "start": 1761.72,
+   "end": 1763.88,
    "text": "My younger son has a good idea.",
    "lang": "en"
   },
   {
-   "start": 1768.04,
-   "end": 1769.44,
+   "start": 1768.82,
+   "end": 1769.52,
    "text": "Тринадцать.",
    "lang": "ru"
   },
   {
-   "start": 1772.92,
-   "end": 1774.64,
+   "start": 1773.44,
+   "end": 1774.98,
    "text": "I want to buy some wine.",
    "lang": "en"
   },
   {
-   "start": 1778.08,
-   "end": 1779.48,
+   "start": 1778.72,
+   "end": 1779.54,
    "text": "Четырнадцать.",
    "lang": "ru"
   },
   {
-   "start": 1779.48,
-   "end": 1782.24,
+   "start": 1782.06,
+   "end": 1782.68,
    "text": "Goodbye.",
    "lang": "en"
   },
   {
-   "start": 1784.22,
-   "end": 1791.2,
+   "start": 1785.44,
+   "end": 1791.34,
    "text": "Это конец 30-го урока и окончание 2-го уровня обучения.",
    "lang": "ru"
   }

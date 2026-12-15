@@ -198,5 +198,174 @@
    "text": "I go,",
    "after": "а не"
   }
+ ],
+ "II_17": [
+  {
+   "start": 275.48,
+   "end": 275.94,
+   "lang": "ru",
+   "text": "Или.",
+   "before": "To travel.",
+   "after": "Traveling."
+  },
+  {
+   "start": 364.88,
+   "end": 365.32,
+   "lang": "en",
+   "text": "Not.",
+   "before": "Скажите еще раз, что погода не очень хорошая."
+  },
+  {
+   "start": 848.3,
+   "ok": true
+  },
+  {
+   "start": 1681.72,
+   "ok": true
+  },
+  {
+   "start": 1728.62,
+   "ok": true
+  }
+ ],
+ "II_12": [
+  {
+   "start": 1215.84,
+   "end": 1216.44,
+   "lang": "ru",
+   "text": "Сахар?",
+   "before": "How do you say,"
+  }
+ ],
+ "II_13": [
+  {
+   "start": 403.06,
+   "end": 403.5,
+   "lang": "en",
+   "text": "Thur.",
+   "before": "Будьте внимательны к звуку"
+  },
+  {
+   "start": 988.48,
+   "text": "Потому что моя семья живет"
+  },
+  {
+   "start": 990.1,
+   "text": "там."
+  }
+ ],
+ "II_14": [
+  {
+   "start": 1488.28,
+   "lang": "ru",
+   "text": "Конечно."
+  }
+ ],
+ "II_15": [
+  {
+   "start": 91.28,
+   "lang": "ru",
+   "text": "Привет!"
+  }
+ ],
+ "II_16": [
+  {
+   "start": 1485.92,
+   "ok": true
+  },
+  {
+   "start": 1816.08,
+   "end": 1817.24,
+   "lang": "en",
+   "text": "S. H.",
+   "before": "Произнесите последнее слово так, как будто оно начинается с"
+  },
+  {
+   "start": 1816.82,
+   "ok": true
+  }
+ ],
+ "II_18": [
+  {
+   "start": 1750.98,
+   "end": 1751.78,
+   "lang": "en",
+   "text": "OU",
+   "before": "Сочетание",
+   "after": "звучит почти так же, как AW."
+  },
+  {
+   "start": 1754.06,
+   "end": 1755.16,
+   "lang": "en",
+   "text": "AW.",
+   "before": "звучит почти так же, как"
+  }
+ ],
+ "II_19": [
+  {
+   "start": 1400.9,
+   "lang": "ru",
+   "text": "Она учится в Boston University."
+  }
+ ],
+ "II_20": [
+  {
+   "start": 774.42,
+   "lang": "ru",
+   "text": "Washington State."
+  },
+  {
+   "start": 1680.44,
+   "ok": true
+  }
+ ],
+ "II_21": [
+  {
+   "start": 429.16,
+   "end": 431.08,
+   "lang": "ru",
+   "text": "вместо doctors.",
+   "before": "of a doctor"
+  },
+  {
+   "start": 171.2,
+   "text": "Наша дочь в"
+  },
+  {
+   "start": 172.61,
+   "text": "Washington State."
+  }
+ ],
+ "II_25": [
+  {
+   "start": 1430.54,
+   "lang": "ru",
+   "text": "Можете подождать несколько минут?"
+  }
+ ],
+ "II_27": [
+  {
+   "start": 1685.32,
+   "ok": true
+  }
+ ],
+ "II_29": [
+  {
+   "start": 1729.84,
+   "lang": "ru",
+   "text": "Семь."
+  }
+ ],
+ "II_30": [
+  {
+   "start": 1622.06,
+   "text": "Rinse."
+  },
+  {
+   "start": 1625.42,
+   "lang": "ru",
+   "text": "Четыре."
+  }
  ]
 }

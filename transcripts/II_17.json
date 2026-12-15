@@ -326,8 +326,20 @@
   },
   {
    "start": 274.34,
+   "end": 275.02,
+   "text": "To travel.",
+   "lang": "en"
+  },
+  {
+   "start": 275.48,
+   "end": 275.94,
+   "text": "Или.",
+   "lang": "ru"
+  },
+  {
+   "start": 276.26,
    "end": 276.76,
-   "text": "To travel. Или. Traveling.",
+   "text": "Traveling.",
    "lang": "en"
   },
   {
@@ -428,9 +440,15 @@
   },
   {
    "start": 360.42,
-   "end": 365.32,
+   "end": 364.68,
    "text": "Скажите еще раз, что погода не очень хорошая.",
    "lang": "ru"
+  },
+  {
+   "start": 364.88,
+   "end": 365.32,
+   "text": "Not.",
+   "lang": "en"
   },
   {
    "start": 370.12,

@@ -1,823 +1,793 @@
 {
  "id": "II_17",
  "cut_start": 19.16,
- "unsure": [
-  {
-   "action": "unsure",
-   "start": 275.48,
-   "end": 275.94,
-   "lang": "en",
-   "text": "To travel. Или. Traveling."
-  },
-  {
-   "action": "unsure",
-   "start": 364.88,
-   "end": 365.32,
-   "lang": "ru",
-   "text": "Скажите еще раз, что погода не очень хорошая."
-  },
-  {
-   "action": "unsure",
-   "start": 848.3,
-   "end": 848.84,
-   "lang": "ru",
-   "text": "Раньше это было не так дорого."
-  },
-  {
-   "action": "unsure",
-   "start": 1681.72,
-   "end": 1682.02,
-   "lang": "ru",
-   "text": "3."
-  },
-  {
-   "action": "unsure",
-   "start": 1728.62,
-   "end": 1729.16,
-   "lang": "en",
-   "text": "See me."
-  }
- ],
+ "unsure": [],
  "lines": [
   {
    "start": 24.82,
    "end": 29.0,
    "ru": "17-й урок английского языка по методу доктора Пимслера.",
-   "uz": null
+   "uz": "Doktor Pimsler usuli boʻyicha ingliz tili, ikkinchi bosqich. Oʻn yettinchi dars."
   },
   {
    "start": 30.3,
    "end": 34.56,
    "ru": "Нэнси спрашивает своего коллегу о его скорой поездке в Мексику.",
-   "uz": null
+   "uz": "Nensi hamkasbidan uning yaqinda Meksikaga qiladigan safari haqida soʻraydi."
   },
   {
    "start": 63.72,
    "end": 73.42,
    "ru": "В этом разговоре вы услышали «girlfriend», что означает «любимая девушка», то есть та девушка, с которой встречается молодой человек.",
-   "uz": null
+   "uz": "Bu suhbatda siz girlfriend soʻzini eshitdingiz, u «sevgan qiz» degani, yaʼni yigit uchrashib yurgan qiz."
   },
   {
    "start": 73.7,
    "end": 76.22,
    "ru": "Вы также услышали «I hope», что означает «я надеюсь».",
-   "uz": null
+   "uz": "Siz I hope iborasini ham eshitdingiz, u «umid qilaman» degani."
   },
   {
    "start": 105.76,
    "end": 108.58,
    "ru": "Мне бы хотелось большую порцию мороженого.",
-   "uz": null
+   "uz": "Men katta bir likopcha muzqaymoq xohlardim."
   },
   {
    "start": 124.92,
    "end": 126.94,
    "ru": "Давайте сходим в кафе-сад.",
-   "uz": null
+   "uz": "Keling, bogʻ kafesiga boraylik."
   },
   {
    "start": 136.84,
    "end": 138.52,
    "ru": "Где находится кафе-сад?",
-   "uz": null
+   "uz": "Bogʻ kafesi qayerda?"
   },
   {
    "start": 147.9,
    "end": 150.0,
    "ru": "Вы знаете, где находится кафе?",
-   "uz": null
+   "uz": "Kafe qayerdaligini bilasizmi?"
   },
   {
    "start": 169.54,
    "end": 171.26,
    "ru": "Да, оно находится вон там.",
-   "uz": null
+   "uz": "Ha, u ana u yerda."
   },
   {
    "start": 179.58,
    "end": 181.7,
    "ru": "Иногда я хожу туда с моими друзьями.",
-   "uz": null
+   "uz": "Baʼzan men u yerga doʻstlarim bilan boraman."
   },
   {
    "start": 200.24,
    "end": 203.1,
    "ru": "Вы помните, как сказать «менее дорогой»?",
-   "uz": null
+   "uz": "«Kamroq qimmat» qanday aytilishini eslaysizmi?"
   },
   {
    "start": 218.48,
    "end": 221.58,
    "ru": "Сейчас вы разговариваете о поездке.",
-   "uz": null
+   "uz": "Endi siz sayohat haqida gaplashyapsiz."
   },
   {
    "start": 221.76,
    "end": 223.92,
    "ru": "Скажите, это было менее дорого?",
-   "uz": null
+   "uz": "Ayting: ilgari bu arzonroq edi."
   },
   {
    "start": 245.76,
    "end": 248.04,
    "ru": "Путешествовать обычно было дешевле.",
-   "uz": null
+   "uz": "Sayohat qilish ilgari arzonroq edi."
   },
   {
    "start": 270.7,
    "end": 274.02,
    "ru": "Обратите внимание, что путешествовать может означать",
-   "uz": null
+   "uz": "Eʼtibor bering, «sayohat qilish» quyidagicha boʻlishi mumkin:"
+  },
+  {
+   "start": 275.48,
+   "end": 275.94,
+   "ru": "Или.",
+   "uz": "Yoki."
   },
   {
    "start": 277.34,
    "end": 282.46,
    "ru": "Пока используйте traveling, когда оно стоит в начале предложения.",
-   "uz": null
+   "uz": "Hozircha traveling soʻzini gap boshida kelganda ishlating."
   },
   {
    "start": 282.72,
    "end": 285.32,
    "ru": "В других случаях говорите to travel.",
-   "uz": null
+   "uz": "Boshqa hollarda to travel deng."
   },
   {
    "start": 285.9,
    "end": 289.62,
    "ru": "Скажите, путешествовать обычно было дешевле.",
-   "uz": null
+   "uz": "Ayting: sayohat qilish ilgari arzonroq edi."
   },
   {
    "start": 303.2,
    "end": 304.64,
    "ru": "Мне нравится путешествовать.",
-   "uz": null
+   "uz": "Menga sayohat qilish yoqadi."
   },
   {
    "start": 311.66,
    "end": 314.2,
    "ru": "Но сейчас путешествия гораздо дороже.",
-   "uz": null
+   "uz": "Lekin hozir sayohat ancha qimmatroq."
   },
   {
    "start": 326.08,
    "end": 330.76,
    "ru": "Сейчас вы разговариваете со знакомой. Скажите, что погода не очень хорошая.",
-   "uz": null
+   "uz": "Endi siz tanish ayol bilan gaplashyapsiz. Ayting: havo unchalik yaxshi emas."
   },
   {
    "start": 345.94,
    "end": 347.96,
    "ru": "Обратите внимание, что можно говорить",
-   "uz": null
+   "uz": "Eʼtibor bering, shunday deyish mumkin:"
   },
   {
    "start": 350.6,
    "end": 355.0,
    "ru": "Обычно американцы говорят так, как легче всего произнести.",
-   "uz": null
+   "uz": "Odatda amerikaliklar qanday aytish oson boʻlsa, shunday gapirishadi."
   },
   {
    "start": 358.48,
    "end": 360.06,
    "ru": "Обе формы правильные.",
-   "uz": null
+   "uz": "Ikkala shakl ham toʻgʻri."
   },
   {
    "start": 360.42,
-   "end": 365.32,
+   "end": 364.68,
    "ru": "Скажите еще раз, что погода не очень хорошая.",
-   "uz": null
+   "uz": "Yana bir marta ayting: havo unchalik yaxshi emas."
   },
   {
    "start": 382.98,
    "end": 384.68,
    "ru": "Мне не нравится путешествовать.",
-   "uz": null
+   "uz": "Menga sayohat qilish yoqmaydi."
   },
   {
    "start": 392.84,
    "end": 394.22,
    "ru": "Если погода плохая.",
-   "uz": null
+   "uz": "Agar havo yomon boʻlsa."
   },
   {
    "start": 402.98,
    "end": 405.38,
    "ru": "К тому же путешествовать очень дорого.",
-   "uz": null
+   "uz": "Bundan tashqari, sayohat qilish qimmat ham."
   },
   {
    "start": 415.68,
    "end": 417.08,
    "ru": "Но на следующей неделе",
-   "uz": null
+   "uz": "Lekin kelasi hafta"
   },
   {
    "start": 424.12,
    "end": 425.36,
    "ru": "я поеду в отпуск.",
-   "uz": null
+   "uz": "men taʼtilga boryapman."
   },
   {
    "start": 434.24,
    "end": 435.66,
    "ru": "Я поеду в Мехико.",
-   "uz": null
+   "uz": "Men Mexikoga boryapman."
   },
   {
    "start": 444.78,
    "end": 446.66,
    "ru": "Там много что можно посмотреть.",
-   "uz": null
+   "uz": "U yerda koʻradigan narsa koʻp."
   },
   {
    "start": 455.08,
    "end": 458.72,
    "ru": "Как бы она спросила вас, едут ли с вами ваши дети?",
-   "uz": null
+   "uz": "U ayol sizdan bolalaringiz siz bilan borishyaptimi, deb qanday soʻraydi?"
   },
   {
    "start": 476.74,
    "end": 478.6,
    "ru": "Ваши дети едут с вами, не так ли?",
-   "uz": null
+   "uz": "Bolalaringiz siz bilan borishyapti, shunday emasmi?"
   },
   {
    "start": 500.96,
    "end": 502.64,
    "ru": "Нет, наши дети не едут с нами.",
-   "uz": null
+   "uz": "Yoʻq, bolalarimiz biz bilan borishmayapti."
   },
   {
    "start": 515.62,
    "end": 517.1,
    "ru": "Моя жена и я едем.",
-   "uz": null
+   "uz": "Xotinim va men boryapmiz."
   },
   {
    "start": 525.98,
    "end": 526.98,
    "ru": "без наших детей.",
-   "uz": null
+   "uz": "bolalarimizsiz."
   },
   {
    "start": 538.36,
    "end": 539.96,
    "ru": "У нашей дочери много работы.",
-   "uz": null
+   "uz": "Qizimizning ishi koʻp."
   },
   {
    "start": 559.68,
    "end": 562.2,
    "ru": "А нашему сыну не нравится путешествовать.",
-   "uz": null
+   "uz": "Oʻgʻlimizga esa sayohat qilish yoqmaydi."
   },
   {
    "start": 580.18,
    "end": 580.74,
    "ru": "С нами.",
-   "uz": null
+   "uz": "Biz bilan."
   },
   {
    "start": 585.9,
    "end": 587.44,
    "ru": "Он предпочитает сидеть дома.",
-   "uz": null
+   "uz": "U kishi uyda qolishni afzal koʻradi."
   },
   {
    "start": 600.26,
    "end": 601.38,
    "ru": "Своими друзьями.",
-   "uz": null
+   "uz": "Oʻz doʻstlari bilan."
   },
   {
    "start": 608.14,
    "end": 609.94,
    "ru": "Тогда они оба остаются дома?",
-   "uz": null
+   "uz": "Unda ularning ikkalasi ham uyda qolyaptimi?"
   },
   {
    "start": 623.44,
    "end": 625.52,
    "ru": "Кратко ответьте в утвердительной форме.",
-   "uz": null
+   "uz": "Qisqa qilib tasdiq shaklida javob bering."
   },
   {
    "start": 635.88,
    "end": 637.02,
    "ru": "Они остаются дома",
-   "uz": null
+   "uz": "Ular uyda qolishyapti"
   },
   {
    "start": 644.44,
    "end": 645.64,
    "ru": "со своими друзьями",
-   "uz": null
+   "uz": "oʻz doʻstlari bilan"
   },
   {
    "start": 656.22,
    "end": 657.34,
    "ru": "Мы едем без детей.",
-   "uz": null
+   "uz": "Biz bolalarimizsiz boryapmiz."
   },
   {
    "start": 666.82,
    "end": 669.62,
    "ru": "Потому что они предпочитают увидеться с друзьями.",
-   "uz": null
+   "uz": "Chunki ular doʻstlari bilan koʻrishishni afzal koʻrishadi."
   },
   {
    "start": 681.1,
    "end": 681.94,
    "ru": "Как жаль.",
-   "uz": null
+   "uz": "Qanday afsus."
   },
   {
    "start": 687.82,
    "end": 689.72,
    "ru": "Мехико очень красивый город.",
-   "uz": null
+   "uz": "Mexiko juda chiroyli shahar."
   },
   {
    "start": 700.56,
    "end": 702.42,
    "ru": "И там много чем можно заняться.",
-   "uz": null
+   "uz": "Va u yerda qiladigan narsa koʻp."
   },
   {
    "start": 712.2,
    "end": 713.66,
    "ru": "— Сколько лет вашему сыну?",
-   "uz": null
+   "uz": "Oʻgʻlingiz necha yoshda?"
   },
   {
    "start": 737.22,
    "end": 741.54,
    "ru": "Дословно, как стар ваш сын?",
-   "uz": null
+   "uz": "Soʻzma-soʻz: oʻgʻlingiz qanchalik qari?"
   },
   {
    "start": 750.9,
    "end": 752.02,
    "ru": "Ему 21.",
-   "uz": null
+   "uz": "U kishi yigirma bir yoshda."
   },
   {
    "start": 763.68,
    "end": 765.02,
    "ru": "А сколько лет вашей дочери?",
-   "uz": null
+   "uz": "Qizingiz esa necha yoshda?"
   },
   {
    "start": 778.42,
    "end": 779.66,
    "ru": "Моей дочери девятнадцать.",
-   "uz": null
+   "uz": "Qizim oʻn toʻqqiz yoshda."
   },
   {
    "start": 793.08,
    "end": 794.88,
    "ru": "Ей бы хотелось поехать с нами.",
-   "uz": null
+   "uz": "U ayol biz bilan borishni xohlardi."
   },
   {
    "start": 808.8,
    "end": 809.7,
    "ru": "Но она не может.",
-   "uz": null
+   "uz": "Lekin u ayol qila olmaydi."
   },
   {
    "start": 815.94,
    "end": 817.28,
    "ru": "Она очень много работ.",
-   "uz": null
+   "uz": "U ayolning ishi juda koʻp."
   },
   {
    "start": 825.26,
    "end": 830.38,
    "ru": "Буквально, путешествие очень дорогое.",
-   "uz": null
+   "uz": "Soʻzma-soʻz: sayohat juda qimmat."
   },
   {
    "start": 848.3,
    "end": 850.78,
    "ru": "Раньше это было не так дорого.",
-   "uz": null
+   "uz": "Ilgari bu arzonroq edi."
   },
   {
    "start": 867.54,
    "end": 869.0,
    "ru": "Тогда вы едете в Мексику.",
-   "uz": null
+   "uz": "Demak, siz Meksikaga boryapsiz."
   },
   {
    "start": 878.08,
    "end": 879.22,
    "ru": "Без ваших детей.",
-   "uz": null
+   "uz": "Bolalaringizsiz."
   },
   {
    "start": 890.24,
    "end": 891.52,
    "ru": "Вы едете без них.",
-   "uz": null
+   "uz": "Siz ularsiz boryapsiz."
   },
   {
    "start": 911.06,
    "end": 912.96,
    "ru": "Да, к сожалению.",
-   "uz": null
+   "uz": "Ha, afsuski."
   },
   {
    "start": 921.92,
    "end": 923.0,
    "ru": "Мы едем без них.",
-   "uz": null
+   "uz": "Biz ularsiz boryapmiz."
   },
   {
    "start": 930.4,
    "end": 931.26,
    "ru": "Без него.",
-   "uz": null
+   "uz": "U kishisizmi?"
   },
   {
    "start": 940.34,
    "end": 941.12,
    "ru": "и без неё.",
-   "uz": null
+   "uz": "U ayolsiz ham."
   },
   {
    "start": 952.04,
    "end": 953.2,
    "ru": "Мы едем без них.",
-   "uz": null
+   "uz": "Biz ularsiz boryapmiz."
   },
   {
    "start": 965.16,
    "end": 967.58,
    "ru": "Они остаются здесь со своими друзьями.",
-   "uz": null
+   "uz": "Ular bu yerda oʻz doʻstlari bilan qolishyapti."
   },
   {
    "start": 985.84,
    "end": 987.04,
    "ru": "Мы едем без них.",
-   "uz": null
+   "uz": "Biz ularsiz boryapmiz."
   },
   {
    "start": 996.22,
    "end": 998.52,
    "ru": "К сожалению, я не могу сейчас путешествовать.",
-   "uz": null
+   "uz": "Afsuski, men hozir sayohat qila olmayman."
   },
   {
    "start": 1012.92,
    "end": 1015.38,
    "ru": "Потому что у меня нет достаточно времени.",
-   "uz": null
+   "uz": "Chunki mening vaqtim yetarli emas."
   },
   {
    "start": 1031.58,
    "end": 1032.68,
    "ru": "И у меня нет машины.",
-   "uz": null
+   "uz": "Va mening mashinam yoʻq."
   },
   {
    "start": 1049.56,
    "end": 1051.02,
    "ru": "У меня раньше была машина.",
-   "uz": null
+   "uz": "Ilgari mening mashinam bor edi."
   },
   {
    "start": 1063.56,
    "end": 1066.14,
    "ru": "Но в данный момент у меня нет машины.",
-   "uz": null
+   "uz": "Lekin ayni paytda mening mashinam yoʻq."
   },
   {
    "start": 1077.28,
    "end": 1079.66,
    "ru": "Я собираюсь купить машину на следующей неделе.",
-   "uz": null
+   "uz": "Men kelasi hafta mashina sotib olmoqchiman."
   },
   {
    "start": 1091.64,
    "end": 1093.04,
    "ru": "У моего сына есть машина.",
-   "uz": null
+   "uz": "Oʻgʻlimning mashinasi bor."
   },
   {
    "start": 1102.16,
    "end": 1103.5,
    "ru": "— Сколько лет вашему сыну?",
-   "uz": null
+   "uz": "Oʻgʻlingiz necha yoshda?"
   },
   {
    "start": 1118.1,
    "end": 1119.26,
    "ru": "Ему двадцать пять.",
-   "uz": null
+   "uz": "U kishi yigirma besh yoshda."
   },
   {
    "start": 1131.16,
    "end": 1132.7,
    "ru": "Он сейчас живет в Нью-Йорке.",
-   "uz": null
+   "uz": "U kishi hozir Nyu-Yorkda yashaydi."
   },
   {
    "start": 1139.84,
    "end": 1141.6,
    "ru": "Раньше он жил в Сан-Франциско.",
-   "uz": null
+   "uz": "Ilgari u kishi San-Fransiskoda yashardi."
   },
   {
    "start": 1166.74,
    "end": 1168.54,
    "ru": "Он работает в IBM.",
-   "uz": null
+   "uz": "U kishi IBM kompaniyasida ishlaydi."
   },
   {
    "start": 1188.38,
    "end": 1189.36,
    "ru": "Где он работает?",
-   "uz": null
+   "uz": "U kishi qayerda ishlaydi?"
   },
   {
    "start": 1199.48,
    "end": 1200.4,
    "ru": "В IBM.",
-   "uz": null
+   "uz": "IBM kompaniyasida."
   },
   {
    "start": 1206.48,
    "end": 1208.16,
    "ru": "Раньше он работал в Apple.",
-   "uz": null
+   "uz": "Ilgari u kishi Apple kompaniyasida ishlardi."
   },
   {
    "start": 1222.78,
    "end": 1224.48,
    "ru": "Также у меня есть две дочери.",
-   "uz": null
+   "uz": "Mening ikkita qizim ham bor."
   },
   {
    "start": 1234.2,
    "end": 1235.22,
    "ru": "И сколько им лет?",
-   "uz": null
+   "uz": "Ular esa necha yoshda?"
   },
   {
    "start": 1248.64,
    "end": 1249.94,
    "ru": "Старше восемнадцать.",
-   "uz": null
+   "uz": "Kattasi oʻn sakkiz yoshda."
   },
   {
    "start": 1258.38,
    "end": 1259.72,
    "ru": "А младший 12",
-   "uz": null
+   "uz": "Kichigi esa oʻn ikki yoshda."
   },
   {
    "start": 1268.92,
    "end": 1273.44,
    "ru": "Сейчас представьте, что вы, мексиканка Мария Рамирес,",
-   "uz": null
+   "uz": "Endi tasavvur qiling, siz meksikalik ayol Mariya Ramiressiz,"
   },
   {
    "start": 1273.58,
    "end": 1279.74,
    "ru": "вы сидите рядом с американским коммерсантом на деловом обеде в одном из отелей Нью-Йорка.",
-   "uz": null
+   "uz": "Nyu-Yorkdagi mehmonxonalardan birida ishchan tushlikda amerikalik tadbirkor yonida oʻtiribsiz."
   },
   {
    "start": 1280.42,
    "end": 1282.08,
    "ru": "Как вы его поприветствуете?",
-   "uz": null
+   "uz": "U kishi bilan qanday salomlashasiz?"
   },
   {
    "start": 1306.76,
    "end": 1310.72,
    "ru": "Ответьте, что вы рады с ним познакомиться, обращаясь к нему по фамилии.",
-   "uz": null
+   "uz": "Familiyasini aytib murojaat qilib, u kishi bilan tanishganingizdan xursand ekaningizni ayting."
   },
   {
    "start": 1369.7,
    "end": 1371.46,
    "ru": "Ответьте подходящим образом.",
-   "uz": null
+   "uz": "Mos ravishda javob bering."
   },
   {
    "start": 1383.52,
    "end": 1386.38,
    "ru": "— Мой сын живет в Мексике. Скажите это за него.",
-   "uz": null
+   "uz": "Oʻgʻlim Meksikada yashaydi. Buni u kishi uchun ayting."
   },
   {
    "start": 1395.24,
    "end": 1397.12,
    "ru": "Он и его жена живут там.",
-   "uz": null
+   "uz": "U kishi va uning xotini u yerda yashaydi."
   },
   {
    "start": 1406.12,
    "end": 1407.28,
    "ru": "Со своими детьми.",
-   "uz": null
+   "uz": "Oʻz bolalari bilan."
   },
   {
    "start": 1415.08,
    "end": 1415.86,
    "ru": "с ними?",
-   "uz": null
+   "uz": "Ular bilan."
   },
   {
    "start": 1425.9,
    "end": 1427.94,
    "ru": "Я не вижу их.",
-   "uz": null
+   "uz": "Men ularni koʻrmayman."
   },
   {
    "start": 1448.92,
    "end": 1449.76,
    "ru": "Очень часто.",
-   "uz": null
+   "uz": "Juda tez-tez."
   },
   {
    "start": 1461.72,
    "end": 1464.56,
    "ru": "Моя дочь едет в Мексику на следующей неделе.",
-   "uz": null
+   "uz": "Qizim kelasi hafta Meksikaga boryapti."
   },
   {
    "start": 1487.14,
    "end": 1489.36,
    "ru": "У нее есть там очень хорошая подруга.",
-   "uz": null
+   "uz": "U ayolning u yerda juda yaxshi dugonasi bor."
   },
   {
    "start": 1499.44,
    "end": 1500.7,
    "ru": "Какая там погода сейчас?",
-   "uz": null
+   "uz": "Hozir u yerda havo qanday?"
   },
   {
    "start": 1510.12,
    "end": 1511.46,
    "ru": "Сейчас прекрасная погода.",
-   "uz": null
+   "uz": "Hozir havo goʻzal."
   },
   {
    "start": 1520.6,
    "end": 1525.2,
    "ru": "Вы продолжали разговор во время ужина, и сейчас вы пробуете десерт.",
-   "uz": null
+   "uz": "Kechki ovqat paytida suhbatni davom ettirdingiz, hozir esa desertni tatib koʻryapsiz."
   },
   {
    "start": 1537.32,
    "end": 1541.4,
    "ru": "Он кивает и спрашивает, как долго вы собираетесь пробыть в Нью-Йорке?",
-   "uz": null
+   "uz": "U kishi bosh irgʻab soʻraydi: Nyu-Yorkda qancha vaqt qolyapsiz?"
   },
   {
    "start": 1558.32,
    "end": 1559.14,
    "ru": "До субботы.",
-   "uz": null
+   "uz": "Shanbagacha."
   },
   {
    "start": 1566.0,
    "end": 1567.72,
    "ru": "Мне очень нравится Нью-Йорк.",
-   "uz": null
+   "uz": "Menga Nyu-York juda yoqadi."
   },
   {
    "start": 1584.18,
    "end": 1585.62,
    "ru": "Но раньше он был дешевле.",
-   "uz": null
+   "uz": "Lekin ilgari u arzonroq edi."
   },
   {
    "start": 1598.86,
    "end": 1599.66,
    "ru": "А ваша дочь?",
-   "uz": null
+   "uz": "Qizingiz-chi?"
   },
   {
    "start": 1606.0,
    "end": 1607.98,
    "ru": "Как долго она пребудет в Мексике?",
-   "uz": null
+   "uz": "U ayol Meksikada qancha vaqt qolyapti?"
   },
   {
    "start": 1620.16,
    "end": 1621.0,
    "ru": "Кто знает?",
-   "uz": null
+   "uz": "Kim biladi?"
   },
   {
    "start": 1630.54,
    "end": 1634.54,
    "ru": "Путешествовать очень дорого. Начните со слова путешествовать.",
-   "uz": null
+   "uz": "Sayohat qilish juda qimmat. «Sayohat qilish» soʻzidan boshlang."
   },
   {
    "start": 1652.18,
    "end": 1654.48,
    "ru": "Сейчас давайте перейдем к чтению.",
-   "uz": null
+   "uz": "Endi oʻqishga oʻtaylik."
   },
   {
    "start": 1654.92,
    "end": 1662.86,
    "ru": "Если вы хотите заняться этим прямо сейчас, достаньте свою книжку для чтения и откройте ее на странице с 17 уроком.",
-   "uz": null
+   "uz": "Agar buni hozir qilmoqchi boʻlsangiz, oʻqish kitobingizni oling va uni oʻn yettinchi dars sahifasida oching."
   },
   {
    "start": 1663.36,
    "end": 1665.64,
    "ru": "Прочитайте номер один «Слух».",
-   "uz": null
+   "uz": "Birinchi raqamni oʻqing. «Eshitish»."
   },
   {
    "start": 1674.18,
    "end": 1674.62,
    "ru": "Два.",
-   "uz": null
+   "uz": "Ikkinchi."
   },
   {
    "start": 1681.72,
    "end": 1682.02,
    "ru": "3.",
-   "uz": null
+   "uz": "Uchinchi."
   },
   {
    "start": 1690.06,
    "end": 1690.58,
    "ru": "4.",
-   "uz": null
+   "uz": "Toʻrtinchi."
   },
   {
    "start": 1709.4,
    "end": 1711.32,
    "ru": "Сейчас прочитайте номер шесть.",
-   "uz": null
+   "uz": "Endi oltinchi raqamni oʻqing."
   },
   {
    "start": 1711.64,
    "end": 1718.8,
    "ru": "Здесь и в некоторых следующих предложениях, возможно, вы знаете не все слова, но попробуйте произнести их правильно.",
-   "uz": null
+   "uz": "Bu yerda va keyingi baʼzi gaplarda hamma soʻzlarni bilmasligingiz mumkin, lekin ularni toʻgʻri talaffuz qilishga harakat qiling."
   },
   {
    "start": 1737.08,
    "end": 1741.38,
    "ru": "Здесь еще один способ написания звукосочетания A.",
-   "uz": null
+   "uz": "Mana A tovushining yana bir yozilish usuli."
   },
   {
    "start": 1741.82,
    "end": 1744.68,
    "ru": "Повторите номер восемь после диктора.",
-   "uz": null
+   "uz": "Sakkizinchi raqamni diktor ortidan takrorlang."
   },
   {
    "start": 1753.72,
    "end": 1755.82,
    "ru": "Попробуйте прочитать номер девять.",
-   "uz": null
+   "uz": "Toʻqqizinchi raqamni oʻqib koʻring."
   },
   {
    "start": 1768.0,
    "end": 1769.14,
    "ru": "Номер 10.",
-   "uz": null
+   "uz": "Oʻninchi raqam."
   },
   {
    "start": 1777.8,
    "end": 1778.48,
    "ru": "11.",
-   "uz": null
+   "uz": "Oʻn birinchi."
   },
   {
    "start": 1785.9,
    "end": 1786.98,
    "ru": "Двенадцать.",
-   "uz": null
+   "uz": "Oʻn ikkinchi."
   },
   {
    "start": 1798.48,
    "end": 1799.26,
    "ru": "Тринадцать.",
-   "uz": null
+   "uz": "Oʻn uchinchi."
   },
   {
    "start": 1808.1,
    "end": 1810.58,
    "ru": "Это конец семнадцатого урока.",
-   "uz": null
+   "uz": "Oʻn yettinchi dars tugadi."
   }
  ]
 }
