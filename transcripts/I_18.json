@@ -4,2338 +4,2441 @@
  "duration": 1786.93,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 131,
+ "repaired": true,
  "segments": [
   {
-   "start": 2.68,
-   "end": 8.44,
+   "start": 2.84,
+   "end": 8.5,
    "text": "Американский английский язык по методу доктора Пимпслера. Урок номер восемнадцать.",
    "lang": "ru"
   },
   {
    "start": 8.98,
-   "end": 10.04,
+   "end": 10.38,
    "text": "Listen to this conversation.",
    "lang": "en"
   },
   {
-   "start": 10.44,
-   "end": 12.72,
+   "start": 10.84,
+   "end": 12.98,
    "text": "Mr. and Mrs. Vasiliev are in America.",
    "lang": "en"
   },
   {
-   "start": 12.92,
-   "end": 14.46,
+   "start": 13.36,
+   "end": 14.62,
    "text": "She wants to buy a book.",
    "lang": "en"
   },
   {
-   "start": 14.62,
-   "end": 17.14,
+   "start": 14.96,
+   "end": 15.46,
+   "text": "Книгу.",
+   "lang": "ru"
+  },
+  {
+   "start": 15.8,
+   "end": 17.36,
    "text": "She wants to buy a book.",
    "lang": "en"
   },
   {
-   "start": 17.4,
-   "end": 17.92,
+   "start": 17.76,
+   "end": 18.12,
    "text": "Listen.",
    "lang": "en"
   },
   {
-   "start": 18.26,
-   "end": 18.78,
+   "start": 18.46,
+   "end": 19.2,
    "text": "Vladimir.",
    "lang": "en"
   },
   {
-   "start": 19.08,
-   "end": 20.64,
+   "start": 19.5,
+   "end": 20.9,
    "text": "Yes, what do you want?",
    "lang": "en"
   },
   {
-   "start": 20.9,
-   "end": 22.72,
+   "start": 21.18,
+   "end": 23.12,
    "text": "I'm going to buy something, Vladimir.",
    "lang": "en"
   },
   {
-   "start": 23.16,
-   "end": 24.82,
+   "start": 23.5,
+   "end": 25.12,
    "text": "Oh, what are you going to buy?",
    "lang": "en"
   },
   {
-   "start": 25.14,
-   "end": 25.66,
+   "start": 25.42,
+   "end": 25.9,
    "text": "A book.",
    "lang": "en"
   },
   {
-   "start": 25.82,
-   "end": 27.18,
+   "start": 26.16,
+   "end": 27.36,
    "text": "I'm going to buy a book.",
    "lang": "en"
   },
   {
-   "start": 27.4,
-   "end": 28.8,
+   "start": 27.74,
+   "end": 29.04,
    "text": "And how much is the book?",
    "lang": "en"
   },
   {
-   "start": 29.12,
-   "end": 30.34,
+   "start": 29.4,
+   "end": 31.0,
    "text": "It's not very expensive.",
    "lang": "en"
   },
   {
-   "start": 30.82,
-   "end": 31.66,
+   "start": 31.16,
+   "end": 32.0,
    "text": "Twenty dollars?",
    "lang": "en"
   },
   {
-   "start": 32.0,
-   "end": 32.82,
+   "start": 32.34,
+   "end": 33.16,
    "text": "Twenty dollars.",
    "lang": "en"
   },
   {
-   "start": 33.06,
-   "end": 34.26,
+   "start": 33.44,
+   "end": 34.46,
    "text": "That's not too much.",
    "lang": "en"
   },
   {
-   "start": 34.52,
-   "end": 36.12,
+   "start": 34.8,
+   "end": 36.3,
    "text": "Then please give me some money.",
    "lang": "en"
   },
   {
-   "start": 36.46,
-   "end": 36.98,
-   "text": "Okay.",
-   "lang": "en"
-  },
-  {
-   "start": 38.74,
-   "end": 39.8,
+   "start": 36.78,
+   "end": 40.08,
    "text": "Is that enough?",
    "lang": "en"
   },
   {
-   "start": 40.12,
-   "end": 41.08,
+   "start": 40.38,
+   "end": 41.38,
    "text": "Yes, that's enough.",
    "lang": "en"
   },
   {
-   "start": 41.28,
-   "end": 42.48,
+   "start": 41.58,
+   "end": 42.7,
    "text": "I have some money, too.",
    "lang": "en"
   },
   {
-   "start": 42.82,
-   "end": 43.58,
+   "start": 43.1,
+   "end": 44.04,
    "text": "Thanks, Vladimir.",
    "lang": "en"
   },
   {
-   "start": 44.0,
-   "end": 45.46,
+   "start": 44.3,
+   "end": 46.36,
    "text": "I'm going to buy the book now.",
    "lang": "en"
   },
   {
-   "start": 45.62,
-   "end": 45.98,
+   "start": 46.62,
+   "end": 47.18,
    "text": "Goodbye.",
    "lang": "en"
   },
   {
-   "start": 46.36,
-   "end": 46.8,
-   "text": "Goodbye.",
-   "lang": "en"
-  },
-  {
-   "start": 47.54,
-   "end": 48.3,
+   "start": 47.88,
+   "end": 48.56,
    "text": "Listen again.",
    "lang": "en"
   },
   {
-   "start": 49.06,
-   "end": 49.5,
+   "start": 49.18,
+   "end": 50.02,
    "text": "Vladimir!",
    "lang": "en"
   },
   {
-   "start": 50.0,
-   "end": 51.38,
+   "start": 50.34,
+   "end": 51.6,
    "text": "Yes, what do you want?",
    "lang": "en"
   },
   {
-   "start": 51.68,
-   "end": 53.56,
+   "start": 52.06,
+   "end": 53.96,
    "text": "I'm going to buy something, Vladimir.",
    "lang": "en"
   },
   {
-   "start": 54.04,
-   "end": 55.56,
+   "start": 54.36,
+   "end": 55.84,
    "text": "Oh, what are you going to buy?",
    "lang": "en"
   },
   {
-   "start": 55.84,
-   "end": 56.46,
+   "start": 56.2,
+   "end": 56.74,
    "text": "A book.",
    "lang": "en"
   },
   {
-   "start": 56.64,
-   "end": 57.98,
+   "start": 57.0,
+   "end": 58.18,
    "text": "I'm going to buy a book.",
    "lang": "en"
   },
   {
-   "start": 58.58,
-   "end": 59.68,
+   "start": 58.56,
+   "end": 59.92,
    "text": "And how much is the book?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 59.92,
-   "end": 62.42,
+   "start": 60.3,
+   "end": 62.78,
    "text": "It's not very expensive. Twenty dollars?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 62.78,
-   "end": 64.92,
+   "start": 63.04,
+   "end": 65.12,
    "text": "Twenty dollars. That's not too much.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 65.12,
-   "end": 66.7,
+   "start": 65.54,
+   "end": 66.88,
    "text": "Then please give me some money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 66.98,
-   "end": 69.96,
+   "start": 67.24,
+   "end": 70.2,
    "text": "Okay. Here's fifteen dollars. Is that enough?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 70.28,
-   "end": 72.96,
+   "start": 70.62,
+   "end": 73.2,
    "text": "Yes, that's enough. I have some money too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 73.28,
-   "end": 76.6,
+   "start": 73.68,
+   "end": 76.96,
    "text": "Thanks, Vladimir. I'm going to buy the book now. Goodbye.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 76.98,
-   "end": 77.46,
+   "start": 77.28,
+   "end": 77.86,
    "text": "Goodbye.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 78.34,
-   "end": 81.7,
+   "start": 78.52,
+   "end": 81.9,
    "text": "Помните, как будет по-английски число пятьдесят?",
    "lang": "ru"
   },
   {
-   "start": 83.54,
-   "end": 84.1,
+   "start": 83.8,
+   "end": 84.28,
    "text": "Fifty.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 85.92,
-   "end": 86.48,
+   "start": 86.18,
+   "end": 86.64,
    "text": "Fifty.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 86.48,
-   "end": 89.9,
+   "start": 88.56,
+   "end": 90.52,
    "text": "А как сказать 60?",
    "lang": "ru"
   },
   {
-   "start": 97.42,
-   "end": 98.84,
+   "start": 92.62,
+   "end": 93.26,
+   "text": "60.",
+   "lang": "en"
+  },
+  {
+   "start": 95.42,
+   "end": 96.08,
+   "text": "60.",
+   "lang": "en"
+  },
+  {
+   "start": 98.22,
+   "end": 99.1,
    "text": "Тридцать пять.",
    "lang": "ru"
   },
   {
-   "start": 100.56,
-   "end": 101.98,
-   "text": "Тридцать пять.",
-   "lang": "ru"
+   "start": 101.48,
+   "end": 102.22,
+   "text": "35",
+   "lang": "en"
   },
   {
-   "start": 107.84,
-   "end": 109.28,
+   "start": 104.6,
+   "end": 105.44,
+   "text": "35",
+   "lang": "en"
+  },
+  {
+   "start": 107.88,
+   "end": 109.52,
    "text": "Скажите двадцать пять.",
    "lang": "ru"
   },
   {
-   "start": 114.82,
-   "end": 116.5,
+   "start": 112.06,
+   "end": 112.84,
+   "text": "25.",
+   "lang": "en"
+  },
+  {
+   "start": 115.5,
+   "end": 116.56,
    "text": "Двадцать восемь.",
    "lang": "ru"
   },
   {
-   "start": 117.94,
-   "end": 119.36,
-   "text": "Двадцать восемь.",
-   "lang": "ru"
+   "start": 118.9,
+   "end": 119.5,
+   "text": "28.",
+   "lang": "en"
   },
   {
-   "start": 124.38,
-   "end": 126.56,
+   "start": 121.84,
+   "end": 122.46,
+   "text": "28.",
+   "lang": "en"
+  },
+  {
+   "start": 124.8,
+   "end": 126.68,
    "text": "Скажите, это недорого?",
    "lang": "ru"
   },
   {
-   "start": 129.16,
-   "end": 130.5,
+   "start": 129.78,
+   "end": 130.88,
    "text": "It's not expensive.",
    "lang": "en"
   },
   {
-   "start": 133.34,
-   "end": 134.68,
+   "start": 133.98,
+   "end": 135.16,
    "text": "It's not expensive.",
    "lang": "en"
   },
   {
-   "start": 137.58,
-   "end": 138.82,
+   "start": 138.02,
+   "end": 139.06,
    "text": "Возразите ему.",
    "lang": "ru"
   },
   {
-   "start": 141.98,
-   "end": 143.4,
+   "start": 142.56,
+   "end": 143.82,
    "text": "Yes, it's expensive.",
    "lang": "en"
   },
   {
-   "start": 146.7,
-   "end": 148.18,
+   "start": 147.3,
+   "end": 148.58,
    "text": "Yes, it's expensive.",
    "lang": "en"
   },
   {
-   "start": 151.5,
-   "end": 155.22,
+   "start": 152.06,
+   "end": 155.44,
    "text": "Как бы вы сказали ей, что она говорит слишком быстро?",
    "lang": "ru"
   },
   {
-   "start": 158.22,
-   "end": 159.88,
+   "start": 158.88,
+   "end": 160.28,
    "text": "You speak too fast.",
    "lang": "en"
   },
   {
-   "start": 163.56,
-   "end": 165.96,
+   "start": 163.7,
+   "end": 166.08,
    "text": "Скажите ей, что вы не понимаете.",
    "lang": "ru"
   },
   {
-   "start": 168.34,
-   "end": 169.86,
+   "start": 169.12,
+   "end": 170.26,
    "text": "I don't understand.",
    "lang": "en"
   },
   {
-   "start": 173.4,
-   "end": 175.72,
+   "start": 173.28,
+   "end": 176.0,
    "text": "Спросите, достаточно ли у меня денег?",
    "lang": "ru"
   },
   {
-   "start": 178.1,
-   "end": 180.16,
+   "start": 179.14,
+   "end": 180.36,
    "text": "Do you have enough money?",
    "lang": "en"
   },
   {
-   "start": 182.86,
-   "end": 184.52,
+   "start": 183.5,
+   "end": 184.74,
    "text": "Do you have enough money?",
    "lang": "en"
   },
   {
-   "start": 187.82,
-   "end": 189.48,
+   "start": 187.88,
+   "end": 189.74,
    "text": "Скажите, тридцать один.",
    "lang": "ru"
   },
   {
-   "start": 194.92,
-   "end": 198.88,
+   "start": 192.18,
+   "end": 192.92,
+   "text": "31",
+   "lang": "en"
+  },
+  {
+   "start": 195.36,
+   "end": 199.2,
    "text": "Сейчас скажите ей, что у вас есть сорок один доллар.",
    "lang": "ru"
   },
   {
-   "start": 202.24,
-   "end": 204.22,
+   "start": 203.24,
+   "end": 204.88,
    "text": "I have $41.",
    "lang": "en"
   },
   {
-   "start": 210.9,
-   "end": 214.1,
+   "start": 208.94,
+   "end": 209.74,
+   "text": "41",
+   "lang": "en"
+  },
+  {
+   "start": 212.02,
+   "end": 214.36,
    "text": "Как спросить, это слишком много?",
    "lang": "ru"
   },
   {
-   "start": 216.88,
-   "end": 218.36,
+   "start": 217.48,
+   "end": 218.68,
    "text": "Is that too much?",
    "lang": "en"
   },
   {
-   "start": 221.06,
-   "end": 227.28,
+   "start": 221.78,
+   "end": 222.98,
+   "text": "Is that too much?",
+   "lang": "en"
+  },
+  {
+   "start": 225.78,
+   "end": 227.86,
    "text": "Нет, но этого достаточно.",
    "lang": "ru"
   },
   {
-   "start": 230.74,
-   "end": 232.34,
+   "start": 231.26,
+   "end": 232.64,
    "text": "No, but that's enough.",
    "lang": "en"
   },
   {
-   "start": 233.52,
-   "end": 238.74,
+   "start": 236.04,
+   "end": 238.8,
    "text": "А вы помните, как сказать «это недорого»?",
    "lang": "ru"
   },
   {
-   "start": 241.48,
-   "end": 242.6,
+   "start": 241.96,
+   "end": 243.1,
    "text": "It's not expensive.",
    "lang": "en"
   },
   {
-   "start": 243.86,
-   "end": 250.8,
+   "start": 246.26,
+   "end": 250.66,
    "text": "Вы не согласны с ней. Скажите «да, это дорого».",
    "lang": "ru"
   },
   {
-   "start": 253.66,
-   "end": 255.3,
+   "start": 254.28,
+   "end": 255.76,
    "text": "Yes, it's expensive.",
    "lang": "en"
   },
   {
-   "start": 258.7,
-   "end": 260.82,
+   "start": 259.42,
+   "end": 261.34,
    "text": "Yes, it is expensive.",
    "lang": "en"
   },
   {
-   "start": 264.28,
-   "end": 268.42,
+   "start": 265.62,
+   "end": 268.68,
    "text": "Сейчас скажите, это не слишком дорого?",
    "lang": "ru"
   },
   {
-   "start": 271.98,
-   "end": 273.66,
+   "start": 272.56,
+   "end": 274.12,
    "text": "It's not too expensive.",
    "lang": "en"
   },
   {
-   "start": 277.44,
-   "end": 279.08,
+   "start": 278.02,
+   "end": 279.58,
    "text": "It's not too expensive.",
    "lang": "en"
   },
   {
-   "start": 282.62,
-   "end": 286.94,
+   "start": 283.46,
+   "end": 287.06,
    "text": "Сейчас он говорит. Здесь это дороже.",
    "lang": "ru"
   },
   {
-   "start": 288.98,
-   "end": 289.54,
+   "start": 287.62,
+   "end": 288.52,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 289.08,
+   "end": 289.76,
    "text": "Дороже.",
    "lang": "ru"
   },
   {
-   "start": 289.68,
-   "end": 291.1,
+   "start": 290.34,
+   "end": 291.6,
    "text": "More expensive.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 293.72,
-   "end": 300.28,
-   "text": "More. More. More expensive.",
-   "lang": "ru"
+   "start": 294.7,
+   "end": 295.22,
+   "text": "More",
+   "lang": "en"
   },
   {
-   "start": 303.22,
-   "end": 309.28,
+   "start": 297.3,
+   "end": 297.78,
+   "text": "More.",
+   "lang": "en"
+  },
+  {
+   "start": 299.66,
+   "end": 300.84,
+   "text": "More expensive.",
+   "lang": "en"
+  },
+  {
+   "start": 303.96,
+   "end": 309.38,
    "text": "Обратите внимание, что по-английски дороже обозначается двумя словами.",
    "lang": "ru"
   },
   {
-   "start": 310.1,
-   "end": 313.7,
+   "start": 310.0,
+   "end": 313.82,
    "text": "Более дорого. Скажите, это дороже?",
    "lang": "ru"
   },
   {
-   "start": 317.08,
-   "end": 318.0,
+   "start": 317.16,
+   "end": 318.46,
    "text": "It's more expensive.",
-   "lang": "ru"
-  },
-  {
-   "start": 318.0,
-   "end": 318.34,
-   "text": "Offensive.",
    "lang": "en"
   },
   {
-   "start": 321.46,
-   "end": 324.26,
+   "start": 321.78,
+   "end": 324.38,
    "text": "Скажите, здесь это дороже?",
    "lang": "ru"
   },
   {
-   "start": 327.48,
-   "end": 329.36,
+   "start": 328.16,
+   "end": 329.78,
    "text": "Here it's more expensive.",
    "lang": "en"
   },
   {
-   "start": 332.9,
-   "end": 334.78,
+   "start": 333.58,
+   "end": 335.18,
    "text": "Here it's more expensive.",
    "lang": "en"
   },
   {
-   "start": 338.64,
-   "end": 341.3,
+   "start": 338.94,
+   "end": 341.48,
    "text": "Спросите, достаточно ли у меня денег?",
    "lang": "ru"
   },
   {
-   "start": 344.42,
-   "end": 345.98,
+   "start": 344.96,
+   "end": 346.18,
    "text": "Do you have enough money?",
    "lang": "en"
   },
   {
-   "start": 349.16,
-   "end": 352.26,
+   "start": 349.66,
+   "end": 352.56,
    "text": "Скажите, вы говорите очень быстро.",
    "lang": "ru"
   },
   {
-   "start": 355.4,
-   "end": 357.24,
+   "start": 356.14,
+   "end": 357.64,
    "text": "You speak very fast.",
    "lang": "en"
   },
   {
-   "start": 360.26,
-   "end": 363.34,
+   "start": 361.22,
+   "end": 363.72,
    "text": "Вы говорите по-английски слишком быстро.",
    "lang": "ru"
   },
   {
-   "start": 367.34,
-   "end": 369.7,
+   "start": 368.18,
+   "end": 370.14,
    "text": "You speak English too fast.",
    "lang": "en"
   },
   {
-   "start": 373.76,
-   "end": 376.08,
+   "start": 374.62,
+   "end": 376.22,
    "text": "Здесь это дороже.",
    "lang": "ru"
   },
   {
-   "start": 379.5,
-   "end": 381.42,
+   "start": 380.24,
+   "end": 381.86,
    "text": "Here it's more expensive.",
    "lang": "en"
   },
   {
-   "start": 385.22,
-   "end": 387.26,
+   "start": 385.88,
+   "end": 387.4,
    "text": "Скажите пятьдесят.",
    "lang": "ru"
   },
   {
-   "start": 393.88,
-   "end": 395.28,
+   "start": 389.56,
+   "end": 390.0,
+   "text": "50.",
+   "lang": "en"
+  },
+  {
+   "start": 392.16,
+   "end": 392.6,
+   "text": "50.",
+   "lang": "en"
+  },
+  {
+   "start": 394.74,
+   "end": 395.56,
    "text": "Сорок пять.",
    "lang": "ru"
   },
   {
-   "start": 400.08,
-   "end": 401.0,
+   "start": 397.86,
+   "end": 398.64,
+   "text": "45",
+   "lang": "en"
+  },
+  {
+   "start": 400.94,
+   "end": 402.1,
    "text": "65",
    "lang": "ru"
   },
   {
-   "start": 404.12,
-   "end": 405.04,
+   "start": 404.94,
+   "end": 405.96,
    "text": "65",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 408.04,
-   "end": 408.96,
+   "start": 408.8,
+   "end": 409.38,
    "text": "60",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 411.02,
-   "end": 411.94,
+   "start": 411.42,
+   "end": 412.44,
    "text": "65",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 415.02,
-   "end": 417.28,
+   "start": 415.36,
+   "end": 417.6,
    "text": "Спросите, сколько это стоит?",
    "lang": "ru"
   },
   {
-   "start": 419.44,
-   "end": 421.02,
+   "start": 420.34,
+   "end": 421.08,
    "text": "How much is it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 423.8,
-   "end": 424.64,
+   "start": 423.84,
+   "end": 424.72,
    "text": "How much is it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 426.18,
-   "end": 430.36,
+   "start": 427.48,
+   "end": 430.4,
    "text": "Как ей ответить? 53 доллара.",
    "lang": "ru"
   },
   {
-   "start": 437.36,
-   "end": 439.4,
+   "start": 433.96,
+   "end": 435.24,
+   "text": "$53.",
+   "lang": "en"
+  },
+  {
+   "start": 438.56,
+   "end": 440.06,
    "text": "It's $53.",
    "lang": "en"
   },
   {
-   "start": 442.86,
-   "end": 445.84,
+   "start": 443.58,
+   "end": 446.0,
    "text": "Спросите, это слишком дорого?",
    "lang": "ru"
   },
   {
-   "start": 448.44,
-   "end": 450.72,
+   "start": 449.66,
+   "end": 451.14,
    "text": "Is that too expensive?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 454.78,
-   "end": 456.62,
+   "start": 454.82,
+   "end": 457.32,
    "text": "Сейчас скажите 62.",
    "lang": "ru"
   },
   {
-   "start": 459.26,
-   "end": 460.5,
+   "start": 460.04,
+   "end": 460.92,
    "text": "62.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 463.58,
-   "end": 466.02,
+   "start": 463.64,
+   "end": 466.24,
    "text": "Как сказать «Это не очень дорого»?",
    "lang": "ru"
   },
   {
-   "start": 468.66,
-   "end": 470.84,
+   "start": 469.74,
+   "end": 471.32,
    "text": "It's not very expensive.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 474.86,
-   "end": 479.44,
+   "start": 475.22,
+   "end": 479.58,
    "text": "Возразите ей. Скажите, да, это очень дорого.",
    "lang": "ru"
   },
   {
-   "start": 483.22,
-   "end": 485.0,
+   "start": 483.74,
+   "end": 485.48,
    "text": "Yes, it's very expensive.",
    "lang": "en"
   },
   {
-   "start": 488.82,
-   "end": 492.58,
+   "start": 489.7,
+   "end": 492.72,
    "text": "А сейчас скажите, это слишком дорого.",
    "lang": "ru"
   },
   {
-   "start": 495.3,
-   "end": 496.78,
+   "start": 495.96,
+   "end": 497.28,
    "text": "It's too expensive.",
    "lang": "en"
   },
   {
-   "start": 499.92,
-   "end": 501.4,
+   "start": 500.58,
+   "end": 501.9,
    "text": "It's too expensive.",
    "lang": "en"
   },
   {
-   "start": 505.06,
-   "end": 508.1,
+   "start": 505.2,
+   "end": 508.52,
    "text": "Представьте, что вы видите незнакомого человека.",
    "lang": "ru"
   },
   {
-   "start": 509.04,
-   "end": 510.76,
+   "start": 509.0,
+   "end": 510.98,
    "text": "Вы хотите спросить, кто это?",
    "lang": "ru"
   },
   {
-   "start": 510.76,
-   "end": 513.42,
+   "start": 511.58,
+   "end": 513.64,
    "text": "Listen and repeat. Who is that?",
    "lang": "en"
   },
   {
-   "start": 515.44,
-   "end": 515.96,
+   "start": 515.82,
+   "end": 516.16,
    "text": "Who?",
    "lang": "en"
   },
   {
-   "start": 517.46,
-   "end": 517.98,
+   "start": 517.92,
+   "end": 518.28,
    "text": "Who?",
    "lang": "en"
   },
   {
-   "start": 519.5,
-   "end": 520.44,
+   "start": 520.04,
+   "end": 520.7,
    "text": "Who is that?",
    "lang": "en"
   },
   {
-   "start": 523.06,
-   "end": 525.4,
+   "start": 523.38,
+   "end": 525.64,
    "text": "Спросите еще раз, кто это?",
    "lang": "ru"
   },
   {
-   "start": 527.66,
-   "end": 528.58,
+   "start": 528.12,
+   "end": 528.9,
    "text": "Who is that?",
    "lang": "en"
   },
   {
-   "start": 530.84,
-   "end": 532.0,
+   "start": 531.32,
+   "end": 532.36,
    "text": "Who's that?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 534.58,
-   "end": 535.34,
+   "start": 535.02,
+   "end": 535.58,
    "text": "Who's?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 537.24,
-   "end": 540.72,
+   "start": 537.6,
+   "end": 541.2,
    "text": "Обратите внимание, что выражение Who is?",
    "lang": "ru"
   },
   {
-   "start": 541.1,
-   "end": 544.08,
+   "start": 541.48,
+   "end": 544.18,
    "text": "также может употребляться в сокращенной форме.",
    "lang": "ru"
   },
   {
-   "start": 544.4,
-   "end": 548.42,
+   "start": 544.76,
+   "end": 548.72,
    "text": "Спросите меня еще раз, кто это, используя сокращение?",
    "lang": "ru"
   },
   {
-   "start": 550.28,
-   "end": 551.3,
+   "start": 550.88,
+   "end": 551.58,
    "text": "Who's that?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 553.64,
-   "end": 554.12,
+   "start": 553.74,
+   "end": 554.46,
    "text": "Who's that?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 556.1,
-   "end": 557.34,
+   "start": 556.8,
+   "end": 557.54,
    "text": "Это мой муж.",
    "lang": "ru"
   },
   {
-   "start": 557.54,
-   "end": 558.72,
+   "start": 558.08,
+   "end": 559.06,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 559.74,
-   "end": 560.4,
+   "end": 560.9,
    "text": "That's my husband.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 562.54,
-   "end": 563.94,
+   "start": 563.68,
+   "end": 564.34,
    "text": "husband",
    "lang": "en"
   },
   {
-   "start": 566.02,
-   "end": 567.42,
+   "start": 566.54,
+   "end": 567.16,
    "text": "my",
    "lang": "en"
   },
   {
-   "start": 571.14,
-   "end": 572.54,
+   "start": 569.44,
+   "end": 569.92,
+   "text": "My",
+   "lang": "en"
+  },
+  {
+   "start": 571.76,
+   "end": 572.3,
    "text": "husband",
    "lang": "en"
   },
   {
-   "start": 578.76,
-   "end": 582.34,
+   "start": 574.14,
+   "end": 574.98,
+   "text": "My husband.",
+   "lang": "en"
+  },
+  {
+   "start": 577.64,
+   "end": 578.5,
+   "text": "My husband.",
+   "lang": "en"
+  },
+  {
+   "start": 581.14,
+   "end": 582.68,
    "text": "Как сказать муж?",
    "lang": "ru"
   },
   {
-   "start": 584.04,
-   "end": 585.44,
+   "start": 584.96,
+   "end": 585.68,
    "text": "Husband",
    "lang": "en"
   },
   {
-   "start": 586.94,
-   "end": 588.34,
+   "start": 587.96,
+   "end": 588.68,
    "text": "Husband",
    "lang": "en"
   },
   {
-   "start": 588.64,
-   "end": 592.0,
+   "start": 590.76,
+   "end": 592.32,
    "text": "А как сказать мой?",
    "lang": "ru"
   },
   {
-   "start": 592.0,
-   "end": 595.92,
+   "start": 594.38,
+   "end": 594.94,
    "text": "my my",
    "lang": "en"
   },
   {
-   "start": 599.06,
-   "end": 601.04,
+   "start": 597.02,
+   "end": 597.56,
+   "text": "My",
+   "lang": "en"
+  },
+  {
+   "start": 599.64,
+   "end": 601.26,
    "text": "Спросите, кто это?",
    "lang": "ru"
   },
   {
-   "start": 603.52,
-   "end": 604.38,
+   "start": 603.94,
+   "end": 604.72,
    "text": "Who is that?",
    "lang": "en"
   },
   {
-   "start": 606.42,
-   "end": 608.0,
+   "start": 607.38,
+   "end": 608.18,
    "text": "Моя жена.",
    "lang": "ru"
   },
   {
-   "start": 608.0,
-   "end": 609.26,
+   "start": 608.64,
+   "end": 609.5,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 609.86,
-   "end": 610.74,
+   "start": 610.2,
+   "end": 611.06,
    "text": "My wife.",
    "lang": "en"
   },
   {
-   "start": 612.86,
-   "end": 613.38,
+   "start": 613.14,
+   "end": 613.72,
    "text": "Wife.",
    "lang": "en"
   },
   {
-   "start": 614.38,
-   "end": 619.14,
-   "text": "Wife. Wife. My wife.",
-   "lang": "ru"
+   "start": 615.98,
+   "end": 616.52,
+   "text": "Wife.",
+   "lang": "en"
   },
   {
-   "start": 621.68,
-   "end": 623.74,
+   "start": 618.66,
+   "end": 619.5,
+   "text": "My wife.",
+   "lang": "en"
+  },
+  {
+   "start": 622.06,
+   "end": 623.9,
    "text": "Скажите, моя жена.",
    "lang": "ru"
   },
   {
-   "start": 625.66,
-   "end": 629.8,
-   "text": "My wife. My.",
-   "lang": "ru"
+   "start": 626.4,
+   "end": 627.2,
+   "text": "My wife.",
+   "lang": "en"
   },
   {
-   "start": 631.86,
-   "end": 633.66,
+   "start": 629.68,
+   "end": 630.16,
+   "text": "My",
+   "lang": "en"
+  },
+  {
+   "start": 632.34,
+   "end": 633.96,
    "text": "Скажите, мой муж.",
    "lang": "ru"
   },
   {
-   "start": 636.02,
-   "end": 637.3,
+   "start": 636.8,
+   "end": 637.64,
    "text": "My husband.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 640.2,
-   "end": 642.36,
+   "start": 640.48,
+   "end": 642.52,
    "text": "Скажите, это моя жена.",
    "lang": "ru"
   },
   {
-   "start": 645.42,
-   "end": 646.56,
+   "start": 645.76,
+   "end": 646.82,
    "text": "That's my wife.",
    "lang": "en"
   },
   {
-   "start": 649.74,
-   "end": 650.88,
+   "start": 650.06,
+   "end": 651.2,
    "text": "That's my wife.",
    "lang": "en"
   },
   {
-   "start": 654.04,
-   "end": 658.22,
+   "start": 654.44,
+   "end": 658.34,
    "text": "Попробуйте сказать, моя жена хотела бы что-нибудь выпить.",
    "lang": "ru"
   },
   {
-   "start": 662.86,
-   "end": 665.36,
+   "start": 663.4,
+   "end": 665.54,
    "text": "My wife would like to have something to drink.",
    "lang": "en"
   },
   {
-   "start": 670.04,
-   "end": 672.64,
+   "start": 670.58,
+   "end": 672.88,
    "text": "My wife would like to have something to drink.",
    "lang": "en"
   },
   {
-   "start": 677.88,
-   "end": 680.6,
+   "start": 677.92,
+   "end": 680.7,
    "text": "Скажите, я хотел бы что-нибудь выпить.",
    "lang": "ru"
   },
   {
-   "start": 684.84,
-   "end": 686.7,
+   "start": 685.18,
+   "end": 686.94,
    "text": "I'd like to have something to drink.",
    "lang": "en"
   },
   {
-   "start": 691.02,
-   "end": 691.88,
+   "start": 691.44,
+   "end": 692.14,
    "text": "I'd like.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 694.04,
-   "end": 695.94,
+   "start": 694.5,
+   "end": 696.18,
    "text": "I'd like to have something to drink.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 700.78,
-   "end": 704.1,
+   "start": 700.82,
+   "end": 704.2,
    "text": "Скажите, мой муж хотел бы что-нибудь выпить.",
    "lang": "ru"
   },
   {
-   "start": 709.52,
-   "end": 712.0,
+   "start": 709.98,
+   "end": 712.24,
    "text": "My husband would like to have something to drink.",
    "lang": "en"
   },
   {
-   "start": 716.94,
-   "end": 721.64,
+   "start": 718.0,
+   "end": 721.82,
    "text": "А как сказать, мой муж хотел бы выпить немного вина?",
    "lang": "ru"
   },
   {
-   "start": 726.56,
-   "end": 728.82,
+   "start": 727.0,
+   "end": 729.08,
    "text": "My husband would like to have some wine.",
    "lang": "en"
   },
   {
-   "start": 741.06,
-   "end": 744.92,
+   "start": 734.26,
+   "end": 736.38,
+   "text": "My husband would like to have some wine.",
+   "lang": "en"
+  },
+  {
+   "start": 741.56,
+   "end": 745.08,
    "text": "Вы помните, что по-английски так принято говорить о том,",
    "lang": "ru"
   },
   {
-   "start": 744.98,
-   "end": 747.5,
+   "start": 745.32,
+   "end": 747.64,
    "text": "что вы хотели бы выпить что-то конкретное?",
    "lang": "ru"
   },
   {
-   "start": 747.9,
-   "end": 751.38,
+   "start": 748.14,
+   "end": 751.58,
    "text": "Скажите еще раз, что ваш муж хотел бы выпить вина.",
    "lang": "ru"
   },
   {
-   "start": 756.38,
-   "end": 758.62,
+   "start": 756.82,
+   "end": 758.94,
    "text": "My husband would like to have some wine.",
    "lang": "en"
   },
   {
-   "start": 763.82,
-   "end": 766.28,
+   "start": 764.2,
+   "end": 766.52,
    "text": "Мой муж хотел бы выпить немного воды.",
    "lang": "ru"
   },
   {
-   "start": 766.62,
-   "end": 767.7,
+   "start": 767.04,
+   "end": 767.96,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 768.42,
-   "end": 770.66,
+   "start": 768.88,
+   "end": 770.84,
    "text": "My husband would like to have some water.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 775.62,
-   "end": 776.18,
+   "start": 775.94,
+   "end": 776.38,
    "text": "Water",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 777.54,
-   "end": 778.1,
-   "text": "Water",
-   "lang": "ru"
+   "start": 778.26,
+   "end": 778.68,
+   "text": "water Here's what happens next... Here's what happens next...",
+   "lang": "en"
   },
   {
-   "start": 780.02,
-   "end": 781.0,
+   "start": 780.5,
+   "end": 781.26,
    "text": "Some water",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 783.32,
-   "end": 785.14,
+   "start": 783.66,
+   "end": 785.26,
    "text": "Скажите, вода.",
    "lang": "ru"
   },
   {
-   "start": 785.14,
-   "end": 787.18,
+   "start": 787.14,
+   "end": 787.58,
+   "text": "water Here's what happens next... Here's what happens next...",
+   "lang": "en"
+  },
+  {
+   "start": 789.46,
+   "end": 789.88,
    "text": "water",
    "lang": "en"
   },
   {
-   "start": 787.18,
-   "end": 789.6,
-   "text": "water",
-   "lang": "en"
-  },
-  {
-   "start": 790.92,
-   "end": 795.2,
+   "start": 791.72,
+   "end": 795.36,
    "text": "Сейчас скажите, я хотела бы выпить немного воды.",
    "lang": "ru"
   },
   {
-   "start": 798.76,
-   "end": 800.3,
+   "start": 799.08,
+   "end": 800.52,
    "text": "I'd like to have some water.",
    "lang": "en"
   },
   {
-   "start": 803.82,
-   "end": 807.4,
+   "start": 804.22,
+   "end": 807.6,
    "text": "Скажите, моя жена хотела бы выпить немного воды.",
    "lang": "ru"
   },
   {
-   "start": 811.82,
-   "end": 814.08,
+   "start": 812.38,
+   "end": 814.3,
    "text": "My wife would like to have some water.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 818.54,
-   "end": 820.6,
+   "start": 819.06,
+   "end": 820.7,
    "text": "Я хотел бы выпить кофе.",
    "lang": "ru"
   },
   {
-   "start": 820.76,
-   "end": 821.86,
+   "start": 821.22,
+   "end": 822.1,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 822.22,
-   "end": 824.02,
+   "start": 822.7,
+   "end": 824.24,
    "text": "I'd like to have some coffee.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 827.64,
-   "end": 828.22,
+   "start": 827.94,
+   "end": 828.46,
    "text": "Coffee.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 830.08,
-   "end": 830.66,
+   "start": 830.5,
+   "end": 831.0,
    "text": "Coffee.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 832.5,
-   "end": 833.62,
+   "start": 832.96,
+   "end": 833.86,
    "text": "Some coffee.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 836.14,
-   "end": 837.36,
+   "start": 836.34,
+   "end": 837.54,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 837.5,
-   "end": 839.36,
+   "start": 837.96,
+   "end": 839.54,
    "text": "Я хотел бы выпить кофе.",
    "lang": "ru"
   },
   {
-   "start": 839.36,
-   "end": 844.08,
+   "start": 840.08,
+   "end": 843.94,
    "text": "По-английски дословно вы должны говорить «немного кофе».",
    "lang": "ru"
   },
   {
-   "start": 847.64,
-   "end": 849.28,
+   "start": 847.92,
+   "end": 849.54,
    "text": "I'd like to have some coffee.",
    "lang": "en"
   },
   {
-   "start": 853.22,
-   "end": 856.22,
+   "start": 853.5,
+   "end": 856.44,
    "text": "Скажите, мой муж хотел бы выпить кофе.",
    "lang": "ru"
   },
   {
-   "start": 860.96,
-   "end": 863.32,
+   "start": 861.4,
+   "end": 863.5,
    "text": "My husband would like to have some coffee.",
    "lang": "en"
   },
   {
-   "start": 874.98,
-   "end": 877.6,
+   "start": 868.48,
+   "end": 870.66,
+   "text": "My husband would like to have some coffee.",
+   "lang": "en"
+  },
+  {
+   "start": 875.62,
+   "end": 877.86,
    "text": "Но я хотела бы выпить немного воды.",
    "lang": "ru"
   },
   {
-   "start": 877.6,
-   "end": 883.78,
+   "start": 882.24,
+   "end": 883.98,
    "text": "be. But I'd like to have some water.",
    "lang": "en"
   },
   {
-   "start": 887.78,
-   "end": 889.14,
+   "start": 888.36,
+   "end": 889.32,
    "text": "Ваша жена.",
    "lang": "ru"
   },
   {
-   "start": 889.26,
-   "end": 890.3,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 889.68,
+   "end": 890.6,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 890.3,
-   "end": 891.72,
+   "start": 891.28,
+   "end": 892.1,
    "text": "Your wife.",
    "lang": "en"
   },
   {
-   "start": 894.66,
-   "end": 894.82,
+   "start": 894.6,
+   "end": 895.06,
    "text": "Your.",
    "lang": "en"
   },
   {
-   "start": 896.8,
-   "end": 897.16,
+   "start": 897.04,
+   "end": 897.5,
    "text": "Your.",
    "lang": "en"
   },
   {
-   "start": 899.36,
-   "end": 899.96,
+   "start": 899.48,
+   "end": 900.26,
    "text": "Your wife.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 902.38,
-   "end": 904.62,
+   "start": 902.7,
+   "end": 905.0,
    "text": "Скажите, ваша жена здесь?",
    "lang": "ru"
   },
   {
-   "start": 907.34,
-   "end": 909.0,
+   "start": 908.14,
+   "end": 909.22,
    "text": "Your wife is here.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 912.32,
-   "end": 915.0,
+   "start": 912.36,
+   "end": 915.14,
    "text": "Вы помните, как сказать «вы русский»?",
    "lang": "ru"
   },
   {
-   "start": 917.08,
-   "end": 918.38,
+   "start": 917.8,
+   "end": 918.66,
    "text": "Your Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 921.34,
-   "end": 921.54,
+   "start": 921.4,
+   "end": 921.84,
    "text": "Your.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 923.46,
-   "end": 929.82,
+   "start": 923.8,
+   "end": 930.16,
    "text": "Английское слово ваш по звучанию почти не отличается от сокращенной формы you are.",
    "lang": "ru"
   },
   {
-   "start": 930.7,
-   "end": 931.52,
+   "start": 930.6,
+   "end": 931.74,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 932.3,
-   "end": 932.94,
+   "start": 932.22,
+   "end": 933.12,
    "text": "Ваша жена.",
    "lang": "ru"
   },
   {
-   "start": 934.78,
-   "end": 935.9,
+   "start": 935.4,
+   "end": 936.26,
    "text": "Your wife.",
    "lang": "en"
   },
   {
-   "start": 937.98,
-   "end": 939.02,
+   "start": 938.54,
+   "end": 939.42,
    "text": "Your wife.",
    "lang": "en"
   },
   {
-   "start": 940.96,
-   "end": 942.64,
+   "start": 941.72,
+   "end": 942.86,
    "text": "Сейчас скажите.",
    "lang": "ru"
   },
   {
-   "start": 942.64,
-   "end": 943.9,
+   "start": 943.16,
+   "end": 944.32,
    "text": "Ваш муж здесь.",
    "lang": "ru"
   },
   {
-   "start": 943.9,
-   "end": 944.08,
-   "text": "Peace.",
-   "lang": "en"
-  },
-  {
-   "start": 946.94,
-   "end": 948.78,
+   "start": 947.72,
+   "end": 949.02,
    "text": "Your husband is here.",
-   "lang": "ru"
-  },
-  {
-   "start": 948.78,
-   "end": 948.88,
-   "text": "here.",
    "lang": "en"
   },
   {
-   "start": 951.92,
-   "end": 954.24,
+   "start": 952.44,
+   "end": 954.46,
    "text": "Спросите, где мой муж?",
    "lang": "ru"
   },
   {
-   "start": 957.1,
-   "end": 958.42,
+   "start": 957.64,
+   "end": 958.74,
    "text": "Where is my husband?",
    "lang": "en"
   },
   {
-   "start": 961.66,
-   "end": 962.74,
+   "start": 961.9,
+   "end": 963.1,
    "text": "Where's my husband?",
    "lang": "en"
   },
   {
-   "start": 966.16,
-   "end": 966.8,
+   "start": 966.26,
+   "end": 966.9,
    "text": "Where's?",
    "lang": "en"
   },
   {
-   "start": 968.32,
-   "end": 974.64,
+   "start": 969.06,
+   "end": 975.02,
    "text": "Обратите внимание на сокращение, образованное из where и is.",
    "lang": "ru"
   },
   {
-   "start": 975.06,
-   "end": 979.38,
+   "start": 975.62,
+   "end": 979.6,
    "text": "Используя это сокращение, спросите, где моя жена?",
    "lang": "ru"
   },
   {
-   "start": 981.74,
-   "end": 983.14,
-   "text": "Where is my wife?",
-   "lang": "ru"
-  },
-  {
-   "start": 985.66,
-   "end": 986.92,
+   "start": 982.4,
+   "end": 983.34,
    "text": "Where is my wife?",
    "lang": "en"
   },
   {
-   "start": 990.3,
-   "end": 992.44,
+   "start": 986.14,
+   "end": 987.2,
+   "text": "Where is my wife?",
+   "lang": "en"
+  },
+  {
+   "start": 990.04,
+   "end": 992.74,
    "text": "Скажите, ваша жена не здесь.",
    "lang": "ru"
   },
   {
-   "start": 992.44,
-   "end": 992.66,
-   "text": "Peace.",
+   "start": 996.08,
+   "end": 997.52,
+   "text": "Your wife is not here.",
    "lang": "en"
   },
   {
-   "start": 995.46,
-   "end": 997.34,
-   "text": "Your wife is not here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1000.34,
-   "end": 1001.28,
+   "start": 1000.86,
+   "end": 1001.6,
    "text": "Is not.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1001.58,
-   "end": 1005.02,
+   "start": 1001.94,
+   "end": 1005.12,
    "text": "Обычно тоже употребляется в сокращенном варианте.",
    "lang": "ru"
   },
   {
-   "start": 1005.12,
-   "end": 1006.3,
+   "start": 1005.66,
+   "end": 1006.56,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1007.2,
-   "end": 1007.88,
+   "start": 1007.36,
+   "end": 1008.0,
    "text": "Isn't.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1009.84,
-   "end": 1010.52,
+   "start": 1010.02,
+   "end": 1010.62,
    "text": "Isn't.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1010.52,
-   "end": 1013.22,
+   "start": 1012.68,
+   "end": 1013.3,
    "text": "isn't",
    "lang": "en"
   },
   {
-   "start": 1015.0,
-   "end": 1018.42,
+   "start": 1015.38,
+   "end": 1018.64,
    "text": "Сейчас попробуйте сказать, используя сокращение.",
    "lang": "ru"
   },
   {
-   "start": 1018.84,
-   "end": 1020.32,
+   "start": 1019.32,
+   "end": 1020.58,
    "text": "Ваша жена не здесь.",
    "lang": "ru"
   },
   {
-   "start": 1023.58,
-   "end": 1025.28,
+   "start": 1024.24,
+   "end": 1025.52,
    "text": "Your wife isn't here.",
    "lang": "en"
   },
   {
-   "start": 1028.54,
-   "end": 1030.34,
+   "start": 1029.18,
+   "end": 1030.64,
    "text": "Your wife isn't here.",
    "lang": "en"
   },
   {
-   "start": 1034.16,
-   "end": 1036.22,
+   "start": 1034.3,
+   "end": 1036.52,
    "text": "Скажите, ваш муж не здесь.",
    "lang": "ru"
   },
   {
-   "start": 1039.84,
-   "end": 1041.76,
+   "start": 1040.52,
+   "end": 1042.0,
    "text": "Your husband isn't here.",
    "lang": "en"
   },
   {
-   "start": 1045.66,
-   "end": 1048.68,
+   "start": 1046.02,
+   "end": 1048.74,
    "text": "Скажите, моя жена хотела бы кофе.",
    "lang": "ru"
   },
   {
-   "start": 1052.66,
-   "end": 1054.52,
+   "start": 1053.06,
+   "end": 1054.76,
    "text": "My wife would like some coffee.",
    "lang": "en"
   },
   {
-   "start": 1058.48,
-   "end": 1061.2,
+   "start": 1059.08,
+   "end": 1061.46,
    "text": "Мой муж хотел бы выпить немного воды.",
    "lang": "ru"
   },
   {
-   "start": 1065.9,
-   "end": 1068.34,
+   "start": 1066.44,
+   "end": 1068.54,
    "text": "My husband would like to have some water.",
    "lang": "en"
   },
   {
-   "start": 1073.36,
-   "end": 1075.58,
+   "start": 1073.52,
+   "end": 1075.74,
    "text": "Спросите, у вас есть вино?",
    "lang": "ru"
   },
   {
-   "start": 1078.98,
-   "end": 1080.44,
+   "start": 1079.5,
+   "end": 1080.78,
    "text": "Do you have any wine?",
    "lang": "en"
   },
   {
-   "start": 1083.98,
-   "end": 1084.66,
+   "start": 1084.52,
+   "end": 1084.9,
    "text": "Any.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1086.22,
-   "end": 1087.96,
+   "start": 1086.9,
+   "end": 1088.2,
    "text": "Do you have any wine?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1091.46,
-   "end": 1093.54,
+   "start": 1091.74,
+   "end": 1093.76,
    "text": "Коротко ответьте, что нет.",
    "lang": "ru"
   },
   {
-   "start": 1096.02,
-   "end": 1097.44,
+   "start": 1096.58,
+   "end": 1097.52,
    "text": "No, I don't.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1099.74,
-   "end": 1101.36,
+   "start": 1100.32,
+   "end": 1101.46,
    "text": "No, ma'am, I don't.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1104.1,
-   "end": 1107.52,
+   "start": 1104.74,
+   "end": 1107.7,
    "text": "Как сказать, простите, у меня нет вина?",
    "lang": "ru"
   },
   {
-   "start": 1112.32,
-   "end": 1114.96,
+   "start": 1112.96,
+   "end": 1115.24,
    "text": "I'm sorry, I don't have any wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1119.88,
-   "end": 1121.8,
+   "start": 1120.5,
+   "end": 1121.92,
    "text": "Здесь вино дороже.",
    "lang": "ru"
   },
   {
-   "start": 1125.48,
-   "end": 1127.72,
+   "start": 1126.2,
+   "end": 1128.06,
    "text": "Here wine is more expensive.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1131.58,
-   "end": 1133.92,
+   "start": 1132.36,
+   "end": 1134.28,
    "text": "Here wine is more expensive.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1137.48,
-   "end": 1143.12,
+   "start": 1138.54,
+   "end": 1143.36,
    "text": "Сейчас спросите, кто это? Не забудьте использовать сокращение.",
    "lang": "ru"
   },
   {
-   "start": 1145.54,
-   "end": 1146.42,
+   "start": 1146.0,
+   "end": 1146.76,
    "text": "Who's that?",
    "lang": "en"
   },
   {
-   "start": 1148.84,
-   "end": 1149.52,
+   "start": 1149.4,
+   "end": 1149.76,
    "text": "Who?",
    "lang": "en"
   },
   {
-   "start": 1151.16,
-   "end": 1152.02,
+   "start": 1151.6,
+   "end": 1152.4,
    "text": "Who's that?",
    "lang": "en"
   },
   {
-   "start": 1154.3,
-   "end": 1157.1,
+   "start": 1155.1,
+   "end": 1157.34,
    "text": "Попробуйте спросить, кто там?",
    "lang": "ru"
   },
   {
-   "start": 1160.0,
-   "end": 1161.12,
+   "start": 1160.36,
+   "end": 1161.44,
    "text": "Who's over there?",
    "lang": "en"
   },
   {
-   "start": 1164.12,
-   "end": 1165.26,
+   "start": 1164.44,
+   "end": 1165.56,
    "text": "Who's over there?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1168.54,
-   "end": 1170.38,
+   "start": 1168.56,
+   "end": 1170.6,
    "text": "Скажите, это моя жена.",
    "lang": "ru"
   },
   {
-   "start": 1172.98,
-   "end": 1174.12,
+   "start": 1173.3,
+   "end": 1174.32,
    "text": "That's my wife.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1177.02,
-   "end": 1177.58,
+   "start": 1177.04,
+   "end": 1177.68,
    "text": "That's.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1179.6,
-   "end": 1180.68,
+   "start": 1179.9,
+   "end": 1180.88,
    "text": "That's my wife.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1183.5,
-   "end": 1185.48,
+   "start": 1183.96,
+   "end": 1185.72,
    "text": "Что хочет делать ваша жена?",
    "lang": "ru"
   },
   {
-   "start": 1185.88,
-   "end": 1186.44,
+   "start": 1186.28,
+   "end": 1186.68,
    "text": "Listen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1187.08,
-   "end": 1188.92,
+   "start": 1187.6,
+   "end": 1189.16,
    "text": "What does your wife want to do?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1189.66,
-   "end": 1190.78,
+   "start": 1190.06,
+   "end": 1191.06,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1191.26,
-   "end": 1193.22,
+   "start": 1191.78,
+   "end": 1193.48,
    "text": "What does your wife want to do?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1197.14,
-   "end": 1197.88,
+   "start": 1197.74,
+   "end": 1198.28,
    "text": "Does.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1199.72,
-   "end": 1200.46,
-   "text": "Does.",
-   "lang": "ru"
+   "start": 1200.38,
+   "end": 1200.92,
+   "text": "does",
+   "lang": "en"
   },
   {
-   "start": 1202.32,
-   "end": 1204.46,
+   "start": 1203.04,
+   "end": 1204.66,
    "text": "What does your wife want to do?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1208.4,
-   "end": 1216.32,
+   "start": 1208.74,
+   "end": 1216.76,
    "text": "Говоря о другом человеке, вместо вопросительного слова do вы должны использовать слово does.",
    "lang": "ru"
   },
   {
-   "start": 1216.84,
-   "end": 1218.24,
+   "start": 1217.16,
+   "end": 1218.38,
    "text": "Спросите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 1218.84,
-   "end": 1220.3,
+   "start": 1218.9,
+   "end": 1220.54,
    "text": "Что хочет делать ваша жена?",
    "lang": "ru"
   },
   {
-   "start": 1221.1,
-   "end": 1222.64,
+   "start": 1221.08,
+   "end": 1222.96,
    "text": "Не забудьте о порядке слов.",
    "lang": "ru"
   },
   {
-   "start": 1222.64,
-   "end": 1222.8,
-   "text": "love.",
+   "start": 1226.9,
+   "end": 1228.4,
+   "text": "What does your wife want to do?",
    "lang": "en"
   },
   {
-   "start": 1226.06,
-   "end": 1228.18,
-   "text": "What does your wife want to do?",
-   "lang": "ru"
-  },
-  {
-   "start": 1231.7,
-   "end": 1232.54,
+   "start": 1232.34,
+   "end": 1232.86,
    "text": "Does.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1234.64,
-   "end": 1237.72,
+   "start": 1234.94,
+   "end": 1237.54,
    "text": "Скажите, моя жена хотела бы...",
    "lang": "ru"
   },
   {
-   "start": 1240.28,
-   "end": 1242.4,
+   "start": 1240.96,
+   "end": 1242.22,
    "text": "My wife would like...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1245.42,
-   "end": 1248.96,
+   "start": 1245.64,
+   "end": 1249.16,
    "text": "Скажите, моя жена хотела бы что-нибудь поесть.",
    "lang": "ru"
   },
   {
-   "start": 1253.92,
-   "end": 1255.88,
-   "text": "My wife would like to have something to eat.",
-   "lang": "ru"
-  },
-  {
-   "start": 1260.48,
-   "end": 1262.84,
+   "start": 1254.04,
+   "end": 1256.04,
    "text": "My wife would like to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 1268.02,
-   "end": 1269.02,
+   "start": 1260.92,
+   "end": 1263.0,
+   "text": "My wife would like to have something to eat.",
+   "lang": "en"
+  },
+  {
+   "start": 1267.98,
+   "end": 1269.08,
    "text": "Попробуйте спросить.",
    "lang": "ru"
   },
   {
-   "start": 1269.3,
-   "end": 1271.5,
+   "start": 1269.6,
+   "end": 1271.66,
    "text": "Ваша жена хочет что-нибудь выпить?",
    "lang": "ru"
   },
   {
-   "start": 1276.62,
-   "end": 1279.02,
+   "start": 1277.12,
+   "end": 1279.24,
    "text": "Does your wife want to have something to drink?",
-   "lang": "ru"
-  },
-  {
-   "start": 1279.02,
-   "end": 1279.34,
-   "text": "Thank you.",
    "lang": "en"
   },
   {
-   "start": 1284.36,
-   "end": 1289.18,
-   "text": "Does your wife want to have something to drink?",
-   "lang": "ru"
+   "start": 1284.72,
+   "end": 1285.26,
+   "text": "does",
+   "lang": "en"
   },
   {
-   "start": 1294.52,
-   "end": 1297.72,
+   "start": 1287.14,
+   "end": 1289.36,
+   "text": "Does your wife want to have something to drink?",
+   "lang": "en"
+  },
+  {
+   "start": 1294.82,
+   "end": 1297.86,
    "text": "Сейчас спросите. Вы хотите что-нибудь выпить?",
    "lang": "ru"
   },
   {
-   "start": 1301.82,
-   "end": 1304.02,
+   "start": 1302.4,
+   "end": 1304.22,
    "text": "Do you want to have something to drink?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1308.56,
-   "end": 1312.26,
+   "start": 1308.78,
+   "end": 1312.76,
    "text": "Слушайте и повторяйте эти два вопросительных слова вместе.",
    "lang": "ru"
   },
   {
-   "start": 1312.26,
-   "end": 1314.44,
+   "start": 1313.5,
+   "end": 1313.96,
    "text": "Do, does.",
    "lang": "en"
   },
   {
-   "start": 1317.78,
-   "end": 1319.4,
+   "start": 1314.32,
+   "end": 1314.88,
+   "text": "does standard",
+   "lang": "en"
+  },
+  {
+   "start": 1318.3,
+   "end": 1319.72,
    "text": "Do – does",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1322.44,
-   "end": 1324.12,
+   "start": 1323.16,
+   "end": 1324.56,
    "text": "Do, does.",
    "lang": "en"
   },
   {
-   "start": 1327.88,
-   "end": 1331.66,
+   "start": 1328.0,
+   "end": 1331.8,
    "text": "Спросите меня еще раз, хочет ли моя жена что-нибудь выпить?",
    "lang": "ru"
   },
   {
-   "start": 1335.94,
-   "end": 1338.38,
+   "start": 1336.46,
+   "end": 1338.58,
    "text": "Does your wife want to have something to drink?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1342.72,
-   "end": 1345.24,
+   "start": 1343.24,
+   "end": 1345.44,
    "text": "Does your wife want to have something to drink?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1350.14,
-   "end": 1353.92,
+   "start": 1350.12,
+   "end": 1354.02,
    "text": "Сейчас спросите. А вы? Что вы хотели бы выпить?",
    "lang": "ru"
   },
   {
-   "start": 1358.54,
-   "end": 1360.92,
+   "start": 1358.96,
+   "end": 1361.08,
    "text": "And you? What would you like to drink?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1366.1,
-   "end": 1368.2,
+   "start": 1366.04,
+   "end": 1368.44,
    "text": "Скажите, кофе или воды?",
    "lang": "ru"
   },
   {
-   "start": 1368.2,
-   "end": 1373.76,
+   "start": 1372.34,
+   "end": 1373.98,
    "text": "Some coffee or water.",
    "lang": "en"
   },
   {
-   "start": 1377.14,
-   "end": 1378.88,
+   "start": 1377.86,
+   "end": 1379.12,
    "text": "Coffee or water.",
    "lang": "en"
   },
   {
    "start": 1382.42,
-   "end": 1385.52,
+   "end": 1385.72,
    "text": "Скажите, ваша жена может выпить немного воды?",
    "lang": "ru"
   },
   {
-   "start": 1389.32,
-   "end": 1391.2,
+   "start": 1389.8,
+   "end": 1391.44,
    "text": "Your wife can have some water.",
    "lang": "en"
   },
   {
-   "start": 1394.96,
-   "end": 1397.0,
+   "start": 1395.52,
+   "end": 1397.22,
    "text": "Your wife can have some water.",
    "lang": "en"
   },
   {
-   "start": 1401.1,
-   "end": 1403.16,
+   "start": 1401.3,
+   "end": 1403.42,
    "text": "Используя эту же модель, скажите",
    "lang": "ru"
   },
   {
-   "start": 1403.16,
-   "end": 1405.28,
+   "start": 1404.02,
+   "end": 1405.46,
    "text": "А вы можете выпить кофе?",
    "lang": "ru"
   },
   {
-   "start": 1409.32,
-   "end": 1411.26,
+   "start": 1409.76,
+   "end": 1411.5,
    "text": "And you can have some coffee.",
    "lang": "en"
   },
   {
-   "start": 1415.52,
-   "end": 1416.36,
+   "start": 1415.8,
+   "end": 1416.62,
    "text": "Some coffee.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1418.9,
-   "end": 1420.38,
+   "start": 1418.98,
+   "end": 1420.62,
    "text": "And you can have some coffee.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1424.0,
-   "end": 1425.0,
+   "start": 1424.24,
+   "end": 1425.52,
    "text": "Большое спасибо.",
    "lang": "ru"
   },
   {
-   "start": 1427.66,
-   "end": 1429.14,
+   "start": 1428.28,
+   "end": 1429.28,
    "text": "Thank you very much.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1431.44,
-   "end": 1432.88,
+   "start": 1432.04,
+   "end": 1433.24,
    "text": "Thank you very much.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1435.74,
-   "end": 1438.1,
+   "start": 1436.0,
+   "end": 1438.34,
    "text": "Спросите меня, где моя жена?",
    "lang": "ru"
   },
   {
-   "start": 1440.62,
-   "end": 1441.78,
-   "text": "Where's your wife?",
-   "lang": "ru"
-  },
-  {
-   "start": 1444.5,
-   "end": 1445.44,
+   "start": 1441.08,
+   "end": 1442.02,
    "text": "Where's your wife?",
    "lang": "en"
   },
   {
-   "start": 1448.14,
-   "end": 1451.28,
+   "start": 1444.74,
+   "end": 1445.76,
+   "text": "Where's your wife?",
+   "lang": "en"
+  },
+  {
+   "start": 1448.52,
+   "end": 1451.56,
    "text": "Скажите, моя жена? Я не знаю.",
    "lang": "ru"
   },
   {
-   "start": 1455.18,
-   "end": 1457.24,
+   "start": 1455.76,
+   "end": 1457.54,
    "text": "My wife? I don't know.",
    "lang": "en"
   },
   {
-   "start": 1461.26,
-   "end": 1463.64,
+   "start": 1461.74,
+   "end": 1463.98,
    "text": "Скажите, моя жена не здесь.",
    "lang": "ru"
   },
   {
-   "start": 1466.62,
-   "end": 1468.22,
+   "start": 1467.26,
+   "end": 1468.48,
    "text": "My wife isn't here.",
    "lang": "en"
   },
   {
    "start": 1471.78,
-   "end": 1472.84,
+   "end": 1473.12,
    "text": "My wife isn't here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1472.84,
-   "end": 1472.92,
-   "text": "here.",
    "lang": "en"
   },
   {
-   "start": 1476.28,
-   "end": 1479.98,
+   "start": 1476.4,
+   "end": 1480.2,
    "text": "Спросите ее, хотела ли бы она поужинать вместе с вами?",
    "lang": "ru"
   },
   {
-   "start": 1479.98,
-   "end": 1480.1,
-   "text": "Amen.",
+   "start": 1484.24,
+   "end": 1485.76,
+   "text": "Would you like to have dinner with me?",
    "lang": "en"
   },
   {
-   "start": 1483.72,
-   "end": 1485.54,
-   "text": "Would you like to have dinner with me?",
-   "lang": "ru"
-  },
-  {
-   "start": 1489.78,
-   "end": 1491.3,
+   "start": 1489.82,
+   "end": 1491.76,
    "text": "Простите, я не могу.",
    "lang": "ru"
   },
   {
-   "start": 1494.6,
-   "end": 1496.28,
+   "start": 1495.04,
+   "end": 1496.56,
    "text": "I'm sorry, I can't.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1499.4,
-   "end": 1501.22,
+   "start": 1499.82,
+   "end": 1501.38,
    "text": "I'm sorry, I can't.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1503.76,
-   "end": 1507.56,
+   "start": 1504.68,
+   "end": 1507.68,
    "text": "Я собираюсь поужинать вместе со своим мужем.",
    "lang": "ru"
   },
   {
-   "start": 1511.42,
-   "end": 1513.38,
+   "start": 1511.82,
+   "end": 1513.68,
    "text": "I'm going to have dinner with my husband.",
    "lang": "en"
   },
   {
-   "start": 1517.48,
-   "end": 1519.42,
+   "start": 1517.8,
+   "end": 1519.72,
    "text": "I'm going to have dinner with my husband.",
    "lang": "en"
   },
   {
-   "start": 1522.8,
-   "end": 1524.84,
+   "start": 1523.86,
+   "end": 1525.0,
    "text": "Сейчас скажите.",
    "lang": "ru"
   },
   {
-   "start": 1525.46,
-   "end": 1529.68,
+   "start": 1525.5,
+   "end": 1529.78,
    "text": "Сегодня вечером я собираюсь поужинать вместе со своим мужем.",
    "lang": "ru"
   },
   {
-   "start": 1535.14,
-   "end": 1537.48,
+   "start": 1535.42,
+   "end": 1537.82,
    "text": "Tonight I'm going to have dinner with my husband.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1543.18,
-   "end": 1545.6,
+   "start": 1543.44,
+   "end": 1545.9,
    "text": "Tonight, I'm going to have dinner with my husband.",
    "lang": "en"
   },
   {
-   "start": 1551.52,
-   "end": 1554.2,
+   "start": 1551.3,
+   "end": 1554.36,
    "text": "Спросите, тогда вы хотели бы что-нибудь выпить?",
    "lang": "ru"
   },
   {
-   "start": 1558.74,
-   "end": 1560.76,
-   "text": "Then would you like to have something to drink?",
-   "lang": "ru"
-  },
-  {
-   "start": 1565.3,
-   "end": 1567.58,
+   "start": 1559.04,
+   "end": 1561.0,
    "text": "Then would you like to have something to drink?",
    "lang": "en"
   },
   {
-   "start": 1570.56,
-   "end": 1574.2,
+   "start": 1565.7,
+   "end": 1567.78,
+   "text": "Then would you like to have something to drink?",
+   "lang": "en"
+  },
+  {
+   "start": 1572.46,
+   "end": 1574.42,
    "text": "Как ей коротко согласиться с вами?",
    "lang": "ru"
   },
   {
-   "start": 1575.22,
-   "end": 1577.4,
+   "start": 1576.86,
+   "end": 1577.66,
    "text": "Yes, I would.",
    "lang": "en"
   },
   {
-   "start": 1579.6,
-   "end": 1580.74,
+   "start": 1579.94,
+   "end": 1580.98,
    "text": "Yes, I'd like to.",
    "lang": "en"
   },
   {
-   "start": 1583.3,
-   "end": 1586.32,
+   "start": 1583.8,
+   "end": 1586.46,
    "text": "Спросите, что она хотела бы выпить?",
    "lang": "ru"
   },
   {
-   "start": 1589.22,
-   "end": 1590.46,
+   "start": 1589.56,
+   "end": 1590.74,
    "text": "What would you like to drink?",
    "lang": "en"
   },
   {
-   "start": 1592.96,
-   "end": 1595.46,
+   "start": 1593.86,
+   "end": 1595.58,
    "text": "Как она ответит? Кофе.",
    "lang": "ru"
   },
   {
-   "start": 1597.48,
-   "end": 1598.56,
+   "start": 1598.04,
+   "end": 1598.88,
    "text": "Some coffee.",
    "lang": "en"
   },
   {
-   "start": 1600.7,
-   "end": 1602.16,
+   "start": 1601.34,
+   "end": 1602.48,
    "text": "Some coffee, please.",
    "lang": "en"
   },
   {
-   "start": 1605.08,
-   "end": 1607.98,
+   "start": 1605.46,
+   "end": 1608.14,
    "text": "Спросите, вы хотели бы немного вина?",
    "lang": "ru"
   },
   {
-   "start": 1610.94,
-   "end": 1612.18,
+   "start": 1611.34,
+   "end": 1612.54,
    "text": "Would you like some wine?",
    "lang": "en"
   },
   {
-   "start": 1615.36,
-   "end": 1616.54,
+   "start": 1615.74,
+   "end": 1616.92,
    "text": "Would you like some wine?",
    "lang": "en"
   },
   {
-   "start": 1618.44,
-   "end": 1621.0,
+   "start": 1620.14,
+   "end": 1621.12,
    "text": "Она отвечает.",
    "lang": "ru"
   },
   {
-   "start": 1621.08,
-   "end": 1623.32,
+   "start": 1621.54,
+   "end": 1623.44,
    "text": "Нет, это слишком дорого.",
    "lang": "ru"
   },
   {
-   "start": 1626.88,
-   "end": 1628.68,
+   "start": 1627.5,
+   "end": 1629.12,
    "text": "No, it's too expensive.",
    "lang": "en"
   },
   {
-   "start": 1632.36,
-   "end": 1633.66,
+   "start": 1633.16,
+   "end": 1634.18,
    "text": "Too expensive.",
    "lang": "en"
   },
   {
-   "start": 1635.96,
-   "end": 1638.3,
+   "start": 1637.02,
+   "end": 1638.44,
    "text": "Здесь это дороже.",
    "lang": "ru"
   },
   {
-   "start": 1641.6,
-   "end": 1643.44,
+   "start": 1642.28,
+   "end": 1643.92,
    "text": "Here it's more expensive.",
    "lang": "en"
   },
   {
-   "start": 1647.5,
-   "end": 1650.7,
+   "start": 1647.76,
+   "end": 1650.8,
    "text": "Спросите. Вы хотели бы выпить немного пива?",
    "lang": "ru"
   },
   {
-   "start": 1653.54,
-   "end": 1655.5,
-   "text": "Would you like to have some beer?",
-   "lang": "ru"
-  },
-  {
-   "start": 1658.96,
-   "end": 1660.56,
+   "start": 1654.36,
+   "end": 1655.76,
    "text": "Would you like to have some beer?",
    "lang": "en"
   },
   {
-   "start": 1663.2,
-   "end": 1667.5,
+   "start": 1659.32,
+   "end": 1660.84,
+   "text": "Would you like to have some beer?",
+   "lang": "en"
+  },
+  {
+   "start": 1664.4,
+   "end": 1667.64,
    "text": "Она говорит, пожалуйста, дайте мне кофе.",
    "lang": "ru"
   },
   {
-   "start": 1667.54,
-   "end": 1671.98,
+   "start": 1668.14,
+   "end": 1672.14,
    "text": "Не забудьте, что дословно вы должны сказать немного кофе.",
    "lang": "ru"
   },
   {
-   "start": 1675.34,
-   "end": 1676.98,
+   "start": 1675.76,
+   "end": 1677.24,
    "text": "Please give me some coffee.",
    "lang": "en"
   },
   {
-   "start": 1680.4,
-   "end": 1683.88,
+   "start": 1680.86,
+   "end": 1684.06,
    "text": "Попробуйте спросить, ваш муж тоже хочет кофе?",
    "lang": "ru"
   },
   {
-   "start": 1688.3,
-   "end": 1690.74,
+   "start": 1688.94,
+   "end": 1691.0,
    "text": "Does your husband want some coffee too?",
    "lang": "en"
   },
   {
-   "start": 1695.22,
-   "end": 1697.72,
+   "start": 1695.88,
+   "end": 1698.0,
    "text": "Does your husband want some coffee too?",
    "lang": "en"
   },
   {
-   "start": 1702.12,
-   "end": 1706.1,
+   "start": 1702.88,
+   "end": 1706.3,
    "text": "Она отвечает, я не знаю, мой муж не здесь.",
    "lang": "ru"
   },
   {
-   "start": 1710.42,
-   "end": 1713.3,
+   "start": 1711.14,
+   "end": 1713.56,
    "text": "I don't know. My husband isn't here.",
    "lang": "en"
   },
   {
-   "start": 1717.7,
-   "end": 1719.54,
+   "start": 1718.42,
+   "end": 1719.82,
    "text": "My husband isn't here.",
    "lang": "en"
   },
   {
-   "start": 1722.78,
-   "end": 1727.14,
+   "start": 1723.16,
+   "end": 1727.28,
    "text": "Закажите для нее кофе. Скажите, один кофе.",
    "lang": "ru"
   },
   {
-   "start": 1729.3,
-   "end": 1730.46,
+   "start": 1729.86,
+   "end": 1730.72,
    "text": "One coffee.",
    "lang": "en"
   },
   {
-   "start": 1732.68,
-   "end": 1734.2,
+   "start": 1733.3,
+   "end": 1734.5,
    "text": "One coffee, please.",
    "lang": "en"
   },
   {
-   "start": 1736.92,
-   "end": 1739.9,
+   "start": 1737.66,
+   "end": 1740.04,
    "text": "Скажите, вот ваш кофе, мадам.",
    "lang": "ru"
   },
   {
-   "start": 1743.66,
-   "end": 1744.98,
+   "start": 1743.84,
+   "end": 1745.16,
    "text": "Here's your coffee, ma'am.",
    "lang": "en"
   },
   {
-   "start": 1748.8,
-   "end": 1750.22,
+   "start": 1748.96,
+   "end": 1750.3,
    "text": "Here's your coffee, ma'am.",
    "lang": "en"
   },
   {
-   "start": 1753.2,
-   "end": 1756.16,
+   "start": 1754.0,
+   "end": 1756.4,
    "text": "Сейчас спросите, кто там?",
    "lang": "ru"
   },
   {
-   "start": 1758.68,
-   "end": 1759.84,
+   "start": 1759.16,
+   "end": 1760.1,
    "text": "Who's over there?",
    "lang": "en"
   },
   {
-   "start": 1762.48,
-   "end": 1763.72,
+   "start": 1762.88,
+   "end": 1764.02,
    "text": "Who's over there?",
    "lang": "en"
   },
   {
-   "start": 1766.14,
-   "end": 1769.18,
+   "start": 1767.22,
+   "end": 1769.38,
    "text": "Она говорит, вот мой муж.",
    "lang": "ru"
   },
   {
-   "start": 1772.02,
-   "end": 1773.2,
+   "start": 1772.48,
+   "end": 1773.52,
    "text": "Here's my husband.",
    "lang": "en"
   },
   {
-   "start": 1779.82,
-   "end": 1781.52,
+   "start": 1776.62,
+   "end": 1777.76,
+   "text": "Here's my husband.",
+   "lang": "en"
+  },
+  {
+   "start": 1780.86,
+   "end": 1781.76,
    "text": "И ваша жена.",
    "lang": "ru"
   },
   {
-   "start": 1783.78,
-   "end": 1784.98,
+   "start": 1784.36,
+   "end": 1785.4,
    "text": "And your wife.",
    "lang": "en"
   }

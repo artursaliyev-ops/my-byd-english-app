@@ -4,2266 +4,2195 @@
  "duration": 1876.74,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 147,
+ "repaired": true,
  "segments": [
   {
-   "start": 0.0,
-   "end": 3.8,
-   "text": "I've been a wild rover for many years.",
-   "lang": "ru"
-  },
-  {
-   "start": 5.82,
-   "end": 9.52,
-   "text": "I've spent all my money on whiskey and beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 11.26,
-   "end": 19.16,
-   "text": "Школа разведчика spyenglish.ru и я, Игорь Серов, приветствуем вас и представляем...",
-   "lang": "ru"
-  },
-  {
-   "start": 23.48,
-   "end": 30.0,
+   "start": 23.32,
+   "end": 30.16,
    "text": "Девятнадцатый урок третьего уровня американского английского языка по методу доктора Пимпслера.",
    "lang": "ru"
   },
   {
-   "start": 30.08,
-   "end": 34.16,
+   "start": 30.38,
+   "end": 35.72,
    "text": "Вы услышите, как женщина говорит.",
    "lang": "ru"
   },
   {
-   "start": 35.5,
-   "end": 39.38,
+   "start": 36.04,
+   "end": 40.48,
    "text": "Это сокращенная форма от Соединенные Штаты.",
    "lang": "ru"
   },
   {
-   "start": 39.38,
-   "end": 40.14,
-   "text": "Listen.",
+   "start": 41.7,
+   "end": 62.2,
+   "text": "Manuel, your niece is coming soon, isn't she? Yes, she's arriving on Saturday. I don't remember. Why is she coming to the U.S.? She wants to visit some colleges. She'd like to study English here. Oh, really? Yes, and she wants to travel, too. From here she'll go to Boston, and then maybe to Canada, to Montreal.",
    "lang": "en"
   },
   {
-   "start": 62.36,
-   "end": 63.96,
-   "text": "Слушайте еще раз.",
-   "lang": "ru"
+   "start": 63.36,
+   "end": 64.1,
+   "text": "Listen again.",
+   "lang": "en"
   },
   {
-   "start": 65.02,
-   "end": 67.74,
+   "start": 65.3,
+   "end": 67.86,
    "text": "Manuel, your niece is coming soon, isn't she?",
    "lang": "en"
   },
   {
-   "start": 68.28,
-   "end": 70.26,
+   "start": 68.48,
+   "end": 70.58,
    "text": "Yes, she's arriving on Saturday.",
    "lang": "en"
   },
   {
-   "start": 70.44,
-   "end": 73.88,
+   "start": 70.9,
+   "end": 73.92,
    "text": "I don't remember. Why is she coming to the U.S.?",
    "lang": "en"
   },
   {
-   "start": 73.88,
-   "end": 77.8,
+   "start": 74.26,
+   "end": 77.94,
    "text": "She wants to visit some colleges. She'd like to study English here.",
    "lang": "en"
   },
   {
-   "start": 78.12,
-   "end": 78.72,
+   "start": 78.3,
+   "end": 79.02,
    "text": "Oh, really?",
    "lang": "en"
   },
   {
-   "start": 78.98,
-   "end": 85.1,
+   "start": 79.34,
+   "end": 84.84,
    "text": "Yes, and she wants to travel, too. From here she'll go to Boston, and then maybe to Canada, to...",
    "lang": "en"
   },
   {
-   "start": 85.16,
-   "end": 89.74,
+   "start": 85.0,
+   "end": 85.78,
+   "text": "to Montreal.",
+   "lang": "en"
+  },
+  {
+   "start": 86.52,
+   "end": 90.36,
    "text": "Что вы скажете, если отрываете кого-то от работы?",
    "lang": "ru"
   },
   {
-   "start": 92.56,
-   "end": 93.98,
+   "start": 93.0,
+   "end": 94.18,
    "text": "Sorry to bother you.",
    "lang": "en"
   },
   {
-   "start": 96.76,
-   "end": 102.14,
+   "start": 97.22,
+   "end": 102.48,
    "text": "Вы находитесь в ресторане. Как вы скажете, вот наша официантка.",
    "lang": "ru"
   },
   {
-   "start": 104.8,
-   "end": 106.24,
+   "start": 105.32,
+   "end": 106.4,
    "text": "Here's our waitress.",
    "lang": "en"
   },
   {
-   "start": 109.18,
-   "end": 109.86,
+   "start": 109.52,
+   "end": 110.2,
    "text": "Waitress.",
    "lang": "en"
   },
   {
-   "start": 112.18,
-   "end": 113.96,
+   "start": 112.8,
+   "end": 114.42,
    "text": "You're speaking with an acquaint...",
    "lang": "en"
   },
   {
-   "start": 114.04,
-   "end": 117.8,
+   "start": 114.72,
+   "end": 118.28,
    "text": "Вот фотография моей племянницы.",
    "lang": "ru"
   },
   {
-   "start": 121.28,
-   "end": 122.9,
+   "start": 121.64,
+   "end": 123.2,
    "text": "Here's a picture of my niece.",
    "lang": "en"
   },
   {
-   "start": 126.14,
-   "end": 127.04,
+   "start": 126.66,
+   "end": 127.32,
    "text": "My niece.",
    "lang": "en"
   },
   {
-   "start": 129.52,
-   "end": 131.2,
+   "start": 130.1,
+   "end": 131.42,
    "text": "A picture of my niece.",
    "lang": "en"
   },
   {
-   "start": 134.26,
-   "end": 135.82,
+   "start": 134.64,
+   "end": 136.08,
    "text": "Here's a picture of my niece.",
    "lang": "en"
   },
   {
-   "start": 139.16,
-   "end": 141.98,
+   "start": 139.52,
+   "end": 142.26,
    "text": "Она только что окончила университет.",
    "lang": "ru"
   },
   {
-   "start": 144.52,
-   "end": 147.14,
+   "start": 145.58,
+   "end": 147.4,
    "text": "She just graduated from college.",
    "lang": "en"
   },
   {
-   "start": 150.46,
-   "end": 151.54,
+   "start": 150.98,
+   "end": 151.7,
    "text": "Graduated",
    "lang": "en"
   },
   {
-   "start": 153.22,
-   "end": 154.96,
+   "start": 154.3,
+   "end": 155.48,
    "text": "Just graduated",
    "lang": "en"
   },
   {
-   "start": 157.78,
-   "end": 165.86,
-   "text": "Ask. Что она изучала?",
+   "start": 158.64,
+   "end": 160.62,
+   "text": "She just graduated from college.",
+   "lang": "en"
+  },
+  {
+   "start": 164.2,
+   "end": 166.46,
+   "text": "Спросите: что она изучала?",
    "lang": "ru"
   },
   {
-   "start": 169.16,
-   "end": 170.18,
+   "start": 169.34,
+   "end": 170.36,
    "text": "What did she study?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 173.28,
-   "end": 174.2,
+   "start": 173.36,
+   "end": 174.38,
    "text": "What did she study?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 176.62,
-   "end": 177.84,
+   "start": 177.36,
+   "end": 178.16,
    "text": "She answers.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 178.22,
-   "end": 181.74,
+   "start": 178.3,
+   "end": 181.96,
    "text": "Английский язык. Она изучала английский язык.",
    "lang": "ru"
   },
   {
-   "start": 186.02,
-   "end": 188.42,
+   "start": 186.46,
+   "end": 188.7,
    "text": "English. She studied English.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 192.64,
-   "end": 194.24,
+   "start": 193.4,
+   "end": 194.56,
    "text": "She studied English.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 196.62,
-   "end": 199.58,
+   "start": 197.38,
+   "end": 199.66,
    "text": "Она и ее лучшая подруга",
    "lang": "ru"
   },
   {
-   "start": 201.94,
-   "end": 203.84,
+   "start": 202.54,
+   "end": 204.0,
    "text": "She and her best friend?",
    "lang": "en"
   },
   {
-   "start": 206.68,
-   "end": 207.96,
+   "start": 207.26,
+   "end": 208.2,
    "text": "Her best friend?",
    "lang": "en"
   },
   {
-   "start": 210.76,
-   "end": 212.52,
+   "start": 210.9,
+   "end": 212.58,
    "text": "приезжают в Нью-Йорк.",
    "lang": "ru"
   },
   {
-   "start": 215.06,
-   "end": 216.86,
+   "start": 215.74,
+   "end": 217.02,
    "text": "Are coming to New York.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 219.52,
-   "end": 221.44,
+   "start": 220.22,
+   "end": 221.66,
    "text": "Do you remember how to say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 221.44,
-   "end": 223.44,
+   "start": 221.8,
+   "end": 223.7,
    "text": "номер телефона доктора?",
    "lang": "ru"
   },
   {
-   "start": 226.36,
-   "end": 228.22,
+   "start": 227.02,
+   "end": 228.4,
    "text": "The doctor's phone number?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 231.4,
-   "end": 232.08,
+   "start": 231.72,
+   "end": 232.5,
    "text": "Doctors.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 234.44,
-   "end": 235.12,
+   "start": 234.96,
+   "end": 235.76,
    "text": "Doctors.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 237.54,
-   "end": 240.06,
+   "start": 237.9,
+   "end": 243.32,
    "text": "Сейчас таким же образом попробуйте сказать",
    "lang": "ru"
   },
   {
-   "start": 245.62,
-   "end": 248.34,
-   "text": "Моя лучшая подруга.",
-   "lang": "ru"
+   "start": 246.84,
+   "end": 248.44,
+   "text": "My niece's best friend.",
+   "lang": "en"
   },
   {
-   "start": 250.92,
-   "end": 253.72,
-   "text": "Моя лучшая подруга.",
-   "lang": "ru"
+   "start": 252.18,
+   "end": 253.78,
+   "text": "My niece's best friend.",
+   "lang": "en"
   },
   {
-   "start": 253.72,
-   "end": 259.26,
+   "start": 257.4,
+   "end": 259.44,
    "text": "Из Канады, из Монреаля.",
    "lang": "ru"
   },
   {
-   "start": 263.44,
+   "start": 263.98,
    "end": 265.94,
-   "text": "Из Канады, из Монреаля.",
-   "lang": "ru"
+   "text": "is from Canada, from Montreal.",
+   "lang": "en"
   },
   {
-   "start": 270.06,
-   "end": 272.86,
+   "start": 270.62,
+   "end": 273.14,
    "text": "Она только что купила новую машину.",
    "lang": "ru"
   },
   {
-   "start": 272.86,
-   "end": 274.06,
+   "start": 273.34,
+   "end": 274.26,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 275.02,
-   "end": 276.26,
+   "start": 274.98,
+   "end": 276.48,
    "text": "She just bought a new car.",
    "lang": "en"
   },
   {
-   "start": 279.66,
-   "end": 280.66,
+   "start": 280.06,
+   "end": 280.88,
    "text": "Just bought.",
    "lang": "en"
   },
   {
-   "start": 283.46,
-   "end": 285.28,
+   "start": 284.04,
+   "end": 285.52,
    "text": "She just bought a new car.",
    "lang": "en"
   },
   {
-   "start": 288.92,
-   "end": 291.98,
+   "start": 289.12,
+   "end": 292.48,
    "text": "Лучшая подруга моей племянницы.",
    "lang": "ru"
   },
   {
-   "start": 294.88,
-   "end": 297.06,
-   "text": "Моя лучшая подруга.",
-   "lang": "ru"
+   "start": 295.72,
+   "end": 297.12,
+   "text": "My niece's best friend.",
+   "lang": "en"
   },
   {
-   "start": 299.6,
-   "end": 301.66,
+   "start": 300.5,
+   "end": 301.9,
    "text": "My niece's best friend",
    "lang": "en"
   },
   {
-   "start": 304.76,
-   "end": 307.48,
+   "start": 305.16,
+   "end": 307.9,
    "text": "Только что купила новую машину.",
    "lang": "ru"
   },
   {
-   "start": 310.38,
-   "end": 311.84,
+   "start": 310.84,
+   "end": 312.12,
    "text": "Just bought a new car.",
    "lang": "en"
   },
   {
-   "start": 314.76,
-   "end": 317.66,
+   "start": 315.26,
+   "end": 317.9,
    "text": "My niece's best friend just bought a new car.",
    "lang": "en"
   },
   {
-   "start": 322.44,
-   "end": 323.34,
-   "text": "Попробуй сказать,",
-   "lang": "ru"
+   "start": 322.92,
+   "end": 323.8,
+   "text": "Try to say",
+   "lang": "en"
   },
   {
-   "start": 323.66,
-   "end": 325.38,
+   "start": 324.02,
+   "end": 326.04,
    "text": "Они будут у меня дома.",
    "lang": "ru"
   },
   {
-   "start": 329.12,
-   "end": 330.44,
+   "start": 329.48,
+   "end": 330.72,
    "text": "They'll be at my place.",
    "lang": "en"
   },
   {
-   "start": 333.46,
-   "end": 334.34,
+   "start": 334.1,
+   "end": 334.5,
    "text": "They'll",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 334.34,
-   "end": 337.52,
+   "start": 337.22,
+   "end": 337.82,
    "text": "They will",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 340.2,
-   "end": 341.36,
+   "start": 340.9,
+   "end": 341.58,
    "text": "They'll be",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 343.8,
-   "end": 345.64,
+   "start": 344.58,
+   "end": 345.78,
    "text": "They'll be at my place",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 348.36,
-   "end": 350.16,
+   "start": 349.18,
+   "end": 350.62,
    "text": "в эти выходные",
    "lang": "ru"
   },
   {
-   "start": 352.22,
-   "end": 353.56,
+   "start": 353.08,
+   "end": 353.8,
    "text": "this weekend",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 355.56,
-   "end": 358.66,
+   "start": 356.24,
+   "end": 358.98,
    "text": "Вы можете прийти на ужин в эту субботу.",
    "lang": "ru"
   },
   {
-   "start": 361.7,
-   "end": 363.8,
+   "start": 362.3,
+   "end": 364.12,
    "text": "Can you come for dinner on Saturday?",
-   "lang": "ru"
-  },
-  {
-   "start": 363.8,
-   "end": 363.96,
-   "text": "day.",
    "lang": "en"
   },
   {
-   "start": 367.2,
-   "end": 368.16,
+   "start": 367.8,
+   "end": 368.32,
    "text": "For dinner.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 370.22,
-   "end": 371.76,
+   "start": 370.82,
+   "end": 371.92,
    "text": "Can you come for dinner?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 374.66,
-   "end": 377.34,
+   "start": 374.86,
+   "end": 377.88,
    "text": "Моя племянница с лучшей подругой будут там.",
    "lang": "ru"
   },
   {
-   "start": 381.4,
-   "end": 383.82,
+   "start": 381.92,
+   "end": 384.02,
    "text": "My niece and her best friend will be there.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 387.84,
-   "end": 390.3,
+   "start": 388.22,
+   "end": 390.7,
    "text": "Они будут там на этих выходных.",
    "lang": "ru"
   },
   {
-   "start": 393.6,
-   "end": 395.12,
+   "start": 394.02,
+   "end": 395.38,
    "text": "They'll be there this weekend",
    "lang": "en"
   },
   {
-   "start": 398.4,
-   "end": 402.06,
+   "start": 398.72,
+   "end": 402.44,
    "text": "Спасибо, но меня не будет здесь в субботу.",
    "lang": "ru"
   },
   {
-   "start": 406.76,
-   "end": 408.94,
+   "start": 407.04,
+   "end": 409.28,
    "text": "Thanks, but I won't be here on Saturday.",
    "lang": "en"
   },
   {
-   "start": 413.82,
-   "end": 415.92,
+   "start": 413.8,
+   "end": 416.24,
    "text": "В эти выходные я буду в Монреале.",
    "lang": "ru"
   },
   {
-   "start": 419.94,
-   "end": 422.2,
+   "start": 420.66,
+   "end": 422.62,
    "text": "This weekend I'll be in Montreal.",
    "lang": "en"
   },
   {
-   "start": 426.74,
-   "end": 428.14,
+   "start": 427.32,
+   "end": 428.52,
    "text": "I'll be in Montreal.",
    "lang": "en"
   },
   {
-   "start": 431.6,
-   "end": 433.16,
+   "start": 431.62,
+   "end": 433.7,
    "text": "Один знакомый пригласил меня.",
    "lang": "ru"
   },
   {
-   "start": 435.86,
-   "end": 438.26,
+   "start": 437.0,
+   "end": 438.5,
    "text": "A friend has invited me.",
    "lang": "en"
   },
   {
-   "start": 441.58,
-   "end": 443.02,
+   "start": 441.46,
+   "end": 443.2,
    "text": "Поехать в Монреаль с ним.",
    "lang": "ru"
   },
   {
-   "start": 446.34,
-   "end": 448.32,
+   "start": 446.9,
+   "end": 448.5,
    "text": "to go to Montreal with him.",
    "lang": "en"
   },
   {
-   "start": 451.76,
-   "end": 453.76,
-   "text": "Наступил другой день.",
+   "start": 452.18,
+   "end": 461.42,
+   "text": "Наступил другой день. Одна коллега останавливается у вашего офиса. Она говорит, извините за беспокойство.",
    "lang": "ru"
   },
   {
-   "start": 454.72,
-   "end": 457.58,
-   "text": "Одна коллега останавливается у вашего офиса.",
-   "lang": "ru"
-  },
-  {
-   "start": 457.72,
-   "end": 460.6,
-   "text": "Она говорит, извините за беспокойство.",
-   "lang": "ru"
-  },
-  {
-   "start": 463.66,
-   "end": 464.96,
+   "start": 464.0,
+   "end": 465.1,
    "text": "Sorry to bother you.",
    "lang": "en"
   },
   {
-   "start": 467.46,
-   "end": 469.12,
+   "start": 468.02,
+   "end": 469.4,
    "text": "Do you remember how to say",
    "lang": "en"
   },
   {
-   "start": 469.24,
-   "end": 470.28,
+   "start": 469.62,
+   "end": 470.68,
    "text": "Заходите.",
    "lang": "ru"
   },
   {
-   "start": 473.14,
-   "end": 473.62,
+   "start": 473.34,
+   "end": 473.86,
    "text": "Come in.",
    "lang": "en"
   },
   {
-   "start": 475.9,
-   "end": 477.12,
+   "start": 476.54,
+   "end": 477.42,
    "text": "Come in, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 479.98,
-   "end": 481.46,
+   "start": 480.62,
+   "end": 481.68,
    "text": "Now you want to say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 481.46,
-   "end": 482.48,
+   "start": 481.92,
+   "end": 482.9,
    "text": "Садитесь.",
    "lang": "ru"
   },
   {
-   "start": 482.74,
-   "end": 483.88,
+   "start": 483.18,
+   "end": 484.06,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 484.94,
-   "end": 485.38,
+   "start": 484.88,
+   "end": 485.66,
    "text": "Sit down.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 487.78,
-   "end": 488.46,
+   "start": 488.26,
+   "end": 488.82,
    "text": "Down.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 490.8,
-   "end": 491.48,
+   "start": 491.26,
+   "end": 491.82,
    "text": "Down.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 493.68,
-   "end": 494.7,
+   "start": 494.22,
+   "end": 495.02,
    "text": "Sit down.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 497.14,
-   "end": 498.84,
+   "start": 497.54,
+   "end": 500.16,
    "text": "Вы уже слышали слово",
    "lang": "ru"
   },
   {
-   "start": 498.84,
-   "end": 499.8,
-   "text": "down",
-   "lang": "ru"
-  },
-  {
-   "start": 499.8,
-   "end": 501.94,
+   "start": 500.32,
+   "end": 503.02,
    "text": "раньше в выражении",
    "lang": "ru"
   },
   {
-   "start": 501.94,
-   "end": 502.72,
-   "text": "slow down",
+   "start": 503.3,
+   "end": 508.6,
+   "text": "Дословно это означает «вниз». Скажите еще раз. Садитесь.",
    "lang": "ru"
   },
   {
-   "start": 504.92,
-   "end": 506.32,
-   "text": "Садитесь.",
-   "lang": "ru"
-  },
-  {
-   "start": 510.3,
-   "end": 511.36,
+   "start": 511.04,
+   "end": 511.88,
    "text": "Sit down.",
    "lang": "en"
   },
   {
-   "start": 513.88,
-   "end": 515.34,
+   "start": 514.58,
+   "end": 515.68,
    "text": "Please sit down.",
    "lang": "en"
   },
   {
-   "start": 518.48,
-   "end": 520.46,
+   "start": 519.06,
+   "end": 520.84,
    "text": "Заходите и садитесь.",
    "lang": "ru"
   },
   {
-   "start": 523.78,
-   "end": 525.48,
+   "start": 524.36,
+   "end": 525.78,
    "text": "Come in and sit down.",
    "lang": "en"
   },
   {
-   "start": 528.36,
-   "end": 530.32,
+   "start": 529.14,
+   "end": 530.8,
    "text": "Она села и говорит.",
    "lang": "ru"
   },
   {
-   "start": 530.56,
-   "end": 533.34,
+   "start": 531.0,
+   "end": 533.7,
    "text": "Мы с мужем хотели бы пригласить вас",
    "lang": "ru"
   },
   {
-   "start": 537.62,
-   "end": 540.24,
+   "start": 538.1,
+   "end": 540.34,
    "text": "My husband and I would like to invite you.",
    "lang": "en"
   },
   {
    "start": 544.8,
-   "end": 547.88,
+   "end": 548.18,
    "text": "поужинать в субботу, дословно на ужин.",
    "lang": "ru"
   },
   {
-   "start": 550.64,
-   "end": 552.08,
+   "start": 551.06,
+   "end": 552.4,
    "text": "to dinner on Saturday.",
    "lang": "en"
   },
   {
-   "start": 555.04,
-   "end": 557.3,
+   "start": 555.46,
+   "end": 557.56,
    "text": "We'd like to invite you to dinner.",
    "lang": "en"
   },
   {
-   "start": 559.58,
-   "end": 562.8,
+   "start": 561.7,
+   "end": 563.12,
    "text": "Вы сможете прийти?",
    "lang": "ru"
   },
   {
-   "start": 564.7,
-   "end": 569.74,
-   "text": "Can you come? Can you come for dinner?",
+   "start": 565.24,
+   "end": 565.9,
+   "text": "Can you come?",
+   "lang": "en"
+  },
+  {
+   "start": 568.34,
+   "end": 569.92,
+   "text": "Can you come for dinner?",
+   "lang": "en"
+  },
+  {
+   "start": 573.96,
+   "end": 574.42,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 574.66,
+   "end": 577.66,
+   "text": "Спасибо. Я бы хотел прийти.",
    "lang": "ru"
   },
   {
-   "start": 574.0,
-   "end": 577.06,
-   "text": "Say, спасибо, я бы хотел прийти.",
-   "lang": "ru"
-  },
-  {
-   "start": 581.36,
-   "end": 583.14,
+   "start": 581.64,
+   "end": 583.38,
    "text": "Thanks, I'd like to come.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 587.06,
-   "end": 588.04,
+   "start": 587.46,
+   "end": 588.34,
    "text": "I'd like to.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 590.38,
-   "end": 593.42,
+   "start": 590.94,
+   "end": 593.88,
    "text": "Но меня не будет здесь в эти выходные.",
    "lang": "ru"
   },
   {
-   "start": 597.28,
-   "end": 599.3,
+   "start": 597.78,
+   "end": 599.58,
    "text": "But I won't be here this weekend.",
    "lang": "en"
   },
   {
-   "start": 603.04,
-   "end": 604.54,
+   "start": 603.4,
+   "end": 605.08,
    "text": "Я буду в Бостоне.",
    "lang": "ru"
   },
   {
-   "start": 607.84,
-   "end": 608.9,
+   "start": 608.1,
+   "end": 609.24,
    "text": "I'll be in Boston.",
    "lang": "en"
   },
   {
-   "start": 612.16,
-   "end": 615.26,
+   "start": 612.52,
+   "end": 615.74,
    "text": "Моя племянница пригласила меня навестить ее.",
    "lang": "ru"
   },
   {
-   "start": 615.26,
-   "end": 622.12,
+   "start": 620.14,
+   "end": 622.3,
    "text": "you. My niece has invited me to visit her.",
    "lang": "en"
   },
   {
-   "start": 624.92,
-   "end": 629.86,
+   "start": 626.96,
+   "end": 630.42,
    "text": "Она только закончила институт.",
    "lang": "ru"
   },
   {
-   "start": 633.8,
-   "end": 636.34,
-   "text": "Она только что из школы.",
-   "lang": "ru"
+   "start": 634.74,
+   "end": 636.68,
+   "text": "She just graduated from college.",
+   "lang": "en"
   },
   {
-   "start": 640.32,
-   "end": 641.98,
-   "text": "Она спрашивает.",
-   "lang": "ru"
-  },
-  {
-   "start": 642.16,
-   "end": 644.76,
+   "start": 641.28,
+   "end": 645.38,
    "text": "О, неужели? Что она изучала?",
    "lang": "ru"
   },
   {
-   "start": 649.0,
-   "end": 650.2,
+   "start": 649.8,
+   "end": 650.48,
    "text": "Oh really?",
    "lang": "en"
   },
   {
-   "start": 650.54,
-   "end": 651.58,
-   "text": "Ответ.",
-   "lang": "ru"
+   "start": 650.8,
+   "end": 651.72,
+   "text": "What did she study?",
+   "lang": "en"
   },
   {
-   "start": 654.98,
-   "end": 656.38,
+   "start": 656.18,
+   "end": 656.66,
    "text": "Answer",
    "lang": "en"
   },
   {
-   "start": 656.5,
-   "end": 658.92,
+   "start": 656.94,
+   "end": 659.26,
    "text": "Она изучала испанский язык.",
    "lang": "ru"
   },
   {
-   "start": 661.74,
-   "end": 663.1,
+   "start": 662.3,
+   "end": 663.58,
    "text": "She studied Spanish.",
-   "lang": "ru"
-  },
-  {
-   "start": 663.1,
-   "end": 663.46,
-   "text": "Spanish.",
    "lang": "en"
   },
   {
-   "start": 666.28,
-   "end": 672.74,
+   "start": 666.84,
+   "end": 672.9,
    "text": "An acquaintance has invited you to her place. You just arrived. How does she ask you to come in?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 674.78,
-   "end": 675.64,
+   "start": 675.28,
+   "end": 675.8,
    "text": "Come in.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 677.62,
-   "end": 678.7,
+   "start": 678.14,
+   "end": 678.94,
    "text": "Come in, please.",
+   "lang": "en"
+  },
+  {
+   "start": 682.0,
+   "end": 682.73,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 682.73,
+   "end": 684.18,
+   "text": "Пожалуйста, садитесь.",
    "lang": "ru"
   },
   {
-   "start": 681.5,
-   "end": 683.8,
-   "text": "She says, Пожалуйста, садитесь.",
-   "lang": "ru"
-  },
-  {
-   "start": 686.44,
-   "end": 687.58,
+   "start": 686.92,
+   "end": 687.82,
    "text": "Please sit down.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 689.88,
-   "end": 691.72,
+   "start": 690.48,
+   "end": 691.94,
    "text": "Come in and sit down, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 694.96,
-   "end": 696.18,
+   "start": 695.52,
+   "end": 696.42,
    "text": "Now she says,",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 696.36,
-   "end": 699.14,
+   "start": 696.6,
+   "end": 699.98,
    "text": "Как раз сейчас мы говорили о Мексике.",
    "lang": "ru"
   },
   {
-   "start": 699.3,
-   "end": 699.74,
-   "text": "Listen.",
-   "lang": "ru"
-  },
-  {
-   "start": 699.92,
-   "end": 702.34,
-   "text": "We were just talking about Mexico.",
-   "lang": "ru"
-  },
-  {
-   "start": 702.34,
-   "end": 705.02,
+   "start": 700.5,
+   "end": 702.7,
    "text": "We were just talking about Mexico.",
    "lang": "en"
   },
   {
-   "start": 706.3,
-   "end": 707.58,
+   "start": 703.22,
+   "end": 705.42,
+   "text": "We were just talking about Mexico.",
+   "lang": "en"
+  },
+  {
+   "start": 705.78,
+   "end": 708.2,
    "text": "Сначала говорили.",
    "lang": "ru"
   },
   {
-   "start": 707.98,
-   "end": 709.16,
+   "start": 708.5,
+   "end": 709.32,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 710.02,
-   "end": 710.64,
+   "end": 710.84,
    "text": "We were talking.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 713.54,
-   "end": 714.18,
+   "start": 713.94,
+   "end": 714.4,
    "text": "Talking.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 716.68,
-   "end": 717.32,
+   "start": 717.04,
+   "end": 717.94,
    "text": "Talking.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 720.32,
-   "end": 721.12,
+   "start": 721.06,
+   "end": 721.42,
    "text": "were",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 723.3,
-   "end": 724.58,
+   "start": 724.1,
+   "end": 724.74,
    "text": "we were",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 726.5,
-   "end": 728.08,
+   "start": 727.48,
+   "end": 728.26,
    "text": "we were talking",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 730.76,
-   "end": 739.3,
+   "start": 731.38,
+   "end": 742.3,
    "text": "talking – это синоним от speaking, но более распространенный, когда имеется в виду неформальный разговор.",
    "lang": "ru"
   },
   {
-   "start": 739.48,
-   "end": 742.08,
-   "text": "Скажите еще раз – мы говорили.",
-   "lang": "ru"
-  },
-  {
-   "start": 744.94,
-   "end": 745.64,
+   "start": 745.0,
+   "end": 745.9,
    "text": "we were talking",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 748.58,
-   "end": 752.16,
+   "start": 748.88,
+   "end": 752.42,
    "text": "Обратите внимание, что используется форма in.",
    "lang": "ru"
   },
   {
-   "start": 752.3,
-   "end": 759.62,
+   "start": 752.58,
+   "end": 763.6,
    "text": "Здесь она используется с were для того, чтобы показать, что действие произошло в прошлом.",
    "lang": "ru"
   },
   {
-   "start": 759.7,
-   "end": 763.14,
-   "text": "Скажите еще раз, что вы разговаривали.",
-   "lang": "ru"
-  },
-  {
-   "start": 766.16,
-   "end": 767.4,
+   "start": 766.72,
+   "end": 767.74,
    "text": "We were talking.",
    "lang": "en"
   },
   {
-   "start": 768.94,
-   "end": 773.48,
+   "start": 770.38,
+   "end": 774.12,
    "text": "А теперь, как раз сейчас мы говорили.",
    "lang": "ru"
   },
   {
-   "start": 775.64,
-   "end": 776.82,
-   "text": "We were just talking.",
-   "lang": "ru"
+   "start": 774.26,
+   "end": 775.14,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 779.82,
-   "end": 780.38,
+   "start": 775.78,
+   "end": 777.0,
+   "text": "We were just talking.",
+   "lang": "en"
+  },
+  {
+   "start": 780.24,
+   "end": 780.68,
    "text": "Just.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 782.88,
-   "end": 783.98,
+   "start": 783.36,
+   "end": 784.2,
    "text": "Just talking.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 786.68,
-   "end": 788.2,
+   "start": 787.2,
+   "end": 788.42,
    "text": "We were just talking.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 791.24,
-   "end": 791.8,
+   "start": 791.64,
+   "end": 792.08,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 792.0,
-   "end": 793.92,
+   "start": 792.26,
+   "end": 794.56,
    "text": "Как раз сейчас мы говорили.",
    "lang": "ru"
   },
   {
-   "start": 797.24,
-   "end": 798.72,
+   "start": 797.8,
+   "end": 798.96,
    "text": "We were just talking.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 801.76,
-   "end": 804.24,
+   "start": 802.2,
+   "end": 804.64,
    "text": "Say that you were just talking about Mexico.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 808.32,
-   "end": 810.82,
+   "start": 809.06,
+   "end": 811.1,
    "text": "We were just talking about Mexico.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 815.46,
-   "end": 816.24,
+   "start": 815.54,
+   "end": 816.56,
    "text": "Mexico",
    "lang": "en"
   },
   {
-   "start": 816.24,
-   "end": 820.88,
+   "start": 819.34,
+   "end": 821.26,
    "text": "We were just talking about Mexico.",
    "lang": "en"
   },
   {
-   "start": 825.2,
-   "end": 830.66,
+   "start": 825.1,
+   "end": 828.06,
    "text": "Продолжайте использовать talking about в значении говорить о чем-либо.",
    "lang": "ru"
   },
   {
-   "start": 830.8,
-   "end": 833.42,
-   "text": "Если вас не попросят, говорите по-другому.",
+   "start": 828.26,
+   "end": 837.72,
+   "text": "В значении «говорить о чем-либо». Если вас не попросят, говорить по-другому. А сейчас, как вы попросите, чтобы кто-то сел?",
    "lang": "ru"
   },
   {
-   "start": 833.42,
-   "end": 837.32,
-   "text": "А сейчас, как вы попросите, чтобы кто-то сел?",
-   "lang": "ru"
-  },
-  {
-   "start": 839.72,
-   "end": 841.0,
+   "start": 840.24,
+   "end": 841.2,
    "text": "Please sit down.",
    "lang": "en"
   },
   {
-   "start": 843.62,
-   "end": 844.94,
+   "start": 844.18,
+   "end": 845.28,
    "text": "Sit down, please.",
    "lang": "en"
   },
   {
-   "start": 847.82,
-   "end": 850.16,
+   "start": 848.1,
+   "end": 850.74,
    "text": "Только что мы говорили о Мексике.",
    "lang": "ru"
   },
   {
-   "start": 853.92,
-   "end": 856.64,
-   "text": "Мы только что говорили о Мексике.",
-   "lang": "ru"
+   "start": 854.82,
+   "end": 856.78,
+   "text": "We were just talking about Mexico.",
+   "lang": "en"
   },
   {
-   "start": 860.44,
-   "end": 863.66,
+   "start": 860.62,
+   "end": 864.08,
    "text": "Спросите с удивлением, вы говорили о Мексике?",
    "lang": "ru"
   },
   {
-   "start": 866.52,
-   "end": 868.76,
-   "text": "Вы говорили о Мексике?",
-   "lang": "ru"
+   "start": 867.36,
+   "end": 869.0,
+   "text": "You were talking about Mexico?",
+   "lang": "en"
   },
   {
-   "start": 871.78,
-   "end": 875.1,
+   "start": 872.6,
+   "end": 875.6,
    "text": "Она говорит, да, пожалуйста, садитесь.",
    "lang": "ru"
   },
   {
-   "start": 878.86,
-   "end": 880.66,
+   "start": 879.34,
+   "end": 880.84,
    "text": "Yes, please sit down.",
    "lang": "en"
   },
   {
-   "start": 882.98,
-   "end": 888.92,
+   "start": 884.74,
+   "end": 889.5,
    "text": "Вы сели. Попробуйте спросить, почему вы говорили о Мексике?",
    "lang": "ru"
   },
   {
-   "start": 893.36,
-   "end": 894.94,
+   "start": 893.4,
+   "end": 895.24,
    "text": "Why were you talking about Mexico?",
    "lang": "en"
   },
   {
-   "start": 898.14,
-   "end": 900.74,
+   "start": 899.28,
+   "end": 901.08,
    "text": "Why were you talking about Mexico?",
    "lang": "en"
   },
   {
-   "start": 904.46,
-   "end": 905.38,
-   "text": "She is a woman",
-   "lang": "en"
-  },
-  {
-   "start": 905.4,
-   "end": 908.08,
+   "start": 905.14,
+   "end": 908.76,
    "text": "Потому что мой брат скоро поедет туда.",
    "lang": "ru"
   },
   {
-   "start": 912.52,
-   "end": 914.84,
+   "start": 913.04,
+   "end": 915.14,
    "text": "Because my brother is going there soon.",
    "lang": "en"
   },
   {
-   "start": 918.76,
-   "end": 920.72,
+   "start": 919.62,
+   "end": 920.82,
    "text": "Ask for how long.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 923.82,
-   "end": 924.58,
+   "start": 923.84,
+   "end": 924.66,
    "text": "For how long.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 927.02,
-   "end": 928.8,
+   "start": 927.62,
+   "end": 929.06,
    "text": "How long is he going for?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 932.18,
-   "end": 933.2,
+   "start": 932.54,
+   "end": 933.58,
    "text": "Две недели.",
    "lang": "ru"
   },
   {
-   "start": 935.28,
-   "end": 936.66,
+   "start": 936.16,
+   "end": 936.84,
    "text": "Two weeks",
    "lang": "en"
   },
   {
-   "start": 938.6,
-   "end": 940.22,
+   "start": 939.54,
+   "end": 940.46,
    "text": "For two weeks",
    "lang": "en"
   },
   {
-   "start": 942.78,
-   "end": 945.52,
+   "start": 943.18,
+   "end": 945.96,
    "text": "Мой брат и его семья едут туда.",
    "lang": "ru"
   },
   {
-   "start": 949.4,
-   "end": 951.96,
+   "start": 949.98,
+   "end": 952.2,
    "text": "My brother and his family are going there.",
    "lang": "en"
   },
   {
-   "start": 956.14,
-   "end": 957.62,
+   "start": 956.78,
+   "end": 958.08,
    "text": "На две недели.",
    "lang": "ru"
   },
   {
-   "start": 959.84,
-   "end": 961.32,
+   "start": 960.52,
+   "end": 961.56,
    "text": "For two weeks.",
    "lang": "en"
   },
   {
-   "start": 962.38,
-   "end": 966.22,
+   "start": 963.88,
+   "end": 966.54,
    "text": "У моего брата новый клиент в Пуэбло.",
    "lang": "ru"
   },
   {
-   "start": 970.32,
-   "end": 972.92,
+   "start": 970.88,
+   "end": 973.1,
    "text": "My brother has a new client in Puebla.",
    "lang": "en"
   },
   {
-   "start": 976.7,
-   "end": 979.54,
+   "start": 977.34,
+   "end": 979.88,
    "text": "Мой брат едет увидеться с клиентом.",
    "lang": "ru"
   },
   {
-   "start": 983.0,
-   "end": 985.02,
+   "start": 983.46,
+   "end": 985.38,
    "text": "My brother is going to see his client.",
    "lang": "en"
   },
   {
-   "start": 988.36,
-   "end": 991.04,
+   "start": 988.98,
+   "end": 991.46,
    "text": "А его жена хочет увидеть Мехико.",
    "lang": "ru"
   },
   {
-   "start": 995.76,
-   "end": 998.68,
+   "start": 996.4,
+   "end": 998.9,
    "text": "And his wife wants to see Mexico City",
    "lang": "en"
   },
   {
-   "start": 1002.76,
-   "end": 1010.0,
+   "start": 1003.76,
+   "end": 1011.0,
    "text": "Сейчас она хочет спросить, достаточно ли будет двух недель, чтобы увидеть Пуэбло и Мехико.",
    "lang": "ru"
   },
   {
-   "start": 1010.0,
-   "end": 1010.76,
-   "text": "Listen.",
-   "lang": "en"
-  },
-  {
-   "start": 1020.26,
-   "end": 1022.86,
-   "text": "Послушайте и повторите первую часть.",
-   "lang": "ru"
-  },
-  {
-   "start": 1023.16,
-   "end": 1024.4,
-   "text": "Две недели достаточно?",
-   "lang": "ru"
-  },
-  {
-   "start": 1024.4,
-   "end": 1024.68,
-   "text": "Достаточно?",
-   "lang": "ru"
-  },
-  {
-   "start": 1024.68,
-   "end": 1027.16,
-   "text": "Is two weeks enough time?",
-   "lang": "en"
-  },
-  {
-   "start": 1047.38,
-   "end": 1050.08,
-   "text": "Дословно, две недели – достаточное время.",
-   "lang": "ru"
-  },
-  {
-   "start": 1050.72,
-   "end": 1053.78,
-   "text": "Спросите еще раз, достаточно ли двух недель?",
-   "lang": "ru"
-  },
-  {
-   "start": 1058.28,
-   "end": 1060.4,
-   "text": "Is two weeks enough time?",
-   "lang": "ru"
-  },
-  {
-   "start": 1063.8,
-   "end": 1067.84,
-   "text": "Now try to ask, достаточно ли двух недель, чтобы увидеть?",
-   "lang": "ru"
-  },
-  {
-   "start": 1072.22,
-   "end": 1074.72,
-   "text": "Is two weeks enough time to see?",
-   "lang": "ru"
-  },
-  {
-   "start": 1079.48,
-   "end": 1079.9,
-   "text": "To see",
-   "lang": "ru"
-  },
-  {
-   "start": 1081.96,
-   "end": 1083.56,
-   "text": "Enough time to see",
-   "lang": "ru"
-  },
-  {
-   "start": 1086.58,
-   "end": 1088.9,
-   "text": "Is two weeks enough time to see?",
-   "lang": "ru"
-  },
-  {
-   "start": 1093.14,
-   "end": 1098.32,
-   "text": "Ask. Достаточно ли двух недель, чтобы посмотреть Пуэбло и Мехико?",
-   "lang": "ru"
-  },
-  {
-   "start": 1108.82,
-   "end": 1113.04,
+   "start": 1011.74,
+   "end": 1015.64,
    "text": "Is two weeks enough time to see Puebla and Mexico City?",
-   "lang": "ru"
-  },
-  {
-   "start": 1119.72,
-   "end": 1126.98,
-   "text": "Enough time to see. Enough time to see Puebla and Mexico City.",
-   "lang": "ru"
-  },
-  {
-   "start": 1126.98,
-   "end": 1127.18,
-   "text": "City.",
    "lang": "en"
   },
   {
-   "start": 1132.02,
-   "end": 1141.18,
-   "text": "Is two weeks enough? Is two weeks enough time to see Puebla and Mexico City?",
-   "lang": "ru"
-  },
-  {
-   "start": 1141.18,
-   "end": 1141.38,
-   "text": "City?",
+   "start": 1016.4,
+   "end": 1020.22,
+   "text": "Is two weeks enough time to see Puebla and Mexico City?",
    "lang": "en"
   },
   {
-   "start": 1147.52,
-   "end": 1150.86,
-   "text": "Да, две недели достаточно.",
+   "start": 1020.6,
+   "end": 1027.24,
+   "text": "Послушайте и повторите первую часть. Две недели достаточно?",
    "lang": "ru"
   },
   {
-   "start": 1155.34,
-   "end": 1157.84,
-   "text": "Yes, two weeks is enough time?",
-   "lang": "en"
-  },
-  {
-   "start": 1162.28,
-   "end": 1163.34,
+   "start": 1030.82,
+   "end": 1031.58,
    "text": "Enough time.",
    "lang": "en"
   },
   {
-   "start": 1165.8,
-   "end": 1167.62,
+   "start": 1034.4,
+   "end": 1035.22,
+   "text": "Enough time.",
+   "lang": "en"
+  },
+  {
+   "start": 1038.14,
+   "end": 1039.14,
+   "text": "is two weeks?",
+   "lang": "en"
+  },
+  {
+   "start": 1042.12,
+   "end": 1043.74,
+   "text": "Is two weeks enough time?",
+   "lang": "en"
+  },
+  {
+   "start": 1047.14,
+   "end": 1054.42,
+   "text": "Спросите еще раз, достаточно ли двух недель?",
+   "lang": "ru"
+  },
+  {
+   "start": 1058.94,
+   "end": 1060.58,
+   "text": "Is two weeks enough time?",
+   "lang": "en"
+  },
+  {
+   "start": 1064.38,
+   "end": 1065.44,
+   "text": "Now try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1065.58,
+   "end": 1068.32,
+   "text": "Достаточно ли двух недель, чтобы увидеть?",
+   "lang": "ru"
+  },
+  {
+   "start": 1072.86,
+   "end": 1074.94,
+   "text": "Is two weeks enough time to see?",
+   "lang": "en"
+  },
+  {
+   "start": 1079.58,
+   "end": 1080.16,
+   "text": "To see",
+   "lang": "en"
+  },
+  {
+   "start": 1082.52,
+   "end": 1083.82,
+   "text": "Enough time to see",
+   "lang": "en"
+  },
+  {
+   "start": 1087.12,
+   "end": 1089.12,
+   "text": "Is two weeks enough time to see?",
+   "lang": "en"
+  },
+  {
+   "start": 1093.76,
+   "end": 1094.22,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1094.38,
+   "end": 1098.82,
+   "text": "Достаточно ли двух недель, чтобы посмотреть Пуэбло и Мехико?",
+   "lang": "ru"
+  },
+  {
+   "start": 1109.54,
+   "end": 1113.26,
+   "text": "Is two weeks enough time to see Puebla and Mexico City?",
+   "lang": "en"
+  },
+  {
+   "start": 1120.32,
+   "end": 1121.54,
+   "text": "Enough time to see.",
+   "lang": "en"
+  },
+  {
+   "start": 1124.38,
+   "end": 1127.2,
+   "text": "Enough time to see Puebla and Mexico City.",
+   "lang": "en"
+  },
+  {
+   "start": 1132.7,
+   "end": 1134.0,
+   "text": "Is two weeks enough?",
+   "lang": "en"
+  },
+  {
+   "start": 1137.68,
+   "end": 1141.4,
+   "text": "Is two weeks enough time to see Puebla and Mexico City?",
+   "lang": "en"
+  },
+  {
+   "start": 1148.44,
+   "end": 1149.38,
+   "text": "Try to answer.",
+   "lang": "en"
+  },
+  {
+   "start": 1149.6,
+   "end": 1151.52,
+   "text": "Да, две недели достаточно.",
+   "lang": "ru"
+  },
+  {
+   "start": 1156.02,
+   "end": 1158.06,
+   "text": "Yes, two weeks is enough time?",
+   "lang": "en"
+  },
+  {
+   "start": 1162.8,
+   "end": 1163.66,
+   "text": "Enough time.",
+   "lang": "en"
+  },
+  {
+   "start": 1166.44,
+   "end": 1167.9,
    "text": "Two weeks is enough time?",
    "lang": "en"
   },
   {
-   "start": 1171.18,
-   "end": 1173.94,
+   "start": 1171.56,
+   "end": 1174.08,
    "text": "Чтобы посмотреть Пуэбло и Мехико.",
    "lang": "ru"
   },
   {
-   "start": 1177.58,
-   "end": 1180.18,
+   "start": 1178.32,
+   "end": 1180.42,
    "text": "to see Puebla and Mexico City.",
    "lang": "en"
   },
   {
-   "start": 1184.58,
-   "end": 1187.32,
+   "start": 1184.88,
+   "end": 1187.74,
    "text": "Пуэбло не такой большой город, как Мехико.",
    "lang": "ru"
   },
   {
-   "start": 1192.8,
-   "end": 1195.36,
-   "text": "Puebla isn't as big as Mexico City.",
-   "lang": "ru"
-  },
-  {
-   "start": 1200.54,
-   "end": 1203.14,
+   "start": 1193.18,
+   "end": 1195.56,
    "text": "Puebla isn't as big as Mexico City.",
    "lang": "en"
   },
   {
-   "start": 1208.52,
-   "end": 1211.64,
+   "start": 1201.0,
+   "end": 1203.36,
+   "text": "Puebla isn't as big as Mexico City.",
+   "lang": "en"
+  },
+  {
+   "start": 1208.76,
+   "end": 1212.04,
    "text": "Say that two weeks is enough time to see both cities.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1218.26,
-   "end": 1221.08,
+   "start": 1218.78,
+   "end": 1221.4,
    "text": "Two weeks is enough time to see both cities.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1225.7,
-   "end": 1226.96,
+   "start": 1226.4,
+   "end": 1227.36,
    "text": "Both cities",
    "lang": "en"
   },
   {
-   "start": 1226.96,
-   "end": 1232.52,
+   "start": 1230.12,
+   "end": 1232.88,
    "text": "Two weeks is enough time to see both cities.",
    "lang": "en"
   },
   {
-   "start": 1236.78,
-   "end": 1240.54,
+   "start": 1237.9,
+   "end": 1238.9,
+   "text": "Now she says.",
+   "lang": "en"
+  },
+  {
+   "start": 1239.04,
+   "end": 1241.06,
    "text": "Но моя племянница...",
    "lang": "ru"
   },
   {
-   "start": 1243.0,
-   "end": 1244.56,
+   "start": 1243.82,
+   "end": 1244.86,
    "text": "But my niece",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1247.06,
-   "end": 1250.12,
+   "start": 1247.56,
+   "end": 1250.62,
    "text": "Моей племяннице хочется поехать в Канкан",
    "lang": "ru"
   },
   {
-   "start": 1250.12,
-   "end": 1256.26,
+   "start": 1254.4,
+   "end": 1256.44,
    "text": "My niece would like to go to Cancun",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1259.9,
-   "end": 1261.3,
+   "start": 1260.6,
+   "end": 1261.56,
    "text": "Here's how to say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1261.3,
-   "end": 1262.84,
+   "start": 1261.84,
+   "end": 1263.08,
    "text": "мой племянник",
    "lang": "ru"
   },
   {
-   "start": 1262.84,
-   "end": 1264.16,
+   "start": 1263.42,
+   "end": 1264.32,
    "text": "Listen and repeat",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1264.16,
-   "end": 1265.76,
+   "start": 1265.16,
+   "end": 1266.04,
    "text": "My nephew",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1268.46,
-   "end": 1269.34,
+   "start": 1269.0,
+   "end": 1269.6,
    "text": "Nephew",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1270.96,
-   "end": 1272.24,
-   "text": "Фью.",
-   "lang": "ru"
+   "start": 1272.06,
+   "end": 1272.52,
+   "text": "See you.",
+   "lang": "en"
   },
   {
    "start": 1274.86,
-   "end": 1275.22,
-   "text": "Неф.",
-   "lang": "ru"
+   "end": 1275.28,
+   "text": "Neff",
+   "lang": "en"
   },
   {
-   "start": 1277.8,
-   "end": 1278.7,
-   "text": "Не-фью.",
-   "lang": "ru"
+   "start": 1277.88,
+   "end": 1278.86,
+   "text": "nephew",
+   "lang": "en"
   },
   {
    "start": 1282.06,
-   "end": 1282.62,
-   "text": "Мой нефью.",
-   "lang": "ru"
+   "end": 1282.76,
+   "text": "My nephew.",
+   "lang": "en"
   },
   {
-   "start": 1285.72,
-   "end": 1285.98,
+   "start": 1285.74,
+   "end": 1286.18,
    "text": "Сэй.",
    "lang": "ru"
   },
   {
-   "start": 1286.62,
-   "end": 1287.72,
+   "start": 1286.42,
+   "end": 1288.08,
    "text": "Мой племянник.",
    "lang": "ru"
   },
   {
-   "start": 1289.88,
-   "end": 1291.56,
-   "text": "Мой нефью.",
-   "lang": "ru"
+   "start": 1290.92,
+   "end": 1291.74,
+   "text": "My nephew.",
+   "lang": "en"
   },
   {
-   "start": 1293.68,
-   "end": 1297.2,
+   "start": 1294.58,
+   "end": 1297.74,
    "text": "Мой племянник хочет поехать в Акапулько.",
    "lang": "ru"
   },
   {
-   "start": 1300.72,
-   "end": 1303.42,
+   "start": 1301.5,
+   "end": 1303.6,
    "text": "My nephew wants to go to Acapulco.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1307.34,
-   "end": 1309.18,
+   "start": 1307.64,
+   "end": 1309.88,
    "text": "Двух недель будет достаточно?",
    "lang": "ru"
   },
   {
-   "start": 1309.18,
-   "end": 1309.36,
-   "text": "That's enough.",
+   "start": 1313.16,
+   "end": 1314.7,
+   "text": "Is two weeks enough time?",
    "lang": "en"
   },
   {
-   "start": 1312.4,
-   "end": 1314.5,
-   "text": "Is two weeks enough time?",
-   "lang": "ru"
-  },
-  {
-   "start": 1318.04,
-   "end": 1321.26,
+   "start": 1318.12,
+   "end": 1321.64,
    "text": "Чтобы также увидеть Канкан и Акапулько?",
    "lang": "ru"
   },
   {
-   "start": 1325.26,
-   "end": 1328.54,
+   "start": 1326.06,
+   "end": 1328.76,
    "text": "To see Cancun and Acapulco too?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1333.04,
-   "end": 1334.94,
+   "start": 1333.6,
+   "end": 1335.42,
    "text": "Мы говорили о Мексике.",
    "lang": "ru"
   },
   {
-   "start": 1338.1,
-   "end": 1340.18,
+   "start": 1338.78,
+   "end": 1340.64,
    "text": "We were talking about Mexico.",
    "lang": "en"
   },
   {
-   "start": 1343.46,
-   "end": 1346.14,
+   "start": 1344.2,
+   "end": 1346.56,
    "text": "Потому что мой брат и его жена",
    "lang": "ru"
   },
   {
-   "start": 1349.44,
-   "end": 1352.02,
+   "start": 1350.14,
+   "end": 1351.94,
    "text": "Because my brother and his wife...",
    "lang": "en"
   },
   {
-   "start": 1355.12,
-   "end": 1356.34,
+   "start": 1355.42,
+   "end": 1356.86,
    "text": "едут туда скоро.",
    "lang": "ru"
   },
   {
-   "start": 1358.96,
-   "end": 1360.6,
+   "start": 1359.7,
+   "end": 1360.84,
    "text": "are going there soon.",
    "lang": "en"
   },
   {
-   "start": 1363.02,
-   "end": 1366.12,
+   "start": 1363.64,
+   "end": 1366.36,
    "text": "Моя племянница и мой племянник",
    "lang": "ru"
   },
   {
-   "start": 1369.0,
-   "end": 1370.8,
+   "start": 1369.62,
+   "end": 1371.1,
    "text": "My niece and my nephew",
    "lang": "en"
   },
   {
-   "start": 1374.12,
-   "end": 1375.58,
+   "start": 1374.6,
+   "end": 1376.14,
    "text": "едут с ними.",
    "lang": "ru"
   },
   {
-   "start": 1378.16,
-   "end": 1379.9,
+   "start": 1379.16,
+   "end": 1380.04,
    "text": "Are going with them.",
    "lang": "en"
   },
   {
-   "start": 1381.64,
-   "end": 1384.22,
+   "start": 1383.18,
+   "end": 1385.04,
    "text": "Они будут там.",
    "lang": "ru"
   },
   {
-   "start": 1387.7,
-   "end": 1388.64,
+   "start": 1388.0,
+   "end": 1388.84,
    "text": "They'll be there.",
    "lang": "en"
   },
   {
-   "start": 1391.62,
-   "end": 1392.5,
+   "start": 1391.96,
+   "end": 1392.72,
    "text": "They'll be there.",
    "lang": "en"
   },
   {
-   "start": 1394.2,
-   "end": 1397.3,
+   "start": 1395.6,
+   "end": 1397.68,
    "text": "В течение двух недель.",
    "lang": "ru"
   },
   {
-   "start": 1400.14,
-   "end": 1401.36,
+   "start": 1400.64,
+   "end": 1401.6,
    "text": "for two weeks.",
    "lang": "en"
   },
   {
-   "start": 1404.4,
-   "end": 1406.1,
+   "start": 1404.82,
+   "end": 1406.32,
    "text": "They'll be there for two weeks.",
    "lang": "en"
   },
   {
-   "start": 1409.08,
-   "end": 1411.28,
+   "start": 1409.86,
+   "end": 1411.8,
    "text": "У них достаточно времени?",
    "lang": "ru"
   },
   {
-   "start": 1411.28,
-   "end": 1415.82,
+   "start": 1414.8,
+   "end": 1416.1,
    "text": "Do they have enough time?",
    "lang": "en"
   },
   {
-   "start": 1418.98,
-   "end": 1423.36,
+   "start": 1419.46,
+   "end": 1423.84,
    "text": "У них достаточно времени, чтобы посмотреть 4 города?",
    "lang": "ru"
   },
   {
-   "start": 1428.32,
-   "end": 1431.54,
+   "start": 1428.96,
+   "end": 1431.8,
    "text": "Do they have enough time to see four cities?",
    "lang": "en"
   },
   {
-   "start": 1436.68,
-   "end": 1437.3,
+   "start": 1437.02,
+   "end": 1437.78,
    "text": "Cities.",
    "lang": "en"
   },
   {
-   "start": 1439.78,
-   "end": 1442.98,
+   "start": 1440.42,
+   "end": 1443.26,
    "text": "Do they have enough time to see four cities?",
    "lang": "en"
   },
   {
-   "start": 1446.62,
-   "end": 1452.26,
+   "start": 1448.28,
+   "end": 1453.54,
    "text": "Вы хотите начать с выражения «по моему мнению»?",
    "lang": "ru"
   },
   {
-   "start": 1452.26,
-   "end": 1453.52,
-   "text": "Слушайте и повторяйте.",
-   "lang": "ru"
-  },
-  {
-   "start": 1453.52,
-   "end": 1455.26,
+   "start": 1454.56,
+   "end": 1455.54,
    "text": "In my opinion.",
    "lang": "en"
   },
   {
-   "start": 1458.66,
-   "end": 1459.26,
+   "start": 1458.68,
+   "end": 1459.32,
    "text": "Opinion.",
    "lang": "en"
   },
   {
-   "start": 1461.86,
-   "end": 1462.56,
+   "start": 1461.88,
+   "end": 1463.0,
    "text": "Opinion.",
    "lang": "en"
   },
   {
-   "start": 1468.08,
-   "end": 1469.48,
+   "start": 1466.16,
+   "end": 1466.44,
+   "text": "Oh.",
+   "lang": "en"
+  },
+  {
+   "start": 1468.94,
+   "end": 1469.74,
    "text": "Opinion.",
    "lang": "en"
   },
   {
-   "start": 1471.54,
-   "end": 1473.44,
+   "start": 1472.9,
+   "end": 1473.78,
    "text": "My opinion.",
    "lang": "en"
   },
   {
-   "start": 1475.54,
-   "end": 1477.58,
+   "start": 1476.92,
+   "end": 1477.9,
    "text": "In my opinion.",
    "lang": "en"
   },
   {
-   "start": 1481.08,
-   "end": 1482.34,
-   "text": "Say, pomuyamu.",
+   "start": 1481.04,
+   "end": 1481.52,
+   "text": "Say,",
    "lang": "en"
   },
   {
-   "start": 1484.42,
-   "end": 1486.26,
-   "text": "В моей мнении,",
+   "start": 1481.76,
+   "end": 1482.64,
+   "text": "По-моему.",
    "lang": "ru"
   },
   {
-   "start": 1488.32,
-   "end": 1491.26,
+   "start": 1485.46,
+   "end": 1486.44,
+   "text": "In my opinion,",
+   "lang": "en"
+  },
+  {
+   "start": 1489.1,
+   "end": 1491.58,
    "text": "сначала им нужно поехать в Пуэбло,",
    "lang": "ru"
   },
   {
-   "start": 1495.16,
-   "end": 1496.8,
+   "start": 1495.46,
+   "end": 1497.0,
    "text": "First they should go to Puebla.",
    "lang": "en"
   },
   {
-   "start": 1499.78,
-   "end": 1503.52,
+   "start": 1500.8,
+   "end": 1503.8,
    "text": "чтобы увидеться с клиентом вашего брата.",
    "lang": "ru"
   },
   {
-   "start": 1506.9,
-   "end": 1508.6,
+   "start": 1507.44,
+   "end": 1509.0,
    "text": "To see your brother's client.",
    "lang": "en"
   },
   {
-   "start": 1512.3,
-   "end": 1513.74,
+   "start": 1512.9,
+   "end": 1514.1,
    "text": "Your brother's client.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1517.34,
-   "end": 1520.04,
+   "start": 1517.44,
+   "end": 1520.38,
    "text": "Потом им следует поехать в Мехико.",
    "lang": "ru"
   },
   {
-   "start": 1524.1,
-   "end": 1526.42,
+   "start": 1524.64,
+   "end": 1526.64,
    "text": "Then they should go to Mexico City.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1530.38,
-   "end": 1533.16,
+   "start": 1530.7,
+   "end": 1533.78,
    "text": "После этого, если у них будет время,",
    "lang": "ru"
   },
   {
-   "start": 1536.96,
-   "end": 1538.84,
+   "start": 1537.42,
+   "end": 1539.2,
    "text": "after that, if they have time,",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1542.32,
-   "end": 1544.78,
+   "start": 1543.3,
+   "end": 1545.08,
    "text": "Им следует поехать в Канкан.",
    "lang": "ru"
   },
   {
-   "start": 1548.36,
-   "end": 1549.98,
+   "start": 1548.74,
+   "end": 1550.16,
    "text": "They should go to Cancun.",
    "lang": "en"
   },
   {
-   "start": 1552.1,
-   "end": 1555.8,
+   "start": 1553.62,
+   "end": 1556.28,
    "text": "Но две недели недостаточно.",
    "lang": "ru"
   },
   {
-   "start": 1559.54,
-   "end": 1561.86,
-   "text": "Но два недели не достаточно,",
-   "lang": "ru"
+   "start": 1560.58,
+   "end": 1562.6,
+   "text": "But two weeks isn't enough time.",
+   "lang": "en"
   },
   {
-   "start": 1566.2,
-   "end": 1568.32,
+   "start": 1566.96,
+   "end": 1568.72,
    "text": "Two weeks isn't enough time.",
    "lang": "en"
   },
   {
-   "start": 1571.32,
-   "end": 1574.9,
+   "start": 1572.82,
+   "end": 1575.32,
    "text": "чтобы также увидеть и Акапулько.",
    "lang": "ru"
   },
   {
-   "start": 1578.84,
-   "end": 1580.78,
+   "start": 1579.42,
+   "end": 1581.02,
    "text": "to see Acapulco 2.",
    "lang": "en"
   },
   {
-   "start": 1584.48,
-   "end": 1586.48,
+   "start": 1584.9,
+   "end": 1586.88,
    "text": "Акапулько прекрасный город.",
    "lang": "ru"
   },
   {
-   "start": 1590.96,
-   "end": 1592.18,
+   "start": 1590.78,
+   "end": 1592.42,
    "text": "Acapulco is a nice city.",
    "lang": "en"
   },
   {
-   "start": 1595.06,
-   "end": 1597.12,
+   "start": 1596.2,
+   "end": 1597.68,
    "text": "Но, по-моему,",
    "lang": "ru"
   },
   {
-   "start": 1597.12,
-   "end": 1601.3,
+   "start": 1600.26,
+   "end": 1601.36,
    "text": "But in my opinion...",
    "lang": "en"
   },
   {
-   "start": 1602.72,
-   "end": 1605.04,
+   "start": 1604.1,
+   "end": 1605.1,
    "text": "In my opinion...",
    "lang": "en"
   },
   {
-   "start": 1606.26,
-   "end": 1609.68,
+   "start": 1607.58,
+   "end": 1610.34,
    "text": "он не такой интересный, как Канкан.",
    "lang": "ru"
   },
   {
-   "start": 1613.92,
-   "end": 1616.52,
+   "start": 1614.74,
+   "end": 1616.72,
    "text": "It's not as interesting as Cancun.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1620.14,
-   "end": 1622.98,
+   "start": 1621.06,
+   "end": 1623.24,
    "text": "It isn't as interesting as Cancun.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1627.24,
-   "end": 1629.1,
-   "text": "Наступил другой день.",
-   "lang": "ru"
-  },
-  {
-   "start": 1629.34,
-   "end": 1632.02,
-   "text": "Вы встретились с друзьями в кафе.",
-   "lang": "ru"
-  },
-  {
-   "start": 1632.58,
-   "end": 1634.14,
-   "text": "Вас зовут Манвел.",
-   "lang": "ru"
-  },
-  {
-   "start": 1634.82,
-   "end": 1639.7,
+   "start": 1627.48,
+   "end": 1640.32,
    "text": "Как вас поприветствует подруга в неформальной форме, называя вас по имени?",
    "lang": "ru"
   },
   {
-   "start": 1641.76,
-   "end": 1643.7,
+   "start": 1643.12,
+   "end": 1644.08,
    "text": "Hi Manuel",
    "lang": "en"
   },
   {
-   "start": 1643.7,
-   "end": 1647.74,
+   "start": 1647.16,
+   "end": 1648.12,
    "text": "Hi Manuel",
    "lang": "en"
   },
   {
-   "start": 1649.6,
-   "end": 1652.36,
+   "start": 1651.1,
+   "end": 1652.8,
    "text": "Почему бы тебе не присесть?",
    "lang": "ru"
   },
   {
-   "start": 1655.1,
-   "end": 1656.38,
+   "start": 1655.56,
+   "end": 1656.58,
    "text": "Why don't you sit down?",
    "lang": "en"
   },
   {
-   "start": 1659.06,
-   "end": 1660.88,
+   "start": 1659.66,
+   "end": 1661.6,
    "text": "Хорошо, спасибо.",
    "lang": "ru"
   },
   {
-   "start": 1660.88,
-   "end": 1661.1,
-   "text": "Спасибо.",
-   "lang": "ru"
-  },
-  {
-   "start": 1664.72,
-   "end": 1665.64,
-   "text": "Окей, спасибо.",
-   "lang": "ru"
-  },
-  {
-   "start": 1665.64,
-   "end": 1665.88,
-   "text": "Thanks.",
+   "start": 1664.86,
+   "end": 1666.0,
+   "text": "Okay, thanks.",
    "lang": "en"
   },
   {
-   "start": 1668.92,
-   "end": 1671.62,
+   "start": 1669.36,
+   "end": 1671.98,
    "text": "Она говорит, что мы только что говорили о Мексике.",
    "lang": "ru"
   },
   {
-   "start": 1675.78,
-   "end": 1678.02,
-   "text": "Мы только что говорили о Мексике.",
-   "lang": "ru"
+   "start": 1676.3,
+   "end": 1678.38,
+   "text": "We were just talking about Mexico.",
+   "lang": "en"
   },
   {
-   "start": 1682.62,
-   "end": 1684.78,
+   "start": 1682.76,
+   "end": 1684.86,
    "text": "Моя сестра и мой племянник.",
    "lang": "ru"
   },
   {
-   "start": 1687.76,
-   "end": 1689.52,
-   "text": "Моя сестра и мой племянник.",
-   "lang": "ru"
+   "start": 1688.22,
+   "end": 1689.68,
+   "text": "My sister and my nephew.",
+   "lang": "en"
   },
   {
-   "start": 1691.98,
-   "end": 1694.0,
+   "start": 1692.82,
+   "end": 1694.62,
    "text": "Скоро поедут туда.",
    "lang": "ru"
   },
   {
-   "start": 1697.1,
-   "end": 1698.72,
+   "start": 1697.8,
+   "end": 1699.0,
    "text": "Are going there soon.",
    "lang": "en"
   },
   {
-   "start": 1700.88,
-   "end": 1705.06,
+   "start": 1701.96,
+   "end": 1705.38,
    "text": "У моей сестры новый клиент в Веракрусе.",
    "lang": "ru"
   },
   {
-   "start": 1705.06,
-   "end": 1706.12,
-   "text": "Вера Круз.",
-   "lang": "ru"
-  },
-  {
-   "start": 1710.68,
-   "end": 1713.56,
-   "text": "My sister has a new client in Veracruz.",
-   "lang": "en"
-  },
-  {
-   "start": 1718.52,
-   "end": 1719.14,
+   "start": 1705.58,
+   "end": 1706.4,
    "text": "Veracruz",
    "lang": "en"
   },
   {
-   "start": 1719.62,
-   "end": 1724.3,
+   "start": 1711.3,
+   "end": 1713.7,
+   "text": "My sister has a new client in Veracruz.",
+   "lang": "en"
+  },
+  {
+   "start": 1718.62,
+   "end": 1719.3,
+   "text": "Veracruz",
+   "lang": "en"
+  },
+  {
+   "start": 1721.64,
+   "end": 1724.56,
    "text": "А мой племянник только что окончил институт.",
    "lang": "ru"
   },
   {
-   "start": 1728.28,
-   "end": 1731.62,
-   "text": "И мой отец только что отучился из колледжа.",
-   "lang": "ru"
+   "start": 1729.22,
+   "end": 1731.5,
+   "text": "And my nephew just graduated from college.",
+   "lang": "en"
   },
   {
-   "start": 1735.68,
-   "end": 1737.2,
-   "text": "Попробуйте спросить.",
-   "lang": "ru"
+   "start": 1736.4,
+   "end": 1737.3,
+   "text": "Try to ask.",
+   "lang": "en"
   },
   {
-   "start": 1737.32,
-   "end": 1738.74,
+   "start": 1737.62,
+   "end": 1739.1,
    "text": "По вашему мнению,",
    "lang": "ru"
   },
   {
    "start": 1742.16,
-   "end": 1743.12,
-   "text": "в вашей мнении,",
-   "lang": "ru"
+   "end": 1743.34,
+   "text": "In your opinion,",
+   "lang": "en"
   },
   {
-   "start": 1743.26,
-   "end": 1747.5,
-   "text": "в вашей мнении,",
-   "lang": "ru"
+   "start": 1746.66,
+   "end": 1747.68,
+   "text": "In your opinion?",
+   "lang": "en"
   },
   {
-   "start": 1747.58,
-   "end": 1752.42,
+   "start": 1750.9,
+   "end": 1752.58,
    "text": "куда им следует поехать?",
    "lang": "ru"
   },
   {
-   "start": 1755.0,
-   "end": 1756.02,
+   "start": 1755.36,
+   "end": 1756.24,
    "text": "Where should they go?",
    "lang": "en"
   },
   {
-   "start": 1758.68,
-   "end": 1761.72,
+   "start": 1759.2,
+   "end": 1761.94,
    "text": "По вашему мнению, куда им стоит поехать?",
    "lang": "ru"
   },
   {
-   "start": 1765.76,
-   "end": 1767.98,
+   "start": 1766.12,
+   "end": 1768.2,
    "text": "In your opinion, where should they go?",
    "lang": "en"
   },
   {
-   "start": 1772.02,
-   "end": 1773.72,
+   "start": 1772.5,
+   "end": 1774.06,
    "text": "Where should they go in Mexico?",
    "lang": "en"
   },
   {
-   "start": 1776.84,
-   "end": 1779.06,
+   "start": 1777.68,
+   "end": 1779.26,
    "text": "Ask how much time they have.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1782.34,
-   "end": 1784.0,
+   "start": 1782.92,
+   "end": 1784.1,
    "text": "How much time do they have?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1787.1,
-   "end": 1788.86,
+   "start": 1787.7,
+   "end": 1789.28,
    "text": "около 10 дней",
    "lang": "ru"
   },
   {
-   "start": 1791.76,
-   "end": 1793.02,
+   "start": 1792.34,
+   "end": 1793.44,
    "text": "About ten days later.",
    "lang": "en"
   },
   {
-   "start": 1793.04,
-   "end": 1793.96,
-   "text": "say",
-   "lang": "ru"
-  },
-  {
-   "start": 1796.84,
-   "end": 1799.66,
+   "start": 1796.72,
+   "end": 1800.36,
    "text": "в таком случае, по моему мнению",
    "lang": "ru"
   },
   {
-   "start": 1802.7,
-   "end": 1804.6,
+   "start": 1803.52,
+   "end": 1804.84,
    "text": "then, in my opinion",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1807.44,
-   "end": 1811.4,
+   "start": 1808.08,
+   "end": 1811.8,
    "text": "после Веракруса им следует ехать в Казумель",
    "lang": "ru"
   },
   {
-   "start": 1811.4,
-   "end": 1812.48,
+   "start": 1811.98,
+   "end": 1812.62,
    "text": "Kazimel",
    "lang": "en"
   },
   {
-   "start": 1816.88,
-   "end": 1820.14,
-   "text": "После Веракруза они должны идти в Казумель.",
-   "lang": "ru"
+   "start": 1817.72,
+   "end": 1820.32,
+   "text": "After Veracruz, they should go to Cozumel.",
+   "lang": "en"
   },
   {
-   "start": 1824.86,
-   "end": 1827.8,
+   "start": 1825.24,
+   "end": 1828.2,
    "text": "Большинству людей очень нравится Казумель.",
    "lang": "ru"
   },
   {
-   "start": 1832.48,
-   "end": 1834.5,
-   "text": "Большинство людей очень любят Казумель.",
-   "lang": "ru"
-  },
-  {
-   "start": 1834.5,
-   "end": 1835.14,
-   "text": "very much.",
+   "start": 1833.2,
+   "end": 1835.34,
+   "text": "Most people like Cozumel very much.",
    "lang": "en"
   },
   {
-   "start": 1839.34,
-   "end": 1841.34,
-   "text": "Большинство людей очень любят Казумель.",
-   "lang": "ru"
-  },
-  {
-   "start": 1841.34,
-   "end": 1841.94,
-   "text": "very much.",
+   "start": 1840.06,
+   "end": 1842.2,
+   "text": "Most people like Cozumel very much.",
    "lang": "en"
   },
   {
-   "start": 1846.82,
-   "end": 1849.0,
+   "start": 1846.78,
+   "end": 1849.48,
    "text": "Потом им следует ехать в Мехико.",
    "lang": "ru"
   },
   {
-   "start": 1853.02,
-   "end": 1855.08,
+   "start": 1853.42,
+   "end": 1855.26,
    "text": "Then they should go to Mexico City.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1859.02,
-   "end": 1862.56,
+   "start": 1859.46,
+   "end": 1862.7,
    "text": "Now you want to order. Ask which one is your waitress.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1862.94,
-   "end": 1864.7,
+   "start": 1862.84,
+   "end": 1864.94,
    "text": "Используйте слово «наша».",
    "lang": "ru"
   },
   {
-   "start": 1867.88,
-   "end": 1869.66,
+   "start": 1868.32,
+   "end": 1869.88,
    "text": "Which one is our waitress?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1872.4,
-   "end": 1875.42,
+   "start": 1872.82,
+   "end": 1876.24,
    "text": "Это конец девятнадцатого урока.",
    "lang": "ru"
   }

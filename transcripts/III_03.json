@@ -4,2284 +4,2375 @@
  "duration": 1692.06,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 132,
+ "repaired": true,
  "segments": [
   {
-   "start": 2.42,
-   "end": 9.58,
+   "start": 3.22,
+   "end": 9.66,
    "text": "Третий урок третьего уровня американского английского языка по методу доктора Пимслера.",
    "lang": "ru"
   },
   {
-   "start": 9.58,
-   "end": 11.12,
+   "start": 10.08,
+   "end": 11.46,
    "text": "Listen to this conversation.",
    "lang": "en"
   },
   {
-   "start": 30.0,
-   "end": 33.54,
+   "start": 12.5,
+   "end": 28.34,
+   "text": "Good evening. I'm Charles Johnson. Pleased to meet you. My name is Sofia Robles. Where are you from, Sofia? I'm from Mexico, from Morelia. And you? I'm from Boston. Oh, really? I was in Boston last January, and it was very cold.",
+   "lang": "en"
+  },
+  {
+   "start": 28.72,
+   "end": 33.8,
    "text": "Yes, it often snows there in January. Did you like Boston?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 33.82,
-   "end": 36.56,
+   "start": 34.16,
+   "end": 36.74,
    "text": "Yes, I did, but I'd rather go there in the summer.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 37.36,
-   "end": 38.16,
+   "start": 37.76,
+   "end": 38.52,
    "text": "Listen again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 39.1,
-   "end": 41.1,
+   "start": 39.56,
+   "end": 41.44,
    "text": "Good evening. I'm Charles Johnson.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 41.5,
-   "end": 44.28,
+   "start": 41.78,
+   "end": 44.52,
    "text": "Pleased to meet you. My name is Sofia Robles.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 44.56,
-   "end": 45.76,
+   "start": 44.9,
+   "end": 46.1,
    "text": "Where are you from, Sofia?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 46.1,
-   "end": 49.04,
+   "start": 46.44,
+   "end": 49.28,
    "text": "I'm from Mexico, from Morelia. And you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 49.28,
-   "end": 50.3,
+   "start": 49.62,
+   "end": 50.52,
    "text": "I'm from Boston.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 50.76,
-   "end": 56.76,
+   "start": 51.04,
+   "end": 56.92,
    "text": "Oh, really? I was in Boston last January, and it was very cold. It snowed a lot, too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 56.76,
-   "end": 59.16,
-   "text": "Да, часто снег в декабре.",
-   "lang": "ru"
+   "start": 57.26,
+   "end": 59.44,
+   "text": "Yes, it often snows there in January.",
+   "lang": "en"
   },
   {
-   "start": 59.38,
-   "end": 60.62,
-   "text": "Ты любишь Бостон?",
-   "lang": "ru"
+   "start": 59.8,
+   "end": 60.76,
+   "text": "Did you like Boston?",
+   "lang": "en"
   },
   {
-   "start": 60.72,
-   "end": 63.58,
-   "text": "Да, но я бы хотела туда в сентябре.",
-   "lang": "ru"
+   "start": 61.12,
+   "end": 63.7,
+   "text": "Yes I did, but I'd rather go there in the summer.",
+   "lang": "en"
   },
   {
-   "start": 64.86,
-   "end": 67.0,
+   "start": 64.94,
+   "end": 68.82,
    "text": "Представьте, что вы в Соединенных Штатах.",
    "lang": "ru"
   },
   {
-   "start": 67.06,
-   "end": 68.82,
-   "text": "Встретились с одним знакомым.",
-   "lang": "ru"
-  },
-  {
-   "start": 69.48,
-   "end": 70.92,
+   "start": 69.52,
+   "end": 71.24,
    "text": "Он приглашает вас к себе домой.",
    "lang": "ru"
   },
   {
-   "start": 71.76,
-   "end": 72.42,
+   "start": 71.7,
+   "end": 72.4,
    "text": "Как он скажет?",
    "lang": "ru"
   },
   {
-   "start": 72.76,
-   "end": 74.0,
+   "start": 72.92,
+   "end": 74.06,
    "text": "Приходите на ужин.",
    "lang": "ru"
   },
   {
-   "start": 75.54,
-   "end": 76.54,
+   "start": 75.98,
+   "end": 76.76,
    "text": "Come for dinner.",
    "lang": "en"
   },
   {
-   "start": 78.66,
-   "end": 81.64,
+   "start": 79.08,
+   "end": 81.82,
    "text": "Вы приезжаете, но немного опаздываете.",
    "lang": "ru"
   },
   {
-   "start": 81.78,
-   "end": 82.92,
+   "start": 82.16,
+   "end": 83.16,
    "text": "Как вы извинитесь?",
    "lang": "ru"
   },
   {
-   "start": 85.88,
-   "end": 87.34,
+   "start": 86.34,
+   "end": 87.58,
    "text": "I'm sorry I'm late.",
    "lang": "en"
   },
   {
-   "start": 89.28,
-   "end": 92.66,
+   "start": 91.0,
+   "end": 92.72,
    "text": "Он говорит в неформальной форме.",
    "lang": "ru"
   },
   {
-   "start": 92.66,
-   "end": 93.76,
+   "start": 93.04,
+   "end": 93.8,
    "text": "Все в порядке.",
    "lang": "ru"
   },
   {
-   "start": 93.76,
-   "end": 96.46,
+   "start": 96.0,
+   "end": 96.76,
    "text": "That's okay",
    "lang": "en"
   },
   {
-   "start": 97.9,
-   "end": 99.54,
+   "start": 99.08,
+   "end": 99.9,
    "text": "That's okay",
    "lang": "en"
   },
   {
-   "start": 101.38,
-   "end": 105.12,
+   "start": 102.04,
+   "end": 105.38,
    "text": "Чуть позже он поднимает свой бокал вина и говорит.",
    "lang": "ru"
   },
   {
    "start": 105.98,
-   "end": 106.62,
+   "end": 106.7,
    "text": "Ваше здоровье.",
    "lang": "ru"
   },
   {
-   "start": 108.86,
-   "end": 109.78,
+   "start": 109.6,
+   "end": 110.24,
    "text": "Cheers!",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 112.08,
-   "end": 113.0,
-   "text": "Cheers!",
-   "lang": "ru"
-  },
-  {
-   "start": 113.0,
-   "end": 113.22,
+   "start": 112.86,
+   "end": 113.48,
    "text": "Cheers.",
    "lang": "en"
   },
   {
-   "start": 116.06,
-   "end": 117.58,
+   "start": 116.1,
+   "end": 117.64,
    "text": "Now you're with an acquaintance.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 118.02,
-   "end": 118.94,
+   "start": 118.22,
+   "end": 119.04,
    "text": "Знакомый.",
    "lang": "ru"
   },
   {
-   "start": 118.96,
-   "end": 120.3,
+   "start": 119.48,
+   "end": 120.44,
    "text": "An acquaintance.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 120.48,
-   "end": 123.8,
+   "start": 120.96,
+   "end": 123.98,
    "text": "Некоторое время назад вы побывали в Вашингтоне.",
    "lang": "ru"
   },
   {
-   "start": 123.92,
-   "end": 127.02,
+   "start": 124.32,
+   "end": 127.08,
    "text": "Вы говорите, вот несколько фотографий.",
    "lang": "ru"
   },
   {
-   "start": 129.52,
-   "end": 131.24,
+   "start": 130.36,
+   "end": 131.44,
    "text": "Here are some pictures.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 133.9,
-   "end": 134.82,
+   "start": 134.66,
+   "end": 135.14,
    "text": "Pictures.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 137.26,
-   "end": 137.9,
+   "start": 137.78,
+   "end": 138.52,
    "text": "Some pictures",
    "lang": "en"
   },
   {
-   "start": 137.9,
-   "end": 138.14,
-   "text": "Some pictures",
-   "lang": "en"
-  },
-  {
-   "start": 140.9,
-   "end": 142.3,
+   "start": 141.46,
+   "end": 142.54,
    "text": "Here are some pictures.",
    "lang": "en"
   },
   {
-   "start": 143.24,
-   "end": 147.56,
+   "start": 145.64,
+   "end": 147.7,
    "text": "Вот несколько фотографий Вашингтона.",
    "lang": "ru"
   },
   {
-   "start": 150.9,
-   "end": 152.98,
+   "start": 151.58,
+   "end": 153.34,
    "text": "Here are some pictures of Washington.",
    "lang": "en"
   },
   {
-   "start": 156.28,
-   "end": 160.98,
+   "start": 157.52,
+   "end": 158.3,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 158.76,
+   "end": 161.04,
    "text": "Мне бы хотелось показать вам фотографии.",
    "lang": "ru"
   },
   {
-   "start": 164.5,
-   "end": 166.12,
-   "text": "I'd like to show you the pictures.",
-   "lang": "ru"
-  },
-  {
-   "start": 170.02,
-   "end": 171.52,
+   "start": 164.94,
+   "end": 166.34,
    "text": "I'd like to show you the pictures.",
    "lang": "en"
   },
   {
-   "start": 175.06,
-   "end": 179.48,
+   "start": 170.36,
+   "end": 171.74,
+   "text": "I'd like to show you the pictures.",
+   "lang": "en"
+  },
+  {
+   "start": 175.86,
+   "end": 179.68,
    "text": "А так будет, мне бы хотелось показать их вам.",
    "lang": "ru"
   },
   {
-   "start": 179.74,
-   "end": 180.76,
+   "start": 180.06,
+   "end": 180.94,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 181.44,
-   "end": 183.28,
+   "start": 181.88,
+   "end": 183.36,
    "text": "I'd like to show them to you.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 186.82,
-   "end": 187.56,
+   "start": 187.28,
+   "end": 187.72,
    "text": "To you.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 189.6,
-   "end": 190.38,
+   "start": 190.0,
+   "end": 190.58,
    "text": "Show them.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 192.38,
-   "end": 193.6,
+   "start": 192.84,
+   "end": 193.76,
    "text": "Show them to you.",
    "lang": "en"
   },
   {
-   "start": 196.8,
-   "end": 198.54,
+   "start": 197.14,
+   "end": 198.62,
    "text": "I'd like to show them to you.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 202.2,
-   "end": 202.64,
-   "text": "Say.",
-   "lang": "ru"
+   "start": 202.54,
+   "end": 202.96,
+   "text": "say",
+   "lang": "en"
   },
   {
-   "start": 203.12,
-   "end": 205.2,
+   "start": 203.42,
+   "end": 205.38,
    "text": "Мне бы хотелось показать их вам.",
    "lang": "ru"
   },
   {
-   "start": 209.32,
-   "end": 210.9,
+   "start": 209.68,
+   "end": 211.02,
    "text": "I'd like to show them to you.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 214.56,
-   "end": 215.42,
+   "start": 214.98,
+   "end": 215.64,
    "text": "He asks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 215.72,
-   "end": 217.42,
+   "start": 216.06,
+   "end": 217.68,
    "text": "Вы были там в январе, да?",
    "lang": "ru"
   },
   {
-   "start": 222.72,
-   "end": 225.08,
+   "start": 223.18,
+   "end": 225.24,
    "text": "You went there in January, didn't you?",
    "lang": "en"
   },
   {
-   "start": 229.54,
-   "end": 231.46,
+   "start": 230.14,
+   "end": 231.66,
    "text": "Ответьте кратко, что да.",
    "lang": "ru"
   },
   {
-   "start": 234.0,
-   "end": 234.88,
+   "start": 234.34,
+   "end": 235.06,
    "text": "Yes, I did.",
    "lang": "en"
   },
   {
-   "start": 237.46,
-   "end": 240.06,
+   "start": 237.74,
+   "end": 238.62,
+   "text": "Try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 239.14,
+   "end": 240.18,
    "text": "Какая была погода?",
    "lang": "ru"
   },
   {
-   "start": 242.54,
-   "end": 244.24,
+   "start": 243.54,
+   "end": 244.38,
    "text": "How was the weather?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 247.22,
-   "end": 247.42,
-   "text": "Was",
-   "lang": "ru"
+   "start": 247.28,
+   "end": 247.9,
+   "text": "was",
+   "lang": "en"
   },
   {
-   "start": 247.42,
-   "end": 251.14,
+   "start": 250.34,
+   "end": 251.28,
    "text": "How was the weather?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 254.1,
-   "end": 254.42,
-   "text": "Answer",
-   "lang": "ru"
-  },
-  {
-   "start": 254.42,
-   "end": 255.76,
+   "start": 254.16,
+   "end": 255.92,
    "text": "Не очень приятно",
    "lang": "ru"
   },
   {
-   "start": 257.78,
-   "end": 259.76,
+   "start": 258.86,
+   "end": 259.96,
    "text": "Not very nice",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 262.34,
-   "end": 264.04,
+   "start": 263.04,
+   "end": 264.3,
    "text": "Немного шел снег",
    "lang": "ru"
   },
   {
-   "start": 264.04,
-   "end": 268.12,
+   "start": 267.2,
+   "end": 268.24,
    "text": "It snowed a little",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 270.36,
-   "end": 272.16,
+   "start": 271.26,
+   "end": 272.3,
    "text": "It snowed a little.",
    "lang": "en"
   },
   {
-   "start": 272.76,
-   "end": 276.5,
+   "start": 275.38,
+   "end": 276.68,
    "text": "И было много дождей.",
    "lang": "ru"
   },
   {
-   "start": 279.38,
-   "end": 281.0,
+   "start": 279.9,
+   "end": 281.08,
    "text": "And it rained a lot.",
    "lang": "en"
   },
   {
-   "start": 283.78,
-   "end": 285.18,
+   "start": 284.3,
+   "end": 285.34,
    "text": "It rained a lot.",
    "lang": "en"
   },
   {
-   "start": 287.28,
-   "end": 290.08,
-   "text": "В Вашингтоне",
+   "start": 288.56,
+   "end": 289.12,
+   "text": "He says,",
+   "lang": "en"
+  },
+  {
+   "start": 289.38,
+   "end": 290.36,
+   "text": "В Вашингтоне.",
    "lang": "ru"
   },
   {
-   "start": 292.88,
-   "end": 294.58,
-   "text": "В Вашингтоне",
-   "lang": "ru"
+   "start": 293.84,
+   "end": 294.64,
+   "text": "in Washington.",
+   "lang": "en"
   },
   {
-   "start": 297.32,
-   "end": 301.72,
+   "start": 298.12,
+   "end": 302.0,
    "text": "никогда не бывает много снега. Буквально, очень много.",
    "lang": "ru"
   },
   {
-   "start": 305.74,
-   "end": 307.6,
+   "start": 306.1,
+   "end": 307.78,
    "text": "It never snows very much.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 311.36,
-   "end": 313.38,
+   "start": 311.86,
+   "end": 313.6,
    "text": "It never snows very much.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 317.3,
-   "end": 318.1,
+   "start": 317.7,
+   "end": 318.38,
    "text": "Now say,",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 318.3,
-   "end": 319.62,
+   "start": 318.56,
+   "end": 319.74,
    "text": "Вот фотографии.",
    "lang": "ru"
   },
   {
-   "start": 322.48,
-   "end": 323.62,
+   "start": 322.86,
+   "end": 323.82,
    "text": "Here are the pictures.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 326.58,
-   "end": 328.58,
+   "start": 326.98,
+   "end": 328.68,
    "text": "Мне бы хотелось показать их вам.",
    "lang": "ru"
   },
   {
-   "start": 332.12,
-   "end": 333.72,
-   "text": "I'd like to show them to you.",
-   "lang": "ru"
-  },
-  {
-   "start": 337.36,
-   "end": 338.84,
+   "start": 332.56,
+   "end": 333.86,
    "text": "I'd like to show them to you.",
    "lang": "en"
   },
   {
-   "start": 340.28,
-   "end": 345.8,
+   "start": 337.68,
+   "end": 339.0,
+   "text": "I'd like to show them to you.",
+   "lang": "en"
+  },
+  {
+   "start": 342.8,
+   "end": 345.94,
    "text": "Пока вы показываете фотографии, вы его спрашиваете.",
    "lang": "ru"
   },
   {
-   "start": 345.8,
-   "end": 347.24,
+   "start": 346.3,
+   "end": 347.46,
    "text": "Какая там погода?",
    "lang": "ru"
   },
   {
-   "start": 350.62,
-   "end": 351.92,
+   "start": 350.9,
+   "end": 352.16,
    "text": "How's the weather there?",
    "lang": "en"
   },
   {
-   "start": 355.24,
-   "end": 355.96,
+   "start": 355.5,
+   "end": 355.98,
    "text": "Летом.",
    "lang": "ru"
   },
   {
-   "start": 358.0,
-   "end": 359.18,
+   "start": 358.68,
+   "end": 359.36,
    "text": "In the summer.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 362.06,
-   "end": 362.32,
+   "end": 362.46,
    "text": "Summer",
    "lang": "en"
   },
   {
-   "start": 364.44,
-   "end": 365.48,
+   "start": 364.98,
+   "end": 365.66,
    "text": "In the summer",
    "lang": "en"
   },
   {
-   "start": 367.26,
-   "end": 370.56,
-   "text": "He says, довольно-таки жарко.",
+   "start": 368.34,
+   "end": 368.94,
+   "text": "He says,",
+   "lang": "en"
+  },
+  {
+   "start": 369.2,
+   "end": 370.64,
+   "text": "довольно таки жарко",
    "lang": "ru"
   },
   {
-   "start": 373.28,
-   "end": 374.52,
+   "start": 373.86,
+   "end": 374.78,
    "text": "It's pretty hot.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 377.8,
-   "end": 379.5,
+   "start": 377.88,
+   "end": 379.78,
    "text": "Your acquaintance is from Florida.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 379.8,
-   "end": 381.84,
+   "start": 380.28,
+   "end": 382.1,
    "text": "Your acquaintance is from Florida.",
+   "lang": "en"
+  },
+  {
+   "start": 382.6,
+   "end": 383.18,
+   "text": "He says.",
+   "lang": "en"
+  },
+  {
+   "start": 383.46,
+   "end": 385.26,
+   "text": "Во Флориде очень жарко летом.",
    "lang": "ru"
   },
   {
-   "start": 382.06,
-   "end": 385.22,
-   "text": "He says, во Флориде очень жарко летом.",
-   "lang": "ru"
-  },
-  {
-   "start": 389.96,
-   "end": 391.58,
+   "start": 389.94,
+   "end": 391.74,
    "text": "Florida's very hot in the summer.",
    "lang": "en"
   },
   {
-   "start": 395.72,
-   "end": 398.44,
+   "start": 396.46,
+   "end": 398.5,
    "text": "И никогда не бывает очень холодно.",
    "lang": "ru"
   },
   {
-   "start": 401.94,
-   "end": 403.68,
+   "start": 402.42,
+   "end": 403.88,
    "text": "And it's never very cold.",
    "lang": "en"
   },
   {
-   "start": 407.48,
-   "end": 408.98,
+   "start": 407.9,
+   "end": 409.22,
    "text": "It's never very cold.",
    "lang": "en"
   },
   {
-   "start": 412.78,
-   "end": 413.82,
+   "start": 413.24,
+   "end": 414.26,
    "text": "Почти никогда.",
    "lang": "ru"
   },
   {
-   "start": 413.82,
-   "end": 415.16,
+   "start": 414.48,
+   "end": 415.36,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 416.12,
-   "end": 416.84,
+   "start": 416.14,
+   "end": 417.06,
    "text": "Almost never.",
    "lang": "en"
   },
   {
-   "start": 419.0,
-   "end": 420.4,
-   "text": "Almost",
-   "lang": "ru"
-  },
-  {
-   "start": 420.4,
-   "end": 422.68,
+   "start": 420.1,
+   "end": 420.86,
    "text": "Most",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 425.38,
-   "end": 426.78,
-   "text": "All",
-   "lang": "ru"
+   "start": 423.5,
+   "end": 424.06,
+   "text": "Most.",
+   "lang": "en"
   },
   {
-   "start": 428.64,
-   "end": 430.04,
+   "start": 426.72,
+   "end": 427.14,
+   "text": "all.",
+   "lang": "en"
+  },
+  {
+   "start": 429.72,
+   "end": 430.54,
    "text": "Almost",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 431.82,
-   "end": 433.78,
+   "start": 433.06,
+   "end": 433.98,
    "text": "Almost never",
+   "lang": "en"
+  },
+  {
+   "start": 437.0,
+   "end": 437.42,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 437.64,
+   "end": 438.24,
+   "text": "Почти.",
    "lang": "ru"
   },
   {
-   "start": 435.72,
-   "end": 437.72,
-   "text": "Say почти",
+   "start": 441.02,
+   "end": 441.8,
+   "text": "Almost.",
+   "lang": "en"
+  },
+  {
+   "start": 444.56,
+   "end": 445.39,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 445.39,
+   "end": 447.42,
+   "text": "почти никогда не бывает снега.",
    "lang": "ru"
   },
   {
-   "start": 439.44,
-   "end": 440.84,
-   "text": "Almost",
-   "lang": "ru"
-  },
-  {
-   "start": 443.68,
-   "end": 447.36,
-   "text": "Почти никогда не бывает снега.",
-   "lang": "ru"
-  },
-  {
-   "start": 450.86,
-   "end": 453.28,
+   "start": 451.78,
+   "end": 453.42,
    "text": "It almost never snows.",
    "lang": "en"
   },
   {
-   "start": 456.56,
-   "end": 458.98,
+   "start": 457.46,
+   "end": 459.22,
    "text": "It almost never snows.",
    "lang": "en"
   },
   {
-   "start": 462.44,
-   "end": 464.64,
+   "start": 463.28,
+   "end": 464.7,
    "text": "А летом очень жарко.",
    "lang": "ru"
   },
   {
-   "start": 469.3,
-   "end": 471.24,
+   "start": 469.64,
+   "end": 471.42,
    "text": "And in the summer, it's very hot.",
    "lang": "en"
   },
   {
-   "start": 475.46,
-   "end": 480.82,
+   "start": 476.42,
+   "end": 480.92,
    "text": "Сейчас вы хотите сказать, что собираетесь в Мехико в следующем месяце.",
    "lang": "ru"
   },
   {
-   "start": 481.92,
-   "end": 483.58,
+   "start": 481.94,
+   "end": 482.64,
    "text": "Так будет месяц.",
    "lang": "ru"
   },
   {
-   "start": 483.62,
-   "end": 484.58,
-   "text": "Слушайте и повторите.",
+   "start": 482.98,
+   "end": 483.75,
+   "text": "месяц.",
    "lang": "ru"
+  },
+  {
+   "start": 483.75,
+   "end": 484.8,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
    "start": 485.78,
-   "end": 486.26,
-   "text": "Месяц.",
-   "lang": "ru"
+   "end": 486.3,
+   "text": "Month",
+   "lang": "en"
   },
   {
-   "start": 488.18,
-   "end": 489.26,
-   "text": "Месяц.",
-   "lang": "ru"
+   "start": 488.84,
+   "end": 489.32,
+   "text": "Months.",
+   "lang": "en"
   },
   {
-   "start": 491.88,
-   "end": 492.38,
-   "text": "Месяц.",
-   "lang": "ru"
-  },
-  {
-   "start": 494.12,
-   "end": 497.42,
-   "text": "Попробуйте сказать в следующем месяце.",
-   "lang": "ru"
-  },
-  {
-   "start": 497.46,
-   "end": 498.28,
-   "text": "Дословно.",
-   "lang": "ru"
-  },
-  {
-   "start": 498.28,
-   "end": 500.04,
-   "text": "Следующий месяц.",
-   "lang": "ru"
-  },
-  {
-   "start": 502.84,
-   "end": 504.1,
-   "text": "Next month.",
-   "lang": "ru"
-  },
-  {
-   "start": 507.5,
-   "end": 508.02,
-   "text": "Next month.",
-   "lang": "ru"
-  },
-  {
-   "start": 510.76,
-   "end": 515.4,
-   "text": "He says, Я собираюсь в Мехико в следующем месяце.",
-   "lang": "ru"
-  },
-  {
-   "start": 520.3,
-   "end": 522.98,
-   "text": "I'm going to Mexico City next month.",
-   "lang": "ru"
-  },
-  {
-   "start": 522.98,
-   "end": 523.2,
+   "start": 491.92,
+   "end": 492.44,
    "text": "month.",
    "lang": "en"
   },
   {
-   "start": 527.84,
-   "end": 530.42,
+   "start": 494.96,
+   "end": 495.76,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 495.96,
+   "end": 497.56,
+   "text": "в следующем месяце.",
+   "lang": "ru"
+  },
+  {
+   "start": 497.76,
+   "end": 498.32,
+   "text": "Дословно.",
+   "lang": "ru"
+  },
+  {
+   "start": 498.6,
+   "end": 500.1,
+   "text": "Следующий месяц.",
+   "lang": "ru"
+  },
+  {
+   "start": 503.44,
+   "end": 504.28,
+   "text": "Next month.",
+   "lang": "en"
+  },
+  {
+   "start": 507.46,
+   "end": 508.34,
+   "text": "Next month.",
+   "lang": "en"
+  },
+  {
+   "start": 511.56,
+   "end": 512.12,
+   "text": "He says,",
+   "lang": "en"
+  },
+  {
+   "start": 512.54,
+   "end": 515.5,
+   "text": "Я собираюсь в Мехико в следующем месяце.",
+   "lang": "ru"
+  },
+  {
+   "start": 520.92,
+   "end": 523.28,
+   "text": "I'm going to Mexico City next month.",
+   "lang": "en"
+  },
+  {
+   "start": 528.58,
+   "end": 530.66,
    "text": "Tell him that you live in Mexico City.",
-   "lang": "ru"
-  },
-  {
-   "start": 530.42,
-   "end": 530.58,
-   "text": "City.",
    "lang": "en"
   },
   {
-   "start": 534.24,
-   "end": 535.92,
-   "text": "Я живу в Мексико-сити.",
-   "lang": "ru"
-  },
-  {
-   "start": 539.76,
-   "end": 542.3,
-   "text": "Скажите, что у вас есть несколько фотографий Мексико-сити.",
-   "lang": "ru"
-  },
-  {
-   "start": 542.3,
-   "end": 542.44,
-   "text": "City.",
+   "start": 534.76,
+   "end": 536.1,
+   "text": "I live in Mexico City.",
    "lang": "en"
   },
   {
-   "start": 546.96,
-   "end": 556.96,
+   "start": 540.1,
+   "end": 542.52,
+   "text": "Say that you have some pictures of Mexico City.",
+   "lang": "en"
+  },
+  {
+   "start": 547.52,
+   "end": 549.5,
+   "text": "I have some pictures of Mexico City.",
+   "lang": "en"
+  },
+  {
+   "start": 554.52,
+   "end": 555.3,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 555.54,
+   "end": 557.04,
    "text": "Я могу вам их показать.",
    "lang": "ru"
   },
   {
-   "start": 556.96,
-   "end": 559.38,
+   "start": 557.3,
+   "end": 559.64,
    "text": "Или я могу показать их вам.",
    "lang": "ru"
   },
   {
-   "start": 562.68,
-   "end": 564.26,
+   "start": 563.14,
+   "end": 564.42,
    "text": "I can show them to you.",
    "lang": "en"
   },
   {
-   "start": 567.4,
-   "end": 568.98,
+   "start": 567.88,
+   "end": 569.14,
    "text": "I can show them to you.",
    "lang": "en"
   },
   {
-   "start": 570.44,
-   "end": 573.24,
+   "start": 572.64,
+   "end": 573.66,
    "text": "Если хотите.",
    "lang": "ru"
   },
   {
-   "start": 573.24,
-   "end": 574.76,
+   "start": 574.0,
+   "end": 574.96,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
    "start": 575.9,
-   "end": 576.52,
+   "end": 576.62,
    "text": "If you'd like.",
    "lang": "en"
   },
   {
-   "start": 578.74,
-   "end": 579.4,
+   "start": 579.22,
+   "end": 579.58,
    "text": "Like.",
    "lang": "en"
   },
   {
-   "start": 581.3,
-   "end": 582.48,
+   "start": 581.92,
+   "end": 582.62,
    "text": "If you'd like.",
    "lang": "en"
   },
   {
-   "start": 583.56,
-   "end": 588.38,
+   "start": 585.12,
+   "end": 588.42,
    "text": "Хотя «хотеть» переводится как «want»,",
    "lang": "ru"
   },
   {
-   "start": 588.38,
-   "end": 591.2,
+   "start": 588.6,
+   "end": 591.4,
    "text": "В английском языке сокращенная форма будет",
    "lang": "ru"
   },
   {
-   "start": 591.2,
-   "end": 595.54,
+   "start": 591.64,
+   "end": 595.68,
    "text": "Скажите еще раз, я могу показать их вам.",
    "lang": "ru"
   },
   {
-   "start": 598.82,
-   "end": 600.34,
+   "start": 599.28,
+   "end": 600.48,
    "text": "I can show them to you.",
    "lang": "en"
   },
   {
-   "start": 602.2,
-   "end": 604.44,
+   "start": 603.72,
+   "end": 604.7,
    "text": "Если вы хотите.",
    "lang": "ru"
   },
   {
-   "start": 606.32,
-   "end": 607.32,
+   "start": 606.76,
+   "end": 607.48,
    "text": "If you'd like.",
    "lang": "en"
   },
   {
-   "start": 609.36,
-   "end": 611.34,
+   "start": 609.8,
+   "end": 611.54,
    "text": "I can show them to you if you'd like.",
    "lang": "en"
   },
   {
-   "start": 613.36,
-   "end": 617.48,
+   "start": 615.06,
+   "end": 617.64,
    "text": "На одной из фотографий изображена девушка.",
    "lang": "ru"
   },
   {
-   "start": 618.98,
-   "end": 620.96,
+   "start": 617.94,
+   "end": 621.08,
    "text": "Это моя дочь.",
    "lang": "ru"
   },
   {
-   "start": 623.66,
-   "end": 624.68,
+   "start": 623.96,
+   "end": 624.88,
    "text": "This is my daughter.",
    "lang": "en"
   },
   {
-   "start": 626.88,
-   "end": 629.14,
+   "start": 627.7,
+   "end": 629.0,
    "text": "Она изучает английский.",
    "lang": "ru"
   },
   {
-   "start": 631.42,
-   "end": 633.64,
+   "start": 632.46,
+   "end": 633.92,
    "text": "She's studying English.",
-   "lang": "ru"
-  },
-  {
-   "start": 636.5,
-   "end": 637.82,
-   "text": "studying",
-   "lang": "ru"
-  },
-  {
-   "start": 639.82,
-   "end": 641.98,
-   "text": "She's studying English.",
-   "lang": "ru"
-  },
-  {
-   "start": 641.98,
-   "end": 642.2,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 645.24,
-   "end": 647.0,
+   "start": 637.5,
+   "end": 638.18,
+   "text": "studying",
+   "lang": "en"
+  },
+  {
+   "start": 640.84,
+   "end": 642.3,
+   "text": "She's studying English.",
+   "lang": "en"
+  },
+  {
+   "start": 645.78,
+   "end": 647.1,
    "text": "В следующем месяце",
    "lang": "ru"
   },
   {
-   "start": 648.9,
-   "end": 650.12,
+   "start": 649.56,
+   "end": 650.24,
    "text": "Next month.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 650.12,
-   "end": 653.18,
+   "start": 652.74,
+   "end": 653.42,
    "text": "Next month",
    "lang": "en"
   },
   {
-   "start": 655.14,
-   "end": 657.84,
+   "start": 656.02,
+   "end": 658.04,
    "text": "Она поедет в Соединенные Штаты.",
    "lang": "ru"
   },
   {
-   "start": 661.48,
-   "end": 663.64,
+   "start": 662.08,
+   "end": 663.9,
    "text": "She's coming to the United States.",
-   "lang": "ru"
-  },
-  {
-   "start": 663.64,
-   "end": 663.84,
-   "text": "States.",
    "lang": "en"
   },
   {
-   "start": 666.98,
-   "end": 670.36,
+   "start": 667.68,
+   "end": 670.34,
    "text": "Now you're speaking with a colleague. He says...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 670.36,
-   "end": 671.68,
+   "start": 670.58,
+   "end": 671.84,
    "text": "Уже почти полдень.",
    "lang": "ru"
   },
   {
-   "start": 674.62,
-   "end": 676.02,
-   "text": "It's almost noon.",
-   "lang": "ru"
-  },
-  {
-   "start": 679.18,
-   "end": 680.82,
+   "start": 675.2,
+   "end": 676.38,
    "text": "It's almost noon.",
    "lang": "en"
   },
   {
-   "start": 683.28,
-   "end": 685.74,
+   "start": 679.88,
+   "end": 681.18,
+   "text": "It's almost noon.",
+   "lang": "en"
+  },
+  {
+   "start": 684.5,
+   "end": 685.76,
    "text": "Где вы хотите пообедать?",
    "lang": "ru"
   },
   {
-   "start": 689.3,
-   "end": 690.82,
+   "start": 689.68,
+   "end": 691.06,
    "text": "Where do you want to have lunch?",
    "lang": "en"
   },
   {
-   "start": 699.98,
-   "end": 704.66,
+   "start": 694.92,
+   "end": 696.28,
+   "text": "Where do you want to have lunch?",
+   "lang": "en"
+  },
+  {
+   "start": 700.0,
+   "end": 704.68,
    "text": "Предложите, почему бы нам не пообедать в Роза Мексикану?",
    "lang": "ru"
   },
   {
-   "start": 704.66,
-   "end": 705.8,
+   "start": 704.86,
+   "end": 706.04,
    "text": "Rosa Mexicano",
    "lang": "en"
   },
   {
-   "start": 710.74,
-   "end": 713.2,
+   "start": 711.36,
+   "end": 713.44,
    "text": "Why don't we eat at Rosa Mexicano?",
    "lang": "en"
   },
   {
-   "start": 718.52,
-   "end": 720.94,
+   "start": 718.7,
+   "end": 721.16,
    "text": "Хорошо, мы можем поехать туда.",
    "lang": "ru"
   },
   {
-   "start": 725.06,
-   "end": 726.66,
+   "start": 725.3,
+   "end": 726.88,
    "text": "Okay, we can go there.",
    "lang": "en"
   },
   {
-   "start": 730.56,
-   "end": 731.64,
+   "start": 730.92,
+   "end": 731.88,
    "text": "We can go there.",
    "lang": "en"
   },
   {
-   "start": 734.66,
-   "end": 735.78,
+   "start": 735.16,
+   "end": 736.22,
    "text": "Если вы хотите.",
    "lang": "ru"
   },
   {
-   "start": 738.38,
-   "end": 739.36,
+   "start": 738.76,
+   "end": 739.46,
    "text": "If you'd like.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 741.5,
-   "end": 742.6,
+   "start": 742.02,
+   "end": 742.72,
    "text": "If you'd like.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 744.74,
-   "end": 746.66,
+   "start": 745.3,
+   "end": 746.82,
    "text": "We can go there if you'd like.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 749.96,
-   "end": 751.16,
+   "start": 750.4,
+   "end": 751.34,
    "text": "Now he asks,",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 751.3,
-   "end": 753.86,
+   "start": 751.64,
+   "end": 754.06,
    "text": "И где находится Роза Мексикано?",
    "lang": "ru"
   },
   {
-   "start": 757.26,
-   "end": 758.9,
+   "start": 757.7,
+   "end": 759.2,
    "text": "Where is Rosa Mexicano?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 762.22,
-   "end": 763.96,
+   "start": 762.74,
+   "end": 764.26,
    "text": "Where is Rosa Mexicano?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 767.32,
-   "end": 770.62,
-   "text": "Скажи, что это 1063 1-я дорога.",
-   "lang": "ru"
+   "start": 767.84,
+   "end": 770.78,
+   "text": "Say that it's at 1063 First Avenue.",
+   "lang": "en"
   },
   {
-   "start": 775.46,
-   "end": 778.18,
+   "start": 776.04,
+   "end": 778.42,
    "text": "It's at 1063 First Avenue.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 783.5,
-   "end": 785.18,
+   "start": 783.68,
+   "end": 785.44,
    "text": "1063 First Avenue.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 789.22,
-   "end": 790.62,
+   "start": 789.9,
+   "end": 790.92,
    "text": "Ну я не знаю.",
    "lang": "ru"
   },
   {
-   "start": 793.22,
-   "end": 794.58,
+   "start": 793.9,
+   "end": 794.84,
    "text": "But I don't know.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 797.22,
-   "end": 800.04,
+   "start": 797.76,
+   "end": 800.32,
    "text": "Say that you don't know where First Avenue is.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 804.46,
-   "end": 807.54,
+   "start": 805.76,
+   "end": 807.7,
    "text": "I don't know where First Avenue is.",
    "lang": "en"
   },
   {
-   "start": 812.2,
-   "end": 814.08,
+   "start": 812.12,
+   "end": 814.24,
    "text": "Я могу показать вам.",
    "lang": "ru"
   },
   {
-   "start": 817.4,
-   "end": 818.82,
+   "start": 817.82,
+   "end": 819.04,
    "text": "I can show it to you.",
    "lang": "en"
   },
   {
-   "start": 822.06,
-   "end": 823.4,
+   "start": 822.48,
+   "end": 823.62,
    "text": "I can show it to you.",
    "lang": "en"
   },
   {
-   "start": 825.84,
-   "end": 827.56,
+   "start": 826.96,
+   "end": 827.62,
    "text": "На карте.",
    "lang": "ru"
   },
   {
-   "start": 829.84,
-   "end": 830.7,
+   "start": 830.26,
+   "end": 830.92,
    "text": "on the map.",
    "lang": "en"
   },
   {
-   "start": 833.04,
-   "end": 835.02,
+   "start": 833.5,
+   "end": 835.22,
    "text": "I can show it to you on the map.",
    "lang": "en"
   },
   {
-   "start": 837.92,
+   "start": 839.58,
    "end": 841.5,
    "text": "Мы можем поехать туда на автобусе.",
    "lang": "ru"
   },
   {
-   "start": 845.32,
-   "end": 847.08,
+   "start": 845.78,
+   "end": 847.44,
    "text": "We can get there by bus.",
    "lang": "en"
   },
   {
-   "start": 851.24,
-   "end": 856.22,
+   "start": 851.68,
+   "end": 856.3,
    "text": "Сейчас вы в ресторане. Что вы можете сказать, поднимая свой бокал?",
    "lang": "ru"
   },
   {
-   "start": 857.82,
-   "end": 858.58,
-   "text": "Cheers!",
-   "lang": "ru"
-  },
-  {
-   "start": 860.64,
-   "end": 861.4,
-   "text": "Cheers!",
-   "lang": "ru"
-  },
-  {
-   "start": 861.4,
-   "end": 861.64,
+   "start": 858.42,
+   "end": 859.0,
    "text": "Cheers!",
    "lang": "en"
   },
   {
-   "start": 874.84,
-   "end": 876.44,
+   "start": 861.24,
+   "end": 861.84,
+   "text": "Cheers!",
+   "lang": "en"
+  },
+  {
+   "start": 863.98,
+   "end": 872.52,
+   "text": "Теперь представьте, что вы пришли на встречу к коллеге, но немного опоздали. Выразите свое сожаление. «Извините, я опоздала».",
+   "lang": "ru"
+  },
+  {
+   "start": 875.5,
+   "end": 876.64,
    "text": "I'm sorry I'm late.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 879.1,
-   "end": 880.3,
+   "start": 879.86,
+   "end": 880.5,
    "text": "He asks,",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 880.46,
-   "end": 881.82,
+   "start": 880.8,
+   "end": 881.94,
    "text": "Вы приехали на такси?",
    "lang": "ru"
   },
   {
-   "start": 884.68,
-   "end": 886.42,
+   "start": 885.44,
+   "end": 886.64,
    "text": "Did you come by taxi?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 889.16,
+   "start": 890.1,
    "end": 892.54,
    "text": "Нет, я приехала на автобусе.",
    "lang": "ru"
   },
   {
-   "start": 895.9,
-   "end": 897.46,
+   "start": 896.22,
+   "end": 897.76,
    "text": "No, I came by bus.",
    "lang": "en"
   },
   {
-   "start": 900.56,
-   "end": 902.56,
+   "start": 901.46,
+   "end": 902.76,
    "text": "А автобус опоздал.",
    "lang": "ru"
   },
   {
-   "start": 905.8,
-   "end": 907.48,
+   "start": 906.42,
+   "end": 907.6,
    "text": "And the bus was late.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 910.68,
-   "end": 911.32,
+   "start": 911.18,
+   "end": 911.56,
    "text": "Listen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 911.74,
-   "end": 913.8,
+   "start": 912.26,
+   "end": 914.06,
    "text": "That's all right. It doesn't matter.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 914.36,
-   "end": 918.02,
+   "start": 914.74,
+   "end": 918.08,
    "text": "Немного позже вы разговариваете со своим знакомым.",
    "lang": "ru"
   },
   {
-   "start": 918.26,
-   "end": 921.78,
+   "start": 918.36,
+   "end": 921.94,
    "text": "Скажите, у меня есть несколько фотографий моей семьи.",
    "lang": "ru"
   },
   {
-   "start": 925.58,
-   "end": 927.8,
+   "start": 926.22,
+   "end": 928.02,
    "text": "I have some pictures of my family.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 931.52,
-   "end": 933.28,
+   "start": 932.14,
+   "end": 933.42,
    "text": "Я могу показать их вам.",
    "lang": "ru"
   },
   {
-   "start": 936.4,
-   "end": 937.9,
+   "start": 936.88,
+   "end": 938.06,
    "text": "I can show them to you.",
    "lang": "en"
   },
   {
-   "start": 940.6,
-   "end": 942.2,
+   "start": 941.64,
+   "end": 942.42,
    "text": "Если вы хотите.",
    "lang": "ru"
   },
   {
-   "start": 943.74,
-   "end": 945.26,
+   "start": 944.7,
+   "end": 945.4,
    "text": "If you'd like",
    "lang": "en"
   },
   {
-   "start": 945.26,
-   "end": 948.18,
+   "start": 947.74,
+   "end": 948.46,
    "text": "If you'd like",
    "lang": "en"
   },
   {
-   "start": 948.24,
-   "end": 953.72,
-   "text": "Да, пожалуйста, покажите их мне.",
+   "start": 950.84,
+   "end": 951.64,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 951.92,
+   "end": 953.92,
+   "text": "— Да, пожалуйста, покажите их мне.",
    "lang": "ru"
   },
   {
-   "start": 957.8,
-   "end": 959.22,
+   "start": 957.84,
+   "end": 959.34,
    "text": "Yes, please show them to me.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 962.74,
-   "end": 963.4,
+   "start": 963.18,
+   "end": 963.66,
    "text": "To me.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 965.9,
-   "end": 966.66,
+   "start": 966.24,
+   "end": 966.88,
    "text": "Show them.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 969.06,
-   "end": 970.14,
+   "start": 969.48,
+   "end": 970.32,
    "text": "Show them to me.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 972.54,
-   "end": 974.4,
+   "start": 972.86,
+   "end": 974.66,
    "text": "Yes, show them to me, please.",
+   "lang": "en"
+  },
+  {
+   "start": 978.5,
+   "end": 978.96,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 979.18,
+   "end": 980.2,
+   "text": "Вот фотографии.",
    "lang": "ru"
   },
   {
-   "start": 978.22,
-   "end": 980.08,
-   "text": "Say, вот фотографии.",
-   "lang": "ru"
-  },
-  {
-   "start": 983.08,
-   "end": 984.14,
+   "start": 983.44,
+   "end": 984.36,
    "text": "Here are the pictures.",
+   "lang": "en"
+  },
+  {
+   "start": 987.26,
+   "end": 991.6,
+   "text": "Показывая на одну из фотографий, вы говорите «Это моя дочь Анна».",
    "lang": "ru"
   },
   {
-   "start": 988.76,
-   "end": 991.48,
-   "text": "Это моя дочь Анна.",
-   "lang": "ru"
-  },
-  {
-   "start": 994.52,
-   "end": 996.06,
+   "start": 995.04,
+   "end": 996.34,
    "text": "This is my daughter Anna.",
    "lang": "en"
   },
   {
-   "start": 999.64,
-   "end": 1001.28,
+   "start": 999.68,
+   "end": 1001.24,
    "text": "Она изучает английский.",
    "lang": "ru"
   },
   {
-   "start": 1004.22,
-   "end": 1005.98,
+   "start": 1004.88,
+   "end": 1006.3,
    "text": "She's studying English.",
    "lang": "en"
   },
   {
-   "start": 1009.36,
-   "end": 1011.08,
+   "start": 1010.02,
+   "end": 1011.42,
    "text": "She's studying English.",
    "lang": "en"
   },
   {
-   "start": 1014.28,
-   "end": 1015.6,
+   "start": 1015.18,
+   "end": 1015.84,
    "text": "He asks,",
    "lang": "en"
   },
   {
-   "start": 1015.84,
-   "end": 1017.28,
+   "start": 1016.22,
+   "end": 1017.52,
    "text": "Сколько ей сейчас лет?",
    "lang": "ru"
   },
   {
-   "start": 1020.4,
-   "end": 1021.9,
+   "start": 1021.02,
+   "end": 1022.12,
    "text": "How old is she now?",
    "lang": "en"
   },
   {
-   "start": 1025.0,
-   "end": 1025.6,
-   "text": "Say",
+   "start": 1025.42,
+   "end": 1025.9,
+   "text": "Say,",
    "lang": "en"
   },
   {
-   "start": 1025.72,
-   "end": 1027.0,
-   "text": "Ей почти 20.",
+   "start": 1026.18,
+   "end": 1027.44,
+   "text": "Ей почти двадцать.",
    "lang": "ru"
   },
   {
-   "start": 1030.18,
-   "end": 1031.74,
+   "start": 1030.78,
+   "end": 1031.94,
    "text": "She's almost 20.",
    "lang": "en"
   },
   {
-   "start": 1035.04,
-   "end": 1038.5,
+   "start": 1035.26,
+   "end": 1038.68,
    "text": "Спросите с удивлением, у вас есть 20-летняя дочь?",
    "lang": "ru"
   },
   {
-   "start": 1042.26,
-   "end": 1044.28,
+   "start": 1042.78,
+   "end": 1044.52,
    "text": "You have a 20-year-old daughter?",
    "lang": "en"
   },
   {
-   "start": 1048.2,
-   "end": 1050.92,
+   "start": 1048.5,
+   "end": 1051.0,
    "text": "Да, а в следующем месяце?",
    "lang": "ru"
   },
   {
-   "start": 1054.02,
-   "end": 1055.8,
+   "start": 1054.5,
+   "end": 1056.04,
    "text": "Yes, and next month?",
    "lang": "en"
   },
   {
-   "start": 1059.08,
-   "end": 1060.1,
+   "start": 1059.66,
+   "end": 1060.4,
    "text": "Next month?",
    "lang": "en"
   },
   {
-   "start": 1061.94,
-   "end": 1063.9,
+   "start": 1062.66,
+   "end": 1064.04,
    "text": "Она приезжает в Нью-Йорк.",
    "lang": "ru"
   },
   {
-   "start": 1066.94,
-   "end": 1068.58,
+   "start": 1067.34,
+   "end": 1068.74,
    "text": "She's coming to New York.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1071.86,
-   "end": 1074.26,
+   "start": 1072.26,
+   "end": 1074.34,
    "text": "Ваш знакомый знает, что вы из Мехико.",
    "lang": "ru"
   },
   {
-   "start": 1074.82,
-   "end": 1077.98,
+   "start": 1074.76,
+   "end": 1078.12,
    "text": "В связи с этим он спрашивает, вы выросли в Мехико?",
    "lang": "ru"
   },
   {
-   "start": 1078.1,
-   "end": 1079.56,
+   "start": 1078.58,
+   "end": 1079.58,
    "text": "Вы выросли.",
    "lang": "ru"
   },
   {
-   "start": 1079.58,
-   "end": 1080.66,
+   "start": 1079.94,
+   "end": 1080.84,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1081.24,
-   "end": 1082.62,
+   "start": 1081.76,
+   "end": 1082.58,
    "text": "Did you grow up?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1084.88,
-   "end": 1085.8,
+   "start": 1085.36,
+   "end": 1085.94,
    "text": "Grow up.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1087.68,
-   "end": 1088.26,
+   "start": 1088.24,
+   "end": 1088.54,
    "text": "Up.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1090.24,
-   "end": 1090.82,
-   "text": "Grow.",
-   "lang": "ru"
-  },
-  {
-   "start": 1092.82,
-   "end": 1093.4,
-   "text": "Grow.",
-   "lang": "ru"
-  },
-  {
-   "start": 1093.4,
-   "end": 1093.62,
+   "start": 1090.68,
+   "end": 1091.14,
    "text": "Grow.",
    "lang": "en"
   },
   {
-   "start": 1095.68,
-   "end": 1096.42,
+   "start": 1093.36,
+   "end": 1093.84,
+   "text": "Grow.",
+   "lang": "en"
+  },
+  {
+   "start": 1095.94,
+   "end": 1096.62,
    "text": "Grow up.",
    "lang": "en"
   },
   {
-   "start": 1098.32,
-   "end": 1099.44,
+   "start": 1098.72,
+   "end": 1099.5,
    "text": "Did you grow up?",
    "lang": "en"
   },
   {
-   "start": 1101.4,
-   "end": 1104.2,
-   "text": "Вы выросли?",
+   "start": 1102.3,
+   "end": 1103.08,
+   "text": "Ask again?",
+   "lang": "en"
+  },
+  {
+   "start": 1103.32,
+   "end": 1104.34,
+   "text": "вы выросли",
    "lang": "ru"
   },
   {
-   "start": 1107.3,
-   "end": 1108.62,
+   "start": 1107.76,
+   "end": 1108.7,
    "text": "Did you grow up?",
    "lang": "en"
   },
   {
-   "start": 1110.78,
-   "end": 1114.12,
+   "start": 1112.08,
+   "end": 1114.2,
    "text": "Вы выросли в Мехико?",
    "lang": "ru"
   },
   {
-   "start": 1117.76,
-   "end": 1120.02,
+   "start": 1118.4,
+   "end": 1120.22,
    "text": "Did you grow up in Mexico City?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1123.84,
-   "end": 1129.32,
+   "start": 1124.38,
+   "end": 1129.5,
    "text": "В Соединенных Штатах считается вполне нормальным спросить у кого-нибудь, где он вырос.",
    "lang": "ru"
   },
   {
-   "start": 1129.72,
-   "end": 1134.76,
+   "start": 1129.9,
+   "end": 1134.86,
    "text": "Американцы чаще меняют место жительства, чем, например, мексиканцы или русские.",
    "lang": "ru"
   },
   {
-   "start": 1135.0,
-   "end": 1138.12,
+   "start": 1135.36,
+   "end": 1138.22,
    "text": "Как он спросит вас, выросли ли вы в Мехико?",
    "lang": "ru"
   },
   {
-   "start": 1142.56,
-   "end": 1144.82,
+   "start": 1143.28,
+   "end": 1145.08,
    "text": "Did you grow up in Mexico City?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1149.04,
-   "end": 1150.64,
+   "start": 1149.38,
+   "end": 1150.86,
    "text": "Ответьте кратко, что нет",
    "lang": "ru"
   },
   {
-   "start": 1150.64,
-   "end": 1154.92,
+   "start": 1154.08,
+   "end": 1154.94,
    "text": "No, I didn't",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1157.4,
-   "end": 1158.84,
+   "start": 1157.92,
+   "end": 1158.92,
    "text": "Я выросла",
    "lang": "ru"
   },
   {
-   "start": 1158.84,
-   "end": 1159.8,
+   "start": 1159.08,
+   "end": 1160.02,
    "text": "Listen and repeat",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1159.8,
-   "end": 1161.36,
+   "start": 1160.72,
+   "end": 1161.28,
    "text": "I grew up",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1164.02,
-   "end": 1164.74,
+   "start": 1164.58,
+   "end": 1164.96,
    "text": "Grew",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1167.1,
-   "end": 1168.0,
+   "start": 1167.7,
+   "end": 1168.08,
    "text": "grew up",
    "lang": "en"
   },
   {
    "start": 1170.98,
-   "end": 1171.52,
+   "end": 1171.56,
    "text": "I grew up",
    "lang": "en"
   },
   {
-   "start": 1173.66,
-   "end": 1177.16,
-   "text": "Я выросла в Пуэбло.",
+   "start": 1174.84,
+   "end": 1175.6,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 1175.9,
+   "end": 1177.3,
+   "text": "я выросла в Пуэбло.",
    "lang": "ru"
   },
   {
-   "start": 1180.2,
-   "end": 1181.78,
+   "start": 1180.72,
+   "end": 1181.94,
    "text": "I grew up in Puebla.",
    "lang": "en"
   },
   {
-   "start": 1183.56,
-   "end": 1186.36,
+   "start": 1185.38,
+   "end": 1186.64,
    "text": "А вы?",
    "lang": "ru"
   },
   {
-   "start": 1189.14,
-   "end": 1189.74,
+   "start": 1189.56,
+   "end": 1189.96,
    "text": "And you?",
    "lang": "en"
   },
   {
-   "start": 1190.08,
-   "end": 1193.5,
+   "start": 1192.58,
+   "end": 1193.54,
    "text": "Где вы выросли?",
    "lang": "ru"
   },
   {
-   "start": 1196.36,
-   "end": 1197.66,
+   "start": 1196.76,
+   "end": 1197.78,
+   "text": "Where did you grow up?",
+   "lang": "en"
+  },
+  {
+   "start": 1201.1,
+   "end": 1202.02,
    "text": "Where did you grow up?",
    "lang": "en"
   },
   {
    "start": 1205.42,
-   "end": 1207.96,
+   "end": 1206.16,
+   "text": "He answers.",
+   "lang": "en"
+  },
+  {
+   "start": 1206.6,
+   "end": 1208.0,
    "text": "Я вырос в Сан-Франциско.",
    "lang": "ru"
   },
   {
-   "start": 1211.78,
-   "end": 1213.82,
-   "text": "I grew up in San Francisco.",
-   "lang": "ru"
-  },
-  {
-   "start": 1217.88,
-   "end": 1219.76,
+   "start": 1212.4,
+   "end": 1214.1,
    "text": "I grew up in San Francisco.",
    "lang": "en"
   },
   {
-   "start": 1223.3,
-   "end": 1225.74,
+   "start": 1218.38,
+   "end": 1220.08,
+   "text": "I grew up in San Francisco.",
+   "lang": "en"
+  },
+  {
+   "start": 1224.18,
+   "end": 1225.76,
    "text": "Но сейчас я живу во Флориде.",
    "lang": "ru"
   },
   {
-   "start": 1229.54,
-   "end": 1231.32,
+   "start": 1230.1,
+   "end": 1231.54,
    "text": "But now I live in Florida.",
-   "lang": "ru"
-  },
-  {
-   "start": 1235.24,
-   "end": 1236.82,
-   "text": "Попроси, если в Флориде ever snows.",
-   "lang": "ru"
-  },
-  {
-   "start": 1236.82,
-   "end": 1237.54,
-   "text": "in Florida",
    "lang": "en"
   },
   {
-   "start": 1241.32,
-   "end": 1243.54,
-   "text": "Does it ever snow in Florida?",
-   "lang": "ru"
+   "start": 1235.64,
+   "end": 1237.76,
+   "text": "Ask if it ever snows in Florida.",
+   "lang": "en"
   },
   {
-   "start": 1247.4,
-   "end": 1249.54,
+   "start": 1242.0,
+   "end": 1243.76,
    "text": "Does it ever snow in Florida?",
    "lang": "en"
   },
   {
-   "start": 1253.42,
-   "end": 1254.28,
+   "start": 1248.0,
+   "end": 1249.76,
+   "text": "Does it ever snow in Florida?",
+   "lang": "en"
+  },
+  {
+   "start": 1254.04,
+   "end": 1254.6,
    "text": "He said.",
    "lang": "en"
   },
   {
-   "start": 1254.36,
-   "end": 1255.46,
+   "start": 1254.84,
+   "end": 1255.94,
    "text": "Почти никогда.",
    "lang": "ru"
   },
   {
-   "start": 1258.18,
-   "end": 1259.94,
+   "start": 1259.18,
+   "end": 1260.12,
    "text": "Almost never.",
    "lang": "en"
   },
   {
-   "start": 1262.26,
-   "end": 1263.92,
+   "start": 1263.22,
+   "end": 1264.22,
    "text": "Almost never.",
    "lang": "en"
   },
   {
-   "start": 1265.72,
-   "end": 1269.1,
+   "start": 1267.1,
+   "end": 1269.22,
    "text": "Но в прошлом году немного шел снег.",
    "lang": "ru"
   },
   {
-   "start": 1272.46,
-   "end": 1274.86,
+   "start": 1273.1,
+   "end": 1275.0,
    "text": "But last year it snowed a little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1279.18,
-   "end": 1280.54,
+   "start": 1279.16,
+   "end": 1280.7,
    "text": "Last year it snowed a little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1283.74,
-   "end": 1285.42,
+   "start": 1284.36,
+   "end": 1285.54,
    "text": "И было много дождей.",
    "lang": "ru"
   },
   {
-   "start": 1288.54,
-   "end": 1289.92,
+   "start": 1289.06,
+   "end": 1290.06,
    "text": "And it rained a lot.",
-   "lang": "ru"
-  },
-  {
-   "start": 1289.92,
-   "end": 1291.52,
-   "text": "God bless you.",
    "lang": "en"
   },
   {
-   "start": 1293.4,
-   "end": 1294.94,
+   "start": 1293.7,
+   "end": 1294.98,
    "text": "Летом очень жарко.",
    "lang": "ru"
   },
   {
-   "start": 1298.64,
-   "end": 1300.62,
+   "start": 1299.18,
+   "end": 1300.8,
    "text": "In the summer it's very hot.",
    "lang": "en"
   },
   {
-   "start": 1303.1,
-   "end": 1306.38,
+   "start": 1305.06,
+   "end": 1306.4,
    "text": "Мне не нравится Флорида.",
    "lang": "ru"
   },
   {
-   "start": 1309.84,
-   "end": 1311.24,
+   "start": 1310.42,
+   "end": 1311.54,
    "text": "I don't like Florida.",
    "lang": "en"
   },
   {
-   "start": 1314.64,
+   "start": 1315.3,
    "end": 1315.8,
    "text": "Летом.",
    "lang": "ru"
   },
   {
-   "start": 1318.04,
-   "end": 1318.82,
+   "start": 1318.42,
+   "end": 1319.04,
    "text": "in the summer.",
    "lang": "en"
   },
   {
-   "start": 1321.1,
-   "end": 1323.74,
+   "start": 1321.58,
+   "end": 1323.78,
    "text": "В прошлом году в Мехико.",
    "lang": "ru"
   },
   {
-   "start": 1327.16,
-   "end": 1329.5,
+   "start": 1328.0,
+   "end": 1329.76,
    "text": "Last year in Mexico City",
    "lang": "en"
   },
   {
-   "start": 1333.34,
-   "end": 1335.0,
+   "start": 1333.8,
+   "end": 1335.08,
    "text": "Тоже было много дождей.",
    "lang": "ru"
   },
   {
-   "start": 1338.46,
-   "end": 1340.02,
+   "start": 1339.02,
+   "end": 1340.26,
    "text": "It rained a lot too",
    "lang": "en"
   },
   {
-   "start": 1343.18,
-   "end": 1346.54,
+   "start": 1343.8,
+   "end": 1346.74,
    "text": "Сейчас вы хотите сказать, что ваш муж – учитель.",
    "lang": "ru"
   },
   {
-   "start": 1346.54,
-   "end": 1347.7,
+   "start": 1347.0,
+   "end": 1347.88,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 1348.28,
-   "end": 1349.84,
+   "start": 1348.76,
+   "end": 1350.02,
    "text": "My husband is a teacher.",
    "lang": "en"
   },
   {
-   "start": 1353.36,
-   "end": 1353.94,
+   "start": 1353.68,
+   "end": 1354.14,
    "text": "Teacher.",
    "lang": "en"
   },
   {
-   "start": 1359.14,
-   "end": 1359.72,
+   "start": 1356.72,
+   "end": 1357.06,
+   "text": "Her.",
+   "lang": "en"
+  },
+  {
+   "start": 1359.6,
+   "end": 1360.06,
    "text": "Teach.",
    "lang": "en"
   },
   {
-   "start": 1361.5,
-   "end": 1366.94,
-   "text": "teach, teacher, a teacher.",
-   "lang": "ru"
+   "start": 1362.62,
+   "end": 1363.34,
+   "text": "Tee-cher.",
+   "lang": "en"
   },
   {
-   "start": 1368.86,
-   "end": 1370.72,
+   "start": 1366.58,
+   "end": 1367.14,
+   "text": "A teacher.",
+   "lang": "en"
+  },
+  {
+   "start": 1369.62,
+   "end": 1370.9,
    "text": "My husband is a teacher.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1374.38,
-   "end": 1377.96,
+   "start": 1374.74,
+   "end": 1378.06,
    "text": "Обычно teacher относится к учителю в школе.",
    "lang": "ru"
   },
   {
-   "start": 1378.18,
-   "end": 1380.46,
+   "start": 1378.5,
+   "end": 1380.64,
    "text": "Скажите, мой муж учитель.",
    "lang": "ru"
   },
   {
-   "start": 1383.26,
-   "end": 1385.14,
+   "start": 1384.02,
+   "end": 1385.4,
    "text": "My husband is a teacher.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1387.48,
-   "end": 1389.8,
+   "start": 1388.86,
+   "end": 1389.82,
    "text": "Он мексиканец.",
    "lang": "ru"
   },
   {
-   "start": 1392.1,
-   "end": 1393.12,
+   "start": 1392.64,
+   "end": 1393.5,
    "text": "He's Mexican.",
    "lang": "en"
   },
   {
-   "start": 1393.7,
-   "end": 1396.94,
+   "start": 1396.24,
+   "end": 1397.14,
    "text": "Но он вырос.",
    "lang": "ru"
   },
   {
-   "start": 1400.1,
-   "end": 1401.24,
+   "start": 1400.46,
+   "end": 1401.3,
    "text": "But he grew up.",
    "lang": "en"
   },
   {
-   "start": 1403.9,
-   "end": 1404.82,
+   "start": 1404.34,
+   "end": 1404.98,
    "text": "He grew up.",
    "lang": "en"
   },
   {
-   "start": 1405.48,
-   "end": 1409.52,
+   "start": 1407.64,
+   "end": 1409.62,
    "text": "Он вырос в Соединенных Штатах.",
    "lang": "ru"
   },
   {
-   "start": 1413.58,
-   "end": 1415.6,
+   "start": 1414.14,
+   "end": 1415.9,
    "text": "He grew up in the United States",
    "lang": "en"
   },
   {
-   "start": 1420.06,
-   "end": 1423.64,
+   "start": 1420.18,
+   "end": 1423.8,
    "text": "Скажите с вопросительной интонацией, ваш муж учитель?",
    "lang": "ru"
   },
   {
-   "start": 1427.06,
-   "end": 1428.42,
+   "start": 1427.46,
+   "end": 1428.68,
    "text": "Your husband is a teacher?",
    "lang": "en"
   },
   {
-   "start": 1431.98,
-   "end": 1433.3,
+   "start": 1432.08,
+   "end": 1433.54,
    "text": "Ответьте кратко, что да.",
    "lang": "ru"
   },
   {
-   "start": 1435.86,
-   "end": 1437.16,
-   "text": "Да, он учитель.",
-   "lang": "ru"
+   "start": 1436.38,
+   "end": 1437.24,
+   "text": "Yes he is.",
+   "lang": "en"
   },
   {
-   "start": 1439.92,
-   "end": 1441.58,
-   "text": "Говорите, что у вас есть фотография его.",
-   "lang": "ru"
+   "start": 1440.16,
+   "end": 1441.84,
+   "text": "Say that you have a picture of him.",
+   "lang": "en"
   },
   {
-   "start": 1444.7,
-   "end": 1446.2,
+   "start": 1445.12,
+   "end": 1446.32,
    "text": "I have a picture of him.",
    "lang": "en"
   },
   {
-   "start": 1449.22,
-   "end": 1450.44,
+   "start": 1449.64,
+   "end": 1450.56,
    "text": "A picture of him?",
    "lang": "en"
   },
   {
-   "start": 1453.86,
-   "end": 1456.6,
+   "start": 1453.88,
+   "end": 1456.84,
    "text": "Я могу показать ее вам, если вы хотите.",
    "lang": "ru"
   },
   {
-   "start": 1461.08,
-   "end": 1463.28,
+   "start": 1461.58,
+   "end": 1463.5,
    "text": "I can show it to you if you'd like.",
    "lang": "en"
   },
   {
-   "start": 1467.4,
-   "end": 1468.36,
+   "start": 1468.1,
+   "end": 1468.68,
    "text": "Он говорит,",
    "lang": "ru"
   },
   {
-   "start": 1468.7,
-   "end": 1470.42,
+   "start": 1468.92,
+   "end": 1470.62,
    "text": "Да, пожалуйста, покажите ее мне.",
    "lang": "ru"
   },
   {
-   "start": 1474.72,
-   "end": 1476.16,
+   "start": 1474.82,
+   "end": 1476.28,
    "text": "Yes, please show it to me.",
    "lang": "en"
   },
   {
-   "start": 1479.92,
-   "end": 1480.74,
+   "start": 1480.22,
+   "end": 1480.9,
    "text": "Show it to me.",
    "lang": "en"
   },
   {
-   "start": 1483.46,
-   "end": 1486.26,
+   "start": 1483.64,
+   "end": 1486.38,
    "text": "Скажите еще раз, что ваш муж учитель.",
    "lang": "ru"
   },
   {
-   "start": 1489.74,
-   "end": 1491.38,
+   "start": 1490.28,
+   "end": 1491.64,
    "text": "My husband is a teacher.",
    "lang": "en"
   },
   {
-   "start": 1494.76,
-   "end": 1496.98,
-   "text": "He asks, где он вырос?",
+   "start": 1495.52,
+   "end": 1496.2,
+   "text": "He asks.",
+   "lang": "en"
+  },
+  {
+   "start": 1496.36,
+   "end": 1497.18,
+   "text": "Где он вырос?",
    "lang": "ru"
   },
   {
-   "start": 1499.72,
-   "end": 1501.2,
-   "text": "Where did he grow up?",
-   "lang": "ru"
-  },
-  {
-   "start": 1504.12,
-   "end": 1505.34,
+   "start": 1500.28,
+   "end": 1501.26,
    "text": "Where did he grow up?",
    "lang": "en"
   },
   {
-   "start": 1507.5,
-   "end": 1510.86,
+   "start": 1504.5,
+   "end": 1505.48,
+   "text": "Where did he grow up?",
+   "lang": "en"
+  },
+  {
+   "start": 1508.78,
+   "end": 1510.9,
    "text": "В Соединенных Штатах, в Филадельфии.",
    "lang": "ru"
   },
   {
-   "start": 1515.48,
-   "end": 1517.92,
+   "start": 1515.96,
+   "end": 1518.38,
    "text": "In the United States, in Philadelphia",
    "lang": "en"
   },
   {
-   "start": 1521.94,
-   "end": 1524.86,
+   "start": 1523.54,
+   "end": 1525.0,
    "text": "Но я выросла в Пуэбло.",
    "lang": "ru"
   },
   {
-   "start": 1528.26,
-   "end": 1529.96,
+   "start": 1528.68,
+   "end": 1530.12,
    "text": "But I grew up in Puebla.",
    "lang": "en"
   },
   {
-   "start": 1533.36,
-   "end": 1537.58,
+   "start": 1533.9,
+   "end": 1537.62,
    "text": "Теперь представьте, что вы на ужине болтаете с одним знакомым.",
    "lang": "ru"
   },
   {
-   "start": 1538.78,
-   "end": 1543.9,
+   "start": 1538.8,
+   "end": 1544.04,
    "text": "Когда вы говорите, что вы из Мехико, он говорит, неужели моя дочь учится там?",
    "lang": "ru"
   },
   {
-   "start": 1548.32,
-   "end": 1550.74,
+   "start": 1548.88,
+   "end": 1550.96,
    "text": "Really? My daughter's studying there.",
    "lang": "en"
   },
   {
-   "start": 1555.0,
-   "end": 1557.82,
+   "start": 1555.88,
+   "end": 1557.92,
    "text": "Я ездил в Мехико в прошлом месяце.",
    "lang": "ru"
   },
   {
-   "start": 1561.78,
-   "end": 1564.6,
+   "start": 1562.74,
+   "end": 1564.64,
    "text": "I went to Mexico City last month.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1568.86,
-   "end": 1569.84,
+   "start": 1569.4,
+   "end": 1570.14,
    "text": "Last month.",
+   "lang": "en"
+  },
+  {
+   "start": 1573.02,
+   "end": 1573.48,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1573.68,
+   "end": 1574.72,
+   "text": "Какая была погода?",
    "lang": "ru"
   },
   {
-   "start": 1572.7,
-   "end": 1574.46,
-   "text": "Ask. Какая была погода?",
-   "lang": "ru"
-  },
-  {
-   "start": 1577.5,
-   "end": 1578.7,
+   "start": 1578.0,
+   "end": 1578.88,
    "text": "How was the weather?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1581.6,
-   "end": 1582.98,
+   "start": 1582.2,
+   "end": 1583.24,
    "text": "It was very nice.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1585.88,
-   "end": 1587.52,
+   "start": 1586.42,
+   "end": 1587.84,
    "text": "Now ask him what he does.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1590.92,
-   "end": 1592.02,
+   "start": 1591.38,
+   "end": 1592.16,
    "text": "What do you do?",
    "lang": "en"
   },
   {
-   "start": 1598.78,
-   "end": 1600.82,
+   "start": 1595.34,
+   "end": 1596.12,
+   "text": "What do you do?",
+   "lang": "en"
+  },
+  {
+   "start": 1599.32,
+   "end": 1600.9,
    "text": "Я учитель.",
    "lang": "ru"
   },
   {
-   "start": 1603.64,
-   "end": 1604.48,
+   "start": 1604.04,
+   "end": 1604.74,
    "text": "I'm a teacher.",
    "lang": "en"
   },
   {
-   "start": 1607.46,
-   "end": 1610.96,
+   "start": 1607.96,
+   "end": 1608.9,
+   "text": "Now he asks?",
+   "lang": "en"
+  },
+  {
+   "start": 1609.12,
+   "end": 1611.18,
    "text": "Вы часто ездите в Соединенные Штаты?",
    "lang": "ru"
   },
   {
-   "start": 1615.14,
-   "end": 1617.7,
+   "start": 1615.72,
+   "end": 1617.88,
    "text": "Do you come to the United States very often?",
    "lang": "en"
   },
   {
-   "start": 1621.82,
-   "end": 1623.44,
+   "start": 1622.4,
+   "end": 1623.62,
    "text": "Do you come very often?",
    "lang": "en"
   },
   {
-   "start": 1626.72,
-   "end": 1629.52,
+   "start": 1627.08,
+   "end": 1629.82,
    "text": "Say that yes, you often come here with your husband.",
    "lang": "en"
   },
   {
-   "start": 1635.62,
-   "end": 1638.12,
+   "start": 1636.08,
+   "end": 1638.42,
    "text": "Yes, I often come here with my husband.",
    "lang": "en"
   },
   {
-   "start": 1643.02,
-   "end": 1646.4,
+   "start": 1643.64,
+   "end": 1644.45,
+   "text": "Try to say,",
+   "lang": "en"
+  },
+  {
+   "start": 1644.45,
+   "end": 1646.52,
    "text": "Мы оба приезжали сюда в январе.",
    "lang": "ru"
   },
   {
-   "start": 1650.32,
-   "end": 1652.32,
+   "start": 1650.98,
+   "end": 1652.64,
    "text": "We both came here in January.",
-   "lang": "ru"
-  },
-  {
-   "start": 1656.38,
-   "end": 1657.32,
-   "text": "We came.",
-   "lang": "ru"
-  },
-  {
-   "start": 1659.32,
-   "end": 1660.56,
-   "text": "We both came.",
-   "lang": "ru"
-  },
-  {
-   "start": 1662.86,
-   "end": 1664.8,
-   "text": "We both came here in January.",
-   "lang": "ru"
-  },
-  {
-   "start": 1664.8,
-   "end": 1665.08,
-   "text": "February",
    "lang": "en"
   },
   {
-   "start": 1669.06,
-   "end": 1674.34,
+   "start": 1657.04,
+   "end": 1657.62,
+   "text": "We came.",
+   "lang": "en"
+  },
+  {
+   "start": 1659.94,
+   "end": 1660.72,
+   "text": "We both came.",
+   "lang": "en"
+  },
+  {
+   "start": 1663.48,
+   "end": 1665.16,
+   "text": "We both came here in January.",
+   "lang": "en"
+  },
+  {
+   "start": 1669.56,
+   "end": 1673.74,
    "text": "Сейчас он поднимает свой бокал вина и говорит «За ваше здоровье!»",
    "lang": "ru"
   },
   {
-   "start": 1674.34,
-   "end": 1676.56,
+   "start": 1676.22,
+   "end": 1676.8,
    "text": "Cheers!",
    "lang": "en"
   },
   {
-   "start": 1681.58,
-   "end": 1684.26,
+   "start": 1679.4,
+   "end": 1680.0,
+   "text": "Cheers.",
+   "lang": "en"
+  },
+  {
+   "start": 1682.46,
+   "end": 1684.46,
    "text": "Это конец третьего урока.",
    "lang": "ru"
   },
   {
-   "start": 1684.38,
-   "end": 1685.68,
+   "start": 1684.8,
+   "end": 1685.86,
    "text": "На сегодня это все.",
    "lang": "ru"
   },
   {
-   "start": 1685.92,
-   "end": 1691.1,
+   "start": 1686.34,
+   "end": 1691.46,
    "text": "Завтра, когда вы будете готовы к новому уроку, мы начнем урок номер 4.",
    "lang": "ru"
   }

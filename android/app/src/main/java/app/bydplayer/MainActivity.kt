@@ -1,6 +1,7 @@
 package app.bydplayer
 
 import android.content.ComponentName
+import android.content.Context
 import android.os.Bundle
 import android.view.KeyEvent
 import androidx.activity.ComponentActivity
@@ -28,6 +29,8 @@ import androidx.media3.session.MediaController
 import androidx.media3.session.SessionToken
 import app.bydplayer.talk.Talk
 import app.bydplayer.talk.TalkScreen
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 class MainActivity : ComponentActivity() {
     private var disableBlur: () -> Unit = {}
@@ -87,6 +90,12 @@ private fun App() {
     var showPlayer by rememberSaveable { mutableStateOf(false) }
     var showSettings by rememberSaveable { mutableStateOf(false) }
     var resumeHandled by rememberSaveable { mutableStateOf(false) }
+    val settings = remember { SettingsStore(context) }
+    var narrator by remember { mutableStateOf(settings.narrator()) }
+    DisposableEffect(settings) {
+        val listener = settings.onNarratorChanged { narrator = settings.narrator() }
+        onDispose { settings.removeListener(listener) }
+    }
 
     DisposableEffect(Unit) {
         val token = SessionToken(context, ComponentName(context, PlaybackService::class.java))
@@ -98,10 +107,10 @@ private fun App() {
     }
     DisposableEffect(controller) {
         val c = controller
-        current = c?.currentMediaItem?.mediaId?.toIntOrNull()
+        current = LessonVersion.of(c?.currentMediaItem?.mediaId)?.number
         val listener = object : Player.Listener {
             override fun onMediaItemTransition(item: MediaItem?, reason: Int) {
-                current = item?.mediaId?.toIntOrNull()
+                current = LessonVersion.of(item?.mediaId)?.number
             }
 
             override fun onIsPlayingChanged(isPlaying: Boolean) {
@@ -125,9 +134,25 @@ private fun App() {
         val scan = (ui as? LibraryUi.Ready)?.scan ?: return@LaunchedEffect
         resumeHandled = true
         val saved = PlaybackStore(context).resume() ?: return@LaunchedEffect
-        val lesson = scan.lessons.firstOrNull { it.number == saved.lesson } ?: return@LaunchedEffect
-        c.load(scan.lessons, lesson, saved.positionMs)
+        val lesson = scan.lessons.firstOrNull { it.number == saved.lesson.number } ?: return@LaunchedEffect
+        // The narrator may have changed since: carry on at the same line of the version that plays now.
+        val position = carryOver(context, saved.lesson, lesson.version(narrator), saved.positionMs)
+        c.load(scan.lessons, lesson, narrator, position)
         showPlayer = true
+    }
+
+    // Switching the narrator mid-lesson swaps the queue to the other versions and carries on at the same line.
+    LaunchedEffect(controller, narrator, ui) {
+        val c = controller ?: return@LaunchedEffect
+        val scan = (ui as? LibraryUi.Ready)?.scan ?: return@LaunchedEffect
+        val playing = LessonVersion.of(c.currentMediaItem?.mediaId) ?: return@LaunchedEffect
+        val lesson = scan.lessons.firstOrNull { it.number == playing.number } ?: return@LaunchedEffect
+        val wanted = lesson.version(narrator)
+        if (wanted == playing) return@LaunchedEffect
+        val wasPlaying = c.playWhenReady
+        val position = carryOver(context, playing, wanted, c.currentPosition)
+        c.load(scan.lessons, lesson, narrator, position)
+        c.playWhenReady = wasPlaying
     }
 
     val c = controller
@@ -148,11 +173,12 @@ private fun App() {
             Screen.Lessons -> LibraryScreen(
                 model = library,
                 nowPlaying = current,
+                narrator = narrator,
                 onOpenPlayer = { showPlayer = true },
                 onOpenSettings = { showSettings = true },
             ) { lesson, all ->
                 val player = controller ?: return@LibraryScreen
-                player.load(all, lesson, 0L)
+                player.load(all, lesson, narrator, 0L)
                 player.play()
                 current = lesson.number
                 showPlayer = true
@@ -178,19 +204,34 @@ internal fun appScreen(talkActive: Boolean, showSettings: Boolean, showPlayer: B
     else -> Screen.Lessons
 }
 
-/** Queues every found lesson, so prev/next and auto-advance move through the course. */
-private fun Player.load(all: List<Lesson>, start: Lesson, positionMs: Long) {
-    setMediaItems(all.map(::mediaItem), all.indexOf(start), positionMs)
+/** Queues every found lesson in the narrator's version, so prev/next and auto-advance move through the course. */
+private fun Player.load(all: List<Lesson>, start: Lesson, narrator: Narrator, positionMs: Long) {
+    setMediaItems(all.map { mediaItem(it, narrator) }, all.indexOf(start), positionMs)
     prepare()
 }
 
-private fun mediaItem(lesson: Lesson) = MediaItem.Builder()
-    .setMediaId(lesson.number.toString())
-    .setUri(lesson.uri)
-    .setMediaMetadata(
-        MediaMetadata.Builder()
-            .setTitle(lesson.title)
-            .setAlbumTitle("Pimsleur English ${lesson.level.roman}")
-            .build(),
-    )
-    .build()
+private fun mediaItem(lesson: Lesson, narrator: Narrator): MediaItem {
+    val version = lesson.version(narrator)
+    // A lesson that plays in Russian while Uzbek is chosen says so (spec §8 "Fallback").
+    val fallback = if (narrator == Narrator.Uzbek && !version.uzbek) " · RU" else ""
+    return MediaItem.Builder()
+        .setMediaId(version.mediaId)
+        .setUri(lesson.uri(version.uzbek))
+        .setMediaMetadata(
+            MediaMetadata.Builder()
+                .setTitle(lesson.title)
+                .setAlbumTitle("Pimsleur English ${lesson.level.roman}$fallback")
+                .build(),
+        )
+        .build()
+}
+
+/** [positionMs] in [from], carried over to the same line of [to]: both transcripts are read for it. */
+private suspend fun carryOver(context: Context, from: LessonVersion, to: LessonVersion, positionMs: Long): Long {
+    if (from == to) return positionMs
+    return withContext(Dispatchers.IO) {
+        val a = loadTranscript(context, from)
+        val b = loadTranscript(context, to)
+        if (a == null || b == null) 0L else mapPosition(a, b, positionMs)
+    }
+}

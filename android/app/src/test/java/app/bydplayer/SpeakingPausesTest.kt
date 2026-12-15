@@ -51,4 +51,22 @@ class SpeakingPausesTest {
         assertEquals(transcriptFingerprint(a), transcriptFingerprint(listOf(seg(0, 2_000, "Sir."))))
         assertNotEquals(transcriptFingerprint(a), transcriptFingerprint(listOf(seg(0, 2_100, "Sir."))))
     }
+
+    @Test fun uzbekNarrationCountsAsTheNarratorThoughWrittenInLatin() {
+        val uz = { start: Long, end: Long, text: String -> Segment(start, end, text, english = false, uzbek = true) }
+        // Uzbek → Uzbek is no speaking pause; English → Uzbek is an echo; Uzbek → English an answer.
+        assertTrue(speakingPauses(listOf(uz(0, 2_000, "Tinglang."), uz(5_000, 6_000, "Ayting."))).isEmpty())
+        val p = speakingPauses(listOf(uz(0, 2_000, "Qanday aytiladi?"), seg(5_000, 6_000, "Excuse me."), uz(9_000, 10_000, "Takrorlang.")))
+        assertEquals(listOf(AttemptKind.Answer, AttemptKind.Echo), p.map { it.kind })
+        assertEquals(listOf(1, 1), p.map { it.compareIndex })
+    }
+
+    @Test fun uzbekLessonOneHasEchoesAmongItsPauses() {
+        val json = java.io.File("../../transcripts/I_01.uz.json").readText()
+        val p = speakingPauses(parseTranscript(json))
+        val echoes = p.count { it.kind == AttemptKind.Echo }
+        println("Uzbek I_01: ${p.size} speaking pauses, $echoes echoes")
+        assertTrue(echoes > 50)
+        assertTrue(p.size in 250..400)
+    }
 }

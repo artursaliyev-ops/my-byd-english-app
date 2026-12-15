@@ -4,2170 +4,2387 @@
  "duration": 1801.22,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 131,
+ "repaired": true,
  "segments": [
   {
-   "start": 2.42,
-   "end": 8.06,
+   "start": 2.62,
+   "end": 8.48,
    "text": "Американский английский язык по методу доктора Пимслера. Урок номер 14.",
    "lang": "ru"
   },
   {
-   "start": 10.74,
-   "end": 16.72,
+   "start": 8.88,
+   "end": 10.94,
+   "text": "Listen to this English conversation.",
+   "lang": "en"
+  },
+  {
+   "start": 11.36,
+   "end": 16.84,
    "text": "Русский мужчина сидит в баре нью-йоркского ресторана. Он говорит с официанткой.",
    "lang": "ru"
   },
   {
-   "start": 16.72,
-   "end": 17.38,
+   "start": 17.24,
+   "end": 17.62,
    "text": "Listen.",
    "lang": "en"
   },
   {
-   "start": 17.58,
-   "end": 19.1,
+   "start": 18.02,
+   "end": 19.34,
    "text": "What would you like to drink, sir?",
    "lang": "en"
   },
   {
-   "start": 19.3,
-   "end": 20.64,
+   "start": 19.72,
+   "end": 20.96,
    "text": "I'd like a beer, please.",
    "lang": "en"
   },
   {
-   "start": 20.9,
-   "end": 22.18,
+   "start": 21.2,
+   "end": 22.5,
    "text": "Yes, sir. Here.",
    "lang": "en"
   },
   {
-   "start": 22.44,
-   "end": 24.24,
+   "start": 22.76,
+   "end": 24.38,
    "text": "Thank you. How much do I owe you?",
    "lang": "en"
   },
   {
-   "start": 24.54,
-   "end": 25.48,
+   "start": 24.74,
+   "end": 25.76,
    "text": "Two dollars, please.",
    "lang": "en"
   },
   {
-   "start": 25.76,
-   "end": 27.46,
+   "start": 26.12,
+   "end": 27.88,
    "text": "One beer. Ten dollars?",
    "lang": "en"
   },
   {
-   "start": 27.84,
-   "end": 29.34,
+   "start": 28.08,
+   "end": 29.82,
    "text": "No, sir. You don't understand.",
    "lang": "en"
   },
   {
-   "start": 29.78,
-   "end": 32.56,
+   "start": 30.14,
+   "end": 32.88,
    "text": "It's two dollars. You owe me two dollars.",
    "lang": "en"
   },
   {
-   "start": 32.84,
-   "end": 35.0,
+   "start": 33.08,
+   "end": 35.36,
    "text": "I understand now. Here's two dollars.",
    "lang": "en"
   },
   {
    "start": 35.56,
-   "end": 40.1,
-   "text": "Вы только что слышали, как мужчина сказал",
+   "end": 36.98,
+   "text": "And thank you. You're welcome.",
+   "lang": "en"
+  },
+  {
+   "start": 37.46,
+   "end": 40.46,
+   "text": "Вы только что слышали, как мужчина сказал.",
    "lang": "ru"
   },
   {
-   "start": 40.1,
-   "end": 44.52,
+   "start": 40.82,
+   "end": 44.58,
    "text": "что означает, вот два доллара.",
    "lang": "ru"
   },
   {
-   "start": 44.52,
-   "end": 45.34,
+   "start": 44.9,
+   "end": 45.66,
    "text": "Listen again.",
    "lang": "en"
   },
   {
-   "start": 45.72,
-   "end": 47.26,
+   "start": 46.2,
+   "end": 47.46,
    "text": "What would you like to drink, sir?",
    "lang": "en"
   },
   {
-   "start": 47.48,
-   "end": 48.76,
+   "start": 47.82,
+   "end": 49.04,
    "text": "I'd like a beer, please.",
    "lang": "en"
   },
   {
-   "start": 49.02,
-   "end": 50.16,
+   "start": 49.26,
+   "end": 50.5,
    "text": "Yes, sir. Here.",
    "lang": "en"
   },
   {
-   "start": 50.54,
-   "end": 52.42,
+   "start": 50.92,
+   "end": 52.58,
    "text": "Thank you. How much do I owe you?",
    "lang": "en"
   },
   {
-   "start": 52.7,
-   "end": 53.62,
+   "start": 52.86,
+   "end": 53.98,
    "text": "Two dollars, please.",
    "lang": "en"
   },
   {
-   "start": 53.92,
-   "end": 55.44,
+   "start": 54.2,
+   "end": 55.88,
    "text": "One beer. Ten dollars?",
    "lang": "en"
   },
   {
-   "start": 55.86,
-   "end": 60.78,
+   "start": 56.12,
+   "end": 61.1,
    "text": "No, sir. You don't understand. It's two dollars. You owe me two dollars.",
    "lang": "en"
   },
   {
-   "start": 61.14,
-   "end": 64.44,
+   "start": 61.4,
+   "end": 64.62,
    "text": "I understand now. Here's two dollars. And thank you.",
    "lang": "en"
   },
   {
-   "start": 64.62,
-   "end": 65.16,
+   "start": 64.86,
+   "end": 65.4,
    "text": "You're welcome.",
    "lang": "en"
   },
   {
-   "start": 65.46,
-   "end": 68.52,
+   "start": 65.8,
+   "end": 68.84,
    "text": "Спросите у продавщицы, сколько вы ей должны.",
    "lang": "ru"
   },
   {
-   "start": 68.52,
-   "end": 76.26,
-   "text": "me. How much do I owe you? How much do I owe you?",
+   "start": 71.56,
+   "end": 72.56,
+   "text": "How much do I owe you?",
    "lang": "en"
   },
   {
-   "start": 79.02,
-   "end": 82.1,
+   "start": 75.28,
+   "end": 76.42,
+   "text": "How much do I owe you?",
+   "lang": "en"
+  },
+  {
+   "start": 79.14,
+   "end": 82.18,
    "text": "Представьте, что вы расплачиваетесь за покупку.",
    "lang": "ru"
   },
   {
-   "start": 82.26,
-   "end": 88.14,
+   "start": 82.58,
+   "end": 88.28,
    "text": "Слушайте и повторяйте слово, которое часто употребляется при передаче денег продавцу.",
    "lang": "ru"
   },
   {
-   "start": 88.14,
-   "end": 88.72,
+   "start": 88.7,
+   "end": 89.1,
+   "text": "here",
+   "lang": "en"
+  },
+  {
+   "start": 90.8,
+   "end": 91.22,
    "text": "Here.",
    "lang": "en"
   },
   {
-   "start": 90.02,
-   "end": 90.92,
-   "text": "Here.",
-   "lang": "en"
-  },
-  {
-   "start": 91.76,
-   "end": 97.56,
+   "start": 92.94,
+   "end": 98.0,
    "text": "Вы уже употребляли слово here для того, чтобы сказать здесь.",
    "lang": "ru"
   },
   {
-   "start": 98.4,
-   "end": 104.88,
+   "start": 98.46,
+   "end": 105.22,
    "text": "Американцы также используют это слово в выражении вот, давая кому-нибудь что-нибудь.",
    "lang": "ru"
   },
   {
-   "start": 105.04,
-   "end": 107.92,
+   "start": 105.48,
+   "end": 108.2,
    "text": "Вот как сказать вот один доллар.",
    "lang": "ru"
   },
   {
-   "start": 107.92,
-   "end": 109.44,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 108.66,
+   "end": 109.56,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 109.58,
-   "end": 110.84,
+   "start": 110.02,
+   "end": 111.02,
    "text": "Here is $1.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 112.76,
-   "end": 114.18,
+   "start": 113.72,
+   "end": 114.46,
    "text": "Here is.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 115.42,
-   "end": 116.82,
+   "start": 116.46,
+   "end": 117.24,
    "text": "Here is.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 118.14,
-   "end": 124.1,
+   "start": 119.24,
+   "end": 124.16,
    "text": "В английском языке дословно вы говорите «здесь есть».",
    "lang": "ru"
   },
   {
-   "start": 124.1,
-   "end": 127.22,
+   "start": 124.66,
+   "end": 127.68,
    "text": "Что вы скажете, передавая продавщице $1?",
    "lang": "ru"
   },
   {
-   "start": 129.54,
-   "end": 131.5,
+   "start": 130.62,
+   "end": 131.72,
    "text": "Here is $1.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 134.32,
-   "end": 140.9,
+   "start": 134.66,
+   "end": 141.04,
    "text": "Американцы часто превращают слова here, his в сокращение here's.",
    "lang": "ru"
   },
   {
-   "start": 140.9,
-   "end": 145.56,
+   "start": 141.32,
+   "end": 145.8,
    "text": "Попробуйте сказать, вот один доллар, используя это сокращение.",
    "lang": "ru"
   },
   {
-   "start": 147.56,
-   "end": 149.2,
+   "start": 148.38,
+   "end": 149.4,
    "text": "Here's one dollar.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 151.46,
-   "end": 152.5,
+   "start": 152.0,
+   "end": 152.62,
    "text": "Here's.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 154.62,
-   "end": 158.12,
+   "start": 154.68,
+   "end": 158.52,
    "text": "Сейчас попробуйте сказать, вот тринадцать долларов.",
    "lang": "ru"
   },
   {
-   "start": 161.76,
-   "end": 163.42,
+   "start": 162.26,
+   "end": 163.7,
    "text": "Here's thirteen dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 166.94,
-   "end": 167.74,
+   "start": 167.28,
+   "end": 167.86,
    "text": "Here's.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 169.5,
-   "end": 171.36,
+   "start": 169.98,
+   "end": 171.78,
    "text": "Вот четырнадцать долларов.",
    "lang": "ru"
   },
   {
-   "start": 174.92,
-   "end": 176.66,
+   "start": 175.46,
+   "end": 177.04,
    "text": "Here's fourteen dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 180.26,
-   "end": 181.06,
+   "start": 180.72,
+   "end": 181.38,
    "text": "Fourteen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 183.26,
-   "end": 188.48,
+   "start": 183.72,
+   "end": 188.5,
    "text": "Имея в виду что-то, что у вас есть, скажите, у меня есть...",
    "lang": "ru"
   },
   {
-   "start": 188.48,
-   "end": 191.54,
+   "start": 191.08,
+   "end": 191.94,
    "text": "I have",
    "lang": "en"
   },
   {
-   "start": 200.1,
-   "end": 203.3,
+   "start": 194.52,
+   "end": 195.06,
+   "text": "Have",
+   "lang": "en"
+  },
+  {
+   "start": 197.06,
+   "end": 197.86,
+   "text": "I have",
+   "lang": "en"
+  },
+  {
+   "start": 200.44,
+   "end": 203.64,
    "text": "Скажите, у меня есть 12 долларов.",
    "lang": "ru"
   },
   {
-   "start": 206.1,
-   "end": 208.7,
+   "start": 207.52,
+   "end": 209.14,
    "text": "I have $12.",
    "lang": "en"
   },
   {
-   "start": 215.4,
-   "end": 217.16,
+   "start": 213.02,
+   "end": 213.62,
+   "text": "12.",
+   "lang": "en"
+  },
+  {
+   "start": 215.74,
+   "end": 217.68,
    "text": "Скажите, не 15.",
    "lang": "ru"
   },
   {
-   "start": 219.56,
-   "end": 220.88,
+   "start": 220.36,
+   "end": 221.4,
    "text": "Not fifteen.",
    "lang": "en"
   },
   {
-   "start": 223.26,
-   "end": 224.64,
+   "start": 224.08,
+   "end": 225.16,
    "text": "Not fifteen.",
    "lang": "en"
   },
   {
-   "start": 225.74,
-   "end": 230.92,
+   "start": 227.84,
+   "end": 231.06,
    "text": "А как сказать «У меня нет 15 долларов»?",
    "lang": "ru"
   },
   {
-   "start": 234.46,
-   "end": 236.3,
+   "start": 235.14,
+   "end": 236.98,
    "text": "I don't have $15.",
    "lang": "en"
   },
   {
-   "start": 240.76,
-   "end": 241.62,
+   "start": 241.18,
+   "end": 241.98,
    "text": "Don't have.",
    "lang": "en"
   },
   {
-   "start": 243.86,
-   "end": 247.68,
+   "start": 244.56,
+   "end": 247.72,
    "text": "Скажите «Хорошо, вот 16 долларов».",
    "lang": "ru"
   },
   {
-   "start": 251.64,
-   "end": 254.32,
+   "start": 252.6,
+   "end": 254.82,
    "text": "Okay, here's $16.",
    "lang": "en"
   },
   {
-   "start": 258.86,
-   "end": 260.02,
+   "start": 259.68,
+   "end": 260.32,
    "text": "Here's.",
    "lang": "en"
   },
   {
-   "start": 262.12,
-   "end": 265.62,
+   "start": 262.7,
+   "end": 265.76,
    "text": "Как спросить, у вас есть один доллар, сэр?",
    "lang": "ru"
   },
   {
-   "start": 269.5,
-   "end": 271.62,
+   "start": 270.06,
+   "end": 271.84,
    "text": "Do you have one dollar, sir?",
    "lang": "en"
   },
   {
-   "start": 275.58,
-   "end": 277.76,
+   "start": 276.14,
+   "end": 277.94,
    "text": "Do you have one dollar, sir?",
    "lang": "en"
   },
   {
-   "start": 281.88,
-   "end": 285.18,
+   "start": 282.24,
+   "end": 285.4,
    "text": "Спросите меня, хочу ли я получить один доллар?",
    "lang": "ru"
   },
   {
-   "start": 285.62,
-   "end": 288.04,
+   "start": 285.8,
+   "end": 288.24,
    "text": "Дословно, вы хотите один доллар?",
    "lang": "ru"
   },
   {
-   "start": 290.66,
-   "end": 292.78,
+   "start": 291.64,
+   "end": 292.96,
    "text": "Do you want $1?",
    "lang": "en"
   },
   {
-   "start": 296.32,
-   "end": 298.64,
+   "start": 296.54,
+   "end": 298.94,
    "text": "Скажите, вот один доллар.",
    "lang": "ru"
   },
   {
-   "start": 300.68,
-   "end": 302.54,
+   "start": 301.82,
+   "end": 302.9,
    "text": "Here's $1.",
    "lang": "en"
   },
   {
-   "start": 305.04,
-   "end": 307.92,
+   "start": 305.78,
+   "end": 308.1,
    "text": "А вот как сказать это по-другому.",
    "lang": "ru"
   },
   {
-   "start": 308.48,
-   "end": 309.14,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 308.42,
+   "end": 309.34,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 309.34,
-   "end": 310.46,
+   "start": 309.86,
+   "end": 310.68,
    "text": "Here's a dollar.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 313.2,
-   "end": 313.22,
-   "text": "A.",
-   "lang": "ru"
+   "start": 313.22,
+   "end": 313.46,
+   "text": "Ah.",
+   "lang": "en"
   },
   {
-   "start": 314.18,
-   "end": 315.84,
+   "start": 315.1,
+   "end": 316.08,
    "text": "A dollar.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 317.9,
-   "end": 319.3,
+   "start": 318.86,
+   "end": 319.5,
    "text": "A dollar.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 321.04,
-   "end": 322.44,
+   "start": 321.82,
+   "end": 322.66,
    "text": "Here's a dollar.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 325.0,
-   "end": 331.12,
+   "start": 325.2,
+   "end": 331.62,
    "text": "Американцы обычно используют слово один для того, чтобы подчеркнуть точное количество.",
    "lang": "ru"
   },
   {
-   "start": 331.12,
-   "end": 339.04,
+   "start": 331.9,
+   "end": 339.12,
    "text": "В остальных же случаях, говоря о каком-то предмете вообще, они употребляют «а», используя «а».",
    "lang": "ru"
   },
   {
-   "start": 339.04,
-   "end": 340.46,
+   "start": 339.34,
+   "end": 340.56,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 340.52,
-   "end": 341.42,
+   "start": 340.82,
+   "end": 341.8,
    "text": "Вот доллар.",
    "lang": "ru"
   },
   {
-   "start": 344.62,
-   "end": 345.76,
+   "start": 344.98,
+   "end": 346.0,
    "text": "Here's a dollar.",
    "lang": "en"
   },
   {
-   "start": 352.2,
-   "end": 356.88,
+   "start": 349.18,
+   "end": 350.2,
+   "text": "Here's a dollar.",
+   "lang": "en"
+  },
+  {
+   "start": 353.36,
+   "end": 356.6,
    "text": "Вы помните, как спросить «Сколько я вам должен?»",
    "lang": "ru"
   },
   {
-   "start": 359.32,
-   "end": 360.62,
+   "start": 359.66,
+   "end": 360.78,
    "text": "How much do I owe you?",
    "lang": "en"
   },
   {
-   "start": 363.16,
-   "end": 364.28,
+   "start": 363.84,
+   "end": 364.5,
    "text": "How much?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 366.44,
-   "end": 368.66,
+   "start": 366.62,
+   "end": 368.84,
    "text": "Отвечайте. Один доллар, сэр.",
    "lang": "ru"
   },
   {
-   "start": 371.36,
-   "end": 372.82,
+   "start": 371.94,
+   "end": 373.04,
    "text": "One dollar, sir.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 375.62,
-   "end": 377.06,
+   "start": 376.14,
+   "end": 377.3,
    "text": "It's one dollar.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 379.94,
-   "end": 383.06,
+   "start": 380.42,
+   "end": 383.5,
    "text": "Сейчас скажите еще раз. Вот доллар.",
    "lang": "ru"
   },
   {
-   "start": 385.74,
-   "end": 386.86,
+   "start": 386.22,
+   "end": 387.08,
    "text": "Here's a dollar.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 389.08,
-   "end": 390.14,
+   "start": 389.8,
+   "end": 390.38,
    "text": "A dollar.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 392.52,
-   "end": 399.2,
+   "start": 392.66,
+   "end": 399.4,
    "text": "Продолжайте использовать А для обозначения единичного предмета, если не будет других указаний.",
    "lang": "ru"
   },
   {
-   "start": 399.32,
-   "end": 402.12,
+   "start": 399.68,
+   "end": 402.34,
    "text": "Сейчас спросите, сколько я вам должен?",
    "lang": "ru"
   },
   {
-   "start": 405.24,
-   "end": 407.0,
+   "start": 405.88,
+   "end": 407.14,
    "text": "How much do I owe you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 410.2,
-   "end": 413.2,
+   "start": 410.66,
+   "end": 413.6,
    "text": "Вот как сказать, у меня нет денег.",
    "lang": "ru"
   },
   {
-   "start": 413.5,
-   "end": 414.54,
+   "start": 413.76,
+   "end": 414.82,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 418.14,
-   "end": 419.9,
+   "start": 418.76,
+   "end": 420.18,
    "text": "I don't have any money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 424.0,
-   "end": 424.32,
+   "start": 424.12,
+   "end": 424.56,
    "text": "any",
    "lang": "en"
   },
   {
-   "start": 424.32,
-   "end": 424.72,
-   "text": "any",
-   "lang": "en"
-  },
-  {
-   "start": 425.88,
-   "end": 427.24,
+   "start": 426.6,
+   "end": 427.02,
    "text": "Any money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 428.64,
-   "end": 429.54,
+   "start": 429.06,
+   "end": 429.78,
    "text": "Any money?",
    "lang": "en"
   },
   {
-   "start": 431.46,
-   "end": 433.34,
+   "start": 432.16,
+   "end": 433.56,
    "text": "I don't have any money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 437.6,
-   "end": 440.7,
+   "start": 437.5,
+   "end": 441.0,
    "text": "Дословно вы скажете, нет никаких денег.",
    "lang": "ru"
   },
   {
-   "start": 440.96,
-   "end": 443.68,
+   "start": 441.24,
+   "end": 444.08,
    "text": "Скажите еще раз, у меня нет денег.",
    "lang": "ru"
   },
   {
-   "start": 447.08,
-   "end": 448.88,
-   "text": "I don't have any money.",
-   "lang": "ru"
-  },
-  {
-   "start": 452.18,
-   "end": 453.92,
+   "start": 447.76,
+   "end": 449.12,
    "text": "I don't have any money.",
    "lang": "en"
   },
   {
-   "start": 456.26,
-   "end": 458.82,
+   "start": 452.82,
+   "end": 454.16,
+   "text": "I don't have any money.",
+   "lang": "en"
+  },
+  {
+   "start": 457.86,
+   "end": 459.2,
    "text": "У меня много денег.",
    "lang": "ru"
   },
   {
-   "start": 460.1,
-   "end": 460.98,
+   "start": 459.46,
+   "end": 461.26,
    "text": "Много.",
    "lang": "ru"
   },
   {
-   "start": 461.18,
-   "end": 462.12,
+   "start": 461.72,
+   "end": 462.48,
    "text": "A lot.",
-   "lang": "ru"
-  },
-  {
-   "start": 462.12,
-   "end": 472.72,
-   "text": "Lot. Lot. A. A lot. A lot.",
    "lang": "en"
   },
   {
-   "start": 474.36,
-   "end": 478.8,
+   "start": 464.82,
+   "end": 465.34,
+   "text": "Locked.",
+   "lang": "en"
+  },
+  {
+   "start": 467.38,
+   "end": 467.68,
+   "text": "Ah.",
+   "lang": "en"
+  },
+  {
+   "start": 469.4,
+   "end": 470.1,
+   "text": "A lot.",
+   "lang": "en"
+  },
+  {
+   "start": 472.42,
+   "end": 473.12,
+   "text": "A lot.",
+   "lang": "en"
+  },
+  {
+   "start": 475.46,
+   "end": 479.08,
    "text": "По-английски это выражение состоит из двух слов.",
    "lang": "ru"
   },
   {
-   "start": 478.8,
-   "end": 481.62,
+   "start": 479.5,
+   "end": 481.66,
    "text": "Попробуйте сказать «У меня много».",
    "lang": "ru"
   },
   {
-   "start": 484.3,
-   "end": 485.48,
+   "start": 484.64,
+   "end": 485.66,
    "text": "I have a lot.",
    "lang": "en"
   },
   {
-   "start": 488.26,
-   "end": 488.88,
+   "start": 488.62,
+   "end": 489.22,
    "text": "A lot.",
    "lang": "en"
   },
   {
-   "start": 489.18,
-   "end": 496.48,
+   "start": 491.54,
+   "end": 492.64,
+   "text": "I have a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 495.6,
+   "end": 496.94,
    "text": "У меня много денег.",
    "lang": "ru"
   },
   {
-   "start": 496.48,
-   "end": 497.8,
+   "start": 497.12,
+   "end": 498.08,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
    "start": 498.6,
-   "end": 499.8,
+   "end": 500.0,
    "text": "I have a lot of money.",
    "lang": "en"
   },
   {
-   "start": 503.36,
-   "end": 503.92,
-   "text": "Of.",
+   "start": 503.84,
+   "end": 504.28,
+   "text": "of",
    "lang": "en"
   },
   {
-   "start": 505.82,
-   "end": 506.38,
-   "text": "Of.",
+   "start": 506.28,
+   "end": 506.72,
+   "text": "of",
    "lang": "en"
   },
   {
-   "start": 508.8,
-   "end": 509.5,
+   "start": 508.72,
+   "end": 509.74,
    "text": "Of money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 512.12,
-   "end": 513.8,
+   "start": 512.72,
+   "end": 513.98,
    "text": "I have a lot of money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 517.62,
-   "end": 525.22,
+   "start": 517.84,
+   "end": 525.56,
    "text": "Обратите внимание, при упоминании о том, что у вас много чего-то, приходится употреблять слово of.",
    "lang": "ru"
   },
   {
-   "start": 525.88,
-   "end": 527.66,
+   "start": 525.94,
+   "end": 527.92,
    "text": "Скажите, что у вас много денег.",
    "lang": "ru"
   },
   {
-   "start": 531.58,
-   "end": 533.38,
+   "start": 532.14,
+   "end": 533.56,
    "text": "I have a lot of money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 537.24,
-   "end": 538.14,
+   "start": 537.78,
+   "end": 538.4,
    "text": "Of money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 540.54,
-   "end": 542.64,
+   "start": 540.88,
+   "end": 542.78,
    "text": "Скажите, вы не русский?",
    "lang": "ru"
   },
   {
-   "start": 545.22,
-   "end": 546.52,
+   "start": 545.78,
+   "end": 546.76,
    "text": "You're not Russian.",
    "lang": "en"
   },
   {
-   "start": 549.22,
-   "end": 550.54,
+   "start": 549.78,
+   "end": 550.82,
    "text": "You're not Russian.",
    "lang": "en"
   },
   {
-   "start": 553.48,
-   "end": 555.38,
+   "start": 553.82,
+   "end": 555.54,
    "text": "Скажите, я русский?",
    "lang": "ru"
   },
   {
-   "start": 557.82,
-   "end": 558.6,
+   "start": 558.12,
+   "end": 558.92,
    "text": "I'm Russian.",
    "lang": "en"
   },
   {
-   "start": 561.0,
-   "end": 565.14,
+   "start": 561.52,
+   "end": 565.32,
    "text": "Помните, как сказать «Я хотел бы купить немного вина»?",
    "lang": "ru"
   },
   {
-   "start": 569.26,
-   "end": 571.24,
+   "start": 569.84,
+   "end": 571.5,
    "text": "I'd like to buy some wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 575.54,
-   "end": 576.24,
+   "start": 576.02,
+   "end": 576.56,
    "text": "Some.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 578.44,
-   "end": 582.14,
+   "start": 578.68,
+   "end": 582.48,
    "text": "Попробуйте сказать мне, что у вас есть немного денег.",
    "lang": "ru"
   },
   {
-   "start": 585.8,
-   "end": 587.58,
+   "start": 586.46,
+   "end": 587.76,
    "text": "I have some money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 590.96,
-   "end": 592.9,
+   "start": 591.74,
+   "end": 593.14,
    "text": "I have some money",
    "lang": "en"
   },
   {
-   "start": 596.72,
-   "end": 598.36,
+   "start": 597.14,
+   "end": 598.62,
    "text": "Дайте мне немного денег.",
    "lang": "ru"
   },
   {
-   "start": 598.8,
-   "end": 599.84,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 599.02,
+   "end": 599.98,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 599.84,
-   "end": 604.4,
+   "start": 600.56,
+   "end": 601.7,
    "text": "Give me some money, please.",
    "lang": "en"
   },
   {
-   "start": 623.42,
-   "end": 625.18,
-   "text": "Give me...",
-   "lang": "en"
-  },
-  {
-   "start": 626.86,
-   "end": 628.14,
-   "text": "Give...",
-   "lang": "en"
-  },
-  {
-   "start": 629.92,
-   "end": 633.08,
-   "text": "Скажите, дайте мне 11 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 636.5,
-   "end": 638.86,
-   "text": "Give me $11.",
-   "lang": "en"
-  },
-  {
-   "start": 645.72,
-   "end": 648.24,
-   "text": "Попросите меня дать вам 10 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 651.52,
-   "end": 653.2,
-   "text": "Give me $10.",
-   "lang": "en"
-  },
-  {
-   "start": 657.44,
-   "end": 659.28,
-   "text": "Скажите, что у вас нет денег.",
-   "lang": "ru"
-  },
-  {
-   "start": 662.56,
-   "end": 664.18,
-   "text": "I don't have any money.",
-   "lang": "en"
-  },
-  {
-   "start": 664.44,
-   "end": 669.84,
-   "text": "Как вы скажете, что у вас много денег?",
-   "lang": "ru"
-  },
-  {
-   "start": 673.44,
-   "end": 675.16,
-   "text": "I have a lot of money.",
-   "lang": "en"
-  },
-  {
-   "start": 678.44,
-   "end": 680.54,
-   "text": "I have a lot of money.",
-   "lang": "ru"
-  },
-  {
-   "start": 684.16,
-   "end": 687.94,
-   "text": "Попробуйте сказать, у меня есть 17 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 691.96,
-   "end": 694.1,
-   "text": "I have 17 dollars.",
-   "lang": "ru"
-  },
-  {
-   "start": 698.48,
-   "end": 699.32,
-   "text": "17.",
-   "lang": "ru"
-  },
-  {
-   "start": 699.34,
-   "end": 700.06,
-   "text": "17.",
-   "lang": "ru"
-  },
-  {
-   "start": 702.62,
-   "end": 705.48,
-   "text": "Сейчас попробуйте сказать 18.",
-   "lang": "ru"
-  },
-  {
-   "start": 705.48,
-   "end": 707.82,
-   "text": "Eight.",
-   "lang": "en"
-  },
-  {
-   "start": 708.72,
-   "end": 714.36,
-   "text": "18 18 18",
-   "lang": "ru"
-  },
-  {
-   "start": 716.36,
-   "end": 719.04,
-   "text": "Попробуйте сказать 19.",
-   "lang": "ru"
-  },
-  {
-   "start": 721.84,
-   "end": 723.24,
-   "text": "Nineteen",
-   "lang": "en"
-  },
-  {
-   "start": 723.54,
-   "end": 729.06,
-   "text": "19 19 19",
-   "lang": "ru"
-  },
-  {
-   "start": 732.9,
-   "end": 736.9,
-   "text": "Скажите, у меня есть 19 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 739.3,
-   "end": 742.9,
-   "text": "I have $19.",
-   "lang": "en"
-  },
-  {
-   "start": 748.04,
-   "end": 750.0,
-   "text": "Скажите, у меня много денег.",
-   "lang": "ru"
-  },
-  {
-   "start": 753.64,
-   "end": 755.22,
-   "text": "I have a lot of money.",
-   "lang": "en"
-  },
-  {
-   "start": 759.24,
-   "end": 763.64,
-   "text": "Спросите, сколько у вас денег? Обратите внимание на порядок слов.",
-   "lang": "ru"
-  },
-  {
-   "start": 766.82,
-   "end": 768.7,
-   "text": "How much money do you have?",
-   "lang": "en"
-  },
-  {
-   "start": 771.94,
-   "end": 777.9,
-   "text": "А как спросить, сколько у нее долларов?",
-   "lang": "ru"
-  },
-  {
-   "start": 781.7,
-   "end": 783.62,
-   "text": "How many dollars do you have?",
-   "lang": "en"
-  },
-  {
-   "start": 787.48,
-   "end": 788.28,
-   "text": "How many?",
-   "lang": "en"
-  },
-  {
-   "start": 790.76,
-   "end": 792.44,
-   "text": "Скажите, восемнадцать.",
-   "lang": "ru"
-  },
-  {
-   "start": 797.32,
-   "end": 798.7,
-   "text": "Скажите, нет, 17",
-   "lang": "ru"
-  },
-  {
-   "start": 801.82,
-   "end": 803.62,
-   "text": "No, 17.",
-   "lang": "en"
-  },
-  {
-   "start": 811.08,
-   "end": 813.96,
-   "text": "Попробуйте сказать, дайте мне доллар, пожалуйста",
-   "lang": "ru"
-  },
-  {
-   "start": 817.82,
-   "end": 819.54,
-   "text": "Give me a dollar, please.",
-   "lang": "en"
-  },
-  {
-   "start": 823.34,
-   "end": 824.26,
-   "text": "A dollar.",
-   "lang": "en"
-  },
-  {
-   "start": 826.66,
-   "end": 828.58,
-   "text": "Скажите, у меня нет пива.",
-   "lang": "ru"
-  },
-  {
-   "start": 831.78,
-   "end": 833.38,
-   "text": "I don't have any beer.",
-   "lang": "en"
-  },
-  {
-   "start": 845.6,
-   "end": 848.76,
-   "text": "Скажите, я хотел бы купить немного пива.",
-   "lang": "ru"
-  },
-  {
-   "start": 852.54,
-   "end": 854.36,
-   "text": "I'd like to buy some beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 858.5,
-   "end": 861.24,
-   "text": "Скажите еще раз. У меня нет пива.",
-   "lang": "ru"
-  },
-  {
-   "start": 864.22,
-   "end": 865.82,
-   "text": "I don't have any beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 869.46,
-   "end": 871.94,
-   "text": "Скажите, у меня есть немного пива.",
-   "lang": "ru"
-  },
-  {
-   "start": 874.72,
-   "end": 876.12,
-   "text": "I have some beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 879.1,
-   "end": 885.78,
-   "text": "Сейчас попробуйте сказать ей, что вы хотели бы купить пиво, имея в виду одну порцию пива.",
-   "lang": "ru"
-  },
-  {
-   "start": 889.14,
-   "end": 890.96,
-   "text": "I'd like to buy a beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 894.44,
-   "end": 895.2,
-   "text": "A beer.",
-   "lang": "en"
-  },
-  {
-   "start": 897.32,
-   "end": 898.9,
-   "text": "I'd like to buy a beer.",
-   "lang": "en"
-  },
-  {
-   "start": 902.04,
-   "end": 906.8,
-   "text": "Она дает вам одну бутылку. Как она говорит? Вот пиво.",
-   "lang": "ru"
-  },
-  {
-   "start": 909.2,
-   "end": 910.36,
-   "text": "Here's a beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 913.06,
-   "end": 913.76,
-   "text": "A beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 916.48,
-   "end": 919.94,
-   "text": "Here's. Here's a beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 922.72,
-   "end": 926.44,
-   "text": "Скажите, сейчас дайте мне 17 долларов, пожалуйста.",
-   "lang": "ru"
-  },
-  {
-   "start": 931.42,
-   "end": 934.02,
-   "text": "Now give me 17 dollars, please.",
-   "lang": "ru"
-  },
-  {
-   "start": 938.72,
-   "end": 943.18,
-   "text": "А сейчас скажите ему, нет, дайте мне 7 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 947.64,
-   "end": 949.98,
-   "text": "No, give me $7.",
-   "lang": "en"
-  },
-  {
-   "start": 955.04,
-   "end": 958.14,
-   "text": "Скажите, я хотел бы купить немного вина.",
-   "lang": "ru"
-  },
-  {
-   "start": 961.94,
-   "end": 963.56,
-   "text": "I'd like to buy some wine.",
-   "lang": "en"
-  },
-  {
-   "start": 967.54,
-   "end": 974.36,
-   "text": "Попробуйте сказать, вот вино, имея в виду конкретное вино, именно то, которое ему нужно.",
-   "lang": "ru"
-  },
-  {
-   "start": 976.94,
-   "end": 977.96,
-   "text": "Here's the wine.",
-   "lang": "en"
-  },
-  {
-   "start": 979.74,
-   "end": 981.86,
-   "text": "Сейчас скажите.",
-   "lang": "ru"
-  },
-  {
-   "start": 981.9,
-   "end": 982.88,
-   "text": "Вот пиво.",
-   "lang": "ru"
-  },
-  {
-   "start": 985.24,
-   "end": 986.1,
-   "text": "Here's a beer.",
-   "lang": "en"
-  },
-  {
-   "start": 988.72,
-   "end": 989.6,
-   "text": "Here's a beer.",
-   "lang": "en"
-  },
-  {
-   "start": 990.48,
-   "end": 993.58,
-   "text": "Вот два пива.",
-   "lang": "ru"
-  },
-  {
-   "start": 993.58,
-   "end": 994.68,
-   "text": "Listen and repeat.",
-   "lang": "en"
-  },
-  {
-   "start": 995.06,
-   "end": 996.3,
-   "text": "Here are two beers.",
-   "lang": "en"
-  },
-  {
-   "start": 999.48,
-   "end": 1000.36,
-   "text": "Here are.",
-   "lang": "en"
-  },
-  {
-   "start": 1002.34,
-   "end": 1003.86,
-   "text": "Here are two beers.",
-   "lang": "en"
-  },
-  {
-   "start": 1007.2,
-   "end": 1007.8,
-   "text": "Here's.",
-   "lang": "en"
-  },
-  {
-   "start": 1008.1,
-   "end": 1015.16,
-   "text": "используется в тех случаях, когда речь идет о каком-то одном предмете или об определенной сумме денег.",
-   "lang": "ru"
-  },
-  {
-   "start": 1016.78,
-   "end": 1019.5,
-   "text": "Используется применительно к нескольким предметам.",
-   "lang": "ru"
-  },
-  {
-   "start": 1019.72,
-   "end": 1022.7,
-   "text": "Слушайте и повторяйте оба эти выражения.",
-   "lang": "ru"
-  },
-  {
-   "start": 1022.7,
-   "end": 1023.98,
-   "text": "Listen and repeat.",
-   "lang": "en"
-  },
-  {
-   "start": 1024.66,
-   "end": 1026.26,
-   "text": "Here's, here are.",
-   "lang": "en"
-  },
-  {
-   "start": 1030.88,
-   "end": 1032.5,
-   "text": "Here's, here are.",
-   "lang": "en"
-  },
-  {
-   "start": 1036.5,
-   "end": 1038.8,
-   "text": "Скажите, вот пиво.",
-   "lang": "ru"
-  },
-  {
-   "start": 1041.64,
-   "end": 1042.68,
-   "text": "Here's a beer.",
-   "lang": "en"
-  },
-  {
-   "start": 1048.86,
-   "end": 1051.22,
-   "text": "Вот два пива.",
-   "lang": "ru"
-  },
-  {
-   "start": 1054.06,
-   "end": 1055.38,
-   "text": "Here are two beers.",
-   "lang": "en"
-  },
-  {
-   "start": 1058.44,
-   "end": 1059.7,
-   "text": "Here are two beers.",
-   "lang": "en"
-  },
-  {
-   "start": 1062.2,
-   "end": 1064.78,
-   "text": "Как сказать шесть долларов?",
-   "lang": "ru"
-  },
-  {
-   "start": 1070.8,
-   "end": 1073.06,
-   "text": "Скажите шестнадцать.",
-   "lang": "ru"
-  },
-  {
-   "start": 1078.14,
-   "end": 1079.54,
-   "text": "Четырнадцать.",
-   "lang": "ru"
-  },
-  {
-   "start": 1084.6,
-   "end": 1086.0,
-   "text": "Восемнадцать.",
-   "lang": "ru"
-  },
-  {
-   "start": 1090.86,
-   "end": 1092.26,
-   "text": "Пятнадцать.",
-   "lang": "ru"
-  },
-  {
-   "start": 1093.84,
-   "end": 1095.24,
-   "text": "15",
-   "lang": "ru"
-  },
-  {
-   "start": 1100.14,
-   "end": 1101.54,
-   "text": "19",
-   "lang": "ru"
-  },
-  {
-   "start": 1107.3,
-   "end": 1108.7,
-   "text": "13",
-   "lang": "ru"
-  },
-  {
-   "start": 1110.94,
-   "end": 1112.34,
-   "text": "Thirteen.",
-   "lang": "en"
-  },
-  {
-   "start": 1114.36,
-   "end": 1115.76,
-   "text": "17",
-   "lang": "ru"
-  },
-  {
-   "start": 1117.98,
-   "end": 1118.84,
-   "text": "17",
-   "lang": "ru"
-  },
-  {
-   "start": 1121.52,
-   "end": 1122.38,
-   "text": "17",
-   "lang": "ru"
-  },
-  {
-   "start": 1125.58,
-   "end": 1128.44,
-   "text": "Спросите мужчину, сколько у него денег.",
-   "lang": "ru"
-  },
-  {
-   "start": 1131.84,
-   "end": 1133.96,
-   "text": "How much money do you have?",
-   "lang": "ru"
-  },
-  {
-   "start": 1137.36,
-   "end": 1138.56,
-   "text": "How much?",
-   "lang": "ru"
-  },
-  {
-   "start": 1140.76,
-   "end": 1143.18,
-   "text": "Попробуйте ответить «много».",
-   "lang": "ru"
-  },
-  {
-   "start": 1145.76,
-   "end": 1146.3,
-   "text": "A lot.",
-   "lang": "ru"
-  },
-  {
-   "start": 1148.38,
-   "end": 1149.34,
-   "text": "A lot.",
-   "lang": "en"
-  },
-  {
-   "start": 1151.9,
-   "end": 1156.26,
-   "text": "Помните, как спросить «сколько» о чем-нибудь, что можно сосчитать?",
-   "lang": "ru"
-  },
-  {
-   "start": 1156.76,
-   "end": 1158.76,
-   "text": "Спросите, сколько у вас долларов?",
-   "lang": "ru"
-  },
-  {
-   "start": 1162.72,
-   "end": 1164.68,
-   "text": "How many dollars do you have?",
-   "lang": "ru"
-  },
-  {
-   "start": 1168.62,
-   "end": 1169.56,
-   "text": "How many?",
-   "lang": "ru"
-  },
-  {
-   "start": 1172.26,
-   "end": 1173.54,
-   "text": "Ответьте, двенадцать.",
-   "lang": "ru"
-  },
-  {
-   "start": 1176.88,
-   "end": 1179.98,
-   "text": "Она говорит, это немного.",
-   "lang": "ru"
-  },
-  {
-   "start": 1182.0,
-   "end": 1184.86,
-   "text": "Старайтесь точно копировать произношение диктора.",
-   "lang": "ru"
-  },
-  {
-   "start": 1184.86,
-   "end": 1186.54,
-   "text": "That's not a lot.",
-   "lang": "ru"
-  },
-  {
-   "start": 1189.48,
-   "end": 1190.42,
-   "text": "Not a lot.",
-   "lang": "en"
-  },
-  {
-   "start": 1193.3,
-   "end": 1193.76,
-   "text": "That's.",
-   "lang": "en"
-  },
-  {
-   "start": 1196.12,
-   "end": 1196.58,
-   "text": "That's.",
-   "lang": "en"
-  },
-  {
-   "start": 1198.58,
-   "end": 1199.64,
-   "text": "That's not a lot.",
-   "lang": "en"
-  },
-  {
-   "start": 1202.72,
-   "end": 1207.68,
-   "text": "That's означает «это» или дословно «это есть».",
-   "lang": "ru"
-  },
-  {
-   "start": 1207.68,
-   "end": 1213.8,
-   "text": "Это еще одно сокращение, которое используется практически в тех же случаях, что и it's,",
-   "lang": "ru"
-  },
-  {
-   "start": 1216.74,
-   "end": 1221.94,
-   "text": "Это не много.",
-   "lang": "ru"
-  },
-  {
-   "start": 1224.8,
-   "end": 1232.74,
-   "text": "Сейчас давайте вспомним, как нужно спрашивать о месторасположении чего-либо. Скажите, извините, мадам.",
-   "lang": "ru"
-  },
-  {
-   "start": 1236.02,
-   "end": 1237.08,
-   "text": "Excuse me, ma'am.",
-   "lang": "ru"
-  },
-  {
-   "start": 1239.78,
-   "end": 1241.68,
-   "text": "Где парковый проспект?",
-   "lang": "ru"
-  },
-  {
-   "start": 1244.82,
-   "end": 1246.12,
-   "text": "Where is Park Avenue?",
-   "lang": "en"
-  },
-  {
-   "start": 1248.9,
-   "end": 1251.58,
-   "text": "Вы знаете, где Парковый проспект?",
-   "lang": "ru"
-  },
-  {
-   "start": 1255.8,
-   "end": 1257.98,
-   "text": "Do you know where Park Avenue is?",
-   "lang": "en"
-  },
-  {
-   "start": 1262.52,
-   "end": 1264.94,
-   "text": "Помните, как спросить? Он там?",
-   "lang": "ru"
-  },
-  {
-   "start": 1267.76,
-   "end": 1269.22,
-   "text": "Is it over there?",
-   "lang": "ru"
-  },
-  {
-   "start": 1272.62,
-   "end": 1273.52,
-   "text": "Is it over there?",
-   "lang": "ru"
-  },
-  {
-   "start": 1276.38,
-   "end": 1277.36,
-   "text": "Или здесь?",
-   "lang": "ru"
-  },
-  {
-   "start": 1279.36,
-   "end": 1280.38,
-   "text": "Or here?",
-   "lang": "en"
-  },
-  {
-   "start": 1282.48,
-   "end": 1283.76,
-   "text": "Or is it here?",
-   "lang": "en"
-  },
-  {
-   "start": 1286.0,
-   "end": 1288.82,
-   "text": "Как она говорит, он там.",
-   "lang": "ru"
-  },
-  {
-   "start": 1291.96,
-   "end": 1293.0,
-   "text": "It's over there.",
-   "lang": "en"
-  },
-  {
-   "start": 1296.16,
-   "end": 1297.2,
-   "text": "It's over there.",
-   "lang": "en"
-  },
-  {
-   "start": 1300.58,
-   "end": 1302.34,
-   "text": "Скажите, спасибо, мадам.",
-   "lang": "ru"
-  },
-  {
-   "start": 1304.82,
-   "end": 1305.78,
-   "text": "Thank you, ma'am.",
-   "lang": "en"
-  },
-  {
-   "start": 1307.8,
-   "end": 1312.62,
-   "text": "Как она ответит?",
-   "lang": "ru"
-  },
-  {
-   "start": 1314.56,
-   "end": 1315.34,
-   "text": "You're welcome.",
-   "lang": "en"
-  },
-  {
-   "start": 1317.22,
-   "end": 1322.2,
-   "text": "Сейчас представьте, что вы сидите в баре американского ресторана.",
-   "lang": "ru"
-  },
-  {
-   "start": 1322.94,
-   "end": 1324.94,
-   "text": "Бармен хочет узнать, что вы хотите пить.",
-   "lang": "ru"
-  },
-  {
-   "start": 1325.6,
-   "end": 1330.22,
-   "text": "Скажите ему, я хотела бы пиво, имея в виду одну порцию пива.",
-   "lang": "ru"
-  },
-  {
-   "start": 1333.04,
-   "end": 1334.04,
-   "text": "I'd like a beer.",
-   "lang": "en"
-  },
-  {
-   "start": 1336.92,
-   "end": 1337.58,
-   "text": "A beer.",
-   "lang": "en"
-  },
-  {
-   "start": 1339.74,
-   "end": 1341.06,
-   "text": "I'd like a beer, please.",
-   "lang": "en"
-  },
-  {
-   "start": 1343.34,
-   "end": 1349.38,
-   "text": "Он дает вам бутылку со словами «Вот пиво».",
-   "lang": "ru"
-  },
-  {
-   "start": 1350.52,
-   "end": 1351.4,
-   "text": "Here's a beer.",
-   "lang": "en"
-  },
-  {
-   "start": 1358.38,
-   "end": 1360.7,
-   "text": "Спросите, сколько вы ему должны?",
-   "lang": "ru"
-  },
-  {
-   "start": 1363.96,
-   "end": 1365.28,
-   "text": "How much do I owe you?",
-   "lang": "en"
-  },
-  {
-   "start": 1367.92,
-   "end": 1371.34,
-   "text": "Он отвечает, вы должны мне пять долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1375.16,
-   "end": 1376.98,
-   "text": "You owe me $5.",
-   "lang": "en"
-  },
-  {
-   "start": 1380.86,
-   "end": 1384.28,
-   "text": "You owe me $5.",
-   "lang": "en"
-  },
-  {
-   "start": 1384.3,
-   "end": 1388.02,
-   "text": "Имея в виду цену, подчеркните, это много.",
-   "lang": "ru"
-  },
-  {
-   "start": 1391.42,
-   "end": 1392.3,
-   "text": "That's a lot.",
-   "lang": "en"
-  },
-  {
-   "start": 1395.4,
-   "end": 1399.34,
-   "text": "That's a lot.",
-   "lang": "ru"
-  },
-  {
-   "start": 1402.42,
-   "end": 1405.02,
-   "text": "Скажите ему, вот 10 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1408.68,
-   "end": 1410.32,
-   "text": "Here's 10 dollars.",
-   "lang": "ru"
-  },
-  {
-   "start": 1414.02,
-   "end": 1415.6,
-   "text": "Here's 10 dollars.",
-   "lang": "ru"
-  },
-  {
-   "start": 1419.0,
-   "end": 1422.16,
-   "text": "Как он говорит, а вот два пива.",
-   "lang": "ru"
-  },
-  {
-   "start": 1425.64,
-   "end": 1427.68,
-   "text": "And here are two beers.",
-   "lang": "ru"
-  },
-  {
-   "start": 1431.46,
-   "end": 1433.32,
-   "text": "And here are two beers.",
-   "lang": "en"
-  },
-  {
-   "start": 1437.42,
-   "end": 1445.26,
-   "text": "Русская женщина разговаривает со своим мужем. Они в Америке. Как она говорит, я хотела бы купить что-нибудь.",
-   "lang": "ru"
-  },
-  {
-   "start": 1448.38,
-   "end": 1450.58,
-   "text": "Я хочу купить что-нибудь.",
-   "lang": "ru"
-  },
-  {
-   "start": 1454.18,
-   "end": 1457.88,
-   "text": "Скажите, пожалуйста, дайте мне 11 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1462.32,
-   "end": 1464.52,
-   "text": "Пожалуйста, дайте мне 11 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1468.98,
-   "end": 1469.94,
-   "text": "11",
-   "lang": "ru"
-  },
-  {
-   "start": 1472.06,
-   "end": 1476.82,
-   "text": "Скажите, нет, дайте мне 17 или 18 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1483.04,
-   "end": 1486.2,
-   "text": "No, give me $17 or $18.",
-   "lang": "en"
-  },
-  {
-   "start": 1492.68,
-   "end": 1496.1,
-   "text": "No, give me $17 or $18.",
-   "lang": "en"
-  },
-  {
-   "start": 1502.72,
-   "end": 1505.86,
-   "text": "Как ей спросить, есть ли у него деньги?",
-   "lang": "ru"
-  },
-  {
-   "start": 1505.86,
-   "end": 1515.34,
-   "text": "do you have any money do you have any money",
-   "lang": "en"
-  },
-  {
-   "start": 1517.72,
-   "end": 1521.36,
-   "text": "Как ему ответить, что у него нет денег?",
-   "lang": "ru"
-  },
-  {
-   "start": 1524.78,
-   "end": 1526.78,
-   "text": "I don't have any money.",
-   "lang": "en"
-  },
-  {
-   "start": 1530.3,
-   "end": 1532.14,
-   "text": "I don't have any money.",
-   "lang": "en"
-  },
-  {
-   "start": 1536.1,
-   "end": 1538.14,
-   "text": "Спросите, у вас нет денег?",
-   "lang": "ru"
-  },
-  {
-   "start": 1541.24,
-   "end": 1542.94,
-   "text": "You don't have any money?",
-   "lang": "en"
-  },
-  {
-   "start": 1546.32,
-   "end": 1549.08,
-   "text": "Попробуйте сказать, у меня немного денег.",
-   "lang": "ru"
-  },
-  {
-   "start": 1553.0,
-   "end": 1554.84,
-   "text": "I don't have a lot of money.",
-   "lang": "en"
-  },
-  {
-   "start": 1558.62,
-   "end": 1560.56,
-   "text": "I don't have a lot of money.",
-   "lang": "en"
-  },
-  {
-   "start": 1564.1,
-   "end": 1568.18,
-   "text": "Вы помните, как спросить, сколько денег она хочет получить?",
-   "lang": "ru"
-  },
-  {
-   "start": 1571.26,
-   "end": 1573.2,
-   "text": "How much money do you want?",
-   "lang": "en"
-  },
-  {
-   "start": 1576.5,
-   "end": 1578.4,
-   "text": "How much money do you want?",
-   "lang": "en"
-  },
-  {
-   "start": 1581.92,
-   "end": 1585.32,
-   "text": "Скажите, о, 18 или 19 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1585.32,
-   "end": 1585.48,
-   "text": "dollars.",
-   "lang": "en"
-  },
-  {
-   "start": 1590.5,
-   "end": 1593.04,
-   "text": "18 или 19 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1597.38,
-   "end": 1600.02,
-   "text": "$18 or $19",
-   "lang": "en"
-  },
-  {
-   "start": 1605.58,
-   "end": 1607.4,
-   "text": "Скажите, это много?",
-   "lang": "ru"
-  },
-  {
-   "start": 1609.42,
-   "end": 1610.78,
-   "text": "Это много.",
-   "lang": "ru"
-  },
-  {
-   "start": 1612.74,
-   "end": 1614.24,
-   "text": "Это много.",
-   "lang": "ru"
-  },
-  {
-   "start": 1616.36,
-   "end": 1620.26,
-   "text": "Он говорит, я собираюсь дать вам 10 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1620.26,
-   "end": 1622.9,
-   "text": "Listen, I'm going to give you $10.",
-   "lang": "en"
-  },
-  {
-   "start": 1623.8,
-   "end": 1626.26,
-   "text": "Как сказать, я собираюсь дать?",
-   "lang": "ru"
-  },
-  {
-   "start": 1629.26,
-   "end": 1630.58,
-   "text": "I'm going to give.",
-   "lang": "en"
-  },
-  {
-   "start": 1633.84,
-   "end": 1634.44,
+   "start": 605.18,
+   "end": 605.64,
    "text": "Give.",
    "lang": "en"
   },
   {
-   "start": 1636.32,
-   "end": 1637.24,
-   "text": "To give.",
+   "start": 607.94,
+   "end": 608.46,
+   "text": "Give",
    "lang": "en"
   },
   {
-   "start": 1639.26,
-   "end": 1640.36,
-   "text": "Going to give.",
+   "start": 610.78,
+   "end": 611.5,
+   "text": "Give me.",
    "lang": "en"
   },
   {
-   "start": 1643.02,
-   "end": 1644.34,
-   "text": "I'm going to give.",
+   "start": 613.98,
+   "end": 615.56,
+   "text": "Give me some money, please.",
    "lang": "en"
   },
   {
-   "start": 1647.16,
-   "end": 1651.22,
-   "text": "Сейчас скажите. Я собираюсь дать вам...",
+   "start": 619.6,
+   "end": 622.1,
+   "text": "Скажите еще раз, дайте мне...",
    "lang": "ru"
   },
   {
-   "start": 1654.22,
-   "end": 1655.48,
-   "text": "I'm going to give you",
+   "start": 624.52,
+   "end": 625.24,
+   "text": "Give me...",
    "lang": "en"
   },
   {
-   "start": 1657.56,
-   "end": 1661.06,
-   "text": "Я собираюсь дать вам 10 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1661.06,
-   "end": 1667.58,
-   "text": "lot of. I'm going to give you $10.",
+   "start": 627.66,
+   "end": 628.2,
+   "text": "Give...",
    "lang": "en"
   },
   {
-   "start": 1672.42,
-   "end": 1674.68,
-   "text": "Скажите, у меня нет денег.",
+   "start": 630.3,
+   "end": 633.38,
+   "text": "Скажите, дайте мне 11 долларов.",
    "lang": "ru"
   },
   {
-   "start": 1674.68,
-   "end": 1679.74,
+   "start": 637.6,
+   "end": 639.44,
+   "text": "Give me $11.",
+   "lang": "en"
+  },
+  {
+   "start": 643.66,
+   "end": 644.24,
+   "text": "11.",
+   "lang": "en"
+  },
+  {
+   "start": 646.18,
+   "end": 648.58,
+   "text": "Попросите меня дать вам 10 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 652.36,
+   "end": 653.7,
+   "text": "Give me $10.",
+   "lang": "en"
+  },
+  {
+   "start": 657.48,
+   "end": 659.58,
+   "text": "Скажите, что у вас нет денег.",
+   "lang": "ru"
+  },
+  {
+   "start": 663.14,
+   "end": 664.44,
    "text": "I don't have any money.",
+   "lang": "en"
+  },
+  {
+   "start": 667.98,
+   "end": 670.18,
+   "text": "Как вы скажете, что у вас много денег?",
    "lang": "ru"
   },
   {
-   "start": 1683.08,
-   "end": 1683.74,
-   "text": "Any",
+   "start": 674.02,
+   "end": 675.36,
+   "text": "I have a lot of money.",
    "lang": "en"
   },
   {
-   "start": 1683.74,
-   "end": 1683.84,
-   "text": "Any",
+   "start": 679.2,
+   "end": 680.7,
+   "text": "I have a lot of money.",
    "lang": "en"
   },
   {
-   "start": 1685.04,
-   "end": 1686.86,
-   "text": "I don't have any money.",
-   "lang": "en"
-  },
-  {
-   "start": 1690.68,
-   "end": 1693.1,
-   "text": "Спросите, что вы собираетесь делать?",
+   "start": 684.54,
+   "end": 688.26,
+   "text": "Попробуйте сказать, у меня есть 17 долларов.",
    "lang": "ru"
   },
   {
-   "start": 1696.18,
-   "end": 1697.9,
-   "text": "What are you going to do?",
-   "lang": "ru"
-  },
-  {
-   "start": 1701.22,
-   "end": 1702.62,
-   "text": "What are you going to do?",
+   "start": 692.72,
+   "end": 694.48,
+   "text": "I have 17 dollars.",
    "lang": "en"
   },
   {
-   "start": 1706.1,
-   "end": 1709.54,
-   "text": "Скажите, пожалуйста, дайте мне немного денег.",
-   "lang": "ru"
-  },
-  {
-   "start": 1713.16,
-   "end": 1714.68,
-   "text": "Please give me some money.",
+   "start": 698.94,
+   "end": 700.1,
+   "text": "17.",
    "lang": "en"
   },
   {
-   "start": 1719.34,
-   "end": 1722.44,
-   "text": "Спросите ее, сколько денег вы хотите получить?",
+   "start": 703.28,
+   "end": 706.26,
+   "text": "Сейчас попробуйте сказать 18.",
    "lang": "ru"
   },
   {
-   "start": 1725.9,
-   "end": 1727.98,
-   "text": "How much money do you want?",
+   "start": 708.44,
+   "end": 709.18,
+   "text": "18",
    "lang": "en"
   },
   {
-   "start": 1731.72,
-   "end": 1732.7,
+   "start": 711.38,
+   "end": 712.14,
+   "text": "18.",
+   "lang": "en"
+  },
+  {
+   "start": 714.34,
+   "end": 715.08,
+   "text": "18.",
+   "lang": "en"
+  },
+  {
+   "start": 717.28,
+   "end": 719.8,
+   "text": "Попробуйте сказать 19.",
+   "lang": "ru"
+  },
+  {
+   "start": 722.48,
+   "end": 723.34,
+   "text": "Nineteen",
+   "lang": "en"
+  },
+  {
+   "start": 726.02,
+   "end": 727.22,
+   "text": "19 19 19",
+   "lang": "en"
+  },
+  {
+   "start": 730.24,
+   "end": 731.06,
+   "text": "19.",
+   "lang": "en"
+  },
+  {
+   "start": 733.76,
+   "end": 737.18,
+   "text": "Скажите, у меня есть 19 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 741.72,
+   "end": 743.66,
+   "text": "I have $19.",
+   "lang": "en"
+  },
+  {
+   "start": 748.22,
+   "end": 750.32,
+   "text": "Скажите, у меня много денег.",
+   "lang": "ru"
+  },
+  {
+   "start": 754.12,
+   "end": 755.48,
+   "text": "I have a lot of money.",
+   "lang": "en"
+  },
+  {
+   "start": 759.3,
+   "end": 763.88,
+   "text": "Спросите, сколько у вас денег? Обратите внимание на порядок слов.",
+   "lang": "ru"
+  },
+  {
+   "start": 767.68,
+   "end": 768.96,
+   "text": "How much money do you have?",
+   "lang": "en"
+  },
+  {
+   "start": 772.76,
+   "end": 773.46,
    "text": "How much?",
    "lang": "en"
   },
   {
-   "start": 1734.7,
-   "end": 1736.18,
-   "text": "How much money do you want?",
-   "lang": "en"
-  },
-  {
-   "start": 1736.2,
-   "end": 1743.06,
-   "text": "Как она спрашивает, сколько у вас долларов?",
+   "start": 775.76,
+   "end": 778.22,
+   "text": "А как спросить, сколько у нее долларов?",
    "lang": "ru"
   },
   {
-   "start": 1746.94,
-   "end": 1748.9,
+   "start": 782.26,
+   "end": 783.9,
    "text": "How many dollars do you have?",
    "lang": "en"
   },
   {
-   "start": 1752.9,
-   "end": 1753.74,
+   "start": 787.94,
+   "end": 788.54,
    "text": "How many?",
    "lang": "en"
   },
   {
-   "start": 1754.22,
-   "end": 1758.16,
-   "text": "Он говорит, вот 16 долларов.",
+   "start": 790.62,
+   "end": 792.5,
+   "text": "Скажите, восемнадцать.",
    "lang": "ru"
   },
   {
-   "start": 1761.3,
-   "end": 1763.56,
-   "text": "Here's $16.",
+   "start": 794.64,
+   "end": 795.32,
+   "text": "18.",
    "lang": "en"
   },
   {
-   "start": 1767.2,
-   "end": 1768.32,
-   "text": "Это много.",
+   "start": 797.46,
+   "end": 799.28,
+   "text": "Скажите, нет, 17",
    "lang": "ru"
   },
   {
-   "start": 1771.92,
-   "end": 1772.78,
-   "text": "That's a lot.",
+   "start": 802.84,
+   "end": 804.24,
+   "text": "No, 17.",
    "lang": "en"
   },
   {
-   "start": 1776.32,
-   "end": 1777.2,
-   "text": "That's a lot.",
+   "start": 807.8,
+   "end": 808.72,
+   "text": "17.",
    "lang": "en"
   },
   {
-   "start": 1780.86,
-   "end": 1782.84,
-   "text": "Скажите, нет, это немного.",
+   "start": 811.28,
+   "end": 814.36,
+   "text": "Попробуйте сказать, дайте мне доллар, пожалуйста",
    "lang": "ru"
   },
   {
-   "start": 1787.26,
-   "end": 1788.54,
-   "text": "No, that's not a lot.",
+   "start": 818.34,
+   "end": 819.9,
+   "text": "Give me a dollar, please.",
    "lang": "en"
   },
   {
-   "start": 1792.68,
-   "end": 1793.52,
+   "start": 823.88,
+   "end": 824.52,
+   "text": "A dollar.",
+   "lang": "en"
+  },
+  {
+   "start": 826.74,
+   "end": 828.68,
+   "text": "Скажите, у меня нет пива.",
+   "lang": "ru"
+  },
+  {
+   "start": 832.36,
+   "end": 833.62,
+   "text": "I don't have any beer.",
+   "lang": "en"
+  },
+  {
+   "start": 837.32,
+   "end": 838.12,
+   "text": "Any beer?",
+   "lang": "en"
+  },
+  {
+   "start": 840.52,
+   "end": 841.96,
+   "text": "I don't have any beer.",
+   "lang": "en"
+  },
+  {
+   "start": 845.64,
+   "end": 848.88,
+   "text": "Скажите, я хотел бы купить немного пива.",
+   "lang": "ru"
+  },
+  {
+   "start": 853.0,
+   "end": 854.6,
+   "text": "I'd like to buy some beer.",
+   "lang": "en"
+  },
+  {
+   "start": 858.72,
+   "end": 861.32,
+   "text": "Скажите еще раз. У меня нет пива.",
+   "lang": "ru"
+  },
+  {
+   "start": 864.76,
+   "end": 866.06,
+   "text": "I don't have any beer.",
+   "lang": "en"
+  },
+  {
+   "start": 869.5,
+   "end": 872.02,
+   "text": "Скажите, у меня есть немного пива.",
+   "lang": "ru"
+  },
+  {
+   "start": 875.26,
+   "end": 876.4,
+   "text": "I have some beer.",
+   "lang": "en"
+  },
+  {
+   "start": 879.66,
+   "end": 885.88,
+   "text": "Сейчас попробуйте сказать ей, что вы хотели бы купить пиво, имея в виду одну порцию пива.",
+   "lang": "ru"
+  },
+  {
+   "start": 889.7,
+   "end": 891.08,
+   "text": "I'd like to buy a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 894.9,
+   "end": 895.5,
+   "text": "A beer.",
+   "lang": "en"
+  },
+  {
+   "start": 897.64,
+   "end": 899.16,
+   "text": "I'd like to buy a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 902.98,
+   "end": 906.96,
+   "text": "Она дает вам одну бутылку. Как она говорит? Вот пиво.",
+   "lang": "ru"
+  },
+  {
+   "start": 909.6,
+   "end": 910.5,
+   "text": "Here's a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 913.12,
+   "end": 914.08,
+   "text": "A beer.",
+   "lang": "en"
+  },
+  {
+   "start": 916.6,
+   "end": 917.2,
+   "text": "Here's",
+   "lang": "en"
+  },
+  {
+   "start": 919.26,
+   "end": 920.18,
+   "text": "Here's a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 922.82,
+   "end": 926.92,
+   "text": "Скажите, сейчас дайте мне 17 долларов, пожалуйста.",
+   "lang": "ru"
+  },
+  {
+   "start": 931.96,
+   "end": 934.34,
+   "text": "Now give me 17 dollars, please.",
+   "lang": "en"
+  },
+  {
+   "start": 939.38,
+   "end": 943.52,
+   "text": "А сейчас скажите ему, нет, дайте мне 7 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 948.36,
+   "end": 950.46,
+   "text": "No, give me $7.",
+   "lang": "en"
+  },
+  {
+   "start": 955.28,
+   "end": 958.3,
+   "text": "Скажите, я хотел бы купить немного вина.",
+   "lang": "ru"
+  },
+  {
+   "start": 962.3,
+   "end": 963.9,
+   "text": "I'd like to buy some wine.",
+   "lang": "en"
+  },
+  {
+   "start": 967.9,
+   "end": 974.62,
+   "text": "Попробуйте сказать, вот вино, имея в виду конкретное вино, именно то, которое ему нужно.",
+   "lang": "ru"
+  },
+  {
+   "start": 977.3,
+   "end": 978.26,
+   "text": "Here's the wine.",
+   "lang": "en"
+  },
+  {
+   "start": 980.96,
+   "end": 982.04,
+   "text": "Сейчас скажите.",
+   "lang": "ru"
+  },
+  {
+   "start": 982.26,
+   "end": 982.96,
+   "text": "Вот пиво.",
+   "lang": "ru"
+  },
+  {
+   "start": 985.46,
+   "end": 986.38,
+   "text": "Here's a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 988.88,
+   "end": 989.92,
+   "text": "Here's a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 992.42,
+   "end": 993.72,
+   "text": "Вот два пива.",
+   "lang": "ru"
+  },
+  {
+   "start": 993.98,
+   "end": 994.96,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 995.32,
+   "end": 996.6,
+   "text": "Here are two beers.",
+   "lang": "en"
+  },
+  {
+   "start": 999.9,
+   "end": 1000.6,
+   "text": "Here are.",
+   "lang": "en"
+  },
+  {
+   "start": 1002.82,
+   "end": 1004.18,
+   "text": "Here are two beers.",
+   "lang": "en"
+  },
+  {
+   "start": 1007.46,
+   "end": 1008.1,
+   "text": "Here's.",
+   "lang": "en"
+  },
+  {
+   "start": 1008.26,
+   "end": 1015.44,
+   "text": "используется в тех случаях, когда речь идет о каком-то одном предмете или об определенной сумме денег.",
+   "lang": "ru"
+  },
+  {
+   "start": 1015.98,
+   "end": 1016.76,
+   "text": "Here are",
+   "lang": "en"
+  },
+  {
+   "start": 1017.0,
+   "end": 1019.68,
+   "text": "Используется применительно к нескольким предметам.",
+   "lang": "ru"
+  },
+  {
+   "start": 1020.04,
+   "end": 1022.88,
+   "text": "Слушайте и повторяйте оба эти выражения.",
+   "lang": "ru"
+  },
+  {
+   "start": 1023.24,
+   "end": 1024.24,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 1024.78,
+   "end": 1026.62,
+   "text": "Here's, here are.",
+   "lang": "en"
+  },
+  {
+   "start": 1030.98,
+   "end": 1032.84,
+   "text": "Here's, here are.",
+   "lang": "en"
+  },
+  {
+   "start": 1037.22,
+   "end": 1038.9,
+   "text": "Скажите, вот пиво.",
+   "lang": "ru"
+  },
+  {
+   "start": 1041.92,
+   "end": 1042.96,
+   "text": "Here's a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 1045.98,
+   "end": 1047.04,
+   "text": "Here's a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 1050.08,
+   "end": 1051.36,
+   "text": "Вот два пива.",
+   "lang": "ru"
+  },
+  {
+   "start": 1054.46,
+   "end": 1055.7,
+   "text": "Here are two beers.",
+   "lang": "en"
+  },
+  {
+   "start": 1058.8,
+   "end": 1060.04,
+   "text": "Here are two beers.",
+   "lang": "en"
+  },
+  {
+   "start": 1063.14,
+   "end": 1065.18,
+   "text": "Как сказать шесть долларов?",
+   "lang": "ru"
+  },
+  {
+   "start": 1067.98,
+   "end": 1068.96,
+   "text": "$6.",
+   "lang": "en"
+  },
+  {
+   "start": 1071.74,
+   "end": 1073.12,
+   "text": "Скажите шестнадцать.",
+   "lang": "ru"
+  },
+  {
+   "start": 1075.5,
+   "end": 1076.36,
+   "text": "16.",
+   "lang": "en"
+  },
+  {
+   "start": 1078.74,
+   "end": 1079.6,
+   "text": "Четырнадцать.",
+   "lang": "ru"
+  },
+  {
+   "start": 1081.98,
+   "end": 1082.8,
+   "text": "14.",
+   "lang": "en"
+  },
+  {
+   "start": 1085.18,
+   "end": 1086.1,
+   "text": "Восемнадцать.",
+   "lang": "ru"
+  },
+  {
+   "start": 1088.54,
+   "end": 1089.24,
+   "text": "18",
+   "lang": "en"
+  },
+  {
+   "start": 1091.68,
+   "end": 1092.4,
+   "text": "Пятнадцать.",
+   "lang": "ru"
+  },
+  {
+   "start": 1094.84,
+   "end": 1095.62,
+   "text": "15",
+   "lang": "en"
+  },
+  {
+   "start": 1098.06,
+   "end": 1098.9,
+   "text": "15.",
+   "lang": "en"
+  },
+  {
+   "start": 1101.34,
+   "end": 1102.26,
+   "text": "19",
+   "lang": "ru"
+  },
+  {
+   "start": 1104.98,
+   "end": 1105.92,
+   "text": "19.",
+   "lang": "en"
+  },
+  {
+   "start": 1108.62,
+   "end": 1109.36,
+   "text": "13.",
+   "lang": "ru"
+  },
+  {
+   "start": 1111.8,
+   "end": 1112.64,
+   "text": "Thirteen.",
+   "lang": "en"
+  },
+  {
+   "start": 1115.08,
+   "end": 1115.94,
+   "text": "17",
+   "lang": "en"
+  },
+  {
+   "start": 1118.38,
+   "end": 1119.22,
+   "text": "17",
+   "lang": "ru"
+  },
+  {
+   "start": 1122.12,
+   "end": 1123.06,
+   "text": "17",
+   "lang": "en"
+  },
+  {
+   "start": 1125.96,
+   "end": 1128.66,
+   "text": "Спросите мужчину, сколько у него денег.",
+   "lang": "ru"
+  },
+  {
+   "start": 1132.64,
+   "end": 1134.16,
+   "text": "How much money do you have?",
+   "lang": "en"
+  },
+  {
+   "start": 1138.16,
+   "end": 1138.82,
+   "text": "How much?",
+   "lang": "en"
+  },
+  {
+   "start": 1141.16,
+   "end": 1143.28,
+   "text": "Попробуйте ответить «много».",
+   "lang": "ru"
+  },
+  {
+   "start": 1145.82,
+   "end": 1146.46,
+   "text": "A lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1149.0,
+   "end": 1149.66,
+   "text": "A lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1152.18,
+   "end": 1156.4,
+   "text": "Помните, как спросить «сколько» о чем-нибудь, что можно сосчитать?",
+   "lang": "ru"
+  },
+  {
+   "start": 1156.86,
+   "end": 1159.06,
+   "text": "Спросите, сколько у вас долларов?",
+   "lang": "ru"
+  },
+  {
+   "start": 1163.3,
+   "end": 1164.94,
+   "text": "How many dollars do you have?",
+   "lang": "en"
+  },
+  {
+   "start": 1169.16,
+   "end": 1169.76,
+   "text": "How many?",
+   "lang": "en"
+  },
+  {
+   "start": 1171.84,
+   "end": 1173.64,
+   "text": "Ответьте, двенадцать.",
+   "lang": "ru"
+  },
+  {
+   "start": 1175.88,
+   "end": 1176.38,
+   "text": "12.",
+   "lang": "en"
+  },
+  {
+   "start": 1178.62,
+   "end": 1180.46,
+   "text": "Она говорит, это немного.",
+   "lang": "ru"
+  },
+  {
+   "start": 1180.76,
+   "end": 1181.64,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 1182.04,
+   "end": 1185.1,
+   "text": "Старайтесь точно копировать произношение диктора.",
+   "lang": "ru"
+  },
+  {
+   "start": 1185.6,
+   "end": 1186.68,
    "text": "That's not a lot.",
    "lang": "en"
   },
   {
-   "start": 1796.14,
-   "end": 1799.0,
+   "start": 1189.88,
+   "end": 1190.66,
+   "text": "Not a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1193.38,
+   "end": 1193.92,
+   "text": "That's.",
+   "lang": "en"
+  },
+  {
+   "start": 1196.1,
+   "end": 1196.66,
+   "text": "That's.",
+   "lang": "en"
+  },
+  {
+   "start": 1198.82,
+   "end": 1199.88,
+   "text": "That's not a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1203.08,
+   "end": 1207.72,
+   "text": "That's означает «это» или дословно «это есть».",
+   "lang": "ru"
+  },
+  {
+   "start": 1208.1,
+   "end": 1215.64,
+   "text": "Это еще одно сокращение, которое используется практически в тех же случаях, что и it's,",
+   "lang": "ru"
+  },
+  {
+   "start": 1216.06,
+   "end": 1218.38,
+   "text": "Скажите еще раз, это немного.",
+   "lang": "ru"
+  },
+  {
+   "start": 1221.42,
+   "end": 1222.46,
+   "text": "That's not a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1225.52,
+   "end": 1232.9,
+   "text": "Сейчас давайте вспомним, как нужно спрашивать о месторасположении чего-либо. Скажите, извините, мадам.",
+   "lang": "ru"
+  },
+  {
+   "start": 1236.08,
+   "end": 1237.26,
+   "text": "Excuse me, ma'am.",
+   "lang": "en"
+  },
+  {
+   "start": 1240.44,
+   "end": 1241.84,
+   "text": "Где парковый проспект?",
+   "lang": "ru"
+  },
+  {
+   "start": 1245.22,
+   "end": 1246.42,
+   "text": "Where is Park Avenue?",
+   "lang": "en"
+  },
+  {
+   "start": 1249.8,
+   "end": 1251.74,
+   "text": "Вы знаете, где Парковый проспект?",
+   "lang": "ru"
+  },
+  {
+   "start": 1256.36,
+   "end": 1258.26,
+   "text": "Do you know where Park Avenue is?",
+   "lang": "en"
+  },
+  {
+   "start": 1262.88,
+   "end": 1265.2,
+   "text": "Помните, как спросить? Он там?",
+   "lang": "ru"
+  },
+  {
+   "start": 1268.42,
+   "end": 1269.48,
+   "text": "Is it over there?",
+   "lang": "en"
+  },
+  {
+   "start": 1272.7,
+   "end": 1273.78,
+   "text": "Is it over there?",
+   "lang": "en"
+  },
+  {
+   "start": 1277.0,
+   "end": 1277.7,
+   "text": "Или здесь?",
+   "lang": "ru"
+  },
+  {
+   "start": 1280.02,
+   "end": 1280.68,
+   "text": "Or here?",
+   "lang": "en"
+  },
+  {
+   "start": 1283.0,
+   "end": 1284.06,
+   "text": "Or is it here?",
+   "lang": "en"
+  },
+  {
+   "start": 1287.22,
+   "end": 1289.1,
+   "text": "Как она говорит, он там.",
+   "lang": "ru"
+  },
+  {
+   "start": 1292.34,
+   "end": 1293.3,
+   "text": "It's over there.",
+   "lang": "en"
+  },
+  {
+   "start": 1296.54,
+   "end": 1297.52,
+   "text": "It's over there.",
+   "lang": "en"
+  },
+  {
+   "start": 1300.76,
+   "end": 1302.5,
+   "text": "Скажите, спасибо, мадам.",
+   "lang": "ru"
+  },
+  {
+   "start": 1305.18,
+   "end": 1305.96,
+   "text": "Thank you, ma'am.",
+   "lang": "en"
+  },
+  {
+   "start": 1308.66,
+   "end": 1309.26,
+   "text": "Thanks.",
+   "lang": "en"
+  },
+  {
+   "start": 1311.74,
+   "end": 1312.68,
+   "text": "Как она ответит?",
+   "lang": "ru"
+  },
+  {
+   "start": 1315.02,
+   "end": 1315.6,
+   "text": "You're welcome.",
+   "lang": "en"
+  },
+  {
+   "start": 1317.94,
+   "end": 1322.44,
+   "text": "Сейчас представьте, что вы сидите в баре американского ресторана.",
+   "lang": "ru"
+  },
+  {
+   "start": 1322.88,
+   "end": 1325.1,
+   "text": "Бармен хочет узнать, что вы хотите пить.",
+   "lang": "ru"
+  },
+  {
+   "start": 1325.5,
+   "end": 1330.26,
+   "text": "Скажите ему, я хотела бы пиво, имея в виду одну порцию пива.",
+   "lang": "ru"
+  },
+  {
+   "start": 1333.3,
+   "end": 1334.24,
+   "text": "I'd like a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 1337.28,
+   "end": 1337.84,
+   "text": "A beer.",
+   "lang": "en"
+  },
+  {
+   "start": 1340.08,
+   "end": 1341.4,
+   "text": "I'd like a beer, please.",
+   "lang": "en"
+  },
+  {
+   "start": 1344.98,
+   "end": 1348.1,
+   "text": "Он дает вам бутылку со словами «Вот пиво».",
+   "lang": "ru"
+  },
+  {
+   "start": 1350.88,
+   "end": 1351.64,
+   "text": "Here's a beer.",
+   "lang": "en"
+  },
+  {
+   "start": 1354.42,
+   "end": 1355.48,
+   "text": "Here's a beer, miss.",
+   "lang": "en"
+  },
+  {
+   "start": 1358.78,
+   "end": 1361.04,
+   "text": "Спросите, сколько вы ему должны?",
+   "lang": "ru"
+  },
+  {
+   "start": 1364.32,
+   "end": 1365.48,
+   "text": "How much do I owe you?",
+   "lang": "en"
+  },
+  {
+   "start": 1368.74,
+   "end": 1371.72,
+   "text": "Он отвечает, вы должны мне пять долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 1375.84,
+   "end": 1377.42,
+   "text": "You owe me $5.",
+   "lang": "en"
+  },
+  {
+   "start": 1381.54,
+   "end": 1382.34,
+   "text": "You owe me $5.",
+   "lang": "en"
+  },
+  {
+   "start": 1384.86,
+   "end": 1388.4,
+   "text": "Имея в виду цену, подчеркните, это много.",
+   "lang": "ru"
+  },
+  {
+   "start": 1391.62,
+   "end": 1392.62,
+   "text": "That's a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1395.82,
+   "end": 1396.38,
+   "text": "That's",
+   "lang": "en"
+  },
+  {
+   "start": 1398.74,
+   "end": 1399.64,
+   "text": "That's a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1402.86,
+   "end": 1405.3,
+   "text": "Скажите ему, вот 10 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 1409.24,
+   "end": 1410.62,
+   "text": "Here's 10 dollars.",
+   "lang": "en"
+  },
+  {
+   "start": 1414.54,
+   "end": 1415.9,
+   "text": "Here's 10 dollars.",
+   "lang": "en"
+  },
+  {
+   "start": 1419.84,
+   "end": 1422.26,
+   "text": "Как он говорит, а вот два пива.",
+   "lang": "ru"
+  },
+  {
+   "start": 1426.38,
+   "end": 1427.98,
+   "text": "And here are two beers.",
+   "lang": "en"
+  },
+  {
+   "start": 1432.1,
+   "end": 1433.72,
+   "text": "And here are two beers.",
+   "lang": "en"
+  },
+  {
+   "start": 1437.84,
+   "end": 1445.48,
+   "text": "Русская женщина разговаривает со своим мужем. Они в Америке. Как она говорит, я хотела бы купить что-нибудь.",
+   "lang": "ru"
+  },
+  {
+   "start": 1449.32,
+   "end": 1450.76,
+   "text": "I'd like to buy something.",
+   "lang": "en"
+  },
+  {
+   "start": 1454.62,
+   "end": 1458.16,
+   "text": "Скажите, пожалуйста, дайте мне 11 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 1463.08,
+   "end": 1465.02,
+   "text": "Please give me $11.",
+   "lang": "en"
+  },
+  {
+   "start": 1469.94,
+   "end": 1470.52,
+   "text": "11.",
+   "lang": "en"
+  },
+  {
+   "start": 1472.54,
+   "end": 1477.14,
+   "text": "Скажите, нет, дайте мне 17 или 18 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 1483.86,
+   "end": 1486.88,
+   "text": "No, give me $17 or $18.",
+   "lang": "en"
+  },
+  {
+   "start": 1493.58,
+   "end": 1496.76,
+   "text": "No, give me $17 or $18.",
+   "lang": "en"
+  },
+  {
+   "start": 1503.44,
+   "end": 1506.24,
+   "text": "Как ей спросить, есть ли у него деньги?",
+   "lang": "ru"
+  },
+  {
+   "start": 1509.64,
+   "end": 1510.84,
+   "text": "Do you have any money?",
+   "lang": "en"
+  },
+  {
+   "start": 1514.24,
+   "end": 1515.54,
+   "text": "Do you have any money?",
+   "lang": "en"
+  },
+  {
+   "start": 1518.94,
+   "end": 1521.68,
+   "text": "Как ему ответить, что у него нет денег?",
+   "lang": "ru"
+  },
+  {
+   "start": 1525.6,
+   "end": 1527.02,
+   "text": "I don't have any money.",
+   "lang": "en"
+  },
+  {
+   "start": 1530.94,
+   "end": 1532.36,
+   "text": "I don't have any money.",
+   "lang": "en"
+  },
+  {
+   "start": 1536.3,
+   "end": 1538.4,
+   "text": "Спросите, у вас нет денег?",
+   "lang": "ru"
+  },
+  {
+   "start": 1541.84,
+   "end": 1543.22,
+   "text": "You don't have any money?",
+   "lang": "en"
+  },
+  {
+   "start": 1546.66,
+   "end": 1549.4,
+   "text": "Попробуйте сказать, у меня немного денег.",
+   "lang": "ru"
+  },
+  {
+   "start": 1553.48,
+   "end": 1555.04,
+   "text": "I don't have a lot of money.",
+   "lang": "en"
+  },
+  {
+   "start": 1559.14,
+   "end": 1560.76,
+   "text": "I don't have a lot of money.",
+   "lang": "en"
+  },
+  {
+   "start": 1564.84,
+   "end": 1568.56,
+   "text": "Вы помните, как спросить, сколько денег она хочет получить?",
+   "lang": "ru"
+  },
+  {
+   "start": 1572.14,
+   "end": 1573.48,
+   "text": "How much money do you want?",
+   "lang": "en"
+  },
+  {
+   "start": 1577.04,
+   "end": 1578.68,
+   "text": "How much money do you want?",
+   "lang": "en"
+  },
+  {
+   "start": 1582.26,
+   "end": 1585.64,
+   "text": "Скажите, о, 18 или 19 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 1590.96,
+   "end": 1593.38,
+   "text": "Oh, $18 or $19?",
+   "lang": "en"
+  },
+  {
+   "start": 1598.7,
+   "end": 1600.68,
+   "text": "$18 or $19",
+   "lang": "en"
+  },
+  {
+   "start": 1606.0,
+   "end": 1607.74,
+   "text": "Скажите, это много?",
+   "lang": "ru"
+  },
+  {
+   "start": 1610.26,
+   "end": 1611.16,
+   "text": "That's a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1613.68,
+   "end": 1614.68,
+   "text": "That's a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1617.2,
+   "end": 1620.54,
+   "text": "Он говорит, я собираюсь дать вам 10 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 1620.84,
+   "end": 1623.42,
+   "text": "Listen, I'm going to give you $10.",
+   "lang": "en"
+  },
+  {
+   "start": 1623.88,
+   "end": 1626.44,
+   "text": "Как сказать, я собираюсь дать?",
+   "lang": "ru"
+  },
+  {
+   "start": 1629.74,
+   "end": 1630.96,
+   "text": "I'm going to give.",
+   "lang": "en"
+  },
+  {
+   "start": 1634.28,
+   "end": 1634.82,
+   "text": "Give.",
+   "lang": "en"
+  },
+  {
+   "start": 1636.92,
+   "end": 1637.8,
+   "text": "To give.",
+   "lang": "en"
+  },
+  {
+   "start": 1639.66,
+   "end": 1640.74,
+   "text": "Going to give.",
+   "lang": "en"
+  },
+  {
+   "start": 1643.52,
+   "end": 1644.72,
+   "text": "I'm going to give.",
+   "lang": "en"
+  },
+  {
+   "start": 1648.06,
+   "end": 1651.26,
+   "text": "Сейчас скажите. Я собираюсь дать вам...",
+   "lang": "ru"
+  },
+  {
+   "start": 1654.52,
+   "end": 1655.66,
+   "text": "I'm going to give you",
+   "lang": "en"
+  },
+  {
+   "start": 1658.92,
+   "end": 1661.36,
+   "text": "Я собираюсь дать вам 10 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 1666.12,
+   "end": 1667.96,
+   "text": "lot of. I'm going to give you $10.",
+   "lang": "en"
+  },
+  {
+   "start": 1672.72,
+   "end": 1674.96,
+   "text": "Скажите, у меня нет денег.",
+   "lang": "ru"
+  },
+  {
+   "start": 1678.6,
+   "end": 1679.98,
+   "text": "I don't have any money.",
+   "lang": "en"
+  },
+  {
+   "start": 1683.62,
+   "end": 1684.02,
+   "text": "Any",
+   "lang": "en"
+  },
+  {
+   "start": 1685.7,
+   "end": 1687.14,
+   "text": "I don't have any money.",
+   "lang": "en"
+  },
+  {
+   "start": 1690.76,
+   "end": 1693.38,
+   "text": "Спросите, что вы собираетесь делать?",
+   "lang": "ru"
+  },
+  {
+   "start": 1696.84,
+   "end": 1698.14,
+   "text": "What are you going to do?",
+   "lang": "en"
+  },
+  {
+   "start": 1701.62,
+   "end": 1702.9,
+   "text": "What are you going to do?",
+   "lang": "en"
+  },
+  {
+   "start": 1706.38,
+   "end": 1709.74,
+   "text": "Скажите, пожалуйста, дайте мне немного денег.",
+   "lang": "ru"
+  },
+  {
+   "start": 1713.56,
+   "end": 1714.94,
+   "text": "Please give me some money.",
+   "lang": "en"
+  },
+  {
+   "start": 1719.7,
+   "end": 1722.8,
+   "text": "Спросите ее, сколько денег вы хотите получить?",
+   "lang": "ru"
+  },
+  {
+   "start": 1726.74,
+   "end": 1728.26,
+   "text": "How much money do you want?",
+   "lang": "en"
+  },
+  {
+   "start": 1732.2,
+   "end": 1732.86,
+   "text": "How much?",
+   "lang": "en"
+  },
+  {
+   "start": 1735.2,
+   "end": 1736.74,
+   "text": "How much money do you want?",
+   "lang": "en"
+  },
+  {
+   "start": 1740.68,
+   "end": 1743.34,
+   "text": "Как она спрашивает, сколько у вас долларов?",
+   "lang": "ru"
+  },
+  {
+   "start": 1747.5,
+   "end": 1749.26,
+   "text": "How many dollars do you have?",
+   "lang": "en"
+  },
+  {
+   "start": 1753.4,
+   "end": 1754.0,
+   "text": "How many?",
+   "lang": "en"
+  },
+  {
+   "start": 1756.08,
+   "end": 1758.54,
+   "text": "Он говорит, вот 16 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 1762.48,
+   "end": 1764.12,
+   "text": "Here's $16.",
+   "lang": "en"
+  },
+  {
+   "start": 1767.88,
+   "end": 1768.7,
+   "text": "Это много.",
+   "lang": "ru"
+  },
+  {
+   "start": 1772.2,
+   "end": 1773.08,
+   "text": "That's a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1776.58,
+   "end": 1777.58,
+   "text": "That's a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1781.06,
+   "end": 1783.24,
+   "text": "Скажите, нет, это немного.",
+   "lang": "ru"
+  },
+  {
+   "start": 1787.28,
+   "end": 1788.76,
+   "text": "No, that's not a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1792.78,
+   "end": 1793.72,
+   "text": "That's not a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 1796.8,
+   "end": 1799.2,
    "text": "Урок номер 14 окончен.",
    "lang": "ru"
   }

@@ -4,2350 +4,2417 @@
  "duration": 1797.98,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 136,
+ "repaired": true,
  "segments": [
   {
-   "start": 1.0,
-   "end": 6.46,
+   "start": 1.16,
+   "end": 6.84,
    "text": "Американский английский язык по методу доктора Пимпслера. Урок номер 20.",
    "lang": "ru"
   },
   {
-   "start": 7.14,
-   "end": 12.72,
+   "start": 7.44,
+   "end": 13.08,
    "text": "Listen to this conversation. Mr. Ivanov has arrived at the house of Mr. and Mrs. Jones.",
    "lang": "en"
   },
   {
-   "start": 17.76,
-   "end": 22.2,
+   "start": 13.44,
+   "end": 17.5,
+   "text": "Господин Иванов приехал в дом мистера и миссис Джоунс.",
+   "lang": "ru"
+  },
+  {
+   "start": 18.02,
+   "end": 22.4,
    "text": "Mr. Ivanov has arrived at the house of Mr. and Mrs. Jones. Listen.",
    "lang": "en"
   },
   {
-   "start": 22.58,
-   "end": 23.4,
+   "start": 22.9,
+   "end": 23.76,
    "text": "Mrs. Jones?",
    "lang": "en"
   },
   {
-   "start": 23.92,
-   "end": 27.1,
+   "start": 24.12,
+   "end": 27.26,
    "text": "Oh, Mr. Ivanov, come in, please. How are you?",
    "lang": "en"
   },
   {
-   "start": 27.24,
-   "end": 28.46,
+   "start": 27.5,
+   "end": 28.78,
    "text": "Fine, thanks. And you?",
    "lang": "en"
   },
   {
-   "start": 28.7,
-   "end": 30.18,
+   "start": 29.02,
+   "end": 30.32,
    "text": "I'm fine, too, thank you.",
    "lang": "en"
   },
   {
-   "start": 30.32,
-   "end": 33.96,
+   "start": 30.58,
+   "end": 34.18,
    "text": "Mrs. Jones, I'd like to speak to Mr. Jones. Is he here?",
    "lang": "en"
   },
   {
-   "start": 33.96,
-   "end": 37.78,
+   "start": 34.46,
+   "end": 38.08,
    "text": "My husband? Yes, he is. Matthew, here's Mr. Ivanov.",
    "lang": "en"
   },
   {
-   "start": 38.32,
-   "end": 41.68,
+   "start": 38.52,
+   "end": 42.06,
    "text": "Pleased to meet you, Mr. Ivanov. Pleased to meet you, Mr. Jones.",
    "lang": "en"
   },
   {
-   "start": 42.1,
-   "end": 45.52,
+   "start": 42.46,
+   "end": 45.82,
    "text": "Would you like something to drink, Mr. Ivanov? Beer? Wine?",
    "lang": "en"
   },
   {
-   "start": 45.8,
-   "end": 48.36,
+   "start": 46.1,
+   "end": 48.6,
    "text": "No, thanks. But I would like some coffee, please.",
    "lang": "en"
   },
   {
-   "start": 48.8,
-   "end": 52.56,
+   "start": 49.06,
+   "end": 52.7,
    "text": "Mr. Ivanov, where is your wife? Is she here in New York with you?",
    "lang": "en"
   },
   {
-   "start": 52.82,
-   "end": 53.7,
-   "text": "No, my wife is in New York.",
+   "start": 53.04,
+   "end": 55.64,
+   "text": "No, my wife isn't with me. She's in Russia.",
    "lang": "en"
   },
   {
-   "start": 53.72,
-   "end": 59.7,
+   "start": 56.14,
+   "end": 59.92,
    "text": "Вы только что услышали два географических названия.",
    "lang": "ru"
   },
   {
-   "start": 60.0,
-   "end": 62.44,
-   "text": "Русская, Нью-Йорк. Слушайте снова.",
-   "lang": "ru"
+   "start": 60.24,
+   "end": 62.7,
+   "text": "Russia, New York, listen again.",
+   "lang": "en"
   },
   {
-   "start": 62.78,
-   "end": 63.86,
-   "text": "Мисс Джонс?",
-   "lang": "ru"
+   "start": 63.2,
+   "end": 64.1,
+   "text": "Mrs. Jones?",
+   "lang": "en"
   },
   {
-   "start": 64.04,
-   "end": 66.92,
-   "text": "О, мистер Иванов, подойдите, пожалуйста. Как вам?",
-   "lang": "ru"
+   "start": 64.46,
+   "end": 67.4,
+   "text": "Oh, Mr. Ivanov, come in, please. How are you?",
+   "lang": "en"
   },
   {
-   "start": 67.32,
-   "end": 68.68,
-   "text": "Хорошо, спасибо. И вы?",
-   "lang": "ru"
+   "start": 67.68,
+   "end": 68.92,
+   "text": "Fine, thanks. And you?",
+   "lang": "en"
   },
   {
-   "start": 68.82,
-   "end": 70.18,
-   "text": "Я тоже хорошо, спасибо.",
-   "lang": "ru"
+   "start": 69.22,
+   "end": 70.54,
+   "text": "I'm fine, too. Thank you.",
+   "lang": "en"
   },
   {
-   "start": 70.52,
-   "end": 73.86,
-   "text": "Мисс Джонс, я бы хотел поговорить с мистером Джонсом. Он здесь?",
-   "lang": "ru"
+   "start": 70.94,
+   "end": 74.26,
+   "text": "Mrs. Jones, I'd like to speak to Mr. Jones. Is he here?",
+   "lang": "en"
   },
   {
-   "start": 74.18,
-   "end": 76.04,
-   "text": "Мой муж? Да, он здесь.",
-   "lang": "ru"
+   "start": 74.58,
+   "end": 76.32,
+   "text": "My husband? Yes, he is.",
+   "lang": "en"
   },
   {
-   "start": 76.36,
-   "end": 77.98,
-   "text": "Матthew, это мистер Иванов.",
-   "lang": "ru"
+   "start": 76.6,
+   "end": 78.36,
+   "text": "Matthew, here's Mr. Ivanov.",
+   "lang": "en"
   },
   {
-   "start": 78.5,
-   "end": 79.96,
-   "text": "Поздравляю вас, мистер Иванов.",
-   "lang": "ru"
+   "start": 78.8,
+   "end": 80.28,
+   "text": "Pleased to meet you, Mr. Ivanov.",
+   "lang": "en"
   },
   {
-   "start": 80.28,
-   "end": 81.92,
-   "text": "Поздравляю вас, мистер Джонс.",
-   "lang": "ru"
+   "start": 80.6,
+   "end": 82.1,
+   "text": "Pleased to meet you, Mr. Jones.",
+   "lang": "en"
   },
   {
-   "start": 82.08,
-   "end": 85.82,
-   "text": "Можете ли вы попить что-нибудь, мистер Иванов? Бирю? Винер?",
-   "lang": "ru"
+   "start": 82.42,
+   "end": 85.92,
+   "text": "Would you like something to drink, Mr. Ivanov? Beer? Wine?",
+   "lang": "en"
   },
   {
-   "start": 85.9,
-   "end": 88.46,
-   "text": "Нет, спасибо, но я бы хотел попить кофе, пожалуйста.",
-   "lang": "ru"
+   "start": 86.2,
+   "end": 88.68,
+   "text": "No thanks, but I would like some coffee, please.",
+   "lang": "en"
   },
   {
-   "start": 90.0,
-   "end": 92.6,
+   "start": 89.02,
+   "end": 92.76,
    "text": "Where is your wife? Is she here in New York with you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 92.8,
-   "end": 95.16,
+   "start": 93.02,
+   "end": 95.46,
    "text": "No, my wife isn't with me. She's in Russia.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 95.76,
-   "end": 98.24,
+   "start": 95.88,
+   "end": 98.32,
    "text": "Помните, как сказать «войдите»?",
    "lang": "ru"
   },
   {
-   "start": 100.02,
-   "end": 100.68,
+   "start": 100.36,
+   "end": 100.96,
    "text": "Come in.",
-   "lang": "ru"
-  },
-  {
-   "start": 102.6,
-   "end": 103.58,
-   "text": "Come in, please.",
-   "lang": "ru"
-  },
-  {
-   "start": 103.58,
-   "end": 104.08,
-   "text": "Please.",
    "lang": "en"
   },
   {
-   "start": 106.7,
-   "end": 110.0,
+   "start": 103.0,
+   "end": 103.86,
+   "text": "Come in, please.",
+   "lang": "en"
+  },
+  {
+   "start": 106.46,
+   "end": 110.06,
    "text": "Представьте, что вас только что познакомили с господином...",
    "lang": "ru"
   },
   {
-   "start": 110.0,
-   "end": 110.76,
+   "start": 110.32,
+   "end": 111.02,
    "text": "Джонс.",
    "lang": "ru"
   },
   {
-   "start": 110.94,
-   "end": 112.54,
+   "start": 111.26,
+   "end": 112.76,
    "text": "Что вы скажете после этого?",
    "lang": "ru"
   },
   {
-   "start": 116.68,
-   "end": 118.18,
+   "start": 116.9,
+   "end": 118.54,
    "text": "Pleased to meet you, Mr. Jones.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 121.78,
-   "end": 126.38,
+   "start": 122.66,
+   "end": 126.52,
    "text": "А что вы скажете после того, как вас представили его жене?",
    "lang": "ru"
   },
   {
-   "start": 130.58,
-   "end": 132.06,
+   "start": 130.72,
+   "end": 132.46,
    "text": "Pleased to meet you, Mrs. Jones.",
    "lang": "en"
   },
   {
-   "start": 136.42,
-   "end": 137.22,
+   "start": 136.64,
+   "end": 137.72,
    "text": "Mrs. Jones.",
    "lang": "en"
   },
   {
-   "start": 139.74,
-   "end": 143.36,
+   "start": 140.56,
+   "end": 143.56,
    "text": "Сейчас скажите. Очень приятно, мисс Джоунс.",
    "lang": "ru"
   },
   {
-   "start": 147.5,
-   "end": 149.56,
+   "start": 148.1,
+   "end": 149.98,
    "text": "Please to meet you, Miss Jones.",
    "lang": "en"
   },
   {
-   "start": 153.86,
-   "end": 154.96,
+   "start": 154.5,
+   "end": 155.54,
    "text": "Miss Jones.",
    "lang": "en"
   },
   {
-   "start": 158.16,
-   "end": 166.22,
+   "start": 158.3,
+   "end": 166.42,
    "text": "Слушайте и повторяйте, что нужно сказать после знакомства с женщиной, о которой вы не знаете точно, замужем она или нет.",
    "lang": "ru"
   },
   {
-   "start": 166.22,
-   "end": 168.4,
+   "start": 167.02,
+   "end": 168.84,
    "text": "Pleased to meet you, Ms. Jones.",
    "lang": "en"
   },
   {
-   "start": 172.68,
-   "end": 173.32,
+   "start": 173.26,
+   "end": 173.88,
    "text": "Ms.",
    "lang": "en"
   },
   {
-   "start": 178.0,
-   "end": 179.42,
+   "start": 176.04,
+   "end": 176.72,
+   "text": "Ms.",
+   "lang": "en"
+  },
+  {
+   "start": 178.88,
+   "end": 180.0,
    "text": "Ms. Jones.",
    "lang": "en"
   },
   {
-   "start": 182.6,
-   "end": 192.7,
+   "start": 183.12,
+   "end": 192.74,
    "text": "Многие американки сегодня предпочитают эту, более современную форму обращения. Поздоровайтесь с ней еще раз, используя эту форму.",
    "lang": "ru"
   },
   {
-   "start": 195.66,
-   "end": 196.72,
+   "start": 195.92,
+   "end": 197.2,
    "text": "Hello, Ms. Jones.",
    "lang": "en"
   },
   {
-   "start": 199.42,
-   "end": 203.6,
+   "start": 200.38,
+   "end": 203.7,
    "text": "Сейчас спросите, хотела ли бы она что-нибудь выпить?",
    "lang": "ru"
   },
   {
-   "start": 207.7,
-   "end": 209.52,
+   "start": 208.02,
+   "end": 209.74,
    "text": "Would you like to have something to drink?",
    "lang": "en"
   },
   {
-   "start": 213.82,
-   "end": 216.24,
+   "start": 214.08,
+   "end": 216.32,
    "text": "Скажите, у меня есть кофе?",
    "lang": "ru"
   },
   {
-   "start": 218.2,
-   "end": 219.74,
-   "text": "I have coffee.",
-   "lang": "ru"
-  },
-  {
-   "start": 222.06,
-   "end": 223.18,
+   "start": 218.98,
+   "end": 219.98,
    "text": "I have coffee.",
    "lang": "en"
   },
   {
-   "start": 225.4,
-   "end": 226.96,
+   "start": 222.64,
+   "end": 223.7,
+   "text": "I have coffee.",
+   "lang": "en"
+  },
+  {
+   "start": 226.38,
+   "end": 227.08,
    "text": "Или вода?",
    "lang": "ru"
   },
   {
-   "start": 228.2,
-   "end": 229.8,
+   "start": 229.3,
+   "end": 230.02,
    "text": "or water",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 234.22,
-   "end": 235.42,
+   "start": 232.22,
+   "end": 232.74,
+   "text": "Water",
+   "lang": "en"
+  },
+  {
+   "start": 234.96,
+   "end": 235.74,
    "text": "Or water.",
    "lang": "en"
   },
   {
-   "start": 237.16,
-   "end": 243.06,
+   "start": 237.94,
+   "end": 242.84,
    "text": "Помните, как сказать «кофе дороже», имея в виду «кофе вообще».",
    "lang": "ru"
   },
   {
-   "start": 246.44,
-   "end": 248.1,
+   "start": 247.02,
+   "end": 248.54,
    "text": "Coffee is more expensive.",
    "lang": "en"
   },
   {
-   "start": 252.26,
-   "end": 253.76,
+   "start": 252.74,
+   "end": 254.3,
    "text": "Coffee is more expensive.",
    "lang": "en"
   },
   {
-   "start": 257.66,
-   "end": 259.96,
+   "start": 258.48,
+   "end": 260.18,
    "text": "Как спросить, кто это?",
    "lang": "ru"
   },
   {
-   "start": 262.36,
-   "end": 263.16,
+   "start": 262.8,
+   "end": 263.46,
    "text": "Who's that?",
    "lang": "en"
   },
   {
-   "start": 265.84,
-   "end": 266.44,
+   "start": 266.08,
+   "end": 266.72,
    "text": "Who's?",
    "lang": "en"
   },
   {
-   "start": 268.5,
-   "end": 269.26,
+   "start": 268.94,
+   "end": 269.6,
    "text": "Who's that?",
    "lang": "en"
   },
   {
-   "start": 271.94,
-   "end": 273.8,
+   "start": 272.2,
+   "end": 273.98,
    "text": "Скажите, это мой муж.",
    "lang": "ru"
   },
   {
-   "start": 276.62,
-   "end": 277.84,
-   "text": "That's my husband.",
-   "lang": "ru"
-  },
-  {
-   "start": 280.8,
-   "end": 282.06,
+   "start": 277.1,
+   "end": 278.14,
    "text": "That's my husband.",
    "lang": "en"
   },
   {
-   "start": 285.46,
-   "end": 287.82,
+   "start": 281.24,
+   "end": 282.42,
+   "text": "That's my husband.",
+   "lang": "en"
+  },
+  {
+   "start": 285.54,
+   "end": 288.04,
    "text": "Спросите, что хочет пить ваш муж?",
    "lang": "ru"
   },
   {
-   "start": 291.98,
-   "end": 294.2,
-   "text": "What does your husband want to drink?",
-   "lang": "ru"
-  },
-  {
-   "start": 298.56,
-   "end": 299.24,
-   "text": "Does.",
-   "lang": "ru"
-  },
-  {
-   "start": 301.42,
-   "end": 303.62,
+   "start": 292.62,
+   "end": 294.42,
    "text": "What does your husband want to drink?",
    "lang": "en"
   },
   {
-   "start": 306.62,
-   "end": 311.56,
+   "start": 299.02,
+   "end": 299.7,
+   "text": "Does.",
+   "lang": "en"
+  },
+  {
+   "start": 301.9,
+   "end": 303.9,
+   "text": "What does your husband want to drink?",
+   "lang": "en"
+  },
+  {
+   "start": 308.48,
+   "end": 311.78,
    "text": "А как спросить, что хочет пить мистер Джонс?",
    "lang": "ru"
   },
   {
-   "start": 316.58,
-   "end": 319.12,
+   "start": 317.12,
+   "end": 319.38,
    "text": "What does Mr. Jones want to drink?",
    "lang": "en"
   },
   {
-   "start": 322.98,
-   "end": 325.4,
+   "start": 324.72,
+   "end": 325.72,
    "text": "Он хочет воды?",
    "lang": "ru"
   },
   {
-   "start": 325.4,
-   "end": 330.24,
+   "start": 329.18,
+   "end": 330.48,
    "text": "Does he want some water?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 334.66,
-   "end": 337.08,
+   "start": 333.94,
+   "end": 334.36,
+   "text": "He",
+   "lang": "en"
+  },
+  {
+   "start": 336.02,
+   "end": 337.34,
    "text": "He Does he want some water?",
    "lang": "en"
   },
   {
-   "start": 340.58,
-   "end": 343.24,
+   "start": 340.8,
+   "end": 343.42,
    "text": "Спросите, или ему хотелось бы кофе?",
    "lang": "ru"
   },
   {
-   "start": 346.7,
-   "end": 348.8,
-   "text": "Or would he like some coffee?",
-   "lang": "ru"
-  },
-  {
-   "start": 352.5,
-   "end": 354.42,
+   "start": 347.42,
+   "end": 349.02,
    "text": "Or would he like some coffee?",
    "lang": "en"
   },
   {
-   "start": 358.44,
-   "end": 359.24,
+   "start": 353.02,
+   "end": 354.7,
+   "text": "Or would he like some coffee?",
+   "lang": "en"
+  },
+  {
+   "start": 358.7,
+   "end": 359.48,
    "text": "Отвечайте.",
    "lang": "ru"
   },
   {
-   "start": 359.4,
-   "end": 361.18,
+   "start": 359.82,
+   "end": 361.4,
    "text": "Ему хотелось бы кофе.",
    "lang": "ru"
   },
   {
-   "start": 364.0,
-   "end": 365.58,
+   "start": 364.64,
+   "end": 365.88,
    "text": "He'd like some coffee.",
    "lang": "en"
   },
   {
-   "start": 368.56,
-   "end": 369.82,
+   "start": 369.14,
+   "end": 369.86,
    "text": "He'd like...",
    "lang": "en"
   },
   {
-   "start": 371.82,
-   "end": 372.62,
+   "start": 372.02,
+   "end": 372.78,
    "text": "Спросите.",
    "lang": "ru"
   },
   {
-   "start": 372.62,
-   "end": 373.82,
+   "start": 373.12,
+   "end": 374.02,
    "text": "А ваша жена?",
    "lang": "ru"
   },
   {
-   "start": 376.12,
-   "end": 377.36,
+   "start": 376.7,
+   "end": 377.64,
    "text": "And your wife?",
    "lang": "en"
   },
   {
-   "start": 379.78,
-   "end": 380.98,
+   "start": 380.32,
+   "end": 381.32,
    "text": "And your wife?",
    "lang": "en"
   },
   {
-   "start": 383.44,
-   "end": 385.04,
+   "start": 384.0,
+   "end": 385.12,
    "text": "Что она хочет пить?",
    "lang": "ru"
   },
   {
-   "start": 388.12,
-   "end": 389.96,
+   "start": 388.84,
+   "end": 390.2,
    "text": "What does she want to drink?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 393.54,
-   "end": 398.94,
+   "start": 393.92,
+   "end": 399.1,
    "text": "Имея в виду кофе вообще, попробуйте спросить, она тоже хочет кофе?",
    "lang": "ru"
   },
   {
-   "start": 402.04,
-   "end": 403.92,
-   "text": "Does she want coffee too?",
-   "lang": "ru"
-  },
-  {
-   "start": 407.22,
-   "end": 408.96,
+   "start": 402.7,
+   "end": 404.16,
    "text": "Does she want coffee too?",
    "lang": "en"
   },
   {
-   "start": 411.1,
-   "end": 416.28,
+   "start": 407.76,
+   "end": 409.2,
+   "text": "Does she want coffee too?",
+   "lang": "en"
+  },
+  {
+   "start": 412.84,
+   "end": 416.38,
    "text": "А как сказать «Да, она тоже хотела бы кофе»?",
    "lang": "ru"
   },
   {
-   "start": 420.88,
-   "end": 423.4,
+   "start": 421.5,
+   "end": 423.68,
    "text": "Yes, she'd like some coffee too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 428.32,
-   "end": 429.32,
+   "start": 428.8,
+   "end": 429.56,
    "text": "She'd like.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 431.58,
-   "end": 434.6,
+   "start": 431.88,
+   "end": 434.74,
    "text": "Попробуйте сказать, здесь кофе дороже.",
    "lang": "ru"
   },
   {
-   "start": 438.86,
-   "end": 441.04,
+   "start": 439.42,
+   "end": 441.38,
    "text": "Here, coffee is more expensive.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 445.08,
-   "end": 446.64,
+   "start": 446.06,
+   "end": 447.18,
    "text": "More expensive.",
    "lang": "en"
   },
   {
-   "start": 449.26,
-   "end": 452.84,
+   "start": 449.96,
+   "end": 453.04,
    "text": "Помните, как спросить, где мистер Джонс?",
    "lang": "ru"
   },
   {
-   "start": 456.12,
-   "end": 457.58,
+   "start": 456.6,
+   "end": 458.06,
    "text": "Where is Mr. Jones?",
    "lang": "en"
   },
   {
-   "start": 461.04,
-   "end": 464.58,
+   "start": 461.6,
+   "end": 464.86,
    "text": "Сейчас спросите у женщины, где ее муж?",
    "lang": "ru"
   },
   {
-   "start": 467.04,
-   "end": 468.32,
+   "start": 467.56,
+   "end": 468.64,
    "text": "Where's your husband?",
    "lang": "en"
   },
   {
-   "start": 471.04,
-   "end": 471.84,
+   "start": 471.34,
+   "end": 472.16,
    "text": "Your husband.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 473.72,
-   "end": 475.04,
+   "start": 474.54,
+   "end": 475.3,
    "text": "Where is he?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 477.32,
-   "end": 479.06,
+   "start": 477.66,
+   "end": 479.3,
    "text": "Спросите. Мой муж?",
    "lang": "ru"
   },
   {
-   "start": 480.94,
-   "end": 482.14,
+   "start": 481.66,
+   "end": 482.42,
    "text": "My husband?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 484.7,
-   "end": 485.26,
+   "start": 484.76,
+   "end": 485.58,
    "text": "My husband?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 487.46,
-   "end": 490.86,
+   "start": 487.92,
+   "end": 490.76,
    "text": "Помните, как сказать «Он тоже здесь».",
    "lang": "ru"
   },
   {
-   "start": 492.86,
-   "end": 494.24,
+   "start": 493.5,
+   "end": 494.5,
    "text": "He's here, too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 496.74,
-   "end": 497.58,
+   "start": 497.24,
+   "end": 497.8,
    "text": "He's.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 499.54,
-   "end": 502.52,
+   "start": 499.76,
+   "end": 502.78,
    "text": "Спросите у нее еще раз, где ее муж?",
    "lang": "ru"
   },
   {
-   "start": 505.26,
-   "end": 506.18,
+   "start": 505.5,
+   "end": 506.46,
    "text": "Where's your husband?",
    "lang": "en"
   },
   {
-   "start": 508.78,
-   "end": 509.6,
+   "start": 509.16,
+   "end": 509.78,
    "text": "Where is he?",
    "lang": "en"
   },
   {
-   "start": 512.08,
-   "end": 513.36,
+   "start": 512.22,
+   "end": 513.64,
    "text": "Скажите, он там?",
    "lang": "ru"
   },
   {
-   "start": 516.08,
-   "end": 517.04,
+   "start": 516.38,
+   "end": 517.3,
    "text": "He's over there.",
    "lang": "en"
   },
   {
-   "start": 519.3,
-   "end": 522.94,
+   "start": 520.04,
+   "end": 523.16,
    "text": "Сейчас она отвечает, я не знаю, где он.",
    "lang": "ru"
   },
   {
-   "start": 526.02,
-   "end": 527.64,
+   "start": 526.46,
+   "end": 527.82,
    "text": "I don't know where he is.",
    "lang": "en"
   },
   {
-   "start": 530.64,
-   "end": 532.26,
+   "start": 531.1,
+   "end": 532.46,
    "text": "I don't know where he is.",
    "lang": "en"
   },
   {
-   "start": 535.7,
-   "end": 537.62,
+   "start": 535.76,
+   "end": 537.92,
    "text": "Скажите, мой муж не здесь.",
    "lang": "ru"
   },
   {
-   "start": 540.48,
-   "end": 542.18,
+   "start": 541.2,
+   "end": 542.42,
    "text": "My husband isn't here.",
    "lang": "en"
   },
   {
-   "start": 545.58,
-   "end": 547.92,
+   "start": 545.72,
+   "end": 548.16,
    "text": "Спросите у мужчины, где его жена.",
    "lang": "ru"
   },
   {
-   "start": 550.48,
-   "end": 551.46,
+   "start": 550.74,
+   "end": 551.76,
    "text": "Where's your wife?",
    "lang": "en"
   },
   {
-   "start": 553.9,
-   "end": 554.88,
+   "start": 554.36,
+   "end": 555.1,
    "text": "Where is she?",
    "lang": "en"
   },
   {
-   "start": 557.08,
-   "end": 559.68,
+   "start": 557.46,
+   "end": 559.78,
    "text": "Скажите, она с вашим мужем?",
    "lang": "ru"
   },
   {
-   "start": 562.72,
-   "end": 564.06,
+   "start": 563.14,
+   "end": 564.32,
    "text": "She's with your husband.",
    "lang": "en"
   },
   {
-   "start": 567.48,
-   "end": 568.08,
+   "start": 567.68,
+   "end": 568.36,
    "text": "She's",
    "lang": "en"
   },
   {
-   "start": 570.14,
-   "end": 571.58,
+   "start": 570.5,
+   "end": 571.88,
    "text": "She's with your husband.",
    "lang": "en"
   },
   {
-   "start": 574.9,
-   "end": 576.96,
+   "start": 575.24,
+   "end": 577.18,
    "text": "Спросите, где вы живете?",
    "lang": "ru"
   },
   {
-   "start": 579.36,
-   "end": 580.76,
+   "start": 580.08,
+   "end": 581.02,
    "text": "Where do you live?",
    "lang": "en"
   },
   {
-   "start": 583.46,
-   "end": 584.64,
+   "start": 583.9,
+   "end": 584.88,
    "text": "Where do you live?",
    "lang": "en"
   },
   {
-   "start": 587.58,
-   "end": 590.14,
+   "start": 587.78,
+   "end": 590.22,
    "text": "Отвечайте. Мы живем в Москве.",
    "lang": "ru"
   },
   {
-   "start": 592.84,
-   "end": 594.1,
+   "start": 593.32,
+   "end": 594.4,
    "text": "We live in Moscow.",
    "lang": "en"
   },
   {
-   "start": 597.08,
-   "end": 597.6,
-   "text": "We.",
+   "start": 597.5,
+   "end": 597.94,
+   "text": "Oui.",
    "lang": "en"
   },
   {
-   "start": 599.2,
-   "end": 600.54,
+   "start": 599.66,
+   "end": 600.84,
    "text": "We live in Moscow.",
    "lang": "en"
   },
   {
-   "start": 603.6,
-   "end": 606.38,
+   "start": 603.96,
+   "end": 606.64,
    "text": "Попробуйте сказать, мы живем в России.",
    "lang": "ru"
   },
   {
-   "start": 606.38,
-   "end": 616.92,
-   "text": "Russia. We live in Russia. Russia. In Russia.",
+   "start": 607.0,
+   "end": 607.48,
+   "text": "Russia.",
    "lang": "en"
   },
   {
-   "start": 617.02,
-   "end": 624.4,
+   "start": 610.32,
+   "end": 611.4,
+   "text": "We live in Russia.",
+   "lang": "en"
+  },
+  {
+   "start": 614.24,
+   "end": 614.72,
+   "text": "Russia",
+   "lang": "en"
+  },
+  {
+   "start": 616.62,
+   "end": 617.3,
+   "text": "in Russia.",
+   "lang": "en"
+  },
+  {
+   "start": 619.58,
+   "end": 620.72,
+   "text": "We live in Russia.",
+   "lang": "en"
+  },
+  {
+   "start": 623.56,
+   "end": 624.7,
    "text": "У вас есть дети?",
    "lang": "ru"
   },
   {
-   "start": 624.4,
-   "end": 625.7,
+   "start": 625.02,
+   "end": 625.94,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 625.94,
-   "end": 627.52,
+   "start": 626.44,
+   "end": 627.76,
    "text": "Do you have any children?",
    "lang": "en"
   },
   {
-   "start": 630.92,
-   "end": 631.58,
+   "start": 631.28,
+   "end": 631.82,
    "text": "Children.",
    "lang": "en"
   },
   {
-   "start": 633.08,
-   "end": 633.74,
+   "start": 633.58,
+   "end": 633.98,
    "text": "Dren.",
    "lang": "en"
   },
   {
-   "start": 635.1,
-   "end": 635.76,
+   "start": 635.58,
+   "end": 636.0,
    "text": "Dren.",
    "lang": "en"
   },
   {
-   "start": 637.14,
-   "end": 637.8,
+   "start": 637.62,
+   "end": 638.04,
    "text": "Chill.",
    "lang": "en"
   },
   {
-   "start": 639.56,
-   "end": 640.22,
+   "start": 640.0,
+   "end": 640.54,
    "text": "Children.",
    "lang": "en"
   },
   {
-   "start": 642.12,
-   "end": 649.72,
-   "text": "Children. Any children? Do you have any children?",
-   "lang": "ru"
+   "start": 642.62,
+   "end": 643.22,
+   "text": "Children.",
+   "lang": "en"
   },
   {
-   "start": 653.3,
-   "end": 655.84,
+   "start": 645.28,
+   "end": 646.16,
+   "text": "Any children?",
+   "lang": "en"
+  },
+  {
+   "start": 648.64,
+   "end": 649.98,
+   "text": "Do you have any children?",
+   "lang": "en"
+  },
+  {
+   "start": 653.5,
+   "end": 656.14,
    "text": "Спросите его, есть ли у него дети?",
    "lang": "ru"
   },
   {
-   "start": 659.0,
-   "end": 660.72,
+   "start": 659.64,
+   "end": 660.98,
    "text": "Do you have any children?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 664.18,
-   "end": 667.5,
+   "start": 664.5,
+   "end": 667.82,
    "text": "Попробуйте сказать, да, у нас есть дети.",
    "lang": "ru"
   },
   {
-   "start": 670.96,
-   "end": 672.8,
+   "start": 671.56,
+   "end": 673.08,
    "text": "Yes, we have children.",
    "lang": "en"
   },
   {
-   "start": 675.78,
-   "end": 682.98,
-   "text": "Как сказать, у нас нет детей?",
+   "start": 676.82,
+   "end": 677.98,
+   "text": "We have children.",
+   "lang": "en"
+  },
+  {
+   "start": 681.04,
+   "end": 683.3,
+   "text": "Как сказать, у нас нет детей.",
    "lang": "ru"
   },
   {
-   "start": 686.34,
-   "end": 688.12,
+   "start": 686.98,
+   "end": 688.42,
    "text": "We don't have any children.",
    "lang": "en"
   },
   {
-   "start": 691.72,
-   "end": 692.34,
+   "start": 692.1,
+   "end": 692.64,
    "text": "Children.",
    "lang": "en"
   },
   {
-   "start": 694.0,
-   "end": 696.58,
+   "start": 694.6,
+   "end": 696.88,
    "text": "Спросите, сколько у вас долларов?",
    "lang": "ru"
   },
   {
-   "start": 699.72,
-   "end": 702.14,
+   "start": 700.72,
+   "end": 702.4,
    "text": "How many dollars do you have?",
    "lang": "en"
   },
   {
-   "start": 705.8,
-   "end": 709.02,
+   "start": 706.24,
+   "end": 709.38,
    "text": "Сейчас попробуйте спросить, сколько у вас детей?",
    "lang": "ru"
   },
   {
-   "start": 712.8,
-   "end": 714.76,
+   "start": 713.38,
+   "end": 715.0,
    "text": "How many children do you have?",
    "lang": "en"
   },
   {
-   "start": 718.48,
-   "end": 719.72,
+   "start": 719.0,
+   "end": 720.0,
    "text": "How many children?",
    "lang": "en"
   },
   {
-   "start": 722.2,
-   "end": 724.62,
+   "start": 722.68,
+   "end": 725.0,
    "text": "Скажите, у нас трое детей.",
    "lang": "ru"
   },
   {
-   "start": 727.9,
-   "end": 729.6,
+   "start": 728.56,
+   "end": 729.88,
    "text": "We have three children.",
    "lang": "en"
   },
   {
-   "start": 732.14,
-   "end": 734.22,
+   "start": 733.46,
+   "end": 734.5,
    "text": "Два мальчика.",
    "lang": "ru"
   },
   {
-   "start": 734.22,
-   "end": 735.5,
+   "start": 734.88,
+   "end": 735.76,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
    "start": 736.38,
-   "end": 736.82,
+   "end": 737.26,
    "text": "Two boys.",
    "lang": "en"
   },
   {
-   "start": 739.62,
-   "end": 740.26,
+   "start": 739.82,
+   "end": 740.54,
    "text": "Boys.",
    "lang": "en"
   },
   {
-   "start": 742.14,
-   "end": 742.78,
+   "start": 742.72,
+   "end": 743.4,
    "text": "Boys.",
    "lang": "en"
   },
   {
-   "start": 745.08,
-   "end": 747.34,
+   "start": 745.6,
+   "end": 747.58,
    "text": "Скажите, два мальчика.",
    "lang": "ru"
   },
   {
-   "start": 749.38,
-   "end": 750.7,
+   "start": 750.22,
+   "end": 751.14,
    "text": "Two boys.",
    "lang": "en"
   },
   {
-   "start": 753.74,
-   "end": 755.7,
+   "start": 753.8,
+   "end": 756.02,
    "text": "Спросите, сколько у него детей?",
    "lang": "ru"
   },
   {
-   "start": 760.26,
-   "end": 762.22,
+   "start": 760.74,
+   "end": 762.5,
    "text": "How many children do you have?",
    "lang": "en"
   },
   {
-   "start": 767.14,
-   "end": 769.3,
+   "start": 767.24,
+   "end": 769.56,
    "text": "Скажите, у нас два мальчика?",
    "lang": "ru"
   },
   {
-   "start": 772.66,
-   "end": 774.3,
+   "start": 773.24,
+   "end": 774.6,
    "text": "We have two boys.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 777.68,
-   "end": 779.44,
+   "start": 778.28,
+   "end": 779.8,
    "text": "We have two boys.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 782.56,
-   "end": 784.46,
+   "start": 783.48,
+   "end": 784.58,
    "text": "И одна девочка.",
    "lang": "ru"
   },
   {
-   "start": 784.46,
-   "end": 785.64,
+   "start": 785.0,
+   "end": 785.88,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 785.94,
-   "end": 787.18,
+   "start": 786.4,
+   "end": 787.42,
    "text": "And one girl.",
    "lang": "en"
   },
   {
-   "start": 789.8,
-   "end": 790.4,
+   "start": 790.12,
+   "end": 790.7,
    "text": "Girl.",
    "lang": "en"
   },
   {
-   "start": 792.24,
-   "end": 792.84,
-   "text": "Girl.",
+   "start": 792.74,
+   "end": 793.28,
+   "text": "Girl",
    "lang": "en"
   },
   {
-   "start": 794.76,
-   "end": 795.78,
+   "start": 795.34,
+   "end": 796.2,
    "text": "One girl.",
    "lang": "en"
   },
   {
-   "start": 798.36,
-   "end": 801.12,
+   "start": 798.74,
+   "end": 801.36,
    "text": "Скажите, у нас одна девочка.",
    "lang": "ru"
   },
   {
-   "start": 803.76,
-   "end": 806.16,
-   "text": "Мы хотим одного мальчика.",
-   "lang": "ru"
+   "start": 804.88,
+   "end": 806.28,
+   "text": "We have one girl.",
+   "lang": "en"
   },
   {
-   "start": 809.06,
-   "end": 812.6,
+   "start": 809.82,
+   "end": 812.66,
    "text": "Попробуйте сказать «Мы хотели бы мальчика».",
    "lang": "ru"
   },
   {
-   "start": 812.6,
-   "end": 814.44,
+   "start": 813.02,
+   "end": 814.5,
    "text": "Используйте «a».",
    "lang": "ru"
   },
   {
-   "start": 816.66,
-   "end": 818.6,
+   "start": 817.64,
+   "end": 818.86,
    "text": "We'd like a boy.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 821.94,
-   "end": 822.34,
+   "start": 822.0,
+   "end": 822.7,
    "text": "A boy.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 824.88,
-   "end": 830.52,
+   "start": 824.82,
+   "end": 830.68,
    "text": "Слово «one» используется, когда нужно точно указать число «a».",
    "lang": "ru"
   },
   {
-   "start": 831.12,
-   "end": 834.28,
+   "start": 830.92,
+   "end": 834.68,
    "text": "Когда имеется в виду кто-то или что-то вообще.",
    "lang": "ru"
   },
   {
-   "start": 834.9,
-   "end": 836.1,
+   "start": 835.1,
+   "end": 836.28,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 836.22,
-   "end": 837.86,
+   "start": 836.66,
+   "end": 838.12,
    "text": "Мы хотели бы мальчика.",
    "lang": "ru"
   },
   {
-   "start": 840.88,
-   "end": 842.02,
+   "start": 841.22,
+   "end": 842.36,
    "text": "We'd like a boy.",
    "lang": "en"
   },
   {
-   "start": 845.14,
-   "end": 845.92,
+   "start": 845.48,
+   "end": 846.16,
    "text": "We'd like.",
    "lang": "en"
   },
   {
-   "start": 848.46,
-   "end": 850.26,
+   "start": 848.5,
+   "end": 850.32,
    "text": "Скажите, но у нас...",
    "lang": "ru"
   },
   {
-   "start": 851.84,
-   "end": 853.92,
+   "start": 853.06,
+   "end": 853.96,
    "text": "But we have...",
    "lang": "en"
   },
   {
-   "start": 856.56,
-   "end": 859.68,
+   "start": 856.72,
+   "end": 859.88,
    "text": "Попробуйте сказать, но у нас три девочки.",
    "lang": "ru"
   },
   {
-   "start": 863.28,
-   "end": 865.8,
+   "start": 864.3,
+   "end": 866.22,
    "text": "But we have three girls.",
    "lang": "en"
   },
   {
-   "start": 869.96,
-   "end": 872.02,
+   "start": 870.46,
+   "end": 872.38,
    "text": "Спросите, сколько детей?",
    "lang": "ru"
   },
   {
-   "start": 874.44,
-   "end": 875.84,
+   "start": 875.22,
+   "end": 876.1,
    "text": "How many children?",
    "lang": "en"
   },
   {
-   "start": 878.46,
-   "end": 880.5,
+   "start": 878.96,
+   "end": 880.88,
    "text": "Спросите, трое детей?",
    "lang": "ru"
   },
   {
-   "start": 883.0,
-   "end": 884.44,
+   "start": 883.84,
+   "end": 884.68,
    "text": "Three children?",
    "lang": "en"
   },
   {
-   "start": 886.86,
-   "end": 888.3,
+   "start": 887.66,
+   "end": 888.62,
    "text": "Three children?",
    "lang": "en"
   },
   {
-   "start": 891.12,
-   "end": 893.64,
+   "start": 891.6,
+   "end": 893.98,
    "text": "Скажите, у нас пятеро детей.",
    "lang": "ru"
   },
   {
-   "start": 897.1,
-   "end": 899.12,
+   "start": 897.92,
+   "end": 899.4,
    "text": "We have five children.",
    "lang": "en"
   },
   {
-   "start": 902.36,
-   "end": 903.96,
+   "start": 903.3,
+   "end": 904.24,
    "text": "Три мальчика.",
    "lang": "ru"
   },
   {
-   "start": 903.96,
-   "end": 911.64,
-   "text": "good three boys three boys",
+   "start": 907.16,
+   "end": 908.18,
+   "text": "Three boys",
    "lang": "en"
   },
   {
-   "start": 913.14,
-   "end": 915.88,
+   "start": 911.08,
+   "end": 912.1,
+   "text": "Three boys",
+   "lang": "en"
+  },
+  {
+   "start": 915.02,
+   "end": 916.16,
    "text": "И две девочки.",
    "lang": "ru"
   },
   {
-   "start": 918.8,
-   "end": 920.48,
+   "start": 919.62,
+   "end": 920.8,
    "text": "And two girls.",
    "lang": "en"
   },
   {
-   "start": 923.84,
-   "end": 925.82,
+   "start": 924.28,
+   "end": 926.26,
    "text": "Скажите, это много?",
    "lang": "ru"
   },
   {
-   "start": 928.98,
-   "end": 929.82,
+   "start": 929.22,
+   "end": 930.08,
    "text": "That's a lot.",
    "lang": "en"
   },
   {
-   "start": 936.06,
-   "end": 939.82,
+   "start": 933.04,
+   "end": 934.0,
+   "text": "That's a lot.",
+   "lang": "en"
+  },
+  {
+   "start": 936.98,
+   "end": 940.1,
    "text": "Сейчас скажите, у нас одна девочка?",
    "lang": "ru"
   },
   {
-   "start": 943.08,
-   "end": 944.7,
+   "start": 943.66,
+   "end": 944.98,
    "text": "We have one girl.",
    "lang": "en"
   },
   {
-   "start": 948.12,
-   "end": 948.72,
+   "start": 948.56,
+   "end": 949.08,
    "text": "One.",
    "lang": "en"
   },
   {
-   "start": 951.12,
-   "end": 952.12,
+   "start": 951.2,
+   "end": 952.22,
    "text": "И один мальчик.",
    "lang": "ru"
   },
   {
-   "start": 955.02,
-   "end": 956.38,
+   "start": 955.56,
+   "end": 956.68,
    "text": "and one boy.",
    "lang": "en"
   },
   {
-   "start": 959.5,
-   "end": 960.18,
+   "start": 960.04,
+   "end": 960.5,
    "text": "One.",
    "lang": "en"
   },
   {
-   "start": 962.66,
-   "end": 963.38,
+   "start": 962.78,
+   "end": 963.9,
    "text": "Мальчик большой.",
    "lang": "ru"
   },
   {
-   "start": 963.38,
-   "end": 966.84,
-   "text": "Скажите мне, что мальчик большой.",
-   "lang": "ru"
-  },
-  {
-   "start": 970.22,
-   "end": 976.7,
-   "text": "Big. Big. Big. The boy is big.",
+   "start": 964.28,
+   "end": 967.1,
+   "text": "Listen and repeat. The boy is big.",
    "lang": "en"
   },
   {
-   "start": 980.24,
-   "end": 982.98,
-   "text": "Скажите мне, что мальчик большой.",
-   "lang": "ru"
-  },
-  {
-   "start": 982.98,
-   "end": 983.2,
-   "text": "Shui.",
-   "lang": "en"
-  },
-  {
-   "start": 986.02,
-   "end": 987.86,
-   "text": "The boy is big.",
-   "lang": "ru"
-  },
-  {
-   "start": 990.82,
-   "end": 1003.96,
-   "text": "В английском языке слово «большой» может относиться и к возрасту ребенка, а не только к его физическим габаритам. Помни об этом. Попробуйте сказать «девочка большая».",
-   "lang": "ru"
-  },
-  {
-   "start": 1006.48,
-   "end": 1008.16,
-   "text": "The girl is big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1011.48,
-   "end": 1013.02,
-   "text": "The girl is big.",
-   "lang": "en"
-  },
-  {
-   "start": 1016.86,
-   "end": 1019.14,
-   "text": "Спросите, большой ли мальчик?",
-   "lang": "ru"
-  },
-  {
-   "start": 1021.9,
-   "end": 1023.18,
-   "text": "Is the boy big?",
-   "lang": "en"
-  },
-  {
-   "start": 1026.08,
-   "end": 1027.36,
-   "text": "Is the boy big?",
-   "lang": "en"
-  },
-  {
-   "start": 1030.44,
-   "end": 1032.82,
-   "text": "Скажите, да, он большой.",
-   "lang": "ru"
-  },
-  {
-   "start": 1035.72,
-   "end": 1037.42,
-   "text": "Yes, he's big.",
-   "lang": "en"
-  },
-  {
-   "start": 1040.48,
-   "end": 1041.24,
-   "text": "He's",
-   "lang": "en"
-  },
-  {
-   "start": 1043.38,
-   "end": 1045.58,
-   "text": "Скажите, он небольшой?",
-   "lang": "ru"
-  },
-  {
-   "start": 1048.84,
-   "end": 1050.12,
-   "text": "He's not big.",
-   "lang": "en"
-  },
-  {
-   "start": 1053.16,
-   "end": 1054.6,
-   "text": "He isn't big.",
-   "lang": "en"
-  },
-  {
-   "start": 1057.98,
-   "end": 1060.32,
-   "text": "Спросите, большая ли девочка?",
-   "lang": "ru"
-  },
-  {
-   "start": 1063.26,
-   "end": 1064.48,
-   "text": "Is the girl big?",
-   "lang": "en"
-  },
-  {
-   "start": 1066.96,
-   "end": 1069.64,
-   "text": "Скажите, она небольшая?",
-   "lang": "ru"
-  },
-  {
-   "start": 1072.46,
-   "end": 1073.84,
-   "text": "She's not big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1077.02,
-   "end": 1077.82,
-   "text": "She's.",
-   "lang": "ru"
-  },
-  {
-   "start": 1079.44,
-   "end": 1080.8,
-   "text": "She's not big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1083.6,
-   "end": 1085.18,
-   "text": "She isn't big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1088.86,
-   "end": 1091.3,
-   "text": "Скажите, мальчик очень большой?",
-   "lang": "ru"
-  },
-  {
-   "start": 1091.3,
-   "end": 1091.52,
-   "text": "tree.",
-   "lang": "en"
-  },
-  {
-   "start": 1095.0,
-   "end": 1097.14,
-   "text": "The boy is very big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1101.26,
-   "end": 1103.92,
-   "text": "Спросите его, сколько у него детей?",
-   "lang": "ru"
-  },
-  {
-   "start": 1107.84,
-   "end": 1109.86,
-   "text": "How many children do you have?",
-   "lang": "en"
-  },
-  {
-   "start": 1113.68,
-   "end": 1115.68,
-   "text": "How many children do you have?",
-   "lang": "en"
-  },
-  {
-   "start": 1119.64,
-   "end": 1123.02,
-   "text": "Помните, как сказать «Я живу в Москве»?",
-   "lang": "ru"
-  },
-  {
-   "start": 1125.9,
-   "end": 1127.4,
-   "text": "I live in Moscow.",
-   "lang": "en"
-  },
-  {
-   "start": 1130.44,
-   "end": 1131.44,
-   "text": "In Moscow.",
-   "lang": "en"
-  },
-  {
-   "start": 1133.86,
-   "end": 1137.08,
-   "text": "Сейчас скажите, я живу в России?",
-   "lang": "ru"
-  },
-  {
-   "start": 1140.08,
-   "end": 1141.98,
-   "text": "I live in Russia.",
-   "lang": "en"
-  },
-  {
-   "start": 1145.28,
-   "end": 1145.92,
-   "text": "Russia.",
-   "lang": "en"
-  },
-  {
-   "start": 1147.68,
-   "end": 1149.22,
-   "text": "I live in Russia.",
-   "lang": "en"
-  },
-  {
-   "start": 1152.86,
-   "end": 1155.44,
-   "text": "Скажите, и у меня четверо детей.",
-   "lang": "ru"
-  },
-  {
-   "start": 1159.2,
-   "end": 1161.12,
-   "text": "And I have four children.",
-   "lang": "ru"
-  },
-  {
-   "start": 1161.12,
-   "end": 1161.22,
-   "text": "Amen.",
-   "lang": "en"
-  },
-  {
-   "start": 1165.14,
-   "end": 1168.54,
-   "text": "Скажите, нет, у нас четверо детей.",
-   "lang": "ru"
-  },
-  {
-   "start": 1173.14,
-   "end": 1175.5,
-   "text": "No, we have four children.",
-   "lang": "ru"
-  },
-  {
-   "start": 1179.92,
-   "end": 1182.9,
-   "text": "Он говорит, мальчики большие.",
-   "lang": "ru"
-  },
-  {
-   "start": 1183.04,
-   "end": 1184.16,
-   "text": "Listen and repeat.",
-   "lang": "ru"
-  },
-  {
-   "start": 1184.96,
-   "end": 1185.98,
-   "text": "The boys are big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1185.98,
-   "end": 1186.18,
+   "start": 970.82,
+   "end": 971.32,
    "text": "Big.",
    "lang": "en"
   },
   {
-   "start": 1189.22,
-   "end": 1214.78,
-   "text": "are. The boys are. The boys are big. Скажите еще раз. Мальчики большие. The boys are big. Скажите. Мальчик большой.",
-   "lang": "ru"
-  },
-  {
-   "start": 1214.78,
-   "end": 1214.98,
-   "text": "Shui.",
+   "start": 973.28,
+   "end": 973.74,
+   "text": "Big.",
    "lang": "en"
   },
   {
-   "start": 1218.1,
-   "end": 1219.7,
+   "start": 975.72,
+   "end": 977.06,
    "text": "The boy is big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1223.52,
-   "end": 1226.38,
-   "text": "Повторяйте эти две формы вслед за диктором.",
-   "lang": "ru"
-  },
-  {
-   "start": 1226.72,
-   "end": 1229.4,
-   "text": "The boys are. The boy is.",
-   "lang": "ru"
-  },
-  {
-   "start": 1229.4,
-   "end": 1229.76,
-   "text": "is.",
    "lang": "en"
   },
   {
-   "start": 1235.92,
-   "end": 1238.86,
-   "text": "Скажите еще раз, что мальчики большие.",
+   "start": 980.82,
+   "end": 983.32,
+   "text": "Скажите мне, что мальчик большой.",
    "lang": "ru"
   },
   {
-   "start": 1242.06,
-   "end": 1243.76,
-   "text": "The boys are big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1247.3,
-   "end": 1248.86,
-   "text": "The boys are big.",
+   "start": 986.84,
+   "end": 988.16,
+   "text": "The boy is big.",
    "lang": "en"
   },
   {
-   "start": 1251.74,
-   "end": 1253.62,
-   "text": "Они большие.",
+   "start": 991.68,
+   "end": 1003.64,
+   "text": "В английском языке слово «большой» может относиться и к возрасту ребенка, а не только к его физическим габаритам. Помни об этом. Попробуйте сказать «девочка большая».",
    "lang": "ru"
   },
   {
-   "start": 1254.38,
-   "end": 1256.34,
-   "text": "They are big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1259.88,
-   "end": 1266.32,
-   "text": "They are big.",
+   "start": 1007.28,
+   "end": 1008.42,
+   "text": "The girl is big.",
    "lang": "en"
   },
   {
-   "start": 1271.02,
-   "end": 1273.92,
-   "text": "Скажите еще раз. Они большие.",
-   "lang": "ru"
-  },
-  {
-   "start": 1276.48,
-   "end": 1277.54,
-   "text": "They are big.",
+   "start": 1012.06,
+   "end": 1013.32,
+   "text": "The girl is big.",
    "lang": "en"
   },
   {
-   "start": 1280.32,
-   "end": 1281.16,
-   "text": "They're big.",
+   "start": 1016.98,
+   "end": 1019.28,
+   "text": "Спросите, большой ли мальчик?",
+   "lang": "ru"
+  },
+  {
+   "start": 1022.38,
+   "end": 1023.44,
+   "text": "Is the boy big?",
    "lang": "en"
   },
   {
-   "start": 1283.08,
-   "end": 1288.04,
-   "text": "Вы обратили внимание на сокращенную форму от they are?",
-   "lang": "ru"
-  },
-  {
-   "start": 1288.2,
-   "end": 1293.38,
-   "text": "По звучанию она сходна со словом there в выражении там.",
-   "lang": "ru"
-  },
-  {
-   "start": 1293.72,
-   "end": 1298.66,
-   "text": "Используя это сокращение, скажите мне еще раз, что они большие.",
-   "lang": "ru"
-  },
-  {
-   "start": 1301.74,
-   "end": 1302.22,
-   "text": "They are big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1305.22,
-   "end": 1306.94,
-   "text": "Скажите, они здесь?",
-   "lang": "ru"
-  },
-  {
-   "start": 1310.1,
-   "end": 1311.04,
-   "text": "They're here.",
+   "start": 1026.52,
+   "end": 1027.62,
+   "text": "Is the boy big?",
    "lang": "en"
   },
   {
-   "start": 1314.08,
-   "end": 1314.94,
-   "text": "They're here.",
+   "start": 1030.7,
+   "end": 1033.18,
+   "text": "Скажите, да, он большой.",
+   "lang": "ru"
+  },
+  {
+   "start": 1036.46,
+   "end": 1037.72,
+   "text": "Yes, he's big.",
    "lang": "en"
   },
   {
-   "start": 1318.24,
-   "end": 1320.16,
-   "text": "Скажите, они не там?",
-   "lang": "ru"
-  },
-  {
-   "start": 1323.88,
-   "end": 1325.38,
-   "text": "They're not over there.",
+   "start": 1041.0,
+   "end": 1041.66,
+   "text": "He's",
    "lang": "en"
   },
   {
-   "start": 1329.38,
-   "end": 1331.14,
-   "text": "Спросите, они здесь?",
+   "start": 1043.76,
+   "end": 1045.66,
+   "text": "Скажите, он небольшой?",
    "lang": "ru"
   },
   {
-   "start": 1333.54,
-   "end": 1334.5,
-   "text": "Are they here?",
+   "start": 1049.36,
+   "end": 1050.46,
+   "text": "He's not big.",
    "lang": "en"
   },
   {
-   "start": 1336.7,
-   "end": 1337.92,
-   "text": "Are they here?",
-   "lang": "ru"
-  },
-  {
-   "start": 1340.58,
-   "end": 1344.44,
-   "text": "Слушайте и повторяйте краткий утвердительный ответ на этот вопрос.",
-   "lang": "ru"
-  },
-  {
-   "start": 1345.06,
-   "end": 1346.16,
-   "text": "Yes, they are.",
-   "lang": "ru"
-  },
-  {
-   "start": 1348.64,
-   "end": 1350.04,
-   "text": "Yes, they are.",
-   "lang": "ru"
-  },
-  {
-   "start": 1352.82,
-   "end": 1355.28,
-   "text": "Попробуйте сказать, они не в России.",
-   "lang": "ru"
-  },
-  {
-   "start": 1358.54,
-   "end": 1359.96,
-   "text": "They're not in Russia.",
-   "lang": "ru"
-  },
-  {
-   "start": 1363.1,
-   "end": 1364.56,
-   "text": "They're not in Russia.",
-   "lang": "ru"
-  },
-  {
-   "start": 1367.24,
-   "end": 1370.22,
-   "text": "Помните, как спросить, кто это?",
-   "lang": "ru"
-  },
-  {
-   "start": 1372.84,
-   "end": 1373.6,
-   "text": "Who's that?",
+   "start": 1053.8,
+   "end": 1054.94,
+   "text": "He isn't big.",
    "lang": "en"
   },
   {
-   "start": 1376.42,
-   "end": 1376.94,
-   "text": "Who's?",
-   "lang": "en"
-  },
-  {
-   "start": 1379.04,
-   "end": 1379.72,
-   "text": "Who's that?",
-   "lang": "en"
-  },
-  {
-   "start": 1380.54,
-   "end": 1383.58,
-   "text": "Это моя жена.",
+   "start": 1058.26,
+   "end": 1060.62,
+   "text": "Спросите, большая ли девочка?",
    "lang": "ru"
   },
   {
-   "start": 1386.56,
-   "end": 1387.5,
-   "text": "That's my wife.",
+   "start": 1063.7,
+   "end": 1064.74,
+   "text": "Is the girl big?",
    "lang": "en"
   },
   {
-   "start": 1388.66,
-   "end": 1392.86,
-   "text": "Как сказать, очень приятно.",
-   "lang": "ru"
-  },
-  {
-   "start": 1395.96,
-   "end": 1396.86,
-   "text": "Pleased to meet you.",
-   "lang": "en"
-  },
-  {
-   "start": 1399.94,
-   "end": 1400.82,
-   "text": "Pleased to meet you.",
-   "lang": "en"
-  },
-  {
-   "start": 1402.08,
-   "end": 1406.42,
-   "text": "А сейчас скажите, войдите, пожалуйста.",
-   "lang": "ru"
-  },
-  {
-   "start": 1409.04,
-   "end": 1410.2,
-   "text": "Come in, please.",
-   "lang": "en"
-  },
-  {
-   "start": 1412.74,
-   "end": 1413.84,
-   "text": "Please come in.",
-   "lang": "en"
-  },
-  {
-   "start": 1415.92,
-   "end": 1418.3,
-   "text": "Спросите, сколько у него детей.",
-   "lang": "ru"
-  },
-  {
-   "start": 1421.98,
-   "end": 1423.68,
-   "text": "How many children do you have?",
-   "lang": "en"
-  },
-  {
-   "start": 1427.58,
-   "end": 1429.76,
-   "text": "Скажите, у меня трое детей.",
-   "lang": "ru"
-  },
-  {
-   "start": 1433.04,
-   "end": 1434.68,
-   "text": "I have three children.",
-   "lang": "en"
-  },
-  {
-   "start": 1438.32,
-   "end": 1441.1,
-   "text": "Скажите, нет, у нас трое детей.",
-   "lang": "ru"
-  },
-  {
-   "start": 1445.4,
-   "end": 1447.56,
-   "text": "No, we have three children.",
-   "lang": "en"
-  },
-  {
-   "start": 1452.08,
-   "end": 1454.58,
-   "text": "Скажите, у нас два мальчика.",
-   "lang": "ru"
-  },
-  {
-   "start": 1458.06,
-   "end": 1459.68,
-   "text": "We have two boys.",
-   "lang": "ru"
-  },
-  {
-   "start": 1463.26,
-   "end": 1464.72,
-   "text": "We have two boys.",
-   "lang": "en"
-  },
-  {
-   "start": 1469.16,
-   "end": 1470.74,
-   "text": "Спросите, большие ли они?",
-   "lang": "ru"
-  },
-  {
-   "start": 1470.74,
-   "end": 1474.08,
-   "text": "you. Are they big?",
-   "lang": "en"
-  },
-  {
-   "start": 1476.54,
-   "end": 1479.7,
-   "text": "Дайте краткий утвердительный ответ на этот вопрос.",
-   "lang": "ru"
-  },
-  {
-   "start": 1482.3,
-   "end": 1483.38,
-   "text": "Yes, they are.",
-   "lang": "ru"
-  },
-  {
-   "start": 1485.86,
-   "end": 1486.94,
-   "text": "Yes, they are.",
-   "lang": "en"
-  },
-  {
-   "start": 1488.88,
-   "end": 1490.62,
-   "text": "Они большие.",
-   "lang": "ru"
-  },
-  {
-   "start": 1492.9,
-   "end": 1493.86,
-   "text": "They're big.",
-   "lang": "en"
-  },
-  {
-   "start": 1496.42,
-   "end": 1497.1,
-   "text": "They're",
-   "lang": "en"
-  },
-  {
-   "start": 1498.74,
-   "end": 1499.66,
-   "text": "They're big.",
-   "lang": "en"
-  },
-  {
-   "start": 1502.1,
-   "end": 1505.04,
-   "text": "Скажите, у нас одна девочка.",
-   "lang": "ru"
-  },
-  {
-   "start": 1508.18,
-   "end": 1509.78,
-   "text": "We have one girl.",
-   "lang": "en"
-  },
-  {
-   "start": 1513.08,
-   "end": 1513.72,
-   "text": "One.",
-   "lang": "en"
-  },
-  {
-   "start": 1515.18,
-   "end": 1517.72,
-   "text": "Спросите, она большая?",
-   "lang": "ru"
-  },
-  {
-   "start": 1520.36,
-   "end": 1521.6,
-   "text": "Is she big?",
-   "lang": "en"
-  },
-  {
-   "start": 1527.9,
-   "end": 1530.58,
+   "start": 1067.84,
+   "end": 1069.84,
    "text": "Скажите, она небольшая?",
    "lang": "ru"
   },
   {
-   "start": 1533.46,
-   "end": 1534.9,
+   "start": 1073.04,
+   "end": 1074.06,
    "text": "She's not big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1537.82,
-   "end": 1539.46,
-   "text": "She isn't big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1542.88,
-   "end": 1545.7,
-   "text": "Скажите, мальчики очень большие?",
-   "lang": "ru"
-  },
-  {
-   "start": 1549.4,
-   "end": 1551.64,
-   "text": "The boys are very big.",
-   "lang": "ru"
-  },
-  {
-   "start": 1555.42,
-   "end": 1557.18,
-   "text": "Они очень большие?",
-   "lang": "ru"
-  },
-  {
-   "start": 1560.58,
-   "end": 1561.76,
-   "text": "Are they very big?",
-   "lang": "ru"
-  },
-  {
-   "start": 1561.76,
-   "end": 1561.84,
-   "text": "Okay.",
    "lang": "en"
   },
   {
-   "start": 1565.02,
-   "end": 1568.24,
+   "start": 1077.26,
+   "end": 1077.92,
+   "text": "She's.",
+   "lang": "en"
+  },
+  {
+   "start": 1080.04,
+   "end": 1081.1,
+   "text": "She's not big.",
+   "lang": "en"
+  },
+  {
+   "start": 1084.3,
+   "end": 1085.48,
+   "text": "She isn't big.",
+   "lang": "en"
+  },
+  {
+   "start": 1088.98,
+   "end": 1091.6,
+   "text": "Скажите, мальчик очень большой?",
+   "lang": "ru"
+  },
+  {
+   "start": 1095.8,
+   "end": 1097.42,
+   "text": "The boy is very big.",
+   "lang": "en"
+  },
+  {
+   "start": 1101.62,
+   "end": 1104.24,
+   "text": "Спросите его, сколько у него детей?",
+   "lang": "ru"
+  },
+  {
+   "start": 1108.42,
+   "end": 1110.08,
+   "text": "How many children do you have?",
+   "lang": "en"
+  },
+  {
+   "start": 1114.26,
+   "end": 1115.94,
+   "text": "How many children do you have?",
+   "lang": "en"
+  },
+  {
+   "start": 1120.12,
+   "end": 1123.18,
+   "text": "Помните, как сказать «Я живу в Москве»?",
+   "lang": "ru"
+  },
+  {
+   "start": 1126.52,
+   "end": 1127.72,
+   "text": "I live in Moscow.",
+   "lang": "en"
+  },
+  {
+   "start": 1131.06,
+   "end": 1131.84,
+   "text": "In Moscow.",
+   "lang": "en"
+  },
+  {
+   "start": 1134.5,
+   "end": 1137.44,
+   "text": "Сейчас скажите, я живу в России?",
+   "lang": "ru"
+  },
+  {
+   "start": 1141.02,
+   "end": 1142.24,
+   "text": "I live in Russia.",
+   "lang": "en"
+  },
+  {
+   "start": 1145.8,
+   "end": 1146.3,
+   "text": "Russia",
+   "lang": "en"
+  },
+  {
+   "start": 1148.34,
+   "end": 1149.54,
+   "text": "I live in Russia.",
+   "lang": "en"
+  },
+  {
+   "start": 1153.12,
+   "end": 1155.76,
+   "text": "Скажите, и у меня четверо детей.",
+   "lang": "ru"
+  },
+  {
+   "start": 1159.78,
+   "end": 1161.32,
+   "text": "And I have four children.",
+   "lang": "en"
+  },
+  {
+   "start": 1165.34,
+   "end": 1168.88,
+   "text": "Скажите, нет, у нас четверо детей.",
+   "lang": "ru"
+  },
+  {
+   "start": 1173.66,
+   "end": 1175.76,
+   "text": "No, we have four children.",
+   "lang": "en"
+  },
+  {
+   "start": 1180.54,
+   "end": 1183.12,
+   "text": "Он говорит, мальчики большие.",
+   "lang": "ru"
+  },
+  {
+   "start": 1183.48,
+   "end": 1184.42,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 1185.04,
+   "end": 1186.42,
+   "text": "The boys are big.",
+   "lang": "en"
+  },
+  {
+   "start": 1189.86,
+   "end": 1190.3,
+   "text": "are",
+   "lang": "en"
+  },
+  {
+   "start": 1192.18,
+   "end": 1193.34,
+   "text": "The boys are.",
+   "lang": "en"
+  },
+  {
+   "start": 1196.66,
+   "end": 1198.12,
+   "text": "The boys are big.",
+   "lang": "en"
+  },
+  {
+   "start": 1201.56,
+   "end": 1204.6,
+   "text": "Скажите еще раз, мальчики большие?",
+   "lang": "ru"
+  },
+  {
+   "start": 1208.04,
+   "end": 1209.44,
+   "text": "The boys are big.",
+   "lang": "en"
+  },
+  {
+   "start": 1212.88,
+   "end": 1215.16,
+   "text": "Скажите, мальчик большой?",
+   "lang": "ru"
+  },
+  {
+   "start": 1218.8,
+   "end": 1220.02,
+   "text": "The boy is big.",
+   "lang": "en"
+  },
+  {
+   "start": 1223.68,
+   "end": 1226.46,
+   "text": "Повторяйте эти две формы вслед за диктором.",
+   "lang": "ru"
+  },
+  {
+   "start": 1227.06,
+   "end": 1229.88,
+   "text": "The boys are. The boy is.",
+   "lang": "en"
+  },
+  {
+   "start": 1236.22,
+   "end": 1239.06,
+   "text": "Скажите еще раз, что мальчики большие.",
+   "lang": "ru"
+  },
+  {
+   "start": 1242.76,
+   "end": 1244.12,
+   "text": "The boys are big.",
+   "lang": "en"
+  },
+  {
+   "start": 1247.84,
+   "end": 1249.2,
+   "text": "The boys are big.",
+   "lang": "en"
+  },
+  {
+   "start": 1252.92,
+   "end": 1253.82,
+   "text": "Они большие.",
+   "lang": "ru"
+  },
+  {
+   "start": 1254.2,
+   "end": 1256.66,
+   "text": "They are big.",
+   "lang": "en"
+  },
+  {
+   "start": 1259.48,
+   "end": 1260.02,
+   "text": "They.",
+   "lang": "en"
+  },
+  {
+   "start": 1261.98,
+   "end": 1262.54,
+   "text": "They.",
+   "lang": "en"
+  },
+  {
+   "start": 1264.5,
+   "end": 1265.28,
+   "text": "They are.",
+   "lang": "en"
+  },
+  {
+   "start": 1267.76,
+   "end": 1268.74,
+   "text": "They are big.",
+   "lang": "en"
+  },
+  {
+   "start": 1271.56,
+   "end": 1274.16,
+   "text": "Скажите еще раз. Они большие.",
+   "lang": "ru"
+  },
+  {
+   "start": 1276.98,
+   "end": 1277.9,
+   "text": "They are big.",
+   "lang": "en"
+  },
+  {
+   "start": 1280.72,
+   "end": 1281.54,
+   "text": "They're big.",
+   "lang": "en"
+  },
+  {
+   "start": 1284.24,
+   "end": 1288.32,
+   "text": "Вы обратили внимание на сокращенную форму от they are?",
+   "lang": "ru"
+  },
+  {
+   "start": 1288.84,
+   "end": 1293.62,
+   "text": "По звучанию она сходна со словом there в выражении там.",
+   "lang": "ru"
+  },
+  {
+   "start": 1294.04,
+   "end": 1298.82,
+   "text": "Используя это сокращение, скажите мне еще раз, что они большие.",
+   "lang": "ru"
+  },
+  {
+   "start": 1301.7,
+   "end": 1302.62,
+   "text": "They are big.",
+   "lang": "en"
+  },
+  {
+   "start": 1305.52,
+   "end": 1307.36,
+   "text": "Скажите, они здесь?",
+   "lang": "ru"
+  },
+  {
+   "start": 1310.5,
+   "end": 1311.4,
+   "text": "They're here.",
+   "lang": "en"
+  },
+  {
+   "start": 1314.52,
+   "end": 1315.4,
+   "text": "They're here.",
+   "lang": "en"
+  },
+  {
+   "start": 1318.54,
+   "end": 1320.36,
+   "text": "Скажите, они не там?",
+   "lang": "ru"
+  },
+  {
+   "start": 1324.26,
+   "end": 1325.68,
+   "text": "They're not over there.",
+   "lang": "en"
+  },
+  {
+   "start": 1329.58,
+   "end": 1331.44,
+   "text": "Спросите, они здесь?",
+   "lang": "ru"
+  },
+  {
+   "start": 1333.98,
+   "end": 1334.78,
+   "text": "Are they here?",
+   "lang": "en"
+  },
+  {
+   "start": 1337.32,
+   "end": 1338.16,
+   "text": "Are they here?",
+   "lang": "en"
+  },
+  {
+   "start": 1340.72,
+   "end": 1344.8,
+   "text": "Слушайте и повторяйте краткий утвердительный ответ на этот вопрос.",
+   "lang": "ru"
+  },
+  {
+   "start": 1345.42,
+   "end": 1346.34,
+   "text": "Yes, they are.",
+   "lang": "en"
+  },
+  {
+   "start": 1349.16,
+   "end": 1350.24,
+   "text": "Yes, they are.",
+   "lang": "en"
+  },
+  {
+   "start": 1353.04,
+   "end": 1355.64,
+   "text": "Попробуйте сказать, они не в России.",
+   "lang": "ru"
+  },
+  {
+   "start": 1359.0,
+   "end": 1360.16,
+   "text": "They're not in Russia.",
+   "lang": "en"
+  },
+  {
+   "start": 1363.52,
+   "end": 1364.78,
+   "text": "They're not in Russia.",
+   "lang": "en"
+  },
+  {
+   "start": 1368.16,
+   "end": 1370.5,
+   "text": "Помните, как спросить, кто это?",
+   "lang": "ru"
+  },
+  {
+   "start": 1373.12,
+   "end": 1373.94,
+   "text": "Who's that?",
+   "lang": "en"
+  },
+  {
+   "start": 1376.56,
+   "end": 1377.14,
+   "text": "Who's?",
+   "lang": "en"
+  },
+  {
+   "start": 1379.32,
+   "end": 1380.12,
+   "text": "Who's that?",
+   "lang": "en"
+  },
+  {
+   "start": 1382.72,
+   "end": 1383.84,
+   "text": "Это моя жена.",
+   "lang": "ru"
+  },
+  {
+   "start": 1386.78,
+   "end": 1387.82,
+   "text": "That's my wife.",
+   "lang": "en"
+  },
+  {
+   "start": 1390.84,
+   "end": 1393.06,
+   "text": "Как сказать, очень приятно.",
+   "lang": "ru"
+  },
+  {
+   "start": 1396.06,
+   "end": 1397.02,
+   "text": "Pleased to meet you.",
+   "lang": "en"
+  },
+  {
+   "start": 1400.0,
+   "end": 1401.0,
+   "text": "Pleased to meet you.",
+   "lang": "en"
+  },
+  {
+   "start": 1404.02,
+   "end": 1406.94,
+   "text": "А сейчас скажите, войдите, пожалуйста.",
+   "lang": "ru"
+  },
+  {
+   "start": 1409.62,
+   "end": 1410.56,
+   "text": "Come in, please.",
+   "lang": "en"
+  },
+  {
+   "start": 1413.26,
+   "end": 1414.02,
+   "text": "Please come in.",
+   "lang": "en"
+  },
+  {
+   "start": 1416.36,
+   "end": 1418.64,
+   "text": "Спросите, сколько у него детей.",
+   "lang": "ru"
+  },
+  {
+   "start": 1422.46,
+   "end": 1423.94,
+   "text": "How many children do you have?",
+   "lang": "en"
+  },
+  {
+   "start": 1427.76,
+   "end": 1430.16,
+   "text": "Скажите, у меня трое детей.",
+   "lang": "ru"
+  },
+  {
+   "start": 1433.68,
+   "end": 1434.94,
+   "text": "I have three children.",
+   "lang": "en"
+  },
+  {
+   "start": 1438.46,
+   "end": 1441.48,
+   "text": "Скажите, нет, у нас трое детей.",
+   "lang": "ru"
+  },
+  {
+   "start": 1445.98,
+   "end": 1447.8,
+   "text": "No, we have three children.",
+   "lang": "en"
+  },
+  {
+   "start": 1452.32,
+   "end": 1454.82,
+   "text": "Скажите, у нас два мальчика.",
+   "lang": "ru"
+  },
+  {
+   "start": 1458.64,
+   "end": 1459.98,
+   "text": "We have two boys.",
+   "lang": "en"
+  },
+  {
+   "start": 1463.8,
+   "end": 1465.1,
+   "text": "We have two boys.",
+   "lang": "en"
+  },
+  {
+   "start": 1468.94,
+   "end": 1471.02,
+   "text": "Спросите, большие ли они?",
+   "lang": "ru"
+  },
+  {
+   "start": 1473.52,
+   "end": 1474.28,
+   "text": "you. Are they big?",
+   "lang": "en"
+  },
+  {
+   "start": 1476.82,
+   "end": 1480.02,
    "text": "Дайте краткий утвердительный ответ на этот вопрос.",
    "lang": "ru"
   },
   {
-   "start": 1570.98,
-   "end": 1572.24,
+   "start": 1482.66,
+   "end": 1483.58,
    "text": "Yes, they are.",
+   "lang": "en"
+  },
+  {
+   "start": 1486.22,
+   "end": 1487.28,
+   "text": "Yes, they are.",
+   "lang": "en"
+  },
+  {
+   "start": 1489.9,
+   "end": 1490.78,
+   "text": "Они большие.",
    "lang": "ru"
   },
   {
-   "start": 1574.78,
-   "end": 1576.08,
-   "text": "Yes, they are.",
+   "start": 1493.4,
+   "end": 1494.18,
+   "text": "They're big.",
+   "lang": "en"
+  },
+  {
+   "start": 1496.8,
+   "end": 1497.32,
+   "text": "They're",
+   "lang": "en"
+  },
+  {
+   "start": 1499.22,
+   "end": 1500.02,
+   "text": "They're big.",
+   "lang": "en"
+  },
+  {
+   "start": 1502.64,
+   "end": 1505.32,
+   "text": "Скажите, у нас одна девочка.",
    "lang": "ru"
   },
   {
-   "start": 1578.72,
-   "end": 1580.74,
+   "start": 1508.82,
+   "end": 1510.1,
+   "text": "We have one girl.",
+   "lang": "en"
+  },
+  {
+   "start": 1513.58,
+   "end": 1514.04,
+   "text": "One.",
+   "lang": "en"
+  },
+  {
+   "start": 1515.94,
+   "end": 1517.96,
+   "text": "Спросите, она большая?",
+   "lang": "ru"
+  },
+  {
+   "start": 1520.96,
+   "end": 1521.82,
+   "text": "Is she big?",
+   "lang": "en"
+  },
+  {
+   "start": 1524.82,
+   "end": 1525.7,
+   "text": "Is she big?",
+   "lang": "en"
+  },
+  {
+   "start": 1528.7,
+   "end": 1530.7,
+   "text": "Скажите, она небольшая?",
+   "lang": "ru"
+  },
+  {
+   "start": 1534.08,
+   "end": 1535.18,
+   "text": "She's not big.",
+   "lang": "en"
+  },
+  {
+   "start": 1538.58,
+   "end": 1539.76,
+   "text": "She isn't big.",
+   "lang": "en"
+  },
+  {
+   "start": 1543.0,
+   "end": 1545.94,
+   "text": "Скажите, мальчики очень большие?",
+   "lang": "ru"
+  },
+  {
+   "start": 1550.24,
+   "end": 1551.88,
+   "text": "The boys are very big.",
+   "lang": "en"
+  },
+  {
+   "start": 1556.18,
+   "end": 1557.38,
+   "text": "Они очень большие?",
+   "lang": "ru"
+  },
+  {
+   "start": 1560.78,
+   "end": 1561.98,
+   "text": "Are they very big?",
+   "lang": "en"
+  },
+  {
+   "start": 1565.4,
+   "end": 1568.58,
+   "text": "Дайте краткий утвердительный ответ на этот вопрос.",
+   "lang": "ru"
+  },
+  {
+   "start": 1571.46,
+   "end": 1572.44,
+   "text": "Yes, they are.",
+   "lang": "en"
+  },
+  {
+   "start": 1575.28,
+   "end": 1576.34,
+   "text": "Yes, they are.",
+   "lang": "en"
+  },
+  {
+   "start": 1579.2,
+   "end": 1580.94,
    "text": "Ваша девочка тоже большая?",
    "lang": "ru"
   },
   {
-   "start": 1584.18,
-   "end": 1585.94,
+   "start": 1584.76,
+   "end": 1586.28,
    "text": "Is your girl big too?",
-   "lang": "ru"
-  },
-  {
-   "start": 1585.94,
-   "end": 1586.7,
-   "text": "Thank you.",
    "lang": "en"
   },
   {
-   "start": 1589.86,
-   "end": 1592.34,
+   "start": 1590.1,
+   "end": 1592.56,
    "text": "Попробуйте коротко ответить, что нет.",
    "lang": "ru"
   },
   {
-   "start": 1594.98,
-   "end": 1596.3,
-   "text": "Нет, она не есть.",
-   "lang": "ru"
+   "start": 1595.46,
+   "end": 1596.52,
+   "text": "No she's not.",
+   "lang": "en"
   },
   {
-   "start": 1598.8,
-   "end": 1600.02,
-   "text": "Нет, она не есть.",
-   "lang": "ru"
+   "start": 1599.4,
+   "end": 1600.36,
+   "text": "No, she isn't.",
+   "lang": "en"
   },
   {
-   "start": 1603.02,
-   "end": 1608.92,
+   "start": 1603.24,
+   "end": 1608.96,
    "text": "Сейчас представьте, что вас зовут Петр Сидоров, и вы приехали в Америку из Москвы.",
    "lang": "ru"
   },
   {
-   "start": 1608.92,
-   "end": 1615.92,
+   "start": 1609.4,
+   "end": 1615.96,
    "text": "Ваша семья, жена и трое детей, два мальчика и одна девочка, тоже приехала вместе с вами в Америку.",
    "lang": "ru"
   },
   {
-   "start": 1615.94,
-   "end": 1619.88,
+   "start": 1616.38,
+   "end": 1620.08,
    "text": "Вы находитесь в Нью-Йорке, в своем гостиничном номере.",
    "lang": "ru"
   },
   {
-   "start": 1620.02,
-   "end": 1622.86,
+   "start": 1620.5,
+   "end": 1623.08,
    "text": "К вам скоро должна прийти посетительница.",
    "lang": "ru"
   },
   {
-   "start": 1623.3,
-   "end": 1624.88,
+   "start": 1623.48,
+   "end": 1624.96,
    "text": "Раздается стук в дверь.",
    "lang": "ru"
   },
   {
-   "start": 1624.96,
-   "end": 1626.12,
+   "start": 1625.38,
+   "end": 1626.34,
    "text": "Что вы скажете?",
    "lang": "ru"
   },
   {
-   "start": 1627.62,
-   "end": 1628.5,
+   "start": 1628.2,
+   "end": 1628.72,
    "text": "Come in.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1630.0,
-   "end": 1631.12,
+   "start": 1630.6,
+   "end": 1631.5,
    "text": "Come in, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1633.8,
-   "end": 1635.4,
+   "start": 1634.12,
+   "end": 1635.52,
    "text": "Входит ваша гостья.",
    "lang": "ru"
   },
   {
    "start": 1635.92,
-   "end": 1640.54,
+   "end": 1640.74,
    "text": "Поздоровавшись с вами, она представляется как Нэнси Джонс.",
    "lang": "ru"
   },
   {
-   "start": 1640.66,
-   "end": 1643.18,
+   "start": 1640.98,
+   "end": 1643.28,
    "text": "Что вы скажете, пожимая ее руку?",
    "lang": "ru"
   },
   {
-   "start": 1643.66,
-   "end": 1645.3,
+   "start": 1643.74,
+   "end": 1645.52,
    "text": "Обращайтесь к ней по имени.",
    "lang": "ru"
   },
   {
-   "start": 1649.34,
-   "end": 1651.06,
+   "start": 1649.62,
+   "end": 1651.46,
    "text": "Please to meet you, Ms. Jones.",
    "lang": "en"
   },
   {
-   "start": 1655.22,
-   "end": 1656.96,
+   "start": 1655.56,
+   "end": 1657.36,
    "text": "Please to meet you, Ms. Jones.",
    "lang": "en"
   },
   {
-   "start": 1661.32,
-   "end": 1664.24,
+   "start": 1661.44,
+   "end": 1664.46,
    "text": "Отвечайте, когда она будет обращаться к вам.",
    "lang": "ru"
   },
   {
-   "start": 1665.4,
-   "end": 1666.4,
-   "text": "Вы русский, мистер Сидоров?",
-   "lang": "ru"
-  },
-  {
-   "start": 1669.06,
-   "end": 1670.58,
-   "text": "Да, я русский.",
-   "lang": "ru"
-  },
-  {
-   "start": 1673.12,
-   "end": 1675.06,
-   "text": "И где вы живете в России?",
-   "lang": "ru"
-  },
-  {
-   "start": 1678.02,
-   "end": 1679.66,
-   "text": "Я живу в Москве.",
-   "lang": "ru"
-  },
-  {
-   "start": 1682.58,
-   "end": 1684.94,
-   "text": "Моя жена и я живем в Москве.",
-   "lang": "ru"
-  },
-  {
-   "start": 1689.46,
-   "end": 1690.66,
-   "text": "У вас есть дети?",
-   "lang": "ru"
-  },
-  {
-   "start": 1690.66,
-   "end": 1690.96,
-   "text": "children.",
+   "start": 1665.06,
+   "end": 1666.74,
+   "text": "Are you Russian, Mr. Sidorov?",
    "lang": "en"
   },
   {
-   "start": 1695.4,
-   "end": 1697.26,
-   "text": "Да, у нас три ребенка.",
-   "lang": "ru"
+   "start": 1669.72,
+   "end": 1670.8,
+   "text": "Yes, I'm Russian.",
+   "lang": "en"
   },
   {
-   "start": 1701.1,
-   "end": 1702.52,
-   "text": "Да, у нас три.",
-   "lang": "ru"
+   "start": 1673.76,
+   "end": 1675.34,
+   "text": "And where do you live in Russia?",
+   "lang": "en"
   },
   {
-   "start": 1704.48,
-   "end": 1706.08,
+   "start": 1678.66,
+   "end": 1679.8,
+   "text": "I live in Moscow.",
+   "lang": "en"
+  },
+  {
+   "start": 1683.12,
+   "end": 1685.08,
+   "text": "My wife and I live in Moscow.",
+   "lang": "en"
+  },
+  {
+   "start": 1689.96,
+   "end": 1691.14,
+   "text": "Do you have any children?",
+   "lang": "en"
+  },
+  {
+   "start": 1695.58,
+   "end": 1697.34,
+   "text": "Yes, we have three children.",
+   "lang": "en"
+  },
+  {
+   "start": 1701.76,
+   "end": 1702.6,
+   "text": "Yes we do.",
+   "lang": "en"
+  },
+  {
+   "start": 1704.92,
+   "end": 1706.4,
    "text": "Yes, we have three.",
    "lang": "en"
   },
   {
-   "start": 1709.56,
-   "end": 1711.26,
-   "text": "Сколько детей у вас?",
-   "lang": "ru"
-  },
-  {
-   "start": 1712.98,
-   "end": 1713.7,
-   "text": "Два.",
-   "lang": "ru"
-  },
-  {
-   "start": 1714.62,
-   "end": 1716.5,
-   "text": "У нас два ребенка.",
-   "lang": "ru"
-  },
-  {
-   "start": 1719.08,
-   "end": 1720.6,
-   "text": "И одна девушка?",
-   "lang": "ru"
-  },
-  {
-   "start": 1724.22,
-   "end": 1724.94,
-   "text": "Да.",
-   "lang": "ru"
-  },
-  {
-   "start": 1725.4,
-   "end": 1726.48,
-   "text": "We have one girl.",
-   "lang": "ru"
-  },
-  {
-   "start": 1726.48,
-   "end": 1726.62,
-   "text": "world.",
+   "start": 1710.14,
+   "end": 1711.7,
+   "text": "How many boys do you have?",
    "lang": "en"
   },
   {
-   "start": 1730.34,
-   "end": 1732.76,
-   "text": "Where are the children? Are they with you?",
-   "lang": "ru"
+   "start": 1713.38,
+   "end": 1713.82,
+   "text": "2.",
+   "lang": "en"
   },
   {
-   "start": 1733.3,
-   "end": 1736.32,
+   "start": 1715.34,
+   "end": 1716.68,
+   "text": "We have two boys.",
+   "lang": "en"
+  },
+  {
+   "start": 1719.8,
+   "end": 1720.8,
+   "text": "And one girl?",
+   "lang": "en"
+  },
+  {
+   "start": 1724.98,
+   "end": 1726.66,
+   "text": "We have one girl.",
+   "lang": "en"
+  },
+  {
+   "start": 1730.84,
+   "end": 1732.96,
+   "text": "Where are the children? Are they with you?",
+   "lang": "en"
+  },
+  {
+   "start": 1733.54,
+   "end": 1736.68,
    "text": "Дайте краткий утвердительный ответ на этот вопрос.",
    "lang": "ru"
   },
   {
-   "start": 1739.02,
-   "end": 1740.06,
+   "start": 1739.42,
+   "end": 1740.28,
    "text": "Yes, they are.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1742.5,
-   "end": 1745.5,
+   "start": 1743.02,
+   "end": 1745.66,
    "text": "Как она спросит, где миссис Сидорова?",
    "lang": "ru"
   },
   {
-   "start": 1749.2,
-   "end": 1750.94,
+   "start": 1749.62,
+   "end": 1751.16,
    "text": "Where is mrs. Sidorov?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1755.18,
-   "end": 1757.56,
+   "start": 1755.14,
+   "end": 1757.96,
    "text": "Приготовьтесь ответить на ее следующий вопрос.",
    "lang": "ru"
   },
   {
-   "start": 1758.26,
-   "end": 1760.78,
+   "start": 1758.56,
+   "end": 1761.04,
    "text": "Where is your wife now? With the children?",
-   "lang": "ru"
-  },
-  {
-   "start": 1764.3,
-   "end": 1766.0,
-   "text": "Yes, she's with the children.",
-   "lang": "ru"
-  },
-  {
-   "start": 1769.64,
-   "end": 1771.02,
-   "text": "She's with the children.",
-   "lang": "ru"
-  },
-  {
-   "start": 1771.02,
-   "end": 1771.22,
-   "text": "children.",
    "lang": "en"
   },
   {
-   "start": 1774.18,
-   "end": 1776.44,
-   "text": "You speak English very well, sir.",
-   "lang": "ru"
+   "start": 1764.76,
+   "end": 1766.28,
+   "text": "Yes, she's with the children.",
+   "lang": "en"
   },
   {
-   "start": 1777.2,
-   "end": 1779.72,
+   "start": 1770.02,
+   "end": 1771.32,
+   "text": "She's with the children.",
+   "lang": "en"
+  },
+  {
+   "start": 1774.76,
+   "end": 1776.64,
+   "text": "You speak English very well, sir.",
+   "lang": "en"
+  },
+  {
+   "start": 1777.24,
+   "end": 1780.1,
    "text": "Скажите, нет, не очень хорошо.",
    "lang": "ru"
   },
   {
-   "start": 1782.86,
-   "end": 1784.62,
+   "start": 1783.46,
+   "end": 1784.86,
    "text": "No, not very well.",
    "lang": "en"
   },
   {
-   "start": 1787.7,
-   "end": 1790.06,
+   "start": 1788.24,
+   "end": 1790.24,
    "text": "Not very well, but thank you.",
    "lang": "en"
   },
   {
-   "start": 1794.4,
-   "end": 1796.98,
+   "start": 1795.04,
+   "end": 1797.12,
    "text": "Урок номер 20 окончен.",
    "lang": "ru"
   }

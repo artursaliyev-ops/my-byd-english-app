@@ -4,2170 +4,2261 @@
  "duration": 1817.5,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 141,
+ "repaired": true,
  "segments": [
   {
-   "start": 0.0,
-   "end": 9.56,
-   "text": "I'd be the wild rover for many years. I'd spend all my money on whiskey and beer.",
-   "lang": "ru"
-  },
-  {
-   "start": 11.2,
-   "end": 19.06,
-   "text": "Школа разведчика spyenglish.ru и я, Игорь Серов, приветствуем вас и представляем",
-   "lang": "ru"
-  },
-  {
-   "start": 20.74,
-   "end": 27.68,
+   "start": 21.4,
+   "end": 27.94,
    "text": "26-й урок третьего уровня американского английского языка по методу доктора Пимстера.",
    "lang": "ru"
   },
   {
-   "start": 27.68,
-   "end": 29.32,
+   "start": 28.24,
+   "end": 29.76,
    "text": "Listen to this conversation.",
    "lang": "en"
   },
   {
-   "start": 30.22,
-   "end": 32.76,
+   "start": 30.54,
+   "end": 32.98,
    "text": "Well, Ann, what are your children doing now?",
    "lang": "en"
   },
   {
-   "start": 33.14,
-   "end": 35.82,
+   "start": 33.62,
+   "end": 36.16,
    "text": "My daughter has a job as a computer programmer.",
    "lang": "en"
   },
   {
-   "start": 36.02,
-   "end": 37.58,
+   "start": 36.4,
+   "end": 37.86,
    "text": "She lives in San Francisco.",
    "lang": "en"
   },
   {
-   "start": 37.78,
-   "end": 40.7,
+   "start": 38.28,
+   "end": 41.14,
    "text": "And my son is in college at Boston University.",
    "lang": "en"
   },
   {
-   "start": 41.26,
-   "end": 42.14,
+   "start": 41.48,
+   "end": 42.46,
    "text": "What's he studying?",
    "lang": "en"
   },
   {
-   "start": 42.56,
-   "end": 44.98,
+   "start": 42.88,
+   "end": 45.28,
    "text": "History. He'd like to be a history teacher.",
    "lang": "en"
   },
   {
-   "start": 45.38,
-   "end": 47.2,
+   "start": 45.64,
+   "end": 47.36,
    "text": "Really? I didn't know that.",
    "lang": "en"
   },
   {
-   "start": 47.52,
-   "end": 49.84,
+   "start": 47.72,
+   "end": 50.04,
    "text": "Oh, yes. He's always wanted to be a teacher.",
    "lang": "en"
   },
   {
-   "start": 51.04,
-   "end": 51.84,
+   "start": 51.46,
+   "end": 52.18,
    "text": "Listen again.",
    "lang": "en"
   },
   {
-   "start": 52.84,
-   "end": 55.48,
+   "start": 53.28,
+   "end": 55.72,
    "text": "Well, Ann, what are your children doing now?",
    "lang": "en"
   },
   {
-   "start": 55.48,
-   "end": 63.18,
+   "start": 56.4,
+   "end": 63.64,
    "text": "My daughter has a job as a computer programmer. She lives in San Francisco, and my son is in college at Boston University.",
    "lang": "en"
   },
   {
-   "start": 63.78,
-   "end": 64.7,
+   "start": 64.14,
+   "end": 65.1,
    "text": "What's he studying?",
    "lang": "en"
   },
   {
-   "start": 65.3,
-   "end": 67.62,
+   "start": 65.62,
+   "end": 67.94,
    "text": "History. He'd like to be a history teacher.",
    "lang": "en"
   },
   {
-   "start": 68.06,
-   "end": 69.94,
+   "start": 68.42,
+   "end": 70.12,
    "text": "Really? I didn't know that.",
    "lang": "en"
   },
   {
-   "start": 70.28,
-   "end": 72.52,
+   "start": 70.64,
+   "end": 72.94,
    "text": "Oh, yes. He's always wanted to be a teacher.",
    "lang": "en"
   },
   {
-   "start": 72.62,
-   "end": 76.64,
+   "start": 73.6,
+   "end": 79.04,
    "text": "Вы спрашиваете вашу знакомую о ее детях.",
    "lang": "ru"
   },
   {
-   "start": 76.66,
-   "end": 79.66,
-   "text": "Она говорит, моя дочь ищет работу.",
+   "start": 79.18,
+   "end": 80.12,
+   "text": "Ищет работу.",
    "lang": "ru"
   },
   {
-   "start": 83.22,
-   "end": 85.32,
+   "start": 83.98,
+   "end": 85.54,
    "text": "My daughter's looking for a job.",
    "lang": "en"
   },
   {
-   "start": 88.72,
-   "end": 90.12,
-   "text": "Аккуратно.",
-   "lang": "ru"
+   "start": 89.68,
+   "end": 90.26,
+   "text": "a job",
+   "lang": "en"
   },
   {
-   "start": 92.22,
-   "end": 94.2,
+   "start": 92.8,
+   "end": 94.4,
    "text": "My daughter's looking for a job.",
    "lang": "en"
   },
   {
-   "start": 97.06,
-   "end": 99.86,
+   "start": 98.54,
+   "end": 99.0,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 99.28,
+   "end": 100.66,
    "text": "Какую работу?",
    "lang": "ru"
   },
   {
-   "start": 102.88,
-   "end": 104.24,
+   "start": 103.44,
+   "end": 104.5,
    "text": "What kind of job?",
    "lang": "en"
   },
   {
-   "start": 107.22,
-   "end": 108.52,
+   "start": 107.7,
+   "end": 108.8,
    "text": "What kind of job?",
    "lang": "en"
   },
   {
-   "start": 111.42,
-   "end": 113.08,
+   "start": 111.94,
+   "end": 113.36,
    "text": "Do you remember how to say?",
    "lang": "en"
   },
   {
-   "start": 113.48,
-   "end": 114.98,
+   "start": 114.06,
+   "end": 115.14,
    "text": "Работа учителя.",
    "lang": "ru"
   },
   {
-   "start": 114.98,
-   "end": 119.12,
+   "start": 118.08,
+   "end": 119.28,
    "text": "A job as a teacher.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 121.92,
-   "end": 123.44,
+   "start": 122.48,
+   "end": 123.68,
    "text": "A job as a teacher",
    "lang": "en"
   },
   {
-   "start": 126.54,
-   "end": 129.42,
-   "text": "Ask. Какую работу она ищет?",
+   "start": 126.88,
+   "end": 127.32,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 127.6,
+   "end": 129.88,
+   "text": "Какую работу она ищет?",
    "lang": "ru"
   },
   {
-   "start": 133.92,
-   "end": 136.36,
+   "start": 134.62,
+   "end": 136.58,
    "text": "What kind of job is she looking for?",
+   "lang": "en"
+  },
+  {
+   "start": 141.64,
+   "end": 142.36,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 143.1,
+   "end": 145.0,
+   "text": "Она ищет работу учителя.",
    "lang": "ru"
   },
   {
-   "start": 141.0,
-   "end": 144.82,
-   "text": "She says. Она ищет работу учителя.",
-   "lang": "ru"
-  },
-  {
-   "start": 148.7,
-   "end": 150.36,
+   "start": 149.04,
+   "end": 150.9,
    "text": "She's looking for a job as a",
    "lang": "en"
   },
   {
-   "start": 150.46,
-   "end": 157.38,
-   "text": "Ask. Учителя средней школы.",
+   "start": 155.26,
+   "end": 155.72,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 156.12,
+   "end": 157.6,
+   "text": "Учителя средней школы.",
    "lang": "ru"
   },
   {
-   "start": 159.88,
-   "end": 161.26,
+   "start": 160.54,
+   "end": 161.54,
    "text": "A high school teacher?",
    "lang": "en"
   },
   {
-   "start": 168.22,
-   "end": 169.5,
+   "start": 164.56,
+   "end": 165.62,
+   "text": "A high school teacher?",
+   "lang": "en"
+  },
+  {
+   "start": 168.58,
+   "end": 169.64,
    "text": "Совершенно верно.",
    "lang": "ru"
   },
   {
-   "start": 169.5,
-   "end": 176.38,
+   "start": 171.42,
+   "end": 171.98,
+   "text": "That's right.",
+   "lang": "en"
+  },
+  {
+   "start": 173.62,
+   "end": 176.44,
    "text": "Она ищет работу учителя средней школы.",
    "lang": "ru"
   },
   {
-   "start": 180.72,
-   "end": 183.04,
+   "start": 181.06,
+   "end": 183.38,
    "text": "She's looking for a job as a high school teacher.",
    "lang": "en"
   },
   {
-   "start": 187.74,
-   "end": 190.22,
+   "start": 188.9,
+   "end": 190.52,
    "text": "Она хочет быть учителем.",
    "lang": "ru"
   },
   {
-   "start": 193.58,
-   "end": 195.14,
+   "start": 194.02,
+   "end": 195.36,
    "text": "She wants to be a teacher.",
    "lang": "en"
   },
   {
-   "start": 196.7,
-   "end": 200.22,
+   "start": 199.2,
+   "end": 200.64,
    "text": "И ей нравится история.",
    "lang": "ru"
   },
   {
-   "start": 203.44,
-   "end": 205.06,
+   "start": 204.08,
+   "end": 205.34,
    "text": "And she likes history.",
    "lang": "en"
   },
   {
-   "start": 210.2,
-   "end": 214.52,
+   "start": 208.68,
+   "end": 209.68,
+   "text": "She likes history.",
+   "lang": "en"
+  },
+  {
+   "start": 212.6,
+   "end": 214.64,
    "text": "Она всегда хотела стать учителем.",
    "lang": "ru"
   },
   {
-   "start": 218.62,
-   "end": 220.42,
+   "start": 218.94,
+   "end": 220.62,
    "text": "She's always wanted to be a teacher.",
    "lang": "en"
   },
   {
-   "start": 224.48,
-   "end": 226.0,
+   "start": 224.88,
+   "end": 226.2,
    "text": "She has always wanted.",
    "lang": "en"
   },
   {
-   "start": 229.58,
-   "end": 231.5,
+   "start": 229.86,
+   "end": 231.74,
    "text": "She's always wanted to be a teacher.",
    "lang": "en"
   },
   {
-   "start": 235.24,
-   "end": 238.66,
+   "start": 237.0,
+   "end": 239.02,
    "text": "Она хочет быть учителем истории.",
    "lang": "ru"
   },
   {
-   "start": 242.4,
-   "end": 244.58,
+   "start": 243.1,
+   "end": 244.84,
    "text": "She wants to be a history teacher.",
    "lang": "en"
   },
   {
-   "start": 248.6,
-   "end": 250.0,
+   "start": 249.24,
+   "end": 250.24,
    "text": "A history teacher.",
    "lang": "en"
   },
   {
-   "start": 251.6,
-   "end": 257.54,
+   "start": 253.2,
+   "end": 257.86,
    "text": "Она хочет быть учителем истории в средней школе. Помните о порядке слов.",
    "lang": "ru"
   },
   {
-   "start": 263.04,
-   "end": 265.76,
+   "start": 263.64,
+   "end": 266.06,
    "text": "She wants to be a high school history teacher.",
    "lang": "en"
   },
   {
-   "start": 270.96,
-   "end": 272.9,
+   "start": 271.58,
+   "end": 273.16,
    "text": "A high school history teacher.",
    "lang": "en"
   },
   {
-   "start": 275.2,
-   "end": 279.12,
+   "start": 277.62,
+   "end": 279.16,
    "text": "А ваш сын?",
    "lang": "ru"
   },
   {
-   "start": 281.9,
-   "end": 282.86,
+   "start": 282.34,
+   "end": 283.12,
    "text": "And your son?",
    "lang": "en"
   },
   {
-   "start": 286.14,
-   "end": 289.46,
+   "start": 286.24,
+   "end": 287.04,
+   "text": "She answers.",
+   "lang": "en"
+  },
+  {
+   "start": 287.6,
+   "end": 289.48,
    "text": "Он все еще учится в институте.",
    "lang": "ru"
   },
   {
-   "start": 292.86,
-   "end": 294.06,
+   "start": 293.16,
+   "end": 294.3,
    "text": "He's still in college.",
    "lang": "en"
   },
   {
-   "start": 295.22,
-   "end": 300.46,
+   "start": 297.84,
+   "end": 300.52,
    "text": "Он хочет стать программистом.",
    "lang": "ru"
   },
   {
-   "start": 305.04,
-   "end": 307.64,
+   "start": 305.74,
+   "end": 307.94,
    "text": "He wants to be a computer programmer.",
-   "lang": "ru"
-  },
-  {
-   "start": 312.52,
-   "end": 314.22,
-   "text": "A computer programmer.",
-   "lang": "ru"
-  },
-  {
-   "start": 314.22,
-   "end": 314.4,
-   "text": "BAMMER",
    "lang": "en"
   },
   {
-   "start": 317.42,
-   "end": 321.12,
+   "start": 313.22,
+   "end": 314.54,
+   "text": "A computer programmer.",
+   "lang": "en"
+  },
+  {
+   "start": 318.04,
+   "end": 321.28,
    "text": "Она хочет знать, чем сейчас занимаются ваши дети.",
    "lang": "ru"
   },
   {
-   "start": 321.32,
-   "end": 324.66,
+   "start": 321.78,
+   "end": 324.92,
    "text": "What are your children doing now?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 325.96,
-   "end": 328.02,
+   "start": 325.98,
+   "end": 328.2,
    "text": "And your children, what are they doing now?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 328.02,
-   "end": 332.88,
+   "start": 329.08,
+   "end": 333.04,
    "text": "Она спрашивает дословно, что ваши дети делают?",
    "lang": "ru"
   },
   {
-   "start": 335.26,
-   "end": 336.82,
+   "start": 335.82,
+   "end": 337.08,
    "text": "What are your children doing?",
    "lang": "en"
   },
   {
-   "start": 339.36,
-   "end": 343.28,
+   "start": 340.1,
+   "end": 343.46,
    "text": "А сейчас она хочет узнать, кем они работают.",
    "lang": "ru"
   },
   {
-   "start": 343.72,
-   "end": 345.46,
+   "start": 344.1,
+   "end": 345.7,
    "text": "How does she ask what they do?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 348.36,
-   "end": 349.16,
-   "text": "What do they do?",
-   "lang": "ru"
-  },
-  {
-   "start": 351.36,
-   "end": 352.76,
-   "text": "What do they do?",
-   "lang": "ru"
-  },
-  {
-   "start": 355.24,
-   "end": 356.26,
+   "start": 348.46,
+   "end": 349.34,
    "text": "What do they do?",
    "lang": "en"
   },
   {
-   "start": 356.94,
-   "end": 361.96,
+   "start": 352.06,
+   "end": 352.9,
+   "text": "What do they do?",
+   "lang": "en"
+  },
+  {
+   "start": 355.64,
+   "end": 356.54,
+   "text": "What do they do?",
+   "lang": "en"
+  },
+  {
+   "start": 356.98,
+   "end": 362.12,
    "text": "Используется, когда говорят о работе или о типичном времяпрепровождении.",
    "lang": "ru"
   },
   {
-   "start": 363.44,
-   "end": 371.78,
+   "start": 362.58,
+   "end": 363.5,
+   "text": "What are they doing?",
+   "lang": "en"
+  },
+  {
+   "start": 364.04,
+   "end": 372.06,
    "text": "Может относиться к действию, происходящему непосредственно в данный момент или к более длительному процессу, растянутому во времени.",
    "lang": "ru"
   },
   {
-   "start": 372.5,
-   "end": 377.72,
+   "start": 372.24,
+   "end": 378.02,
    "text": "Подразумевая длительный период времени, спросите, чем занимаются сейчас ваши дети?",
    "lang": "ru"
   },
   {
-   "start": 381.38,
-   "end": 383.6,
+   "start": 382.16,
+   "end": 383.82,
    "text": "What are your children doing now?",
-   "lang": "ru"
-  },
-  {
-   "start": 383.6,
-   "end": 383.76,
-   "text": "now.",
    "lang": "en"
   },
   {
-   "start": 387.44,
-   "end": 390.34,
-   "text": "Say, мой сын тоже в университете.",
+   "start": 388.0,
+   "end": 388.46,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 388.64,
+   "end": 390.7,
+   "text": "Мой сын тоже в университете.",
    "lang": "ru"
   },
   {
-   "start": 394.18,
-   "end": 396.34,
+   "start": 394.84,
+   "end": 396.58,
    "text": "My son's in college too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 400.5,
-   "end": 402.4,
+   "start": 401.06,
+   "end": 402.6,
    "text": "Ему нравятся компьютеры.",
    "lang": "ru"
   },
   {
-   "start": 405.12,
-   "end": 406.52,
+   "start": 405.86,
+   "end": 407.06,
    "text": "He likes computers.",
-   "lang": "ru"
-  },
-  {
-   "start": 406.52,
-   "end": 406.84,
-   "text": "computers.",
    "lang": "en"
   },
   {
-   "start": 409.78,
-   "end": 412.42,
+   "start": 410.24,
+   "end": 412.4,
    "text": "Но он не хочет быть программистом.",
    "lang": "ru"
   },
   {
-   "start": 416.66,
-   "end": 418.64,
+   "start": 417.02,
+   "end": 418.96,
    "text": "But he doesn't want to be a programmer.",
    "lang": "en"
   },
   {
-   "start": 423.12,
-   "end": 425.42,
+   "start": 423.92,
+   "end": 425.68,
    "text": "Он хочет стать инженером.",
    "lang": "ru"
   },
   {
-   "start": 429.52,
-   "end": 431.12,
+   "start": 430.0,
+   "end": 431.5,
    "text": "He wants to be an engineer",
    "lang": "en"
   },
   {
-   "start": 433.88,
-   "end": 437.52,
+   "start": 435.8,
+   "end": 437.72,
    "text": "Он всегда хотел стать инженером.",
    "lang": "ru"
   },
   {
-   "start": 442.26,
-   "end": 444.42,
+   "start": 442.62,
+   "end": 444.8,
    "text": "He's always wanted to be an engineer",
    "lang": "en"
   },
   {
-   "start": 448.72,
-   "end": 453.44,
+   "start": 449.52,
+   "end": 453.52,
    "text": "Моей дочери всего 16 лет. Слово «лет» опускается.",
    "lang": "ru"
   },
   {
-   "start": 456.86,
-   "end": 459.0,
+   "start": 457.7,
+   "end": 459.46,
    "text": "My daughter's only 16.",
    "lang": "en"
   },
   {
-   "start": 461.88,
-   "end": 464.4,
+   "start": 463.6,
+   "end": 464.86,
    "text": "Я не знаю.",
    "lang": "ru"
   },
   {
-   "start": 466.34,
-   "end": 467.4,
+   "start": 466.92,
+   "end": 467.74,
    "text": "I don't know.",
    "lang": "en"
   },
   {
-   "start": 469.8,
-   "end": 473.5,
+   "start": 470.3,
+   "end": 471.14,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 471.6,
+   "end": 473.92,
    "text": "Я не знаю, чем она хочет заниматься.",
    "lang": "ru"
   },
   {
-   "start": 477.8,
-   "end": 479.96,
+   "start": 478.26,
+   "end": 480.18,
    "text": "I don't know what she wants to do",
    "lang": "en"
   },
   {
-   "start": 483.82,
-   "end": 486.4,
+   "start": 484.66,
+   "end": 486.88,
    "text": "Ей по-настоящему нравится спорт.",
    "lang": "ru"
   },
   {
-   "start": 489.46,
-   "end": 491.22,
+   "start": 490.16,
+   "end": 491.72,
    "text": "She really likes sports.",
    "lang": "en"
   },
   {
-   "start": 493.7,
-   "end": 496.94,
+   "start": 495.14,
+   "end": 497.18,
    "text": "На выходных в свободное время.",
    "lang": "ru"
   },
   {
-   "start": 502.06,
-   "end": 504.66,
+   "start": 502.84,
+   "end": 505.0,
    "text": "On weekends in my spare time.",
    "lang": "en"
   },
   {
-   "start": 508.94,
-   "end": 512.76,
+   "start": 510.64,
+   "end": 512.84,
    "text": "Я часто играю в теннис с дочерью.",
    "lang": "ru"
   },
   {
-   "start": 517.6,
-   "end": 520.28,
+   "start": 518.34,
+   "end": 520.5,
    "text": "I often play tennis with my daughter.",
    "lang": "en"
   },
   {
-   "start": 524.2,
-   "end": 526.92,
+   "start": 525.78,
+   "end": 527.52,
    "text": "Она играет довольно хорошо.",
    "lang": "ru"
   },
   {
-   "start": 530.28,
-   "end": 532.02,
+   "start": 530.92,
+   "end": 532.34,
    "text": "She plays pretty well.",
    "lang": "en"
   },
   {
-   "start": 534.5,
-   "end": 537.24,
+   "start": 535.96,
+   "end": 537.76,
    "text": "И поблизости есть корты.",
    "lang": "ru"
   },
   {
-   "start": 542.18,
-   "end": 544.18,
-   "text": "И есть несколько коров рядом.",
-   "lang": "ru"
-  },
-  {
-   "start": 544.18,
-   "end": 544.52,
-   "text": "nearby.",
+   "start": 542.74,
+   "end": 544.74,
+   "text": "And there are some courts nearby.",
    "lang": "en"
   },
   {
-   "start": 549.28,
-   "end": 550.16,
-   "text": "Некоторые коров.",
-   "lang": "ru"
+   "start": 549.6,
+   "end": 550.54,
+   "text": "some quartz.",
+   "lang": "en"
   },
   {
-   "start": 552.86,
-   "end": 555.48,
-   "text": "Теперь спроси вашей знакомой, если она играет в теннис.",
-   "lang": "ru"
+   "start": 553.32,
+   "end": 555.68,
+   "text": "Now ask your acquaintance if she plays tennis.",
+   "lang": "en"
   },
   {
-   "start": 558.34,
-   "end": 559.74,
-   "text": "Ты играешь в теннис?",
-   "lang": "ru"
+   "start": 558.9,
+   "end": 559.98,
+   "text": "Do you play tennis?",
+   "lang": "en"
   },
   {
-   "start": 562.74,
-   "end": 565.46,
+   "start": 563.22,
+   "end": 565.62,
    "text": "Она говорит, что нет, но я играю в гольф.",
    "lang": "ru"
   },
   {
-   "start": 569.0,
-   "end": 571.26,
+   "start": 569.72,
+   "end": 571.34,
    "text": "No, but I play golf.",
+   "lang": "en"
+  },
+  {
+   "start": 575.32,
+   "end": 575.74,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 576.12,
+   "end": 577.36,
+   "text": "Мне нравится гольф.",
    "lang": "ru"
   },
   {
-   "start": 574.7,
-   "end": 577.12,
-   "text": "Say, Мне нравится гольф.",
-   "lang": "ru"
-  },
-  {
-   "start": 579.52,
-   "end": 581.02,
+   "start": 580.22,
+   "end": 581.26,
    "text": "I like golf.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 583.62,
-   "end": 586.04,
+   "start": 584.22,
+   "end": 586.3,
    "text": "Но в Мексике это слишком дорого.",
    "lang": "ru"
   },
   {
-   "start": 590.24,
-   "end": 592.58,
+   "start": 590.88,
+   "end": 592.88,
    "text": "But in Mexico it's too expensive.",
-   "lang": "ru"
-  },
-  {
-   "start": 592.58,
-   "end": 592.9,
-   "text": "Offensive.",
    "lang": "en"
   },
   {
-   "start": 597.84,
-   "end": 601.4,
+   "start": 598.4,
+   "end": 601.64,
    "text": "Another day you're talking with someone else, she asks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 601.62,
-   "end": 603.68,
+   "start": 601.88,
+   "end": 603.94,
    "text": "Что делает ваш сын этим летом?",
    "lang": "ru"
   },
   {
-   "start": 607.74,
-   "end": 609.66,
+   "start": 608.24,
+   "end": 609.94,
    "text": "What's your son doing this summer?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 613.78,
-   "end": 615.0,
+   "start": 614.4,
+   "end": 615.16,
    "text": "What is he doing?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 617.08,
-   "end": 620.1,
+   "start": 618.0,
+   "end": 620.46,
    "text": "Как бы она спросила, кем он работает?",
    "lang": "ru"
   },
   {
-   "start": 622.98,
-   "end": 623.98,
+   "start": 623.38,
+   "end": 624.2,
    "text": "What does he do?",
    "lang": "en"
   },
   {
-   "start": 627.02,
-   "end": 629.66,
+   "start": 627.16,
+   "end": 630.18,
    "text": "Представьте, что вы Хорхе Сентено.",
    "lang": "ru"
   },
   {
    "start": 630.32,
-   "end": 632.26,
+   "end": 632.4,
    "text": "Вы приехали в Бостон навстречу.",
    "lang": "ru"
   },
   {
-   "start": 632.94,
-   "end": 635.04,
-   "text": "Вы сейчас регистрируетесь в отеле.",
-   "lang": "ru"
-  },
-  {
-   "start": 635.3,
-   "end": 639.8,
+   "start": 632.96,
+   "end": 639.92,
    "text": "Поздоровайтесь с девушкой на ресепшн и скажите ей свое имя.",
    "lang": "ru"
   },
   {
-   "start": 644.86,
-   "end": 647.02,
+   "start": 645.2,
+   "end": 647.24,
    "text": "Hello, my name is Jorge Centeno.",
    "lang": "en"
   },
   {
-   "start": 650.78,
-   "end": 654.1,
+   "start": 652.14,
+   "end": 654.38,
    "text": "Я делал бронирование.",
    "lang": "ru"
   },
   {
-   "start": 658.44,
-   "end": 661.86,
+   "start": 658.7,
+   "end": 661.92,
    "text": "Я забронировал комнату.",
    "lang": "ru"
   },
   {
-   "start": 661.86,
-   "end": 664.5,
+   "start": 662.18,
+   "end": 664.34,
    "text": "Сначала скажите «комната».",
    "lang": "ru"
   },
   {
-   "start": 666.7,
-   "end": 668.5,
+   "start": 667.74,
+   "end": 669.14,
    "text": "I made reservations.",
    "lang": "en"
   },
   {
-   "start": 672.9,
-   "end": 675.62,
+   "start": 672.8,
+   "end": 673.76,
+   "text": "Here's how to say.",
+   "lang": "en"
+  },
+  {
+   "start": 673.96,
+   "end": 675.74,
    "text": "Я забронировал комнату.",
    "lang": "ru"
   },
   {
-   "start": 677.18,
-   "end": 678.22,
-   "text": "Рум.",
-   "lang": "ru"
+   "start": 675.94,
+   "end": 676.9,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 681.36,
-   "end": 681.62,
+   "start": 678.02,
+   "end": 678.5,
+   "text": "room",
+   "lang": "en"
+  },
+  {
+   "start": 681.38,
+   "end": 681.88,
    "text": "Room",
    "lang": "en"
   },
   {
-   "start": 684.12,
-   "end": 686.74,
+   "start": 684.68,
+   "end": 686.86,
    "text": "Скажите, что вы забронировали комнату.",
    "lang": "ru"
   },
   {
-   "start": 686.74,
-   "end": 693.34,
-   "text": "Я забронировал комнату.",
-   "lang": "ru"
+   "start": 687.2,
+   "end": 690.76,
+   "text": "Listen and repeat again. I reserved a room.",
+   "lang": "en"
   },
   {
-   "start": 694.34,
-   "end": 695.08,
+   "start": 694.46,
+   "end": 695.34,
    "text": "Reserved.",
    "lang": "en"
   },
   {
-   "start": 697.88,
-   "end": 699.26,
+   "start": 698.8,
+   "end": 699.72,
    "text": "I reserved.",
    "lang": "en"
   },
   {
-   "start": 702.06,
-   "end": 703.94,
+   "start": 702.96,
+   "end": 704.22,
    "text": "I reserved a room.",
    "lang": "en"
   },
   {
-   "start": 712.06,
-   "end": 713.94,
+   "start": 707.86,
+   "end": 709.48,
+   "text": "Я забронировал комнату.",
+   "lang": "ru"
+  },
+  {
+   "start": 712.96,
+   "end": 714.24,
    "text": "I reserved a room.",
    "lang": "en"
   },
   {
-   "start": 717.34,
-   "end": 720.02,
+   "start": 717.96,
+   "end": 720.32,
    "text": "Now say that you reserved a room for tonight.",
-   "lang": "ru"
-  },
-  {
-   "start": 720.02,
-   "end": 720.26,
-   "text": "night.",
    "lang": "en"
   },
   {
-   "start": 724.86,
-   "end": 727.08,
+   "start": 725.5,
+   "end": 727.36,
    "text": "I reserved a room for tonight.",
-   "lang": "ru"
-  },
-  {
-   "start": 727.08,
-   "end": 727.32,
-   "text": "night.",
    "lang": "en"
   },
   {
-   "start": 732.66,
-   "end": 734.86,
+   "start": 732.7,
+   "end": 735.02,
    "text": "Послушайте ответ девушки на ресепшн.",
    "lang": "ru"
   },
   {
-   "start": 735.4,
-   "end": 737.88,
+   "start": 735.86,
+   "end": 738.08,
    "text": "Yes, sir. A room for one night.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 738.58,
-   "end": 741.72,
+   "start": 739.1,
+   "end": 741.98,
    "text": "Yes, sir. A room for one night.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 741.72,
-   "end": 750.86,
+   "start": 742.86,
+   "end": 750.74,
    "text": "Пока она регистрирует вас, упомяните о церкви, которую вы видели. Скажите, я видел неподалеку интересную церковь.",
    "lang": "ru"
   },
   {
-   "start": 755.78,
-   "end": 758.68,
+   "start": 756.62,
+   "end": 759.1,
    "text": "I saw an interesting church nearby.",
    "lang": "en"
   },
   {
-   "start": 764.22,
-   "end": 766.06,
+   "start": 765.0,
+   "end": 766.36,
    "text": "Она прямо за углом.",
    "lang": "ru"
   },
   {
-   "start": 770.26,
-   "end": 771.9,
+   "start": 770.66,
+   "end": 772.06,
    "text": "It's just around the corner.",
    "lang": "en"
   },
   {
-   "start": 775.78,
-   "end": 780.18,
+   "start": 776.14,
+   "end": 780.48,
    "text": "Используя one, скажите, да, она интересная.",
    "lang": "ru"
   },
   {
-   "start": 784.96,
-   "end": 787.42,
+   "start": 785.54,
+   "end": 787.76,
    "text": "Yes, that one is interesting.",
-   "lang": "ru"
-  },
-  {
-   "start": 787.42,
-   "end": 792.56,
-   "text": "Thank you for listening.",
    "lang": "en"
   },
   {
-   "start": 792.68,
-   "end": 793.66,
+   "start": 793.28,
+   "end": 793.84,
    "text": "That one.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 795.62,
-   "end": 797.26,
+   "start": 796.2,
+   "end": 797.7,
    "text": "That one is interesting.",
-   "lang": "ru"
-  },
-  {
-   "start": 797.26,
-   "end": 797.6,
-   "text": "interesting.",
    "lang": "en"
   },
   {
-   "start": 800.74,
-   "end": 804.46,
-   "text": "Try to say, может быть я пойду посмотреть ее позже.",
-   "lang": "ru"
-  },
-  {
-   "start": 808.08,
-   "end": 809.9,
-   "text": "Maybe I'll go see it later.",
-   "lang": "ru"
-  },
-  {
-   "start": 809.9,
-   "end": 810.06,
-   "text": "Later.",
+   "start": 801.3,
+   "end": 802.12,
+   "text": "Try to say",
    "lang": "en"
   },
   {
-   "start": 813.5,
-   "end": 815.48,
-   "text": "Maybe I'll go see it later.",
+   "start": 802.36,
+   "end": 804.66,
+   "text": "Может быть, я пойду посмотреть ее позже.",
    "lang": "ru"
   },
   {
-   "start": 819.14,
-   "end": 820.54,
+   "start": 808.58,
+   "end": 810.1,
+   "text": "Maybe I'll go see it later.",
+   "lang": "en"
+  },
+  {
+   "start": 814.1,
+   "end": 815.66,
+   "text": "Maybe I'll go see it later.",
+   "lang": "en"
+  },
+  {
+   "start": 819.78,
+   "end": 820.76,
    "text": "Now she says,",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 820.68,
-   "end": 822.18,
+   "start": 821.16,
+   "end": 822.8,
    "text": "У вас комната 35.",
    "lang": "ru"
   },
   {
-   "start": 825.92,
-   "end": 827.54,
+   "start": 826.58,
+   "end": 828.14,
    "text": "You have room 35.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 831.6,
-   "end": 832.88,
+   "start": 832.26,
+   "end": 833.36,
    "text": "Room 35.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 835.78,
-   "end": 836.9,
+   "start": 836.4,
+   "end": 837.16,
    "text": "Try to say,",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 837.12,
-   "end": 839.58,
+   "start": 837.46,
+   "end": 839.74,
    "text": "Вы забронировали комнату на одну ночь.",
    "lang": "ru"
   },
   {
-   "start": 840.18,
-   "end": 841.0,
+   "start": 840.0,
+   "end": 841.18,
    "text": "Используйте число.",
    "lang": "ru"
   },
   {
-   "start": 845.08,
-   "end": 847.38,
-   "text": "You reserved a room for one night.",
-   "lang": "ru"
-  },
-  {
-   "start": 851.7,
-   "end": 852.72,
-   "text": "You reserved",
-   "lang": "en"
-  },
-  {
-   "start": 852.72,
-   "end": 857.74,
+   "start": 845.64,
+   "end": 847.54,
    "text": "You reserved a room for one night.",
    "lang": "en"
   },
   {
-   "start": 860.84,
-   "end": 863.94,
+   "start": 852.32,
+   "end": 853.18,
+   "text": "You've reserved.",
+   "lang": "en"
+  },
+  {
+   "start": 856.08,
+   "end": 857.92,
+   "text": "You reserved a room for one night.",
+   "lang": "en"
+  },
+  {
+   "start": 862.98,
+   "end": 864.82,
    "text": "У вас комната 35.",
    "lang": "ru"
   },
   {
-   "start": 867.62,
-   "end": 869.26,
+   "start": 868.3,
+   "end": 869.68,
    "text": "You have room 35.",
    "lang": "en"
   },
   {
-   "start": 872.24,
-   "end": 876.84,
+   "start": 873.68,
+   "end": 876.92,
    "text": "У вас есть багаж? Сначала скажите «багаж».",
    "lang": "ru"
   },
   {
-   "start": 878.82,
-   "end": 879.66,
-   "text": "Лагерь.",
-   "lang": "ru"
+   "start": 877.28,
+   "end": 878.16,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 881.98,
-   "end": 882.82,
-   "text": "Лагерь.",
-   "lang": "ru"
+   "start": 879.24,
+   "end": 879.78,
+   "text": "Luggage",
+   "lang": "en"
   },
   {
-   "start": 885.28,
-   "end": 886.12,
-   "text": "Лагерь.",
-   "lang": "ru"
+   "start": 882.1,
+   "end": 883.12,
+   "text": "La Gige.",
+   "lang": "en"
   },
   {
-   "start": 887.8,
-   "end": 889.18,
-   "text": "Какой-нибудь лагерь.",
-   "lang": "ru"
+   "start": 885.8,
+   "end": 886.34,
+   "text": "Luggage",
+   "lang": "en"
   },
   {
-   "start": 892.06,
-   "end": 893.4,
-   "text": "Попробуйте спросить.",
-   "lang": "ru"
+   "start": 888.32,
+   "end": 889.42,
+   "text": "Any luggage.",
+   "lang": "en"
   },
   {
-   "start": 893.52,
-   "end": 894.98,
+   "start": 892.7,
+   "end": 893.5,
+   "text": "Try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 894.0,
+   "end": 895.14,
    "text": "У вас есть багаж?",
    "lang": "ru"
   },
   {
-   "start": 897.24,
-   "end": 899.78,
-   "text": "У вас есть багаж?",
-   "lang": "ru"
+   "start": 898.64,
+   "end": 900.02,
+   "text": "Do you have any luggage?",
+   "lang": "en"
   },
   {
-   "start": 899.96,
-   "end": 901.42,
-   "text": "У вас есть багаж?",
-   "lang": "ru"
+   "start": 903.54,
+   "end": 904.94,
+   "text": "Do you have any luggage, sir?",
+   "lang": "en"
   },
   {
-   "start": 901.42,
-   "end": 904.78,
-   "text": "У вас есть багаж, сэр?",
-   "lang": "ru"
-  },
-  {
-   "start": 908.2,
-   "end": 911.08,
+   "start": 908.84,
+   "end": 911.36,
    "text": "Да, он в моей машине.",
    "lang": "ru"
   },
   {
-   "start": 915.76,
-   "end": 917.18,
+   "start": 915.9,
+   "end": 917.44,
    "text": "Yes, it's in my car.",
    "lang": "en"
   },
   {
-   "start": 921.3,
-   "end": 924.36,
+   "start": 921.94,
+   "end": 922.66,
+   "text": "Now ask,",
+   "lang": "en"
+  },
+  {
+   "start": 922.98,
+   "end": 924.58,
    "text": "Где я могу припарковаться?",
    "lang": "ru"
   },
   {
-   "start": 927.36,
-   "end": 928.64,
+   "start": 927.88,
+   "end": 928.94,
    "text": "Where can I park?",
    "lang": "en"
   },
   {
-   "start": 931.48,
-   "end": 933.62,
+   "start": 932.36,
+   "end": 933.78,
    "text": "В отеле есть парковка.",
    "lang": "ru"
   },
   {
-   "start": 933.72,
-   "end": 934.76,
+   "start": 934.18,
+   "end": 934.94,
    "text": "Парковка.",
    "lang": "ru"
   },
   {
-   "start": 936.84,
-   "end": 938.08,
-   "text": "паркинг гараж",
-   "lang": "ru"
+   "start": 935.34,
+   "end": 936.26,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 940.84,
-   "end": 941.62,
-   "text": "гараж",
-   "lang": "ru"
-  },
-  {
-   "start": 943.84,
-   "end": 945.42,
-   "text": "га-радж",
-   "lang": "ru"
-  },
-  {
-   "start": 948.38,
-   "end": 949.78,
-   "text": "паркинг",
-   "lang": "ru"
-  },
-  {
-   "start": 951.84,
-   "end": 952.6,
-   "text": "паркинг",
-   "lang": "ru"
-  },
-  {
-   "start": 954.84,
-   "end": 956.12,
-   "text": "паркинг гараж",
-   "lang": "ru"
-  },
-  {
-   "start": 958.36,
-   "end": 961.2,
-   "text": "Say again. Парковка.",
-   "lang": "ru"
-  },
-  {
-   "start": 963.8,
-   "end": 965.48,
+   "start": 937.12,
+   "end": 938.14,
    "text": "Parking Garage",
    "lang": "en"
   },
   {
-   "start": 967.88,
-   "end": 972.14,
+   "start": 941.08,
+   "end": 941.7,
+   "text": "Garage",
+   "lang": "en"
+  },
+  {
+   "start": 944.24,
+   "end": 945.46,
+   "text": "Gah, Raj.",
+   "lang": "en"
+  },
+  {
+   "start": 949.2,
+   "end": 949.7,
+   "text": "Parking",
+   "lang": "en"
+  },
+  {
+   "start": 952.18,
+   "end": 952.68,
+   "text": "Parking",
+   "lang": "en"
+  },
+  {
+   "start": 955.16,
+   "end": 956.2,
+   "text": "Parking Garage",
+   "lang": "en"
+  },
+  {
+   "start": 959.68,
+   "end": 961.5,
+   "text": "Скажите ещё раз: парковка.",
+   "lang": "ru"
+  },
+  {
+   "start": 964.86,
+   "end": 965.88,
+   "text": "Parking Garage",
+   "lang": "en"
+  },
+  {
+   "start": 969.16,
+   "end": 969.84,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 970.28,
+   "end": 972.48,
    "text": "Вы можете припарковать вашу машину.",
    "lang": "ru"
   },
   {
-   "start": 974.9,
-   "end": 976.26,
+   "start": 975.34,
+   "end": 976.48,
    "text": "You can park your car.",
    "lang": "en"
   },
   {
-   "start": 978.2,
-   "end": 980.8,
+   "start": 979.68,
+   "end": 980.92,
    "text": "На нашей парковке.",
    "lang": "ru"
   },
   {
-   "start": 984.06,
-   "end": 985.66,
+   "start": 984.72,
+   "end": 985.98,
    "text": "in our parking garage.",
    "lang": "en"
   },
   {
-   "start": 989.58,
-   "end": 992.74,
+   "start": 989.52,
+   "end": 990.4,
+   "text": "Try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 990.92,
+   "end": 992.88,
    "text": "Почему бы вам не принести ваш багаж?",
    "lang": "ru"
   },
   {
-   "start": 996.14,
-   "end": 997.7,
+   "start": 996.7,
+   "end": 997.98,
    "text": "Why don't you get your luggage?",
    "lang": "en"
   },
   {
-   "start": 1006.02,
-   "end": 1008.98,
+   "start": 1001.7,
+   "end": 1002.94,
+   "text": "Why don't you get your luggage?",
+   "lang": "en"
+  },
+  {
+   "start": 1006.5,
+   "end": 1009.16,
    "text": "Потом вы сможете припарковать вашу машину.",
    "lang": "ru"
   },
   {
-   "start": 1012.82,
-   "end": 1014.5,
+   "start": 1013.28,
+   "end": 1014.7,
    "text": "Then you can park your car.",
    "lang": "en"
   },
   {
-   "start": 1017.36,
-   "end": 1019.38,
+   "start": 1018.18,
+   "end": 1019.48,
    "text": "на нашей парковке.",
    "lang": "ru"
   },
   {
-   "start": 1022.32,
-   "end": 1023.86,
+   "start": 1022.96,
+   "end": 1024.2,
    "text": "in our parking garage.",
    "lang": "en"
   },
   {
-   "start": 1026.4,
-   "end": 1028.92,
+   "start": 1027.46,
+   "end": 1029.32,
    "text": "А вот ваш электронный ключ.",
    "lang": "ru"
   },
   {
-   "start": 1029.18,
-   "end": 1030.3,
+   "start": 1029.46,
+   "end": 1030.58,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1031.18,
-   "end": 1032.5,
+   "start": 1031.64,
+   "end": 1032.7,
    "text": "Here's your key card.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1035.5,
-   "end": 1036.14,
+   "start": 1035.96,
+   "end": 1036.44,
    "text": "Card.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1038.16,
-   "end": 1038.8,
-   "text": "Key.",
-   "lang": "ru"
+   "start": 1038.74,
+   "end": 1039.18,
+   "text": "K",
+   "lang": "en"
   },
   {
-   "start": 1040.82,
-   "end": 1047.98,
-   "text": "Key. Key card. Here's your key card.",
-   "lang": "ru"
+   "start": 1041.44,
+   "end": 1041.9,
+   "text": "K.",
+   "lang": "en"
   },
   {
-   "start": 1050.74,
-   "end": 1054.78,
+   "start": 1043.98,
+   "end": 1044.6,
+   "text": "Keycard",
+   "lang": "en"
+  },
+  {
+   "start": 1047.12,
+   "end": 1048.1,
+   "text": "Here's your key card.",
+   "lang": "en"
+  },
+  {
+   "start": 1050.98,
+   "end": 1055.12,
    "text": "Дословно ключ карта. Скажите, электронный ключ.",
    "lang": "ru"
   },
   {
-   "start": 1057.02,
-   "end": 1062.3,
-   "text": "Key card. Вот ваш электронный ключ.",
+   "start": 1057.72,
+   "end": 1058.36,
+   "text": "Keycard",
+   "lang": "en"
+  },
+  {
+   "start": 1060.98,
+   "end": 1062.88,
+   "text": "Вот ваш электронный ключ.",
    "lang": "ru"
   },
   {
-   "start": 1065.2,
-   "end": 1066.48,
+   "start": 1065.62,
+   "end": 1066.68,
    "text": "Here's your keycard.",
    "lang": "en"
   },
   {
-   "start": 1067.84,
-   "end": 1071.14,
+   "start": 1069.46,
+   "end": 1071.36,
    "text": "У вас 35-я комната.",
    "lang": "ru"
   },
   {
-   "start": 1074.4,
-   "end": 1075.88,
+   "start": 1074.9,
+   "end": 1076.38,
    "text": "You have room 35.",
    "lang": "en"
   },
   {
-   "start": 1079.74,
-   "end": 1082.88,
+   "start": 1080.1,
+   "end": 1080.92,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1081.3,
+   "end": 1082.96,
    "text": "Но она все еще не готова.",
    "lang": "ru"
   },
   {
-   "start": 1085.88,
-   "end": 1087.62,
+   "start": 1086.52,
+   "end": 1087.82,
    "text": "But it's not ready yet.",
    "lang": "en"
   },
   {
-   "start": 1090.94,
-   "end": 1092.42,
+   "start": 1091.46,
+   "end": 1092.62,
    "text": "It's not ready yet.",
    "lang": "en"
   },
   {
-   "start": 1095.32,
-   "end": 1098.46,
+   "start": 1095.94,
+   "end": 1098.58,
    "text": "Вы хотите спросить, когда она будет готова?",
    "lang": "ru"
   },
   {
-   "start": 1098.58,
-   "end": 1099.7,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 1098.96,
+   "end": 1099.86,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 1101.02,
-   "end": 1102.04,
-   "text": "Когда она будет готова?",
-   "lang": "ru"
-  },
-  {
-   "start": 1105.06,
-   "end": 1108.54,
-   "text": "Когда она будет готова?",
-   "lang": "ru"
-  },
-  {
-   "start": 1108.54,
-   "end": 1109.92,
+   "start": 1101.06,
+   "end": 1102.06,
    "text": "When will it be ready?",
    "lang": "en"
   },
   {
-   "start": 1113.54,
-   "end": 1114.56,
-   "text": "Спросите это снова.",
-   "lang": "ru"
-  },
-  {
-   "start": 1114.56,
-   "end": 1114.78,
-   "text": "again.",
+   "start": 1105.54,
+   "end": 1106.4,
+   "text": "Will it be?",
    "lang": "en"
   },
   {
-   "start": 1117.62,
-   "end": 1119.14,
-   "text": "Когда она будет готова?",
-   "lang": "ru"
-  },
-  {
-   "start": 1122.54,
-   "end": 1122.78,
-   "text": "See you.",
+   "start": 1109.12,
+   "end": 1110.16,
+   "text": "When will it be ready?",
    "lang": "en"
   },
   {
-   "start": 1122.86,
-   "end": 1127.74,
-   "text": "Примерно через полчаса. Употребите предлог в начале предложения.",
+   "start": 1113.88,
+   "end": 1114.9,
+   "text": "Ask this again.",
+   "lang": "en"
+  },
+  {
+   "start": 1118.22,
+   "end": 1119.28,
+   "text": "When will it be ready?",
+   "lang": "en"
+  },
+  {
+   "start": 1122.6,
+   "end": 1123.38,
+   "text": "She answers.",
+   "lang": "en"
+  },
+  {
+   "start": 1123.72,
+   "end": 1127.88,
+   "text": "Примерно через полчаса употребите предлог в начале предложения.",
    "lang": "ru"
   },
   {
-   "start": 1130.52,
-   "end": 1132.1,
+   "start": 1131.02,
+   "end": 1132.26,
    "text": "In about half an hour.",
    "lang": "en"
   },
   {
-   "start": 1135.46,
-   "end": 1136.78,
+   "start": 1135.9,
+   "end": 1136.98,
    "text": "About half an hour.",
    "lang": "en"
   },
   {
-   "start": 1139.86,
-   "end": 1140.94,
+   "start": 1140.18,
+   "end": 1141.28,
    "text": "In about.",
    "lang": "en"
   },
   {
-   "start": 1144.32,
-   "end": 1145.84,
+   "start": 1144.86,
+   "end": 1146.0,
    "text": "In about half an hour.",
    "lang": "en"
   },
   {
-   "start": 1147.24,
-   "end": 1151.04,
+   "start": 1149.38,
+   "end": 1151.12,
    "text": "Вы можете сходить за багажом.",
    "lang": "ru"
   },
   {
-   "start": 1153.92,
-   "end": 1155.44,
+   "start": 1154.48,
+   "end": 1155.78,
    "text": "You can get your luggage.",
    "lang": "en"
   },
   {
-   "start": 1162.04,
-   "end": 1165.58,
+   "start": 1159.26,
+   "end": 1160.6,
+   "text": "you can get your luggage",
+   "lang": "en"
+  },
+  {
+   "start": 1164.12,
+   "end": 1165.68,
    "text": "и припарковать свою машину",
    "lang": "ru"
   },
   {
-   "start": 1168.54,
-   "end": 1169.84,
+   "start": 1168.96,
+   "end": 1170.14,
    "text": "and park your car.",
    "lang": "en"
   },
   {
-   "start": 1171.32,
-   "end": 1174.84,
+   "start": 1173.82,
+   "end": 1174.98,
    "text": "на нашей парковке.",
    "lang": "ru"
   },
   {
-   "start": 1177.78,
-   "end": 1179.28,
+   "start": 1178.4,
+   "end": 1179.6,
    "text": "in our parking garage.",
    "lang": "en"
   },
   {
-   "start": 1181.34,
-   "end": 1185.06,
+   "start": 1183.46,
+   "end": 1185.34,
    "text": "Ваша комната будет готова",
    "lang": "ru"
   },
   {
-   "start": 1188.22,
-   "end": 1189.42,
+   "start": 1188.6,
+   "end": 1189.62,
    "text": "Your room will be ready.",
    "lang": "en"
   },
   {
-   "start": 1190.7,
-   "end": 1194.34,
+   "start": 1192.76,
+   "end": 1194.4,
    "text": "примерно через полчаса.",
    "lang": "ru"
   },
   {
-   "start": 1197.0,
-   "end": 1198.6,
+   "start": 1197.54,
+   "end": 1198.76,
    "text": "In about half an hour.",
    "lang": "en"
   },
   {
-   "start": 1204.26,
-   "end": 1207.46,
+   "start": 1201.9,
+   "end": 1203.12,
+   "text": "In about half an hour.",
+   "lang": "en"
+  },
+  {
+   "start": 1206.22,
+   "end": 1207.92,
    "text": "А вот ваш электронный ключ.",
    "lang": "ru"
   },
   {
-   "start": 1210.26,
-   "end": 1211.52,
+   "start": 1210.72,
+   "end": 1211.68,
    "text": "Here's your key card.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1214.38,
-   "end": 1215.66,
+   "start": 1214.76,
+   "end": 1215.86,
    "text": "Here's your key card.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1218.28,
-   "end": 1220.72,
+   "start": 1218.9,
+   "end": 1220.98,
    "text": "You get your luggage and park your car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1221.3,
-   "end": 1223.98,
-   "text": "Девушка на ресепшн очень рассеяна.",
-   "lang": "ru"
-  },
-  {
-   "start": 1224.08,
-   "end": 1226.56,
+   "start": 1221.62,
+   "end": 1228.86,
    "text": "Она перепутала вас с другим человеком.",
    "lang": "ru"
   },
   {
-   "start": 1226.6,
-   "end": 1230.52,
-   "text": "Она говорит, мистер Робледо, вы зарегистрировали комнату.",
+   "start": 1229.22,
+   "end": 1231.0,
+   "text": "Вы зарегистрировали комнату.",
    "lang": "ru"
   },
   {
-   "start": 1235.6,
-   "end": 1237.98,
+   "start": 1235.96,
+   "end": 1238.18,
    "text": "Mr. Robledo, you reserved a room.",
    "lang": "en"
   },
   {
-   "start": 1242.94,
-   "end": 1245.96,
+   "start": 1243.24,
+   "end": 1246.18,
    "text": "Вы зарегистрировали комнату на две ночи, не так ли?",
    "lang": "ru"
   },
   {
-   "start": 1251.84,
-   "end": 1254.58,
+   "start": 1252.3,
+   "end": 1254.68,
    "text": "You reserved a room for two nights, didn't you?",
    "lang": "en"
   },
   {
-   "start": 1260.6,
-   "end": 1264.14,
-   "text": "Мистер Роблэйдо, вы зарегистрировали комнату на два дня, не так ли?",
-   "lang": "ru"
+   "start": 1260.84,
+   "end": 1264.34,
+   "text": "Mr. Robledo, you reserved a room for two nights, didn't you?",
+   "lang": "en"
   },
   {
-   "start": 1271.86,
-   "end": 1272.34,
-   "text": "Скажите.",
-   "lang": "ru"
+   "start": 1272.02,
+   "end": 1272.46,
+   "text": "say",
+   "lang": "en"
   },
   {
-   "start": 1272.58,
-   "end": 1274.22,
+   "start": 1272.88,
+   "end": 1274.48,
    "text": "Нет, я Хорхе Сентено.",
    "lang": "ru"
   },
   {
-   "start": 1278.7,
-   "end": 1280.62,
-   "text": "Нет, я Хорхе Сентено.",
-   "lang": "ru"
-  },
-  {
-   "start": 1280.62,
-   "end": 1280.78,
-   "text": "channel.",
+   "start": 1279.06,
+   "end": 1280.88,
+   "text": "No, I'm Jorge Centeno.",
    "lang": "en"
   },
   {
-   "start": 1285.4,
-   "end": 1287.56,
-   "text": "Скажите, что вы зарегистрировали комнату на один день.",
-   "lang": "ru"
-  },
-  {
-   "start": 1287.56,
-   "end": 1287.76,
-   "text": "night.",
+   "start": 1285.66,
+   "end": 1287.88,
+   "text": "Say that you reserved a room for one night.",
    "lang": "en"
   },
   {
-   "start": 1291.8,
-   "end": 1294.6,
+   "start": 1292.94,
+   "end": 1294.78,
    "text": "I reserved a room for one night.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1299.2,
-   "end": 1301.22,
+   "start": 1299.84,
+   "end": 1301.78,
    "text": "Say that you have room 35.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1305.6,
-   "end": 1307.26,
+   "start": 1306.28,
+   "end": 1307.92,
    "text": "I have room 35.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1311.76,
-   "end": 1313.2,
+   "start": 1312.4,
+   "end": 1313.14,
    "text": "She says...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1313.2,
-   "end": 1315.94,
+   "start": 1313.46,
+   "end": 1316.08,
    "text": "Ох, прошу прощения, господин Сентена.",
    "lang": "ru"
   },
   {
-   "start": 1319.2,
-   "end": 1320.62,
+   "start": 1319.72,
+   "end": 1320.96,
    "text": "Oh, I'm sorry.",
    "lang": "en"
   },
   {
-   "start": 1324.3,
-   "end": 1325.92,
+   "start": 1324.68,
+   "end": 1326.18,
    "text": "I'm sorry, Mr. Centeno.",
    "lang": "en"
   },
   {
-   "start": 1329.9,
-   "end": 1331.88,
+   "start": 1330.14,
+   "end": 1332.0,
    "text": "Ваша комната почти готова.",
    "lang": "ru"
   },
   {
-   "start": 1335.68,
-   "end": 1337.54,
+   "start": 1336.28,
+   "end": 1337.76,
    "text": "Your room is almost ready.",
    "lang": "en"
   },
   {
-   "start": 1341.68,
-   "end": 1344.54,
+   "start": 1341.56,
+   "end": 1344.66,
    "text": "Спросите с удивлением, она все еще не готова?",
    "lang": "ru"
   },
   {
-   "start": 1348.14,
-   "end": 1349.58,
+   "start": 1348.62,
+   "end": 1349.78,
    "text": "It's not ready yet?",
    "lang": "en"
   },
   {
-   "start": 1353.1,
-   "end": 1354.58,
+   "start": 1353.68,
+   "end": 1354.88,
    "text": "It isn't ready yet?",
    "lang": "en"
   },
   {
-   "start": 1357.4,
-   "end": 1359.9,
+   "start": 1358.66,
+   "end": 1359.94,
    "text": "Когда она будет готова?",
    "lang": "ru"
   },
   {
-   "start": 1362.34,
-   "end": 1363.36,
+   "start": 1362.66,
+   "end": 1363.54,
    "text": "When will it be ready?",
    "lang": "en"
   },
   {
-   "start": 1366.22,
-   "end": 1367.24,
+   "start": 1366.54,
+   "end": 1367.46,
    "text": "When will it be ready?",
    "lang": "en"
   },
   {
-   "start": 1369.94,
-   "end": 1372.28,
-   "text": "She says, минут через пять.",
+   "start": 1370.58,
+   "end": 1371.28,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1371.48,
+   "end": 1372.68,
+   "text": "Минут через пять.",
    "lang": "ru"
   },
   {
-   "start": 1374.9,
-   "end": 1376.62,
+   "start": 1375.64,
+   "end": 1376.84,
    "text": "In about five minutes.",
    "lang": "en"
   },
   {
-   "start": 1379.22,
-   "end": 1381.76,
+   "start": 1380.12,
+   "end": 1382.1,
    "text": "У вас есть электронный ключ, да?",
    "lang": "ru"
   },
   {
-   "start": 1385.88,
-   "end": 1388.08,
+   "start": 1386.48,
+   "end": 1388.2,
    "text": "You have your keycard, don't you?",
    "lang": "en"
   },
   {
-   "start": 1392.44,
-   "end": 1395.2,
-   "text": "Да, и багаж у меня тоже с собой.",
+   "start": 1392.66,
+   "end": 1393.16,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1393.42,
+   "end": 1395.6,
+   "text": "— Да, и багаж у меня тоже с собой.",
    "lang": "ru"
   },
   {
-   "start": 1400.44,
-   "end": 1402.66,
+   "start": 1400.78,
+   "end": 1402.9,
    "text": "Yes, and I have my luggage too.",
    "lang": "en"
   },
   {
-   "start": 1408.2,
-   "end": 1411.06,
-   "text": "Ваша знакомая присутствовала на собрании.",
-   "lang": "ru"
-  },
-  {
-   "start": 1411.24,
-   "end": 1414.02,
+   "start": 1408.82,
+   "end": 1414.08,
    "text": "После собрания вы пошли в ресторан.",
    "lang": "ru"
   },
   {
-   "start": 1414.9,
-   "end": 1417.68,
+   "start": 1414.82,
+   "end": 1417.96,
    "text": "На открытом воздухе есть столики, но она говорит,",
    "lang": "ru"
   },
   {
-   "start": 1417.84,
-   "end": 1420.6,
+   "start": 1418.12,
+   "end": 1420.84,
    "text": "давайте сядем внутри, если вы не возражаете.",
    "lang": "ru"
   },
   {
-   "start": 1425.76,
-   "end": 1428.04,
+   "start": 1426.06,
+   "end": 1428.28,
    "text": "Let's sit inside, if you don't mind.",
    "lang": "en"
   },
   {
-   "start": 1432.58,
-   "end": 1434.44,
+   "start": 1433.08,
+   "end": 1433.68,
    "text": "You order, then your friends will order.",
    "lang": "en"
   },
   {
-   "start": 1434.46,
-   "end": 1437.46,
+   "start": 1433.88,
+   "end": 1435.04,
+   "text": "Then your friend says,",
+   "lang": "en"
+  },
+  {
+   "start": 1435.5,
+   "end": 1437.74,
    "text": "Я только что купила новую машину.",
    "lang": "ru"
   },
   {
-   "start": 1441.0,
-   "end": 1442.9,
+   "start": 1441.56,
+   "end": 1443.14,
    "text": "I just bought a new car.",
    "lang": "en"
   },
   {
-   "start": 1451.88,
-   "end": 1453.62,
+   "start": 1446.98,
+   "end": 1448.58,
+   "text": "I just bought a new car.",
+   "lang": "en"
+  },
+  {
+   "start": 1452.04,
+   "end": 1453.94,
    "text": "Спросите, какую именно.",
    "lang": "ru"
   },
   {
-   "start": 1456.5,
-   "end": 1457.3,
+   "start": 1456.94,
+   "end": 1457.68,
    "text": "What kind?",
    "lang": "en"
   },
   {
-   "start": 1459.92,
-   "end": 1461.62,
+   "start": 1460.4,
+   "end": 1461.9,
    "text": "What kind of car did you buy?",
    "lang": "en"
   },
   {
-   "start": 1464.96,
-   "end": 1467.6,
-   "text": "Я купил акадиллак.",
+   "start": 1465.58,
+   "end": 1466.28,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1466.56,
+   "end": 1467.88,
+   "text": "Я купила Кадиллак.",
    "lang": "ru"
   },
   {
-   "start": 1467.6,
-   "end": 1473.8,
+   "start": 1468.34,
+   "end": 1469.2,
+   "text": "A Cadillac.",
+   "lang": "en"
+  },
+  {
+   "start": 1472.72,
+   "end": 1473.98,
    "text": "I bought a Cadillac.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1476.52,
-   "end": 1477.92,
+   "start": 1477.8,
+   "end": 1478.2,
    "text": "Cat",
    "lang": "en"
   },
   {
-   "start": 1478.4,
-   "end": 1479.24,
+   "start": 1478.38,
+   "end": 1479.28,
    "text": "Cadillac.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1484.02,
-   "end": 1484.86,
+   "start": 1484.24,
+   "end": 1484.9,
    "text": "Cadillac.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1486.86,
-   "end": 1488.62,
+   "start": 1487.7,
+   "end": 1488.84,
    "text": "I bought a Cadillac.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1491.98,
-   "end": 1494.74,
+   "start": 1492.74,
+   "end": 1495.0,
    "text": "Say that you've always wanted a Cadillac.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1498.98,
-   "end": 1501.38,
+   "start": 1499.6,
+   "end": 1501.44,
    "text": "I've always wanted a Cadillac.",
+   "lang": "en"
+  },
+  {
+   "start": 1506.02,
+   "end": 1506.94,
+   "text": "I have wanted.",
+   "lang": "en"
+  },
+  {
+   "start": 1510.24,
+   "end": 1511.02,
+   "text": "I've wanted.",
+   "lang": "en"
+  },
+  {
+   "start": 1513.8,
+   "end": 1515.06,
+   "text": "I've always wanted.",
+   "lang": "en"
+  },
+  {
+   "start": 1519.1,
+   "end": 1520.96,
+   "text": "I've always wanted a Cadillac.",
+   "lang": "en"
+  },
+  {
+   "start": 1526.0,
+   "end": 1526.68,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1527.26,
+   "end": 1529.0,
+   "text": "он на парковке",
    "lang": "ru"
   },
   {
-   "start": 1505.2,
-   "end": 1520.74,
-   "text": "I have wanted. I've wanted. I've always wanted. I've always wanted a Cadillac.",
-   "lang": "ru"
-  },
-  {
-   "start": 1525.44,
-   "end": 1528.22,
-   "text": "Он на парковке.",
-   "lang": "ru"
-  },
-  {
-   "start": 1532.48,
-   "end": 1533.84,
+   "start": 1532.78,
+   "end": 1534.2,
    "text": "It's in the parking garage.",
    "lang": "en"
   },
   {
-   "start": 1535.78,
-   "end": 1539.68,
+   "start": 1538.06,
+   "end": 1539.78,
    "text": "Я могу показать его вам позже.",
    "lang": "ru"
   },
   {
-   "start": 1543.32,
-   "end": 1545.28,
+   "start": 1543.94,
+   "end": 1545.5,
    "text": "I can show it to you later.",
    "lang": "en"
   },
   {
-   "start": 1554.48,
-   "end": 1555.78,
+   "start": 1549.8,
+   "end": 1551.36,
+   "text": "I can show it to you later.",
+   "lang": "en"
+  },
+  {
+   "start": 1554.78,
+   "end": 1556.58,
    "text": "Now she asks about",
    "lang": "en"
   },
   {
-   "start": 1555.88,
-   "end": 1561.42,
+   "start": 1556.82,
+   "end": 1561.68,
    "text": "Она хочет выяснить, где он работает. Она спрашивает, чем он занимается.",
    "lang": "ru"
   },
   {
-   "start": 1564.14,
-   "end": 1565.3,
+   "start": 1564.6,
+   "end": 1565.54,
    "text": "What does he do?",
    "lang": "en"
   },
   {
-   "start": 1568.24,
-   "end": 1569.58,
+   "start": 1568.68,
+   "end": 1569.76,
    "text": "What does your son do?",
    "lang": "en"
   },
   {
-   "start": 1572.7,
-   "end": 1574.38,
+   "start": 1572.92,
+   "end": 1574.84,
    "text": "Скажите, что он ищет работу.",
    "lang": "ru"
   },
   {
-   "start": 1577.9,
-   "end": 1579.54,
+   "start": 1578.42,
+   "end": 1579.72,
    "text": "He's looking for a job.",
    "lang": "en"
   },
   {
-   "start": 1582.8,
-   "end": 1583.84,
+   "start": 1583.38,
+   "end": 1584.16,
    "text": "She asks.",
    "lang": "en"
   },
   {
-   "start": 1584.22,
-   "end": 1585.3,
+   "start": 1584.64,
+   "end": 1585.6,
    "text": "Какую работу?",
    "lang": "ru"
   },
   {
-   "start": 1588.32,
-   "end": 1589.74,
+   "start": 1588.94,
+   "end": 1589.96,
    "text": "What kind of job?",
    "lang": "en"
   },
   {
-   "start": 1592.94,
-   "end": 1593.56,
+   "start": 1593.32,
+   "end": 1593.8,
    "text": "Answer",
    "lang": "en"
   },
   {
-   "start": 1593.78,
-   "end": 1595.06,
+   "start": 1594.16,
+   "end": 1595.22,
    "text": "Работу учителя.",
    "lang": "ru"
   },
   {
-   "start": 1598.44,
-   "end": 1599.92,
+   "start": 1598.92,
+   "end": 1600.14,
    "text": "A job as a teacher.",
    "lang": "en"
   },
   {
-   "start": 1603.4,
-   "end": 1606.64,
+   "start": 1603.98,
+   "end": 1606.84,
    "text": "Он хочет стать учителем истории в средней школе.",
    "lang": "ru"
   },
   {
-   "start": 1612.4,
-   "end": 1615.18,
+   "start": 1613.04,
+   "end": 1615.42,
    "text": "He wants to be a high school history teacher.",
-   "lang": "ru"
-  },
-  {
-   "start": 1615.18,
-   "end": 1615.34,
-   "text": "future.",
    "lang": "en"
   },
   {
-   "start": 1621.06,
-   "end": 1624.28,
-   "text": "Try to say Ему всегда нравилась история.",
+   "start": 1621.64,
+   "end": 1622.46,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 1622.76,
+   "end": 1624.66,
+   "text": "Ему всегда нравилась история.",
    "lang": "ru"
   },
   {
-   "start": 1628.04,
-   "end": 1629.82,
+   "start": 1628.54,
+   "end": 1630.04,
    "text": "He's always liked history.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1632.98,
-   "end": 1634.3,
+   "start": 1634.1,
+   "end": 1634.56,
    "text": "Liked",
    "lang": "en"
   },
   {
-   "start": 1636.0,
-   "end": 1637.98,
+   "start": 1637.16,
+   "end": 1638.18,
    "text": "Always liked",
    "lang": "en"
   },
   {
-   "start": 1640.58,
-   "end": 1643.06,
+   "start": 1641.8,
+   "end": 1643.3,
    "text": "He's always liked history",
    "lang": "en"
   },
   {
-   "start": 1645.92,
-   "end": 1652.4,
+   "start": 1648.16,
+   "end": 1652.58,
    "text": "В свое свободное время он много занимается спортом.",
    "lang": "ru"
   },
   {
-   "start": 1658.54,
-   "end": 1661.86,
-   "text": "В своем spare time он играет в много спортивных игр.",
-   "lang": "ru"
+   "start": 1659.18,
+   "end": 1661.96,
+   "text": "In his spare time he plays a lot of sports.",
+   "lang": "en"
   },
   {
-   "start": 1668.08,
-   "end": 1669.3,
-   "text": "Теперь спросите.",
-   "lang": "ru"
+   "start": 1668.6,
+   "end": 1669.34,
+   "text": "Now ask,",
+   "lang": "en"
   },
   {
-   "start": 1669.34,
-   "end": 1670.38,
+   "start": 1669.84,
+   "end": 1670.62,
    "text": "А ваши дети?",
    "lang": "ru"
   },
   {
-   "start": 1673.84,
-   "end": 1675.04,
-   "text": "И ваши дети?",
-   "lang": "ru"
-  },
-  {
-   "start": 1675.04,
-   "end": 1675.26,
-   "text": "children?",
+   "start": 1674.44,
+   "end": 1675.36,
+   "text": "And your children?",
    "lang": "en"
   },
   {
-   "start": 1678.76,
-   "end": 1680.72,
+   "start": 1678.82,
+   "end": 1681.02,
    "text": "Спросите, чем они занимаются сейчас.",
    "lang": "ru"
   },
   {
-   "start": 1684.68,
-   "end": 1686.32,
+   "start": 1685.3,
+   "end": 1686.56,
    "text": "What are they doing now?",
-   "lang": "ru"
-  },
-  {
-   "start": 1686.32,
-   "end": 1686.5,
-   "text": "Ciao.",
    "lang": "en"
   },
   {
-   "start": 1690.04,
-   "end": 1691.84,
-   "text": "Что они делают сейчас?",
-   "lang": "ru"
+   "start": 1690.86,
+   "end": 1692.1,
+   "text": "What are they doing now?",
+   "lang": "en"
   },
   {
-   "start": 1695.68,
-   "end": 1696.98,
-   "text": "Она отвечает.",
-   "lang": "ru"
+   "start": 1696.4,
+   "end": 1697.22,
+   "text": "She answers.",
+   "lang": "en"
   },
   {
-   "start": 1697.18,
+   "start": 1697.72,
    "end": 1699.9,
    "text": "Моя старшая дочь – менеджер в банке.",
    "lang": "ru"
   },
   {
-   "start": 1704.72,
-   "end": 1707.38,
-   "text": "Моя старшая дочь – банк-менеджер.",
-   "lang": "ru"
+   "start": 1705.38,
+   "end": 1707.52,
+   "text": "My older daughter is a bank manager.",
+   "lang": "en"
   },
   {
-   "start": 1712.32,
-   "end": 1713.82,
-   "text": "Банк-менеджер.",
-   "lang": "ru"
+   "start": 1712.78,
+   "end": 1713.92,
+   "text": "A bank manager.",
+   "lang": "en"
   },
   {
-   "start": 1716.92,
-   "end": 1718.74,
+   "start": 1717.3,
+   "end": 1718.9,
    "text": "Младшая все еще в колледже.",
    "lang": "ru"
   },
   {
-   "start": 1722.78,
-   "end": 1724.86,
+   "start": 1723.32,
+   "end": 1725.12,
    "text": "The younger one is still in college",
    "lang": "en"
   },
   {
-   "start": 1728.0,
-   "end": 1730.96,
+   "start": 1729.42,
+   "end": 1731.12,
    "text": "Она хочет стать программистом.",
    "lang": "ru"
   },
   {
-   "start": 1735.16,
-   "end": 1737.62,
+   "start": 1735.88,
+   "end": 1737.94,
    "text": "She wants to be a computer programmer.",
-   "lang": "ru"
-  },
-  {
-   "start": 1737.62,
-   "end": 1737.8,
-   "text": "grammar.",
    "lang": "en"
   },
   {
-   "start": 1742.66,
-   "end": 1747.72,
-   "text": "Вы собираетесь уходить. Вам хочется сходить в церковь, которую вы видели раньше.",
+   "start": 1743.3,
+   "end": 1744.82,
+   "text": "Вы собираетесь уходить.",
    "lang": "ru"
   },
   {
-   "start": 1748.4,
-   "end": 1751.76,
+   "start": 1745.0,
+   "end": 1751.86,
    "text": "Скажите, неподалеку есть интересная церковь.",
    "lang": "ru"
   },
   {
-   "start": 1756.22,
-   "end": 1758.42,
+   "start": 1756.7,
+   "end": 1758.84,
    "text": "There's an interesting church nearby.",
-   "lang": "ru"
-  },
-  {
-   "start": 1758.42,
-   "end": 1758.66,
-   "text": "Goodbye.",
    "lang": "en"
   },
   {
-   "start": 1763.08,
-   "end": 1765.78,
+   "start": 1763.7,
+   "end": 1766.02,
    "text": "Мне бы хотелось пойти посмотреть ее.",
    "lang": "ru"
   },
   {
-   "start": 1768.84,
-   "end": 1770.22,
+   "start": 1769.18,
+   "end": 1770.28,
    "text": "I'd like to go see it.",
    "lang": "en"
   },
   {
-   "start": 1773.68,
-   "end": 1775.1,
+   "start": 1774.0,
+   "end": 1775.22,
    "text": "I'd like to go see it.",
    "lang": "en"
   },
   {
-   "start": 1777.18,
-   "end": 1779.72,
+   "start": 1778.42,
+   "end": 1779.86,
    "text": "Если вы не возражаете.",
    "lang": "ru"
   },
   {
-   "start": 1781.94,
-   "end": 1783.16,
+   "start": 1782.46,
+   "end": 1783.44,
    "text": "If you don't mind.",
    "lang": "en"
   },
   {
-   "start": 1786.1,
-   "end": 1791.06,
+   "start": 1786.64,
+   "end": 1794.1,
    "text": "Она согласна, но сначала она хочет взять что-то из своей комнаты.",
    "lang": "ru"
   },
   {
-   "start": 1791.1,
-   "end": 1795.6,
-   "text": "Она ищет в своей сумке и спрашивает, где мой электронный ключ?",
+   "start": 1794.52,
+   "end": 1795.9,
+   "text": "Где мой электронный ключ?",
    "lang": "ru"
   },
   {
-   "start": 1795.6,
-   "end": 1795.74,
-   "text": "Ключ.",
-   "lang": "ru"
-  },
-  {
-   "start": 1799.16,
-   "end": 1800.4,
+   "start": 1799.48,
+   "end": 1800.66,
    "text": "Where's my key card?",
    "lang": "en"
   },
   {
-   "start": 1803.9,
-   "end": 1805.08,
+   "start": 1804.22,
+   "end": 1805.4,
    "text": "Where's my key card?",
    "lang": "en"
   },
   {
-   "start": 1808.28,
-   "end": 1811.56,
+   "start": 1808.98,
+   "end": 1811.8,
    "text": "Она находит его, а потом вы уходите.",
    "lang": "ru"
   },
   {
-   "start": 1812.32,
-   "end": 1814.98,
+   "start": 1812.36,
+   "end": 1815.38,
    "text": "Это конец двадцать шестого урока.",
    "lang": "ru"
   }

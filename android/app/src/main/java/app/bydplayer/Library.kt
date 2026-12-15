@@ -14,35 +14,56 @@ enum class Level(val roman: String, val first: Int) {
 
 const val LESSONS_PER_LEVEL = 30
 
-/** One lesson mp3 found in the picked folder. [number] is the 1-90 course number. */
-data class Lesson(val level: Level, val number: Int, val fileName: String, val uri: Uri) {
+/**
+ * One lesson found in the picked folder: its Russian mp3, its Uzbek one (`.uz.mp3`), or both.
+ * [number] is the 1-90 course number.
+ */
+data class Lesson(val level: Level, val number: Int, val ruUri: Uri?, val uzUri: Uri?) {
     val title get() = "Lesson $number"
+
+    /** Uzbek when the narrator setting asks for it and the file is there, or when it is the only file. */
+    fun playsUzbek(narrator: Narrator) = playsUzbek(narrator, hasRussian = ruUri != null, hasUzbek = uzUri != null)
+
+    fun version(narrator: Narrator) = LessonVersion(number, playsUzbek(narrator))
+
+    fun uri(uzbek: Boolean): Uri = if (uzbek) uzUri!! else ruUri!!
 }
+
+/** Uzbek when the narrator setting asks for it and the file is there, or when it is the only file. */
+fun playsUzbek(narrator: Narrator, hasRussian: Boolean, hasUzbek: Boolean) =
+    hasUzbek && (narrator == Narrator.Uzbek || !hasRussian)
+
+/** A lesson file name read: its level, 1-90 course number, and whether it is the Uzbek version. */
+data class LessonFile(val level: Level, val number: Int, val uzbek: Boolean)
 
 data class LibraryScan(val lessons: List<Lesson>, val duplicates: Int) {
     fun byLevel(level: Level) = lessons.filter { it.level == level }
 }
 
-// Pimsleur_I_01.mp3 .. Pimsleur_III_30.mp3. The number in the file is 1-30 within the level.
+// Pimsleur_I_01.mp3 .. Pimsleur_III_30.mp3, and the Uzbek Pimsleur_I_01.uz.mp3 beside them.
+// The number in the file is 1-30 within the level.
 // Reading Lessons (Pimsleur_Reading_Lesson_NN.mp3) are out of scope and don't match.
-private val LESSON_FILE = Regex("""^Pimsleur_(I{1,3})_(\d{1,2})\.mp3$""", RegexOption.IGNORE_CASE)
+private val LESSON_FILE = Regex("""^Pimsleur_(I{1,3})_(\d{1,2})(\.uz)?\.mp3$""", RegexOption.IGNORE_CASE)
 
-/** Returns the level and 1-90 course number for a lesson file name, or null if it isn't one. */
-fun parseLessonFileName(name: String): Pair<Level, Int>? {
+/** Reads a lesson file name, or returns null if it isn't one. */
+fun parseLessonFileName(name: String): LessonFile? {
     val m = LESSON_FILE.matchEntire(name.trim()) ?: return null
     val level = Level.valueOf(m.groupValues[1].uppercase())
     val inLevel = m.groupValues[2].toInt()
     if (inLevel !in 1..LESSONS_PER_LEVEL) return null
-    return level to level.first + inLevel - 1
+    return LessonFile(level, level.first + inLevel - 1, uzbek = m.groupValues[3].isNotEmpty())
 }
 
 /**
  * Walks the picked SAF tree (a few levels deep, so the user can pick either the course
- * folder or one of its I/II/III subfolders) and collects the lesson mp3s, sorted 1-90.
+ * folder or one of its I/II/III subfolders) and collects the lesson mp3s, sorted 1-90. A lesson's
+ * Russian and Uzbek files make one lesson, not a duplicate.
  * Throws if the tree can't be listed (permission lost, USB stick removed).
  */
 fun scanLibrary(context: Context, tree: Uri): LibraryScan {
-    val found = sortedMapOf<Int, Lesson>()
+    val ru = mutableMapOf<Int, Uri>()
+    val uz = mutableMapOf<Int, Uri>()
+    val levels = mutableMapOf<Int, Level>()
     var duplicates = 0
     var visited = 0
     fun walk(docId: String, depth: Int) {
@@ -65,17 +86,20 @@ fun scanLibrary(context: Context, tree: Uri): LibraryScan {
                     if (depth < 4) walk(id, depth + 1)
                     continue
                 }
-                val (level, number) = parseLessonFileName(name) ?: continue
-                if (number in found) {
+                val file = parseLessonFileName(name) ?: continue
+                val found = if (file.uzbek) uz else ru
+                if (file.number in found) {
                     duplicates++
                 } else {
-                    found[number] = Lesson(level, number, name, DocumentsContract.buildDocumentUriUsingTree(tree, id))
+                    found[file.number] = DocumentsContract.buildDocumentUriUsingTree(tree, id)
+                    levels[file.number] = file.level
                 }
             }
         }
     }
     walk(DocumentsContract.getTreeDocumentId(tree), 0)
-    return LibraryScan(found.values.toList(), duplicates)
+    val lessons = levels.keys.sorted().map { n -> Lesson(levels.getValue(n), n, ru[n], uz[n]) }
+    return LibraryScan(lessons, duplicates)
 }
 
 /** Human-readable folder name for a tree URI, e.g. "Music/Pimsleur_I". */

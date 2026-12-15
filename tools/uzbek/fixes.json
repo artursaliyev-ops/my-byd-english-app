@@ -1,0 +1,606 @@
+{
+ "I_01": [
+  {
+   "start": 155.14,
+   "lang": "en",
+   "text": "Russian."
+  }
+ ],
+ "I_02": [
+  {
+   "start": 922.38,
+   "end": 922.84,
+   "lang": "ru",
+   "text": "а не"
+  },
+  {
+   "start": 923.3,
+   "text": "Sanks."
+  }
+ ],
+ "I_03": [
+  {
+   "start": 662.62,
+   "ok": true
+  }
+ ],
+ "I_10": [
+  {
+   "start": 790.26,
+   "lang": "en",
+   "text": "Th."
+  }
+ ],
+ "I_12": [
+  {
+   "start": 987.54,
+   "ok": true
+  }
+ ],
+ "I_18": [
+  {
+   "start": 14.96,
+   "end": 15.46,
+   "lang": "ru",
+   "text": "Книгу."
+  }
+ ],
+ "I_19": [
+  {
+   "start": 537.34,
+   "ok": true
+  }
+ ],
+ "I_20": [
+  {
+   "start": 814.2,
+   "ok": true
+  }
+ ],
+ "I_23": [
+  {
+   "start": 1209.2,
+   "end": 1210.0,
+   "lang": "ru",
+   "text": "Это прямо.",
+   "after": "Listen and repeat. It's straight ahead."
+  }
+ ],
+ "I_26": [
+  {
+   "start": 508.58,
+   "text": "-ing."
+  }
+ ],
+ "I_27": [
+  {
+   "start": 394.22,
+   "lang": "ru",
+   "text": "Девяносто."
+  },
+  {
+   "start": 392.8,
+   "text": "Now try to say"
+  },
+  {
+   "start": 1193.08,
+   "text": "Мы хотели бы увидеть нашу подругу"
+  },
+  {
+   "start": 1195.28,
+   "text": "Мэри."
+  }
+ ],
+ "I_28": [
+  {
+   "start": 22.92,
+   "end": 23.64,
+   "lang": "ru",
+   "text": "вместо",
+   "before": "Hello. Thanks a lot.",
+   "after": "Thank you very much."
+  },
+  {
+   "start": 290.32,
+   "lang": "en",
+   "text": "100."
+  },
+  {
+   "start": 293.58,
+   "end": 294.22,
+   "lang": "en",
+   "text": "Say,",
+   "after": "У меня ничего нет."
+  },
+  {
+   "start": 299.1,
+   "lang": "en"
+  },
+  {
+   "start": 16.6,
+   "text": "Вы услышите, как дикторы говорят друг другу «Hi» вместо"
+  },
+  {
+   "start": 1741.34,
+   "text": "Слово"
+  },
+  {
+   "start": 1742.22,
+   "lang": "en",
+   "text": "Shoot."
+  }
+ ],
+ "I_29": [
+  {
+   "start": 244.02,
+   "lang": "ru",
+   "text": "Двести."
+  },
+  {
+   "start": 242.86,
+   "text": "How do you say"
+  }
+ ],
+ "I_30": [
+  {
+   "start": 48.01,
+   "end": 48.68,
+   "text": "Слово.",
+   "after": "in English?"
+  },
+  {
+   "start": 48.88,
+   "lang": "en"
+  },
+  {
+   "start": 1643.24,
+   "text": "Американскую газету."
+  }
+ ],
+ "II_01": [
+  {
+   "start": 966.1,
+   "lang": "en"
+  }
+ ],
+ "II_06": [
+  {
+   "start": 277.7,
+   "end": 278.18,
+   "lang": "ru",
+   "text": "но",
+   "after": "much"
+  }
+ ],
+ "II_09": [
+  {
+   "start": 415.58,
+   "end": 416.14,
+   "lang": "ru",
+   "text": "а не",
+   "before": "taxis,"
+  },
+  {
+   "start": 1219.16,
+   "text": "Обратите внимание, что здесь не используется"
+  },
+  {
+   "start": 1222.28,
+   "lang": "en",
+   "text": "o'clock."
+  }
+ ],
+ "II_07": [
+  {
+   "start": 1068.92,
+   "end": 1069.54,
+   "lang": "en",
+   "text": "I go,",
+   "after": "а не"
+  }
+ ],
+ "II_17": [
+  {
+   "start": 275.48,
+   "end": 275.94,
+   "lang": "ru",
+   "text": "Или.",
+   "before": "To travel.",
+   "after": "Traveling."
+  },
+  {
+   "start": 364.88,
+   "end": 365.32,
+   "lang": "en",
+   "text": "Not.",
+   "before": "Скажите еще раз, что погода не очень хорошая."
+  },
+  {
+   "start": 848.3,
+   "ok": true
+  },
+  {
+   "start": 1681.72,
+   "ok": true
+  },
+  {
+   "start": 1728.62,
+   "ok": true
+  }
+ ],
+ "II_12": [
+  {
+   "start": 1215.84,
+   "end": 1216.44,
+   "lang": "ru",
+   "text": "Сахар?",
+   "before": "How do you say,"
+  }
+ ],
+ "II_13": [
+  {
+   "start": 403.06,
+   "end": 403.5,
+   "lang": "en",
+   "text": "Thur.",
+   "before": "Будьте внимательны к звуку"
+  },
+  {
+   "start": 988.48,
+   "text": "Потому что моя семья живет"
+  },
+  {
+   "start": 990.1,
+   "text": "там."
+  }
+ ],
+ "II_14": [
+  {
+   "start": 1488.28,
+   "lang": "ru",
+   "text": "Конечно."
+  }
+ ],
+ "II_15": [
+  {
+   "start": 91.28,
+   "lang": "ru",
+   "text": "Привет!"
+  }
+ ],
+ "II_16": [
+  {
+   "start": 1485.92,
+   "ok": true
+  },
+  {
+   "start": 1816.08,
+   "end": 1817.24,
+   "lang": "en",
+   "text": "S. H.",
+   "before": "Произнесите последнее слово так, как будто оно начинается с"
+  },
+  {
+   "start": 1816.82,
+   "ok": true
+  }
+ ],
+ "II_18": [
+  {
+   "start": 1750.98,
+   "end": 1751.78,
+   "lang": "en",
+   "text": "OU",
+   "before": "Сочетание",
+   "after": "звучит почти так же, как AW."
+  },
+  {
+   "start": 1754.06,
+   "end": 1755.16,
+   "lang": "en",
+   "text": "AW.",
+   "before": "звучит почти так же, как"
+  }
+ ],
+ "II_19": [
+  {
+   "start": 1400.9,
+   "lang": "ru",
+   "text": "Она учится в Boston University."
+  }
+ ],
+ "II_20": [
+  {
+   "start": 774.42,
+   "lang": "ru",
+   "text": "Washington State."
+  },
+  {
+   "start": 1680.44,
+   "ok": true
+  }
+ ],
+ "II_21": [
+  {
+   "start": 429.16,
+   "end": 431.08,
+   "lang": "ru",
+   "text": "вместо doctors.",
+   "before": "of a doctor"
+  },
+  {
+   "start": 171.2,
+   "text": "Наша дочь в"
+  },
+  {
+   "start": 172.61,
+   "text": "Washington State."
+  }
+ ],
+ "II_25": [
+  {
+   "start": 1430.54,
+   "lang": "ru",
+   "text": "Можете подождать несколько минут?"
+  }
+ ],
+ "II_27": [
+  {
+   "start": 1685.32,
+   "ok": true
+  }
+ ],
+ "II_29": [
+  {
+   "start": 1729.84,
+   "lang": "ru",
+   "text": "Семь."
+  }
+ ],
+ "II_30": [
+  {
+   "start": 1622.06,
+   "text": "Rinse."
+  },
+  {
+   "start": 1625.42,
+   "lang": "ru",
+   "text": "Четыре."
+  }
+ ],
+ "III_02": [
+  {
+   "start": 1307.62,
+   "end": 1308.14,
+   "lang": "en",
+   "text": "He says,",
+   "after": "Конечно."
+  }
+ ],
+ "III_03": [
+  {
+   "start": 437.0,
+   "end": 437.42,
+   "lang": "en",
+   "text": "Say,",
+   "after": "Почти."
+  }
+ ],
+ "III_04": [
+  {
+   "start": 1186.84,
+   "lang": "ru",
+   "text": "Она говорит: нет, но она его изучает."
+  }
+ ],
+ "III_05": [
+  {
+   "start": 1685.22,
+   "ok": true
+  }
+ ],
+ "III_06": [
+  {
+   "start": 842.78,
+   "lang": "en",
+   "text": "prefer."
+  }
+ ],
+ "III_07": [
+  {
+   "start": 794.08,
+   "end": 794.72,
+   "lang": "ru",
+   "text": "Стол.",
+   "before": "Say,"
+  },
+  {
+   "start": 988.72,
+   "end": 989.08,
+   "lang": "ru",
+   "text": "Под.",
+   "before": "Say,"
+  },
+  {
+   "start": 1099.7,
+   "lang": "ru",
+   "text": "Под."
+  }
+ ],
+ "III_09": [
+  {
+   "start": 418.92,
+   "lang": "ru",
+   "text": "Отель."
+  },
+  {
+   "start": 736.58,
+   "lang": "en",
+   "text": "Aquí está."
+  },
+  {
+   "start": 937.42,
+   "lang": "ru",
+   "text": "Спросите: правда?"
+  }
+ ],
+ "III_10": [
+  {
+   "start": 1474.04,
+   "end": 1474.52,
+   "lang": "en",
+   "text": "Ask.",
+   "after": "Где вы паркуете свою машину?"
+  }
+ ],
+ "III_11": [
+  {
+   "start": 452.96,
+   "lang": "en",
+   "text": "Do you know?"
+  },
+  {
+   "start": 475.84,
+   "lang": "en",
+   "text": "I think so."
+  },
+  {
+   "start": 1188.32,
+   "end": 1188.74,
+   "lang": "en",
+   "text": "Ask.",
+   "after": "Как долго открыт музей?"
+  }
+ ],
+ "III_12": [
+  {
+   "start": 1350.78,
+   "lang": "ru",
+   "text": "В Central Park."
+  }
+ ],
+ "III_13": [
+  {
+   "start": 1242.0,
+   "lang": "ru",
+   "text": "Три."
+  }
+ ],
+ "III_15": [
+  {
+   "start": 537.6,
+   "end": 538.04,
+   "lang": "en",
+   "text": "Ask.",
+   "after": "Какой код Бостона?"
+  }
+ ],
+ "III_17": [
+  {
+   "start": 607.74,
+   "lang": "ru",
+   "text": "Спросите: какого клиента?"
+  },
+  {
+   "start": 1632.98,
+   "lang": "ru",
+   "text": "Спросите: она наша новая клиентка, не так ли?"
+  }
+ ],
+ "III_18": [
+  {
+   "start": 326.22,
+   "lang": "ru",
+   "text": "Она говорит: меня там не будет."
+  },
+  {
+   "start": 1459.86,
+   "lang": "ru",
+   "text": "Скажите: Линды там не будет."
+  }
+ ],
+ "III_19": [
+  {
+   "start": 164.2,
+   "lang": "ru",
+   "text": "Спросите: что она изучала?"
+  },
+  {
+   "start": 1481.76,
+   "end": 1482.64,
+   "lang": "ru",
+   "text": "По-моему.",
+   "before": "Say,"
+  }
+ ],
+ "III_25": [
+  {
+   "start": 995.84,
+   "end": 996.84,
+   "lang": "ru",
+   "text": "История.",
+   "before": "Say,"
+  },
+  {
+   "start": 1587.0,
+   "ok": true
+  }
+ ],
+ "III_21": [
+  {
+   "start": 1782.06,
+   "lang": "ru",
+   "text": "Скажите: несколько лет назад."
+  }
+ ],
+ "III_26": [
+  {
+   "start": 959.68,
+   "lang": "ru",
+   "text": "Скажите ещё раз: парковка."
+  }
+ ],
+ "III_27": [
+  {
+   "start": 168.52,
+   "lang": "ru",
+   "text": "В Holiday Inn."
+  },
+  {
+   "start": 201.52,
+   "lang": "ru",
+   "text": "В Holiday Inn."
+  },
+  {
+   "start": 293.42,
+   "lang": "ru",
+   "text": "В Holiday Inn."
+  },
+  {
+   "start": 390.48,
+   "end": 391.84,
+   "lang": "en",
+   "text": "Do you remember how to say?",
+   "after": "Нести."
+  }
+ ],
+ "III_30": [
+  {
+   "start": 359.94,
+   "end": 360.56,
+   "lang": "en",
+   "text": "good luck?",
+   "before": "Что значит"
+  },
+  {
+   "start": 550.52,
+   "lang": "ru",
+   "text": "Она говорит: да, есть один прямо за углом."
+  },
+  {
+   "start": 1767.48,
+   "lang": "ru",
+   "text": "Курс окончен."
+  }
+ ]
+}

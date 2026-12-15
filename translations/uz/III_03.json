@@ -1,0 +1,811 @@
+{
+ "id": "III_03",
+ "cut_start": 0.0,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 3.22,
+   "end": 9.66,
+   "ru": "Третий урок третьего уровня американского английского языка по методу доктора Пимслера.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili, uchinchi bosqich. Uchinchi dars."
+  },
+  {
+   "start": 64.94,
+   "end": 68.82,
+   "ru": "Представьте, что вы в Соединенных Штатах.",
+   "uz": "Tasavvur qiling, siz Qoʻshma Shtatlardasiz."
+  },
+  {
+   "start": 69.52,
+   "end": 71.24,
+   "ru": "Он приглашает вас к себе домой.",
+   "uz": "U kishi sizni uyiga taklif qiladi."
+  },
+  {
+   "start": 71.7,
+   "end": 72.4,
+   "ru": "Как он скажет?",
+   "uz": "U kishi qanday aytadi?"
+  },
+  {
+   "start": 72.92,
+   "end": 74.06,
+   "ru": "Приходите на ужин.",
+   "uz": "Kechki ovqatga keling."
+  },
+  {
+   "start": 79.08,
+   "end": 81.82,
+   "ru": "Вы приезжаете, но немного опаздываете.",
+   "uz": "Siz kelasiz, lekin biroz kechikasiz."
+  },
+  {
+   "start": 82.16,
+   "end": 83.16,
+   "ru": "Как вы извинитесь?",
+   "uz": "Qanday uzr soʻraysiz?"
+  },
+  {
+   "start": 91.0,
+   "end": 92.72,
+   "ru": "Он говорит в неформальной форме.",
+   "uz": "U kishi norasmiy tarzda aytadi."
+  },
+  {
+   "start": 93.04,
+   "end": 93.8,
+   "ru": "Все в порядке.",
+   "uz": "Hammasi joyida."
+  },
+  {
+   "start": 102.04,
+   "end": 105.38,
+   "ru": "Чуть позже он поднимает свой бокал вина и говорит.",
+   "uz": "Biroz keyin u kishi vino qadahini koʻtarib aytadi:"
+  },
+  {
+   "start": 105.98,
+   "end": 106.7,
+   "ru": "Ваше здоровье.",
+   "uz": "Salomatligingiz uchun!"
+  },
+  {
+   "start": 118.22,
+   "end": 119.04,
+   "ru": "Знакомый.",
+   "uz": "Tanish."
+  },
+  {
+   "start": 120.96,
+   "end": 123.98,
+   "ru": "Некоторое время назад вы побывали в Вашингтоне.",
+   "uz": "Biroz oldin siz Vashingtonda boʻlgandingiz."
+  },
+  {
+   "start": 124.32,
+   "end": 127.08,
+   "ru": "Вы говорите, вот несколько фотографий.",
+   "uz": "Siz aytasiz: mana bir nechta surat."
+  },
+  {
+   "start": 145.64,
+   "end": 147.7,
+   "ru": "Вот несколько фотографий Вашингтона.",
+   "uz": "Mana Vashingtonning bir nechta surati."
+  },
+  {
+   "start": 158.76,
+   "end": 161.04,
+   "ru": "Мне бы хотелось показать вам фотографии.",
+   "uz": "Men sizga suratlarni koʻrsatishni xohlardim."
+  },
+  {
+   "start": 175.86,
+   "end": 179.68,
+   "ru": "А так будет, мне бы хотелось показать их вам.",
+   "uz": "Mana bunday boʻladi: men ularni sizga koʻrsatishni xohlardim."
+  },
+  {
+   "start": 203.42,
+   "end": 205.38,
+   "ru": "Мне бы хотелось показать их вам.",
+   "uz": "Men ularni sizga koʻrsatishni xohlardim."
+  },
+  {
+   "start": 216.06,
+   "end": 217.68,
+   "ru": "Вы были там в январе, да?",
+   "uz": "Siz u yerga yanvarda borgansiz, shunday emasmi?"
+  },
+  {
+   "start": 230.14,
+   "end": 231.66,
+   "ru": "Ответьте кратко, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 239.14,
+   "end": 240.18,
+   "ru": "Какая была погода?",
+   "uz": "Ob-havo qanday edi?"
+  },
+  {
+   "start": 254.16,
+   "end": 255.92,
+   "ru": "Не очень приятно",
+   "uz": "Unchalik yoqimli emas."
+  },
+  {
+   "start": 263.04,
+   "end": 264.3,
+   "ru": "Немного шел снег",
+   "uz": "Ozgina qor yogʻdi."
+  },
+  {
+   "start": 275.38,
+   "end": 276.68,
+   "ru": "И было много дождей.",
+   "uz": "Va yomgʻir koʻp yogʻdi."
+  },
+  {
+   "start": 289.38,
+   "end": 290.36,
+   "ru": "В Вашингтоне.",
+   "uz": "Vashingtonda."
+  },
+  {
+   "start": 298.12,
+   "end": 302.0,
+   "ru": "никогда не бывает много снега. Буквально, очень много.",
+   "uz": "hech qachon koʻp qor yogʻmaydi. Soʻzma-soʻz: juda koʻp."
+  },
+  {
+   "start": 318.56,
+   "end": 319.74,
+   "ru": "Вот фотографии.",
+   "uz": "Mana suratlar."
+  },
+  {
+   "start": 326.98,
+   "end": 328.68,
+   "ru": "Мне бы хотелось показать их вам.",
+   "uz": "Men ularni sizga koʻrsatishni xohlardim."
+  },
+  {
+   "start": 342.8,
+   "end": 345.94,
+   "ru": "Пока вы показываете фотографии, вы его спрашиваете.",
+   "uz": "Suratlarni koʻrsatar ekansiz, undan soʻraysiz:"
+  },
+  {
+   "start": 346.3,
+   "end": 347.46,
+   "ru": "Какая там погода?",
+   "uz": "U yerda ob-havo qanday?"
+  },
+  {
+   "start": 355.5,
+   "end": 355.98,
+   "ru": "Летом.",
+   "uz": "Yozda."
+  },
+  {
+   "start": 369.2,
+   "end": 370.64,
+   "ru": "довольно таки жарко",
+   "uz": "ancha issiq."
+  },
+  {
+   "start": 383.46,
+   "end": 385.26,
+   "ru": "Во Флориде очень жарко летом.",
+   "uz": "Floridada yozda juda issiq."
+  },
+  {
+   "start": 396.46,
+   "end": 398.5,
+   "ru": "И никогда не бывает очень холодно.",
+   "uz": "Va hech qachon juda sovuq boʻlmaydi."
+  },
+  {
+   "start": 413.24,
+   "end": 414.26,
+   "ru": "Почти никогда.",
+   "uz": "Deyarli hech qachon."
+  },
+  {
+   "start": 437.64,
+   "end": 438.24,
+   "ru": "Почти.",
+   "uz": "Deyarli."
+  },
+  {
+   "start": 445.39,
+   "end": 447.42,
+   "ru": "почти никогда не бывает снега.",
+   "uz": "deyarli hech qachon qor yogʻmaydi."
+  },
+  {
+   "start": 463.28,
+   "end": 464.7,
+   "ru": "А летом очень жарко.",
+   "uz": "Yozda esa juda issiq."
+  },
+  {
+   "start": 476.42,
+   "end": 480.92,
+   "ru": "Сейчас вы хотите сказать, что собираетесь в Мехико в следующем месяце.",
+   "uz": "Endi siz kelasi oyda Mexikoga bormoqchi ekaningizni aytmoqchisiz."
+  },
+  {
+   "start": 481.94,
+   "end": 482.64,
+   "ru": "Так будет месяц.",
+   "uz": "«Oy» mana bunday boʻladi."
+  },
+  {
+   "start": 482.98,
+   "end": 483.75,
+   "ru": "месяц.",
+   "uz": "oy."
+  },
+  {
+   "start": 495.96,
+   "end": 497.56,
+   "ru": "в следующем месяце.",
+   "uz": "kelasi oyda."
+  },
+  {
+   "start": 497.76,
+   "end": 498.32,
+   "ru": "Дословно.",
+   "uz": "Soʻzma-soʻz:"
+  },
+  {
+   "start": 498.6,
+   "end": 500.1,
+   "ru": "Следующий месяц.",
+   "uz": "Kelasi oy."
+  },
+  {
+   "start": 512.54,
+   "end": 515.5,
+   "ru": "Я собираюсь в Мехико в следующем месяце.",
+   "uz": "Men kelasi oyda Mexikoga bormoqchiman."
+  },
+  {
+   "start": 555.54,
+   "end": 557.04,
+   "ru": "Я могу вам их показать.",
+   "uz": "Men ularni sizga koʻrsata olaman."
+  },
+  {
+   "start": 557.3,
+   "end": 559.64,
+   "ru": "Или я могу показать их вам.",
+   "uz": "Yoki: men ularni sizga koʻrsata olaman."
+  },
+  {
+   "start": 572.64,
+   "end": 573.66,
+   "ru": "Если хотите.",
+   "uz": "Agar xohlasangiz."
+  },
+  {
+   "start": 585.12,
+   "end": 588.42,
+   "ru": "Хотя «хотеть» переводится как «want»,",
+   "uz": "«Xohlamoq» soʻzi want boʻlsa ham,"
+  },
+  {
+   "start": 588.6,
+   "end": 591.4,
+   "ru": "В английском языке сокращенная форма будет",
+   "uz": "ingliz tilida qisqa shakl mana bunday boʻladi:"
+  },
+  {
+   "start": 591.64,
+   "end": 595.68,
+   "ru": "Скажите еще раз, я могу показать их вам.",
+   "uz": "Yana bir marta ayting: men ularni sizga koʻrsata olaman."
+  },
+  {
+   "start": 603.72,
+   "end": 604.7,
+   "ru": "Если вы хотите.",
+   "uz": "Agar xohlasangiz."
+  },
+  {
+   "start": 615.06,
+   "end": 617.64,
+   "ru": "На одной из фотографий изображена девушка.",
+   "uz": "Suratlardan birida bir qiz bor."
+  },
+  {
+   "start": 617.94,
+   "end": 621.08,
+   "ru": "Это моя дочь.",
+   "uz": "Bu mening qizim."
+  },
+  {
+   "start": 627.7,
+   "end": 629.0,
+   "ru": "Она изучает английский.",
+   "uz": "U ingliz tilini oʻrganyapti."
+  },
+  {
+   "start": 645.78,
+   "end": 647.1,
+   "ru": "В следующем месяце",
+   "uz": "Kelasi oyda"
+  },
+  {
+   "start": 656.02,
+   "end": 658.04,
+   "ru": "Она поедет в Соединенные Штаты.",
+   "uz": "U Qoʻshma Shtatlarga kelyapti."
+  },
+  {
+   "start": 670.58,
+   "end": 671.84,
+   "ru": "Уже почти полдень.",
+   "uz": "Deyarli tush payti boʻldi."
+  },
+  {
+   "start": 684.5,
+   "end": 685.76,
+   "ru": "Где вы хотите пообедать?",
+   "uz": "Qayerda tushlik qilishni xohlaysiz?"
+  },
+  {
+   "start": 700.0,
+   "end": 704.68,
+   "ru": "Предложите, почему бы нам не пообедать в Роза Мексикану?",
+   "uz": "Taklif qiling: nega Roza Meksikanoda ovqatlanmaymiz?"
+  },
+  {
+   "start": 718.7,
+   "end": 721.16,
+   "ru": "Хорошо, мы можем поехать туда.",
+   "uz": "Yaxshi, u yerga bora olamiz."
+  },
+  {
+   "start": 735.16,
+   "end": 736.22,
+   "ru": "Если вы хотите.",
+   "uz": "Agar xohlasangiz."
+  },
+  {
+   "start": 751.64,
+   "end": 754.06,
+   "ru": "И где находится Роза Мексикано?",
+   "uz": "Roza Meksikano qayerda?"
+  },
+  {
+   "start": 789.9,
+   "end": 790.92,
+   "ru": "Ну я не знаю.",
+   "uz": "Lekin men bilmayman."
+  },
+  {
+   "start": 812.12,
+   "end": 814.24,
+   "ru": "Я могу показать вам.",
+   "uz": "Men uni sizga koʻrsata olaman."
+  },
+  {
+   "start": 826.96,
+   "end": 827.62,
+   "ru": "На карте.",
+   "uz": "Xaritada."
+  },
+  {
+   "start": 839.58,
+   "end": 841.5,
+   "ru": "Мы можем поехать туда на автобусе.",
+   "uz": "U yerga avtobusda bora olamiz."
+  },
+  {
+   "start": 851.68,
+   "end": 856.3,
+   "ru": "Сейчас вы в ресторане. Что вы можете сказать, поднимая свой бокал?",
+   "uz": "Endi siz restorandasiz. Qadahingizni koʻtarib nima deyishingiz mumkin?"
+  },
+  {
+   "start": 863.98,
+   "end": 872.52,
+   "ru": "Теперь представьте, что вы пришли на встречу к коллеге, но немного опоздали. Выразите свое сожаление. «Извините, я опоздала».",
+   "uz": "Endi tasavvur qiling, siz hamkasbingiz bilan uchrashuvga keldingiz, lekin biroz kechikdingiz. Afsusingizni bildiring: «Uzr, men kechikdim»."
+  },
+  {
+   "start": 880.8,
+   "end": 881.94,
+   "ru": "Вы приехали на такси?",
+   "uz": "Taksida keldingizmi?"
+  },
+  {
+   "start": 890.1,
+   "end": 892.54,
+   "ru": "Нет, я приехала на автобусе.",
+   "uz": "Yoʻq, men avtobusda keldim."
+  },
+  {
+   "start": 901.46,
+   "end": 902.76,
+   "ru": "А автобус опоздал.",
+   "uz": "Avtobus esa kechikdi."
+  },
+  {
+   "start": 914.74,
+   "end": 918.08,
+   "ru": "Немного позже вы разговариваете со своим знакомым.",
+   "uz": "Biroz keyin siz bir tanishingiz bilan gaplashyapsiz."
+  },
+  {
+   "start": 918.36,
+   "end": 921.94,
+   "ru": "Скажите, у меня есть несколько фотографий моей семьи.",
+   "uz": "Ayting: menda oilamning bir nechta surati bor."
+  },
+  {
+   "start": 932.14,
+   "end": 933.42,
+   "ru": "Я могу показать их вам.",
+   "uz": "Men ularni sizga koʻrsata olaman."
+  },
+  {
+   "start": 941.64,
+   "end": 942.42,
+   "ru": "Если вы хотите.",
+   "uz": "Agar xohlasangiz."
+  },
+  {
+   "start": 951.92,
+   "end": 953.92,
+   "ru": "— Да, пожалуйста, покажите их мне.",
+   "uz": "Ha, iltimos, ularni menga koʻrsating."
+  },
+  {
+   "start": 979.18,
+   "end": 980.2,
+   "ru": "Вот фотографии.",
+   "uz": "Mana suratlar."
+  },
+  {
+   "start": 987.26,
+   "end": 991.6,
+   "ru": "Показывая на одну из фотографий, вы говорите «Это моя дочь Анна».",
+   "uz": "Suratlardan birini koʻrsatib, aytasiz: «Bu mening qizim Anna»."
+  },
+  {
+   "start": 999.68,
+   "end": 1001.24,
+   "ru": "Она изучает английский.",
+   "uz": "U ingliz tilini oʻrganyapti."
+  },
+  {
+   "start": 1016.22,
+   "end": 1017.52,
+   "ru": "Сколько ей сейчас лет?",
+   "uz": "U hozir necha yoshda?"
+  },
+  {
+   "start": 1026.18,
+   "end": 1027.44,
+   "ru": "Ей почти двадцать.",
+   "uz": "U deyarli yigirma yoshda."
+  },
+  {
+   "start": 1035.26,
+   "end": 1038.68,
+   "ru": "Спросите с удивлением, у вас есть 20-летняя дочь?",
+   "uz": "Hayron boʻlib soʻrang: sizning yigirma yoshli qizingiz bormi?"
+  },
+  {
+   "start": 1048.5,
+   "end": 1051.0,
+   "ru": "Да, а в следующем месяце?",
+   "uz": "Ha, kelasi oyda esa?"
+  },
+  {
+   "start": 1062.66,
+   "end": 1064.04,
+   "ru": "Она приезжает в Нью-Йорк.",
+   "uz": "U Nyu-Yorkka kelyapti."
+  },
+  {
+   "start": 1072.26,
+   "end": 1074.34,
+   "ru": "Ваш знакомый знает, что вы из Мехико.",
+   "uz": "Tanishingiz sizning Mexikodan ekaningizni biladi."
+  },
+  {
+   "start": 1074.76,
+   "end": 1078.12,
+   "ru": "В связи с этим он спрашивает, вы выросли в Мехико?",
+   "uz": "Shu sababli u soʻraydi: Mexikoda katta boʻlganmisiz?"
+  },
+  {
+   "start": 1078.58,
+   "end": 1079.58,
+   "ru": "Вы выросли.",
+   "uz": "Siz katta boʻlgansiz."
+  },
+  {
+   "start": 1103.32,
+   "end": 1104.34,
+   "ru": "вы выросли",
+   "uz": "katta boʻlganmisiz?"
+  },
+  {
+   "start": 1112.08,
+   "end": 1114.2,
+   "ru": "Вы выросли в Мехико?",
+   "uz": "Mexikoda katta boʻlganmisiz?"
+  },
+  {
+   "start": 1124.38,
+   "end": 1129.5,
+   "ru": "В Соединенных Штатах считается вполне нормальным спросить у кого-нибудь, где он вырос.",
+   "uz": "Qoʻshma Shtatlarda kimdandir qayerda katta boʻlganini soʻrash odatiy hisoblanadi."
+  },
+  {
+   "start": 1129.9,
+   "end": 1134.86,
+   "ru": "Американцы чаще меняют место жительства, чем, например, мексиканцы или русские.",
+   "uz": "Amerikaliklar yashash joyini, masalan, meksikaliklar yoki ruslarga qaraganda koʻproq oʻzgartiradi."
+  },
+  {
+   "start": 1135.36,
+   "end": 1138.22,
+   "ru": "Как он спросит вас, выросли ли вы в Мехико?",
+   "uz": "U sizdan Mexikoda katta boʻlganingizni qanday soʻraydi?"
+  },
+  {
+   "start": 1149.38,
+   "end": 1150.86,
+   "ru": "Ответьте кратко, что нет",
+   "uz": "Qisqa qilib «yoʻq» deb javob bering."
+  },
+  {
+   "start": 1157.92,
+   "end": 1158.92,
+   "ru": "Я выросла",
+   "uz": "Men katta boʻlganman."
+  },
+  {
+   "start": 1175.9,
+   "end": 1177.3,
+   "ru": "я выросла в Пуэбло.",
+   "uz": "Men Pueblada katta boʻlganman."
+  },
+  {
+   "start": 1185.38,
+   "end": 1186.64,
+   "ru": "А вы?",
+   "uz": "Siz-chi?"
+  },
+  {
+   "start": 1192.58,
+   "end": 1193.54,
+   "ru": "Где вы выросли?",
+   "uz": "Siz qayerda katta boʻlgansiz?"
+  },
+  {
+   "start": 1206.6,
+   "end": 1208.0,
+   "ru": "Я вырос в Сан-Франциско.",
+   "uz": "Men San-Fransiskoda katta boʻlganman."
+  },
+  {
+   "start": 1224.18,
+   "end": 1225.76,
+   "ru": "Но сейчас я живу во Флориде.",
+   "uz": "Lekin hozir Floridada yashayman."
+  },
+  {
+   "start": 1254.84,
+   "end": 1255.94,
+   "ru": "Почти никогда.",
+   "uz": "Deyarli hech qachon."
+  },
+  {
+   "start": 1267.1,
+   "end": 1269.22,
+   "ru": "Но в прошлом году немного шел снег.",
+   "uz": "Lekin oʻtgan yili ozgina qor yogʻdi."
+  },
+  {
+   "start": 1284.36,
+   "end": 1285.54,
+   "ru": "И было много дождей.",
+   "uz": "Va yomgʻir koʻp yogʻdi."
+  },
+  {
+   "start": 1293.7,
+   "end": 1294.98,
+   "ru": "Летом очень жарко.",
+   "uz": "Yozda juda issiq."
+  },
+  {
+   "start": 1305.06,
+   "end": 1306.4,
+   "ru": "Мне не нравится Флорида.",
+   "uz": "Menga Florida yoqmaydi."
+  },
+  {
+   "start": 1315.3,
+   "end": 1315.8,
+   "ru": "Летом.",
+   "uz": "Yozda."
+  },
+  {
+   "start": 1321.58,
+   "end": 1323.78,
+   "ru": "В прошлом году в Мехико.",
+   "uz": "Oʻtgan yili Mexikoda"
+  },
+  {
+   "start": 1333.8,
+   "end": 1335.08,
+   "ru": "Тоже было много дождей.",
+   "uz": "ham yomgʻir koʻp yogʻdi."
+  },
+  {
+   "start": 1343.8,
+   "end": 1346.74,
+   "ru": "Сейчас вы хотите сказать, что ваш муж – учитель.",
+   "uz": "Endi siz eringiz oʻqituvchi ekanini aytmoqchisiz."
+  },
+  {
+   "start": 1374.74,
+   "end": 1378.06,
+   "ru": "Обычно teacher относится к учителю в школе.",
+   "uz": "Odatda teacher maktabdagi oʻqituvchini bildiradi."
+  },
+  {
+   "start": 1378.5,
+   "end": 1380.64,
+   "ru": "Скажите, мой муж учитель.",
+   "uz": "Ayting: erim oʻqituvchi."
+  },
+  {
+   "start": 1388.86,
+   "end": 1389.82,
+   "ru": "Он мексиканец.",
+   "uz": "U meksikalik."
+  },
+  {
+   "start": 1396.24,
+   "end": 1397.14,
+   "ru": "Но он вырос.",
+   "uz": "Lekin u katta boʻlgan."
+  },
+  {
+   "start": 1407.64,
+   "end": 1409.62,
+   "ru": "Он вырос в Соединенных Штатах.",
+   "uz": "U Qoʻshma Shtatlarda katta boʻlgan."
+  },
+  {
+   "start": 1420.18,
+   "end": 1423.8,
+   "ru": "Скажите с вопросительной интонацией, ваш муж учитель?",
+   "uz": "Savol ohangida ayting: eringiz oʻqituvchimi?"
+  },
+  {
+   "start": 1432.08,
+   "end": 1433.54,
+   "ru": "Ответьте кратко, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 1453.88,
+   "end": 1456.84,
+   "ru": "Я могу показать ее вам, если вы хотите.",
+   "uz": "Agar xohlasangiz, uni sizga koʻrsata olaman."
+  },
+  {
+   "start": 1468.1,
+   "end": 1468.68,
+   "ru": "Он говорит,",
+   "uz": "U kishi aytadi:"
+  },
+  {
+   "start": 1468.92,
+   "end": 1470.62,
+   "ru": "Да, пожалуйста, покажите ее мне.",
+   "uz": "Ha, iltimos, uni menga koʻrsating."
+  },
+  {
+   "start": 1483.64,
+   "end": 1486.38,
+   "ru": "Скажите еще раз, что ваш муж учитель.",
+   "uz": "Yana bir marta ayting: erim oʻqituvchi."
+  },
+  {
+   "start": 1496.36,
+   "end": 1497.18,
+   "ru": "Где он вырос?",
+   "uz": "U qayerda katta boʻlgan?"
+  },
+  {
+   "start": 1508.78,
+   "end": 1510.9,
+   "ru": "В Соединенных Штатах, в Филадельфии.",
+   "uz": "Qoʻshma Shtatlarda, Filadelfiyada."
+  },
+  {
+   "start": 1523.54,
+   "end": 1525.0,
+   "ru": "Но я выросла в Пуэбло.",
+   "uz": "Lekin men Pueblada katta boʻlganman."
+  },
+  {
+   "start": 1533.9,
+   "end": 1537.62,
+   "ru": "Теперь представьте, что вы на ужине болтаете с одним знакомым.",
+   "uz": "Endi tasavvur qiling, siz kechki ovqatda bir tanishingiz bilan suhbatlashyapsiz."
+  },
+  {
+   "start": 1538.8,
+   "end": 1544.04,
+   "ru": "Когда вы говорите, что вы из Мехико, он говорит, неужели моя дочь учится там?",
+   "uz": "Siz Mexikodan ekaningizni aytganingizda, u aytadi: rostdanmi? Qizim oʻsha yerda oʻqiyapti."
+  },
+  {
+   "start": 1555.88,
+   "end": 1557.92,
+   "ru": "Я ездил в Мехико в прошлом месяце.",
+   "uz": "Men oʻtgan oy Mexikoga bordim."
+  },
+  {
+   "start": 1573.68,
+   "end": 1574.72,
+   "ru": "Какая была погода?",
+   "uz": "Ob-havo qanday edi?"
+  },
+  {
+   "start": 1599.32,
+   "end": 1600.9,
+   "ru": "Я учитель.",
+   "uz": "Men oʻqituvchiman."
+  },
+  {
+   "start": 1609.12,
+   "end": 1611.18,
+   "ru": "Вы часто ездите в Соединенные Штаты?",
+   "uz": "Qoʻshma Shtatlarga tez-tez kelasizmi?"
+  },
+  {
+   "start": 1644.45,
+   "end": 1646.52,
+   "ru": "Мы оба приезжали сюда в январе.",
+   "uz": "Ikkalamiz ham bu yerga yanvarda kelgandik."
+  },
+  {
+   "start": 1669.56,
+   "end": 1673.74,
+   "ru": "Сейчас он поднимает свой бокал вина и говорит «За ваше здоровье!»",
+   "uz": "Endi u kishi vino qadahini koʻtarib aytadi: «Salomatligingiz uchun!»"
+  },
+  {
+   "start": 1682.46,
+   "end": 1684.46,
+   "ru": "Это конец третьего урока.",
+   "uz": "Uchinchi dars tugadi."
+  },
+  {
+   "start": 1684.8,
+   "end": 1685.86,
+   "ru": "На сегодня это все.",
+   "uz": "Bugunga shu yetarli."
+  },
+  {
+   "start": 1686.34,
+   "end": 1691.46,
+   "ru": "Завтра, когда вы будете готовы к новому уроку, мы начнем урок номер 4.",
+   "uz": "Ertaga yangi darsga tayyor boʻlganingizda, toʻrtinchi darsni boshlaymiz."
+  }
+ ]
+}

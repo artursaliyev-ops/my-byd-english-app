@@ -4,2332 +4,2411 @@
  "duration": 1770.84,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 156,
+ "repaired": true,
  "segments": [
   {
-   "start": 1.56,
-   "end": 8.8,
+   "start": 2.3,
+   "end": 8.92,
    "text": "Шестой урок третьего уровня американского английского языка по методу доктора Пимслера.",
    "lang": "ru"
   },
   {
-   "start": 8.8,
-   "end": 10.3,
+   "start": 9.28,
+   "end": 10.66,
    "text": "Listen to this conversation.",
    "lang": "en"
   },
   {
-   "start": 32.64,
-   "end": 42.08,
+   "start": 11.6,
+   "end": 32.68,
+   "text": "Tell me, Mr. Robles, what do you do? I work for ICA. I'm an engineer. And how long have you been here in New York? Since yesterday. I arrived yesterday morning. Are you here for work or are you on vacation? On vacation. My sister is married to an American and she lives here in the city. I try to visit her often. That's why your English is so good.",
+   "lang": "en"
+  },
+  {
+   "start": 33.92,
+   "end": 42.14,
    "text": "Она только что сказала, что означает, вот почему вы так хорошо говорите по-английски.",
    "lang": "ru"
   },
   {
-   "start": 42.14,
-   "end": 45.5,
+   "start": 42.46,
+   "end": 45.58,
    "text": "Дословно, у вас такой хороший английский.",
    "lang": "ru"
   },
   {
-   "start": 45.5,
-   "end": 46.64,
+   "start": 46.24,
+   "end": 46.96,
    "text": "Listen again.",
    "lang": "en"
   },
   {
-   "start": 47.42,
-   "end": 49.52,
+   "start": 47.88,
+   "end": 49.7,
    "text": "Tell me, Mr. Robles, what do you do?",
    "lang": "en"
   },
   {
-   "start": 49.7,
-   "end": 51.9,
+   "start": 49.94,
+   "end": 52.22,
    "text": "I work for ICA. I'm an engineer.",
    "lang": "en"
   },
   {
-   "start": 52.22,
-   "end": 54.44,
+   "start": 52.58,
+   "end": 54.6,
    "text": "And how long have you been here in New York?",
    "lang": "en"
   },
   {
-   "start": 54.64,
-   "end": 57.32,
+   "start": 54.96,
+   "end": 57.56,
    "text": "Since yesterday. I arrived yesterday morning.",
    "lang": "en"
   },
   {
-   "start": 57.6,
-   "end": 60.06,
+   "start": 57.92,
+   "end": 60.42,
    "text": "Are you here for work or are you on vacation?",
    "lang": "en"
   },
   {
-   "start": 60.52,
-   "end": 66.64,
+   "start": 60.76,
+   "end": 66.84,
    "text": "On vacation. My sister is married to an American and she lives here in the city. I try to visit her often.",
    "lang": "en"
   },
   {
-   "start": 66.9,
-   "end": 68.78,
+   "start": 67.18,
+   "end": 68.96,
    "text": "That's why your English is so good.",
    "lang": "en"
   },
   {
-   "start": 69.84,
-   "end": 73.02,
+   "start": 70.3,
+   "end": 73.36,
    "text": "You're speaking with an American acquaintance, she said.",
    "lang": "en"
   },
   {
-   "start": 73.1,
-   "end": 75.32,
+   "start": 73.76,
+   "end": 75.52,
    "text": "Мой брат живет в Мексике.",
    "lang": "ru"
   },
   {
-   "start": 78.68,
-   "end": 80.36,
+   "start": 79.28,
+   "end": 80.72,
    "text": "My brother lives in Mexico.",
    "lang": "en"
   },
   {
-   "start": 83.44,
-   "end": 85.12,
+   "start": 84.42,
+   "end": 85.32,
    "text": "Он инженер.",
    "lang": "ru"
   },
   {
-   "start": 87.92,
-   "end": 89.2,
+   "start": 88.56,
+   "end": 89.58,
    "text": "He's an engineer.",
    "lang": "en"
   },
   {
-   "start": 94.62,
-   "end": 99.32,
+   "start": 92.78,
+   "end": 93.8,
+   "text": "He's an engineer.",
+   "lang": "en"
+  },
+  {
+   "start": 97.06,
+   "end": 99.44,
    "text": "и работает на одну американскую компанию",
    "lang": "ru"
   },
   {
-   "start": 102.96,
-   "end": 105.24,
+   "start": 103.52,
+   "end": 105.5,
    "text": "And he works for an American company?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 109.1,
-   "end": 110.76,
+   "start": 109.66,
+   "end": 111.04,
    "text": "For an American company?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 114.16,
-   "end": 115.24,
+   "start": 114.7,
+   "end": 115.42,
    "text": "В Пуэбло.",
    "lang": "ru"
   },
   {
-   "start": 117.98,
-   "end": 118.92,
+   "start": 118.5,
+   "end": 119.12,
    "text": "In Puebla.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 121.46,
-   "end": 123.18,
+   "start": 121.88,
+   "end": 123.34,
    "text": "Ask how long he's lived there.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 127.04,
-   "end": 128.76,
+   "start": 127.6,
+   "end": 128.94,
    "text": "How long has he lived there?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 131.68,
-   "end": 132.94,
+   "start": 132.52,
+   "end": 133.26,
    "text": "She answered,",
    "lang": "en"
   },
   {
-   "start": 133.06,
-   "end": 134.04,
+   "start": 133.6,
+   "end": 134.32,
    "text": "Уже давно.",
    "lang": "ru"
   },
   {
-   "start": 136.84,
-   "end": 138.24,
+   "start": 137.46,
+   "end": 138.46,
    "text": "For a long time.",
    "lang": "en"
   },
   {
-   "start": 141.1,
-   "end": 142.3,
+   "start": 141.7,
+   "end": 142.62,
    "text": "A long time.",
    "lang": "en"
   },
   {
-   "start": 145.54,
-   "end": 146.8,
+   "start": 145.72,
+   "end": 147.02,
    "text": "Почти 10 лет.",
    "lang": "ru"
   },
   {
-   "start": 149.5,
-   "end": 151.14,
+   "start": 150.22,
+   "end": 151.36,
    "text": "Almost 10 years",
    "lang": "en"
   },
   {
-   "start": 154.3,
-   "end": 156.6,
+   "start": 154.5,
+   "end": 156.76,
    "text": "Прошлой зимой я ездила в Мексику.",
    "lang": "ru"
   },
   {
-   "start": 160.86,
-   "end": 162.62,
+   "start": 161.3,
+   "end": 162.94,
    "text": "Last winter I went to Mexico.",
    "lang": "en"
   },
   {
-   "start": 165.14,
-   "end": 169.12,
+   "start": 167.12,
+   "end": 168.86,
    "text": "чтобы навестить своего брата.",
    "lang": "ru"
   },
   {
-   "start": 171.68,
-   "end": 172.86,
+   "start": 172.12,
+   "end": 173.08,
    "text": "to visit my brother.",
    "lang": "en"
   },
   {
-   "start": 175.3,
-   "end": 179.38,
+   "start": 176.28,
+   "end": 177.02,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 177.56,
+   "end": 179.4,
    "text": "Я пыталась выучить испанский.",
    "lang": "ru"
   },
   {
-   "start": 179.38,
-   "end": 184.64,
+   "start": 183.18,
+   "end": 184.74,
    "text": "I tried to learn Spanish.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 187.86,
-   "end": 188.5,
+   "start": 188.4,
+   "end": 188.82,
    "text": "Learn.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 190.76,
-   "end": 191.88,
+   "start": 191.16,
+   "end": 192.06,
    "text": "Tried to learn.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 194.16,
-   "end": 196.02,
+   "start": 194.78,
+   "end": 196.24,
    "text": "I tried to learn Spanish.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 199.42,
-   "end": 201.24,
+   "start": 200.04,
+   "end": 201.34,
    "text": "Но это было нелегко.",
    "lang": "ru"
   },
   {
-   "start": 203.88,
-   "end": 205.18,
+   "start": 204.48,
+   "end": 205.44,
    "text": "But it wasn't easy.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 208.14,
-   "end": 208.78,
+   "start": 208.7,
+   "end": 209.58,
    "text": "It wasn't easy.",
    "lang": "en"
   },
   {
-   "start": 208.78,
-   "end": 209.28,
-   "text": "It wasn't easy.",
+   "start": 212.52,
+   "end": 213.1,
+   "text": "Tell her.",
    "lang": "en"
   },
   {
-   "start": 211.7,
-   "end": 215.34,
+   "start": 213.46,
+   "end": 215.42,
    "text": "Да, испанский язык сложный.",
    "lang": "ru"
   },
   {
-   "start": 219.6,
-   "end": 221.66,
+   "start": 220.18,
+   "end": 221.98,
    "text": "Yes, Spanish is difficult.",
    "lang": "en"
   },
   {
-   "start": 226.14,
-   "end": 227.64,
+   "start": 226.7,
+   "end": 228.02,
    "text": "Spanish is difficult.",
    "lang": "en"
   },
   {
-   "start": 230.04,
-   "end": 233.96,
+   "start": 231.92,
+   "end": 233.98,
    "text": "Он такой же сложный, как и английский.",
    "lang": "ru"
   },
   {
-   "start": 237.42,
-   "end": 239.5,
+   "start": 238.04,
+   "end": 239.76,
    "text": "It's as difficult as English.",
    "lang": "en"
   },
   {
-   "start": 243.22,
-   "end": 245.02,
+   "start": 243.9,
+   "end": 245.44,
    "text": "As difficult as",
    "lang": "en"
   },
   {
-   "start": 248.7,
-   "end": 250.74,
+   "start": 249.36,
+   "end": 251.04,
    "text": "It's as difficult as English.",
    "lang": "en"
   },
   {
-   "start": 254.1,
-   "end": 257.34,
+   "start": 255.2,
+   "end": 256.22,
+   "text": "How does she ask?",
+   "lang": "en"
+  },
+  {
+   "start": 256.62,
+   "end": 257.56,
    "text": "Вы так думаете?",
    "lang": "ru"
   },
   {
-   "start": 259.52,
-   "end": 261.08,
+   "start": 260.42,
+   "end": 261.28,
    "text": "Do you think so?",
    "lang": "en"
   },
   {
-   "start": 263.6,
-   "end": 264.74,
+   "start": 264.16,
+   "end": 264.96,
    "text": "Do you think so?",
    "lang": "en"
   },
   {
-   "start": 267.36,
-   "end": 269.42,
+   "start": 267.84,
+   "end": 269.76,
    "text": "Now ask her if her brother is married.",
    "lang": "en"
   },
   {
-   "start": 272.0,
-   "end": 282.14,
+   "start": 273.04,
+   "end": 274.26,
+   "text": "Is your brother married?",
+   "lang": "en"
+  },
+  {
+   "start": 277.5,
+   "end": 278.88,
+   "text": "She says, Si.",
+   "lang": "en"
+  },
+  {
+   "start": 279.42,
+   "end": 282.18,
    "text": "Да, его жена преподает английский язык.",
    "lang": "ru"
   },
   {
-   "start": 285.7,
-   "end": 287.1,
-   "text": "Yes.",
-   "lang": "en"
-  },
-  {
-   "start": 287.34,
-   "end": 288.42,
+   "start": 287.02,
+   "end": 288.68,
    "text": "His wife teaches English.",
-   "lang": "ru"
-  },
-  {
-   "start": 288.42,
-   "end": 288.66,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 292.66,
-   "end": 294.9,
+   "start": 293.12,
+   "end": 295.14,
    "text": "Say that your sister's a teacher, too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 298.2,
-   "end": 300.04,
+   "start": 298.78,
+   "end": 300.22,
    "text": "My sister's a teacher, too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 303.42,
-   "end": 304.02,
+   "start": 303.88,
+   "end": 304.28,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 304.24,
-   "end": 305.9,
+   "start": 304.42,
+   "end": 305.98,
    "text": "Она преподает испанский.",
    "lang": "ru"
   },
   {
-   "start": 308.88,
-   "end": 310.28,
+   "start": 309.4,
+   "end": 310.66,
    "text": "She teaches Spanish.",
-   "lang": "ru"
-  },
-  {
-   "start": 310.28,
-   "end": 310.5,
-   "text": "Spanish.",
    "lang": "en"
   },
   {
-   "start": 313.46,
-   "end": 315.54,
+   "start": 313.92,
+   "end": 315.64,
    "text": "Она замужем за американцем.",
    "lang": "ru"
   },
   {
-   "start": 319.48,
-   "end": 321.0,
+   "start": 319.84,
+   "end": 321.32,
    "text": "She's married to an American.",
    "lang": "en"
   },
   {
-   "start": 323.64,
+   "start": 325.48,
    "end": 327.22,
    "text": "Он администратор в универмаге.",
    "lang": "ru"
   },
   {
-   "start": 330.64,
-   "end": 332.38,
+   "start": 331.2,
+   "end": 332.76,
    "text": "He's a department store manager",
    "lang": "en"
   },
   {
-   "start": 335.48,
-   "end": 338.56,
+   "start": 336.78,
+   "end": 337.52,
+   "text": "She asks.",
+   "lang": "en"
+  },
+  {
+   "start": 337.82,
+   "end": 338.74,
    "text": "Где они живут?",
    "lang": "ru"
   },
   {
-   "start": 341.4,
-   "end": 342.42,
+   "start": 341.78,
+   "end": 342.52,
    "text": "Where do they live?",
    "lang": "en"
   },
   {
-   "start": 344.74,
-   "end": 347.2,
+   "start": 345.68,
+   "end": 347.3,
    "text": "В Сан-Франциско.",
    "lang": "ru"
   },
   {
-   "start": 350.1,
-   "end": 351.62,
+   "start": 350.78,
+   "end": 351.96,
    "text": "In San Francisco.",
    "lang": "en"
   },
   {
-   "start": 354.36,
-   "end": 357.42,
+   "start": 355.7,
+   "end": 357.56,
    "text": "Они живут там уже долгое время.",
    "lang": "ru"
   },
   {
-   "start": 361.62,
-   "end": 363.44,
+   "start": 361.96,
+   "end": 363.72,
    "text": "they've lived there for a long time",
    "lang": "en"
   },
   {
-   "start": 367.3,
-   "end": 371.26,
+   "start": 368.04,
+   "end": 371.36,
    "text": "Моя сестра очень хорошо сейчас говорит по-английски.",
    "lang": "ru"
   },
   {
-   "start": 375.62,
-   "end": 378.28,
+   "start": 376.22,
+   "end": 378.46,
    "text": "My sister speaks English very well now.",
    "lang": "en"
   },
   {
-   "start": 382.74,
-   "end": 384.5,
+   "start": 383.4,
+   "end": 384.68,
    "text": "She speaks very well.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 388.22,
-   "end": 388.62,
+   "end": 388.9,
    "text": "She says,",
+   "lang": "en"
+  },
+  {
+   "start": 389.38,
+   "end": 391.28,
+   "text": "Сан-Франциско красивый город.",
    "lang": "ru"
   },
   {
-   "start": 389.4,
-   "end": 391.22,
-   "text": "San Francisco is a beautiful city.",
-   "lang": "ru"
-  },
-  {
-   "start": 395.96,
-   "end": 398.16,
+   "start": 396.46,
+   "end": 398.34,
    "text": "San Francisco is a beautiful city.",
    "lang": "en"
   },
   {
-   "start": 402.52,
-   "end": 403.7,
+   "start": 403.14,
+   "end": 403.96,
    "text": "Try to say,",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 403.92,
-   "end": 406.48,
+   "start": 404.3,
+   "end": 406.7,
    "text": "Он почти такой же красивый, как Пуэбло.",
    "lang": "ru"
   },
   {
-   "start": 410.72,
-   "end": 413.2,
+   "start": 411.3,
+   "end": 413.4,
    "text": "It's almost as beautiful as Puebla.",
    "lang": "en"
   },
   {
-   "start": 423.5,
+   "start": 417.94,
+   "end": 420.02,
+   "text": "It's almost as beautiful as Puebla.",
+   "lang": "en"
+  },
+  {
+   "start": 424.56,
+   "end": 425.48,
+   "text": "Now she says.",
+   "lang": "en"
+  },
+  {
+   "start": 425.76,
    "end": 427.58,
    "text": "У вас очень хороший английский.",
    "lang": "ru"
   },
   {
-   "start": 430.88,
-   "end": 432.46,
+   "start": 431.34,
+   "end": 432.64,
    "text": "Your English is very good.",
    "lang": "en"
   },
   {
-   "start": 435.32,
-   "end": 437.02,
+   "start": 436.14,
+   "end": 437.18,
    "text": "Где вы его учили?",
    "lang": "ru"
   },
   {
-   "start": 440.16,
-   "end": 441.38,
+   "start": 440.58,
+   "end": 441.48,
    "text": "Where did you learn it?",
    "lang": "en"
   },
   {
-   "start": 443.96,
-   "end": 445.74,
+   "start": 444.74,
+   "end": 445.9,
    "text": "Now try to ask",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 445.74,
-   "end": 447.6,
+   "start": 446.1,
+   "end": 447.7,
    "text": "Где вы научились говорить на нем?",
    "lang": "ru"
   },
   {
-   "start": 451.06,
-   "end": 452.82,
+   "start": 451.56,
+   "end": 452.88,
    "text": "Where did you learn to speak it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 456.32,
-   "end": 457.36,
+   "start": 456.84,
+   "end": 457.4,
    "text": "To speak it",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 459.54,
-   "end": 460.46,
+   "start": 459.9,
+   "end": 460.7,
    "text": "Learn to speak.",
    "lang": "en"
   },
   {
-   "start": 462.0,
-   "end": 464.38,
+   "start": 463.14,
+   "end": 464.46,
    "text": "Where did you learn to speak it?",
+   "lang": "en"
+  },
+  {
+   "start": 468.4,
+   "end": 468.84,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 469.0,
+   "end": 469.64,
+   "text": "в Мексике.",
    "lang": "ru"
   },
   {
-   "start": 467.92,
-   "end": 469.46,
-   "text": "Say, в Мексике.",
-   "lang": "ru"
-  },
-  {
-   "start": 472.28,
-   "end": 473.36,
+   "start": 472.86,
+   "end": 473.7,
    "text": "In Mexico.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 476.34,
-   "end": 478.68,
+   "start": 476.96,
+   "end": 478.84,
    "text": "Я выучил английский в Мексике.",
    "lang": "ru"
   },
   {
-   "start": 482.58,
-   "end": 484.64,
+   "start": 483.22,
+   "end": 484.98,
    "text": "I learned English in Mexico.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 488.32,
-   "end": 489.72,
+   "start": 489.12,
+   "end": 489.78,
    "text": "Learned",
    "lang": "en"
   },
   {
-   "start": 491.18,
-   "end": 494.36,
+   "start": 492.26,
+   "end": 494.56,
    "text": "say that you studied it for a long time",
-   "lang": "ru"
-  },
-  {
-   "start": 494.36,
-   "end": 494.46,
-   "text": "Amen.",
    "lang": "en"
   },
   {
-   "start": 498.42,
-   "end": 501.08,
+   "start": 499.46,
+   "end": 501.28,
    "text": "I studied it for a long time",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 505.3,
-   "end": 508.92,
+   "start": 505.4,
+   "end": 506.08,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 506.42,
+   "end": 509.16,
    "text": "Ну, ваш английский действительно очень хорош.",
    "lang": "ru"
   },
   {
-   "start": 513.14,
-   "end": 515.78,
-   "text": "Ну, твоё английское очень хорошо.",
-   "lang": "ru"
-  },
-  {
-   "start": 515.78,
-   "end": 516.08,
-   "text": "good",
+   "start": 513.94,
+   "end": 516.14,
+   "text": "Well, your English is really very good.",
    "lang": "en"
   },
   {
-   "start": 520.5,
-   "end": 521.3,
+   "start": 520.9,
+   "end": 521.6,
    "text": "Спасибо.",
    "lang": "ru"
   },
   {
-   "start": 523.64,
-   "end": 524.3,
+   "start": 524.04,
+   "end": 524.52,
    "text": "Thank you.",
    "lang": "en"
   },
   {
    "start": 526.94,
-   "end": 529.52,
+   "end": 527.68,
+   "text": "Say again.",
+   "lang": "en"
+  },
+  {
+   "start": 528.02,
+   "end": 529.68,
    "text": "Я изучал его долгое время.",
    "lang": "ru"
   },
   {
-   "start": 529.52,
-   "end": 529.62,
-   "text": "Amen.",
+   "start": 533.96,
+   "end": 535.82,
+   "text": "I studied it for a long time.",
    "lang": "en"
   },
   {
-   "start": 532.92,
-   "end": 535.78,
-   "text": "I studied it for a long time.",
-   "lang": "ru"
-  },
-  {
-   "start": 539.36,
-   "end": 540.94,
+   "start": 540.08,
+   "end": 541.18,
    "text": "For a long time.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 544.22,
-   "end": 546.42,
+   "start": 544.3,
+   "end": 546.5,
    "text": "Но английский непростой.",
    "lang": "ru"
   },
   {
-   "start": 549.54,
-   "end": 551.24,
-   "text": "But English isn't easy.",
-   "lang": "ru"
-  },
-  {
-   "start": 554.2,
-   "end": 556.12,
+   "start": 550.14,
+   "end": 551.5,
    "text": "But English isn't easy.",
    "lang": "en"
   },
   {
-   "start": 559.38,
-   "end": 561.5,
+   "start": 555.02,
+   "end": 556.38,
+   "text": "But English isn't easy.",
+   "lang": "en"
+  },
+  {
+   "start": 560.12,
+   "end": 561.52,
    "text": "Английский язык сложный.",
    "lang": "ru"
   },
   {
-   "start": 564.3,
-   "end": 566.22,
-   "text": "Английский язык сложный.",
-   "lang": "ru"
-  },
-  {
-   "start": 569.12,
-   "end": 570.54,
+   "start": 565.06,
+   "end": 566.26,
    "text": "English is difficult.",
-   "lang": "ru"
-  },
-  {
-   "start": 570.54,
-   "end": 570.78,
-   "text": "cult.",
    "lang": "en"
   },
   {
-   "start": 573.64,
-   "end": 577.86,
-   "text": "She says, Испанский такой же сложный, как и английский.",
+   "start": 569.66,
+   "end": 570.9,
+   "text": "English is difficult.",
+   "lang": "en"
+  },
+  {
+   "start": 574.28,
+   "end": 575.02,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 575.34,
+   "end": 577.88,
+   "text": "Испанский такой же сложный, как и английский.",
    "lang": "ru"
   },
   {
-   "start": 582.68,
-   "end": 584.86,
+   "start": 583.02,
+   "end": 585.1,
    "text": "Spanish is as difficult as English.",
-   "lang": "ru"
-  },
-  {
-   "start": 584.86,
-   "end": 585.04,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 589.54,
-   "end": 591.94,
+   "start": 590.06,
+   "end": 592.22,
    "text": "Spanish is as difficult as English.",
-   "lang": "ru"
-  },
-  {
-   "start": 591.94,
-   "end": 592.14,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 596.24,
-   "end": 598.72,
+   "start": 597.16,
+   "end": 597.62,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 598.04,
+   "end": 598.94,
    "text": "Вы так думаете?",
    "lang": "ru"
   },
   {
-   "start": 601.42,
-   "end": 602.36,
+   "start": 601.78,
+   "end": 602.6,
    "text": "Do you think so?",
    "lang": "en"
   },
   {
-   "start": 604.38,
-   "end": 606.02,
+   "start": 605.5,
+   "end": 606.28,
    "text": "Я думаю.",
    "lang": "ru"
   },
   {
-   "start": 608.46,
-   "end": 609.54,
+   "start": 609.2,
+   "end": 609.76,
    "text": "I think",
    "lang": "en"
   },
   {
-   "start": 611.6,
-   "end": 615.26,
+   "start": 612.72,
+   "end": 615.58,
    "text": "Say that you think Spanish is easier than English.",
    "lang": "en"
   },
   {
-   "start": 619.88,
-   "end": 622.64,
+   "start": 620.6,
+   "end": 622.92,
    "text": "I think Spanish is easier than English.",
    "lang": "en"
   },
   {
-   "start": 627.76,
-   "end": 628.48,
+   "start": 627.98,
+   "end": 629.6,
    "text": "easier",
    "lang": "en"
   },
   {
-   "start": 632.76,
-   "end": 634.16,
+   "start": 633.8,
+   "end": 634.3,
    "text": "Easier",
    "lang": "en"
   },
   {
-   "start": 636.22,
-   "end": 638.66,
-   "text": "Спанский легче, чем английский.",
+   "start": 636.74,
+   "end": 638.64,
+   "text": "Spanish is easier than English.",
+   "lang": "en"
+  },
+  {
+   "start": 643.14,
+   "end": 643.9,
+   "text": "Say again?",
+   "lang": "en"
+  },
+  {
+   "start": 644.2,
+   "end": 646.96,
+   "text": "Я думаю, что испанский легче, чем английский.",
    "lang": "ru"
   },
   {
-   "start": 638.66,
-   "end": 646.88,
-   "text": "Say again. Я думаю, что испанский легче, чем английский.",
-   "lang": "ru"
-  },
-  {
-   "start": 651.14,
-   "end": 653.78,
+   "start": 651.76,
+   "end": 654.08,
    "text": "I think Spanish is easier than English.",
    "lang": "en"
   },
   {
-   "start": 657.98,
-   "end": 661.76,
+   "start": 659.12,
+   "end": 660.14,
+   "text": "Now she asks,",
+   "lang": "en"
+  },
+  {
+   "start": 660.6,
+   "end": 661.84,
    "text": "У вас есть братья?",
    "lang": "ru"
   },
   {
-   "start": 665.04,
-   "end": 666.56,
+   "start": 665.58,
+   "end": 666.9,
    "text": "Do you have any brothers?",
    "lang": "en"
   },
   {
-   "start": 670.04,
-   "end": 670.8,
+   "start": 670.46,
+   "end": 671.18,
    "text": "Any brothers?",
    "lang": "en"
   },
   {
-   "start": 673.64,
-   "end": 675.54,
+   "start": 674.1,
+   "end": 675.86,
    "text": "Tell her that you have one brother.",
    "lang": "en"
   },
   {
-   "start": 676.76,
-   "end": 680.36,
-   "text": "Я имею одного брата.",
-   "lang": "ru"
+   "start": 679.26,
+   "end": 680.46,
+   "text": "I have one brother.",
+   "lang": "en"
   },
   {
-   "start": 682.38,
-   "end": 684.42,
+   "start": 683.78,
+   "end": 684.58,
    "text": "Он инженер.",
    "lang": "ru"
   },
   {
-   "start": 686.68,
-   "end": 694.28,
+   "start": 687.7,
+   "end": 688.58,
+   "text": "He's an engineer.",
+   "lang": "en"
+  },
+  {
+   "start": 691.4,
+   "end": 694.34,
    "text": "Он работает в одной небольшой компании в Морелье.",
    "lang": "ru"
   },
   {
-   "start": 698.9,
-   "end": 701.74,
+   "start": 699.58,
+   "end": 701.98,
    "text": "He works for a small company in Morelia.",
    "lang": "en"
   },
   {
-   "start": 706.52,
-   "end": 708.02,
+   "start": 707.18,
+   "end": 708.26,
    "text": "A small company",
    "lang": "en"
   },
   {
-   "start": 710.46,
+   "start": 711.42,
    "end": 712.98,
    "text": "Ему нравится его работа.",
    "lang": "ru"
   },
   {
-   "start": 715.44,
-   "end": 716.88,
+   "start": 716.06,
+   "end": 717.12,
    "text": "He likes his job.",
    "lang": "en"
   },
   {
-   "start": 719.32,
-   "end": 721.52,
+   "start": 720.34,
+   "end": 721.58,
    "text": "Но она не очень легкая.",
    "lang": "ru"
   },
   {
-   "start": 724.52,
-   "end": 726.06,
+   "start": 725.0,
+   "end": 726.26,
    "text": "But it's not very easy.",
    "lang": "en"
   },
   {
-   "start": 729.24,
-   "end": 730.82,
+   "start": 729.74,
+   "end": 731.02,
    "text": "It isn't very easy.",
    "lang": "en"
   },
   {
-   "start": 734.06,
-   "end": 737.34,
+   "start": 734.52,
+   "end": 737.68,
    "text": "Now you and a colleague are going to have dinner in a restaurant.",
    "lang": "en"
   },
   {
-   "start": 740.96,
-   "end": 742.2,
+   "start": 738.38,
+   "end": 741.12,
+   "text": "You and a colleague are going to have dinner in a restaurant.",
+   "lang": "en"
+  },
+  {
+   "start": 741.74,
+   "end": 742.62,
    "text": "The waiter says,",
    "lang": "en"
   },
   {
-   "start": 742.22,
-   "end": 743.46,
+   "start": 742.94,
+   "end": 743.6,
    "text": "Вот меню.",
    "lang": "ru"
   },
   {
-   "start": 746.22,
-   "end": 746.42,
-   "text": "Menu.",
-   "lang": "ru"
+   "start": 744.12,
+   "end": 746.66,
+   "text": "Listen and repeat. Here's the menu.",
+   "lang": "en"
   },
   {
    "start": 749.68,
-   "end": 749.92,
+   "end": 750.26,
    "text": "Menu.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 752.84,
-   "end": 753.0,
+   "start": 752.82,
+   "end": 753.42,
    "text": "Menu.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 755.9,
-   "end": 756.0,
-   "text": "Say.",
-   "lang": "ru"
+   "end": 756.38,
+   "text": "say",
+   "lang": "en"
   },
   {
-   "start": 756.86,
-   "end": 757.44,
+   "start": 756.88,
+   "end": 757.62,
    "text": "Вот меню.",
    "lang": "ru"
   },
   {
-   "start": 760.22,
-   "end": 761.48,
+   "start": 760.86,
+   "end": 761.78,
    "text": "Here's the menu.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 764.36,
-   "end": 767.08,
+   "start": 764.86,
+   "end": 767.28,
    "text": "Сначала вы просматриваете карту вин.",
    "lang": "ru"
   },
   {
-   "start": 767.3,
-   "end": 770.78,
+   "start": 767.66,
+   "end": 770.96,
    "text": "Спросите у коллеги, вам бы хотелось красного вина?",
    "lang": "ru"
   },
   {
-   "start": 773.06,
-   "end": 774.72,
+   "start": 773.84,
+   "end": 775.0,
    "text": "Would you like red wine?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 777.26,
-   "end": 779.24,
+   "start": 778.28,
+   "end": 779.38,
    "text": "Или белого вина?",
    "lang": "ru"
   },
   {
-   "start": 781.76,
-   "end": 783.04,
+   "start": 782.36,
+   "end": 783.26,
    "text": "or white wine",
    "lang": "en"
   },
   {
-   "start": 785.54,
-   "end": 786.84,
+   "start": 786.2,
+   "end": 787.1,
    "text": "or white wine",
    "lang": "en"
   },
   {
-   "start": 790.12,
-   "end": 793.08,
+   "start": 790.42,
+   "end": 791.24,
+   "text": "She answers.",
+   "lang": "en"
+  },
+  {
+   "start": 791.44,
+   "end": 793.24,
    "text": "Я предпочитаю белое вино.",
    "lang": "ru"
   },
   {
-   "start": 793.3,
-   "end": 794.42,
+   "start": 793.64,
+   "end": 794.54,
    "text": "Предпочитаю.",
    "lang": "ru"
   },
   {
-   "start": 794.62,
-   "end": 795.18,
-   "text": "Продолжайте.",
-   "lang": "ru"
+   "start": 794.96,
+   "end": 795.88,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 796.72,
-   "end": 796.9,
-   "text": "Prefer.",
-   "lang": "ru"
-  },
-  {
-   "start": 796.9,
-   "end": 797.18,
+   "start": 796.82,
+   "end": 797.4,
    "text": "prefer.",
    "lang": "en"
   },
   {
-   "start": 799.92,
-   "end": 800.42,
+   "start": 800.02,
+   "end": 800.3,
    "text": "Prefer.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 800.42,
-   "end": 800.62,
+   "start": 800.44,
+   "end": 800.88,
    "text": "fur",
    "lang": "en"
   },
   {
-   "start": 804.04,
-   "end": 804.22,
-   "text": "Prefer.",
-   "lang": "ru"
+   "start": 804.16,
+   "end": 804.72,
+   "text": "prefer",
+   "lang": "en"
   },
   {
-   "start": 806.56,
-   "end": 807.82,
+   "start": 807.34,
+   "end": 808.16,
    "text": "I prefer.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 810.28,
-   "end": 811.62,
+   "start": 811.08,
+   "end": 811.9,
    "text": "Try to say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 811.84,
-   "end": 814.18,
+   "start": 812.22,
+   "end": 814.32,
    "text": "Я предпочитаю белое вино.",
    "lang": "ru"
   },
   {
-   "start": 816.5,
-   "end": 818.54,
+   "start": 817.3,
+   "end": 818.66,
    "text": "I prefer white wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 821.38,
-   "end": 823.42,
+   "start": 822.16,
+   "end": 823.5,
    "text": "I prefer white wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 826.14,
-   "end": 830.46,
+   "start": 827.0,
+   "end": 831.44,
    "text": "В английском языке есть несколько синонимов глагола предпочитать.",
    "lang": "ru"
   },
   {
-   "start": 831.38,
-   "end": 832.78,
+   "start": 831.76,
+   "end": 833.18,
    "text": "Один из них rather.",
    "lang": "ru"
   },
   {
-   "start": 833.1,
-   "end": 834.62,
+   "start": 833.58,
+   "end": 834.9,
    "text": "I'd rather stay home.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 836.22,
-   "end": 842.84,
+   "start": 835.42,
+   "end": 842.34,
    "text": "Уравнивая две вещи, чтобы сказать, какая из них вам нравится больше, используйте prefer.",
    "lang": "ru"
   },
   {
-   "start": 843.44,
-   "end": 847.24,
+   "start": 842.78,
+   "end": 843.3,
+   "text": "prefer.",
+   "lang": "en"
+  },
+  {
+   "start": 843.68,
+   "end": 847.32,
    "text": "Скажите еще раз, что вы предпочитаете белое вино.",
    "lang": "ru"
   },
   {
-   "start": 849.92,
-   "end": 851.7,
+   "start": 850.6,
+   "end": 851.8,
    "text": "I prefer white wine.",
+   "lang": "en"
+  },
+  {
+   "start": 855.32,
+   "end": 855.78,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 856.02,
+   "end": 856.48,
+   "text": "А вы?",
    "lang": "ru"
   },
   {
-   "start": 854.86,
-   "end": 856.28,
-   "text": "Ask. А вы?",
-   "lang": "ru"
-  },
-  {
-   "start": 858.42,
-   "end": 859.3,
+   "start": 859.04,
+   "end": 859.5,
    "text": "And you?",
+   "lang": "en"
+  },
+  {
+   "start": 861.86,
+   "end": 862.34,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 862.58,
+   "end": 864.62,
+   "text": "Я тоже предпочитаю белое вино.",
    "lang": "ru"
   },
   {
-   "start": 861.84,
-   "end": 864.5,
-   "text": "Say. Я тоже предпочитаю белое вино.",
-   "lang": "ru"
-  },
-  {
-   "start": 868.16,
-   "end": 870.3,
+   "start": 868.98,
+   "end": 870.5,
    "text": "I prefer white wine too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 873.98,
-   "end": 875.58,
+   "start": 874.74,
+   "end": 875.84,
    "text": "Now you want to say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 875.58,
-   "end": 877.94,
+   "start": 876.06,
+   "end": 878.02,
    "text": "Закажем бутылку белого вина.",
    "lang": "ru"
   },
   {
-   "start": 878.0,
-   "end": 880.38,
+   "start": 878.4,
+   "end": 880.46,
    "text": "Сначала скажите бутылка.",
    "lang": "ru"
   },
   {
-   "start": 880.42,
-   "end": 881.4,
+   "start": 880.68,
+   "end": 881.66,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 882.66,
-   "end": 882.9,
+   "start": 882.64,
+   "end": 883.12,
    "text": "Bottle",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 885.12,
-   "end": 885.92,
+   "start": 885.48,
+   "end": 886.0,
    "text": "Bottle",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 887.64,
-   "end": 888.44,
+   "start": 888.34,
+   "end": 888.68,
    "text": "All",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 890.54,
-   "end": 891.34,
+   "start": 891.02,
+   "end": 891.38,
    "text": "Bottle",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 893.24,
-   "end": 894.04,
+   "start": 893.74,
+   "end": 894.24,
    "text": "Bottle",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 896.56,
-   "end": 899.4,
+   "start": 896.58,
+   "end": 897.36,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 897.64,
+   "end": 899.5,
    "text": "Одну бутылку белого вина.",
    "lang": "ru"
   },
   {
-   "start": 902.5,
-   "end": 904.44,
+   "start": 903.18,
+   "end": 904.62,
    "text": "A bottle of white wine.",
    "lang": "en"
   },
   {
-   "start": 911.76,
-   "end": 914.28,
+   "start": 908.14,
+   "end": 909.58,
+   "text": "A bottle of white wine.",
+   "lang": "en"
+  },
+  {
+   "start": 912.94,
+   "end": 914.46,
    "text": "Теперь заказать.",
    "lang": "ru"
   },
   {
-   "start": 914.28,
-   "end": 915.66,
+   "start": 914.94,
+   "end": 915.88,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 924.04,
-   "end": 924.6,
+   "start": 916.62,
+   "end": 917.06,
    "text": "Order.",
-   "lang": "ru"
+   "lang": "en"
+  },
+  {
+   "start": 919.26,
+   "end": 919.6,
+   "text": "Durr.",
+   "lang": "en"
+  },
+  {
+   "start": 921.82,
+   "end": 922.22,
+   "text": "or",
+   "lang": "en"
+  },
+  {
+   "start": 924.42,
+   "end": 924.94,
+   "text": "Order.",
+   "lang": "en"
   },
   {
    "start": 927.16,
-   "end": 927.54,
+   "end": 927.76,
    "text": "To order.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 929.9,
-   "end": 930.52,
-   "text": "Try to say.",
-   "lang": "ru"
-  },
-  {
-   "start": 930.7,
-   "end": 932.06,
+   "start": 929.98,
+   "end": 932.1,
    "text": "Давайте закажем.",
    "lang": "ru"
   },
   {
-   "start": 932.28,
-   "end": 934.0,
+   "start": 932.52,
+   "end": 934.08,
    "text": "Дословно, прикажем.",
    "lang": "ru"
   },
   {
-   "start": 936.44,
-   "end": 937.48,
+   "start": 937.0,
+   "end": 937.76,
    "text": "Let's order.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 940.14,
-   "end": 941.1,
+   "start": 940.64,
+   "end": 941.4,
    "text": "Let's order.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 943.74,
-   "end": 945.96,
+   "start": 944.26,
+   "end": 946.08,
    "text": "Одну бутылку белого вина.",
    "lang": "ru"
   },
   {
-   "start": 949.34,
-   "end": 951.16,
+   "start": 950.1,
+   "end": 951.42,
    "text": "A bottle of white wine.",
+   "lang": "en"
+  },
+  {
+   "start": 955.22,
+   "end": 956.02,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 956.38,
+   "end": 958.58,
+   "text": "Мы оба предпочитаем белое зено.",
    "lang": "ru"
   },
   {
-   "start": 955.34,
-   "end": 958.54,
-   "text": "Мы оба предпочитаем белое вино.",
-   "lang": "ru"
-  },
-  {
-   "start": 962.0,
-   "end": 964.52,
+   "start": 962.84,
+   "end": 964.7,
    "text": "We both prefer white wine.",
    "lang": "en"
   },
   {
-   "start": 974.68,
-   "end": 977.56,
+   "start": 969.1,
+   "end": 970.96,
+   "text": "We both prefer white wine.",
+   "lang": "en"
+  },
+  {
+   "start": 975.32,
+   "end": 977.66,
    "text": "Давайте закажем бутылку белого вина.",
    "lang": "ru"
   },
   {
-   "start": 981.78,
-   "end": 983.78,
+   "start": 982.12,
+   "end": 984.02,
    "text": "Let's order a bottle of white wine.",
    "lang": "en"
   },
   {
-   "start": 987.8,
-   "end": 989.74,
+   "start": 988.14,
+   "end": 990.0,
    "text": "Let's order a bottle of white wine.",
    "lang": "en"
   },
   {
-   "start": 993.7,
-   "end": 995.54,
+   "start": 994.14,
+   "end": 995.66,
    "text": "Now the waiter comes back.",
    "lang": "en"
   },
   {
-   "start": 996.08,
-   "end": 998.22,
+   "start": 996.0,
+   "end": 996.7,
+   "text": "He asks.",
+   "lang": "en"
+  },
+  {
+   "start": 997.02,
+   "end": 998.42,
    "text": "Вы готовы сделать заказ?",
    "lang": "ru"
   },
   {
-   "start": 998.52,
-   "end": 1000.86,
+   "start": 998.86,
+   "end": 1001.06,
    "text": "Are you ready to order?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1003.02,
-   "end": 1005.28,
+   "start": 1001.7,
+   "end": 1002.9,
+   "text": "Are you ready to order?",
+   "lang": "en"
+  },
+  {
+   "start": 1003.36,
+   "end": 1005.3,
    "text": "А теперь слово готовы.",
    "lang": "ru"
   },
   {
-   "start": 1005.3,
-   "end": 1006.52,
+   "start": 1005.76,
+   "end": 1006.72,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1006.52,
-   "end": 1007.62,
+   "start": 1007.54,
+   "end": 1008.06,
    "text": "Ready.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1010.44,
-   "end": 1010.46,
-   "text": "D.",
-   "lang": "ru"
+   "start": 1010.48,
+   "end": 1010.96,
+   "text": "D",
+   "lang": "en"
   },
   {
-   "start": 1012.82,
-   "end": 1013.54,
+   "start": 1013.38,
+   "end": 1013.78,
    "text": "Red.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1015.68,
-   "end": 1016.4,
+   "start": 1016.2,
+   "end": 1016.74,
    "text": "Ready.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1019.18,
-   "end": 1019.3,
-   "text": "Say.",
-   "lang": "ru"
-  },
-  {
-   "start": 1019.66,
-   "end": 1020.38,
+   "start": 1019.16,
+   "end": 1020.5,
    "text": "Готовы.",
    "lang": "ru"
   },
   {
-   "start": 1022.56,
-   "end": 1023.28,
+   "start": 1023.06,
+   "end": 1023.6,
    "text": "Ready.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1025.42,
-   "end": 1026.14,
-   "text": "Ready.",
-   "lang": "ru"
-  },
-  {
-   "start": 1026.16,
-   "end": 1026.64,
+   "start": 1025.98,
+   "end": 1026.9,
    "text": "Ready to order.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1029.36,
-   "end": 1030.6,
+   "start": 1030.0,
+   "end": 1030.84,
    "text": "Try to ask.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1030.86,
-   "end": 1032.56,
+   "start": 1031.22,
+   "end": 1032.76,
    "text": "Вы готовы сделать заказ?",
    "lang": "ru"
   },
   {
-   "start": 1035.66,
-   "end": 1037.36,
-   "text": "Are you ready to order?",
-   "lang": "ru"
-  },
-  {
-   "start": 1040.8,
-   "end": 1042.2,
+   "start": 1036.36,
+   "end": 1037.6,
    "text": "Are you ready to order?",
    "lang": "en"
   },
   {
-   "start": 1046.04,
-   "end": 1048.28,
+   "start": 1041.28,
+   "end": 1042.46,
+   "text": "Are you ready to order?",
+   "lang": "en"
+  },
+  {
+   "start": 1046.18,
+   "end": 1048.46,
    "text": "Попробуйте кратко ответить, что да.",
    "lang": "ru"
   },
   {
-   "start": 1051.16,
-   "end": 1052.28,
+   "start": 1051.58,
+   "end": 1052.5,
    "text": "Yes, we are.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1054.96,
-   "end": 1056.28,
+   "start": 1055.56,
+   "end": 1056.46,
    "text": "Yes we are.",
    "lang": "en"
   },
   {
-   "start": 1058.8,
-   "end": 1060.84,
+   "start": 1059.52,
+   "end": 1060.92,
    "text": "Мы готовы сделать заказ.",
    "lang": "ru"
   },
   {
-   "start": 1063.82,
-   "end": 1065.14,
-   "text": "We're ready to order.",
-   "lang": "ru"
-  },
-  {
-   "start": 1068.06,
-   "end": 1069.44,
+   "start": 1064.2,
+   "end": 1065.34,
    "text": "We're ready to order.",
    "lang": "en"
   },
   {
-   "start": 1072.4,
-   "end": 1078.14,
+   "start": 1068.44,
+   "end": 1069.62,
+   "text": "We're ready to order.",
+   "lang": "en"
+  },
+  {
+   "start": 1072.68,
+   "end": 1078.3,
    "text": "Вы заказываете блюдо, а затем говорите, и нам бы хотелось бутылку белого вина.",
    "lang": "ru"
   },
   {
-   "start": 1082.1,
-   "end": 1084.28,
+   "start": 1082.56,
+   "end": 1084.56,
    "text": "And we'd like a bottle of white wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1088.3,
-   "end": 1090.08,
+   "start": 1088.8,
+   "end": 1090.3,
    "text": "Now you want to ask the waiter.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1090.32,
-   "end": 1091.94,
+   "start": 1090.78,
+   "end": 1092.12,
    "text": "Что вы порекомендуете?",
    "lang": "ru"
   },
   {
    "start": 1092.56,
-   "end": 1095.26,
+   "end": 1095.62,
    "text": "What do you recommend?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1098.46,
-   "end": 1099.86,
+   "start": 1098.88,
+   "end": 1100.4,
    "text": "recommend",
    "lang": "en"
   },
   {
-   "start": 1102.64,
-   "end": 1110.38,
-   "text": "Ask. Что вы порекомендуете?",
+   "start": 1104.92,
+   "end": 1105.68,
+   "text": "Recommend.",
+   "lang": "en"
+  },
+  {
+   "start": 1108.34,
+   "end": 1108.78,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1109.04,
+   "end": 1110.6,
+   "text": "Что вы порекомендуете?",
    "lang": "ru"
   },
   {
-   "start": 1113.08,
-   "end": 1114.5,
+   "start": 1113.8,
+   "end": 1114.9,
    "text": "What do you recommend?",
    "lang": "en"
   },
   {
-   "start": 1117.06,
-   "end": 1121.54,
+   "start": 1117.96,
+   "end": 1121.62,
    "text": "Какое вино вы порекомендуете? Дословно, которое вино?",
    "lang": "ru"
   },
   {
-   "start": 1125.22,
-   "end": 1127.22,
+   "start": 1126.02,
+   "end": 1127.6,
    "text": "Which wine do you recommend?",
    "lang": "en"
   },
   {
-   "start": 1136.1,
-   "end": 1139.08,
+   "start": 1131.66,
+   "end": 1133.26,
+   "text": "Which wine do you recommend?",
+   "lang": "en"
+  },
+  {
+   "start": 1136.98,
+   "end": 1139.38,
    "text": "Он показывает на карту вин и говорит",
    "lang": "ru"
   },
   {
-   "start": 1139.08,
-   "end": 1140.92,
+   "start": 1139.88,
+   "end": 1141.06,
    "text": "Это очень хорошее",
    "lang": "ru"
   },
   {
-   "start": 1140.92,
-   "end": 1142.36,
+   "start": 1141.62,
+   "end": 1142.54,
    "text": "Listen and repeat",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1142.36,
-   "end": 1144.34,
-   "text": "This one is very good",
-   "lang": "ru"
-  },
-  {
-   "start": 1144.34,
+   "start": 1143.32,
    "end": 1144.48,
-   "text": "Good?",
+   "text": "This one is very good",
    "lang": "en"
   },
   {
-   "start": 1147.48,
-   "end": 1148.28,
-   "text": "One",
-   "lang": "ru"
+   "start": 1148.2,
+   "end": 1148.64,
+   "text": "1.",
+   "lang": "en"
   },
   {
-   "start": 1150.26,
-   "end": 1151.38,
+   "start": 1151.04,
+   "end": 1151.6,
    "text": "This one",
-   "lang": "ru"
-  },
-  {
-   "start": 1153.38,
-   "end": 1155.1,
-   "text": "This one is very good.",
-   "lang": "ru"
-  },
-  {
-   "start": 1155.1,
-   "end": 1155.28,
-   "text": "Good.",
    "lang": "en"
   },
   {
-   "start": 1158.12,
-   "end": 1165.98,
+   "start": 1154.02,
+   "end": 1155.24,
+   "text": "This one is very good.",
+   "lang": "en"
+  },
+  {
+   "start": 1158.64,
+   "end": 1165.36,
    "text": "Если в английском предложении не называется сам объект, о котором идет речь, часто используется слово one.",
    "lang": "ru"
   },
   {
-   "start": 1166.54,
-   "end": 1167.84,
+   "start": 1165.88,
+   "end": 1166.3,
+   "text": "1.",
+   "lang": "en"
+  },
+  {
+   "start": 1166.78,
+   "end": 1168.1,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 1168.04,
-   "end": 1169.8,
+   "start": 1168.42,
+   "end": 1169.98,
    "text": "Это очень хорошее.",
    "lang": "ru"
   },
   {
-   "start": 1173.06,
-   "end": 1174.72,
-   "text": "This one is very good.",
-   "lang": "ru"
-  },
-  {
-   "start": 1174.72,
+   "start": 1173.68,
    "end": 1174.9,
-   "text": "Good.",
+   "text": "This one is very good.",
    "lang": "en"
   },
   {
-   "start": 1177.88,
-   "end": 1183.16,
+   "start": 1178.5,
+   "end": 1183.36,
    "text": "Сейчас вы показываете другой список и говорите, но я предпочитаю это.",
    "lang": "ru"
   },
   {
-   "start": 1183.16,
-   "end": 1183.3,
-   "text": "though.",
+   "start": 1187.26,
+   "end": 1188.82,
+   "text": "But I prefer this one.",
    "lang": "en"
   },
   {
-   "start": 1186.46,
-   "end": 1188.28,
-   "text": "Но я предпочитаю этот.",
-   "lang": "ru"
-  },
-  {
-   "start": 1188.9,
-   "end": 1193.22,
-   "text": "Я предпочитаю этот.",
-   "lang": "ru"
-  },
-  {
-   "start": 1193.22,
-   "end": 1193.5,
-   "text": "this one.",
+   "start": 1192.54,
+   "end": 1193.76,
+   "text": "I prefer this one.",
    "lang": "en"
   },
   {
-   "start": 1196.38,
-   "end": 1199.56,
+   "start": 1196.96,
+   "end": 1199.62,
    "text": "Хорошо, тогда мы готовы сделать заказ.",
    "lang": "ru"
   },
   {
-   "start": 1203.76,
-   "end": 1205.94,
+   "start": 1204.16,
+   "end": 1206.14,
    "text": "Alright, then we're ready to order.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1210.38,
-   "end": 1211.8,
+   "start": 1210.84,
+   "end": 1211.96,
    "text": "We're ready to order.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1214.46,
-   "end": 1216.96,
+   "start": 1214.92,
+   "end": 1217.14,
    "text": "Нам бы хотелось бутылку этого вина.",
    "lang": "ru"
   },
   {
-   "start": 1220.7,
-   "end": 1222.64,
+   "start": 1221.18,
+   "end": 1222.96,
    "text": "We'd like a bottle of this wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1226.62,
-   "end": 1228.1,
+   "start": 1227.2,
+   "end": 1228.44,
    "text": "How does the waiter say?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1229.56,
-   "end": 1230.56,
+   "start": 1228.92,
+   "end": 1230.62,
    "text": "Очень хорошее вино.",
    "lang": "ru"
   },
   {
-   "start": 1234.16,
-   "end": 1235.88,
+   "start": 1234.54,
+   "end": 1236.1,
    "text": "Yes, that's a good wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1239.7,
-   "end": 1240.96,
+   "start": 1240.14,
+   "end": 1241.18,
    "text": "That's a good wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1244.14,
-   "end": 1245.18,
+   "start": 1244.66,
+   "end": 1245.46,
    "text": "Try to say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1245.52,
-   "end": 1247.04,
+   "start": 1246.0,
+   "end": 1247.22,
    "text": "Это хорошее.",
    "lang": "ru"
   },
   {
-   "start": 1250.18,
-   "end": 1251.48,
+   "start": 1250.7,
+   "end": 1251.7,
    "text": "That one is good.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1254.18,
-   "end": 1255.5,
+   "start": 1254.72,
+   "end": 1255.76,
    "text": "That one is good.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1258.24,
-   "end": 1259.36,
+   "start": 1258.78,
+   "end": 1259.68,
    "text": "Now he says,",
    "lang": "en"
   },
   {
-   "start": 1259.84,
-   "end": 1260.76,
+   "start": 1259.96,
+   "end": 1260.92,
    "text": "Рекомендую его.",
    "lang": "ru"
   },
   {
-   "start": 1263.3,
-   "end": 1264.98,
+   "start": 1264.12,
+   "end": 1265.14,
    "text": "I recommend it.",
    "lang": "en"
   },
   {
-   "start": 1267.54,
-   "end": 1269.16,
+   "start": 1268.36,
+   "end": 1269.34,
    "text": "I recommend it.",
    "lang": "en"
   },
   {
-   "start": 1272.28,
-   "end": 1276.68,
+   "start": 1272.74,
+   "end": 1276.74,
    "text": "Пока вы ждете свой заказ, вы разговариваете о своих семьях.",
    "lang": "ru"
   },
   {
-   "start": 1276.76,
-   "end": 1279.4,
+   "start": 1277.04,
+   "end": 1279.5,
    "text": "Скажите, что ваша дочь живет во Флориде.",
    "lang": "ru"
   },
   {
-   "start": 1283.64,
-   "end": 1285.56,
+   "start": 1284.26,
+   "end": 1285.88,
    "text": "My daughter lives in Florida.",
    "lang": "en"
   },
   {
-   "start": 1288.96,
-   "end": 1292.92,
-   "text": "Она менеджер в First Bank of Miami.",
+   "start": 1290.02,
+   "end": 1291.42,
+   "text": "Она менеджер в...",
    "lang": "ru"
   },
   {
-   "start": 1297.88,
-   "end": 1300.42,
+   "start": 1291.78,
+   "end": 1293.18,
+   "text": "First Bank of Miami",
+   "lang": "en"
+  },
+  {
+   "start": 1298.28,
+   "end": 1300.7,
    "text": "She's a manager at First Bank of Miami.",
    "lang": "en"
   },
   {
-   "start": 1305.1,
-   "end": 1307.18,
+   "start": 1305.96,
+   "end": 1307.34,
    "text": "Ее муж инженер.",
    "lang": "ru"
   },
   {
-   "start": 1310.74,
-   "end": 1312.4,
+   "start": 1311.38,
+   "end": 1312.76,
    "text": "her husband is an engineer",
    "lang": "en"
   },
   {
-   "start": 1315.9,
-   "end": 1318.34,
+   "start": 1316.52,
+   "end": 1318.36,
    "text": "Я часто навещаю ее зимой.",
    "lang": "ru"
   },
   {
-   "start": 1322.36,
-   "end": 1324.48,
+   "start": 1323.04,
+   "end": 1324.66,
    "text": "I often visit them in the winter.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1328.68,
-   "end": 1330.32,
+   "start": 1329.3,
+   "end": 1330.52,
    "text": "I often visit them.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1333.2,
-   "end": 1334.98,
+   "start": 1333.84,
+   "end": 1335.0,
    "text": "Your colleague says...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1334.98,
-   "end": 1336.44,
+   "start": 1335.24,
+   "end": 1336.8,
    "text": "Мой сын тоже инженер.",
    "lang": "ru"
   },
   {
-   "start": 1340.24,
-   "end": 1342.3,
+   "start": 1340.9,
+   "end": 1342.58,
    "text": "My son is an engineer too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1345.94,
-   "end": 1349.08,
+   "start": 1346.66,
+   "end": 1349.22,
    "text": "Он работает в одной небольшой фирме в Сиэтле.",
    "lang": "ru"
   },
   {
-   "start": 1354.2,
-   "end": 1356.78,
+   "start": 1354.8,
+   "end": 1357.02,
    "text": "He works for a small company in Seattle.",
    "lang": "en"
   },
   {
-   "start": 1361.52,
-   "end": 1363.26,
+   "start": 1362.08,
+   "end": 1363.34,
    "text": "Ему нравится Сиэтл.",
    "lang": "ru"
   },
   {
-   "start": 1365.74,
-   "end": 1367.18,
+   "start": 1366.46,
+   "end": 1367.52,
    "text": "He likes Seattle.",
    "lang": "en"
   },
   {
-   "start": 1369.24,
-   "end": 1371.88,
+   "start": 1370.52,
+   "end": 1372.06,
    "text": "Но там часто идут дожди.",
    "lang": "ru"
   },
   {
-   "start": 1371.88,
-   "end": 1381.02,
+   "start": 1375.68,
+   "end": 1377.06,
    "text": "you. But it rains a lot there. Now she's",
    "lang": "en"
   },
   {
-   "start": 1381.12,
-   "end": 1383.26,
-   "text": "Ваш английский очень хорош.",
+   "start": 1380.64,
+   "end": 1381.56,
+   "text": "Now she says,",
+   "lang": "en"
+  },
+  {
+   "start": 1381.9,
+   "end": 1383.48,
+   "text": "ваш английский очень хорош",
    "lang": "ru"
   },
   {
-   "start": 1386.34,
-   "end": 1387.98,
+   "start": 1386.86,
+   "end": 1388.18,
    "text": "Your English is very good.",
    "lang": "en"
   },
   {
-   "start": 1390.74,
-   "end": 1392.84,
+   "start": 1391.42,
+   "end": 1392.96,
    "text": "Где вы научились говорить на нем?",
    "lang": "ru"
   },
   {
-   "start": 1395.86,
-   "end": 1397.48,
-   "text": "Where did you learn to speak it?",
-   "lang": "ru"
-  },
-  {
-   "start": 1400.94,
-   "end": 1402.56,
+   "start": 1396.34,
+   "end": 1397.54,
    "text": "Where did you learn to speak it?",
    "lang": "en"
   },
   {
-   "start": 1406.04,
-   "end": 1406.48,
+   "start": 1401.34,
+   "end": 1402.6,
+   "text": "Where did you learn to speak it?",
+   "lang": "en"
+  },
+  {
+   "start": 1406.34,
+   "end": 1406.76,
    "text": "Say",
    "lang": "en"
   },
   {
-   "start": 1406.7,
-   "end": 1408.76,
+   "start": 1407.06,
+   "end": 1408.9,
    "text": "Я выучил английский в Мексике.",
    "lang": "ru"
   },
   {
-   "start": 1411.84,
-   "end": 1414.2,
-   "text": "Я изучал английский в Мексике.",
-   "lang": "ru"
-  },
-  {
-   "start": 1414.2,
-   "end": 1414.32,
-   "text": "Go.",
+   "start": 1412.74,
+   "end": 1414.38,
+   "text": "I learned English in Mexico.",
    "lang": "en"
   },
   {
-   "start": 1417.5,
-   "end": 1419.84,
+   "start": 1418.3,
+   "end": 1419.98,
    "text": "Я изучал его долгое время.",
    "lang": "ru"
   },
   {
-   "start": 1419.84,
-   "end": 1419.94,
-   "text": "Amen.",
+   "start": 1423.92,
+   "end": 1425.72,
+   "text": "I studied it for a long time.",
    "lang": "en"
   },
   {
-   "start": 1423.14,
-   "end": 1425.52,
-   "text": "I studied it for a long time.",
-   "lang": "ru"
-  },
-  {
-   "start": 1429.54,
-   "end": 1431.5,
+   "start": 1429.82,
+   "end": 1431.52,
    "text": "Английский язык сложный.",
    "lang": "ru"
   },
   {
-   "start": 1434.48,
-   "end": 1435.9,
+   "start": 1435.04,
+   "end": 1436.26,
    "text": "English is difficult.",
-   "lang": "ru"
-  },
-  {
-   "start": 1435.9,
-   "end": 1436.12,
-   "text": "cult.",
    "lang": "en"
   },
   {
-   "start": 1439.1,
-   "end": 1442.48,
-   "text": "She says, испанский язык тоже сложный.",
+   "start": 1439.78,
+   "end": 1440.46,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1440.84,
+   "end": 1442.58,
+   "text": "Испанский язык тоже сложный.",
    "lang": "ru"
   },
   {
-   "start": 1446.4,
-   "end": 1448.26,
+   "start": 1446.84,
+   "end": 1448.42,
    "text": "Spanish is difficult too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1452.0,
-   "end": 1455.8,
+   "start": 1452.46,
+   "end": 1455.72,
    "text": "Я думаю, что испанский такой же сложный, как английский.",
    "lang": "ru"
   },
   {
-   "start": 1460.18,
-   "end": 1463.04,
+   "start": 1460.88,
+   "end": 1463.26,
    "text": "I think Spanish is as difficult as English.",
-   "lang": "ru"
-  },
-  {
-   "start": 1467.6,
-   "end": 1470.44,
-   "text": "I think Spanish is as difficult as English.",
-   "lang": "ru"
-  },
-  {
-   "start": 1470.44,
-   "end": 1470.6,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 1475.24,
-   "end": 1475.92,
-   "text": "Say.",
-   "lang": "ru"
+   "start": 1468.3,
+   "end": 1470.66,
+   "text": "I think Spanish is as difficult as English.",
+   "lang": "en"
   },
   {
-   "start": 1476.16,
-   "end": 1477.66,
+   "start": 1475.72,
+   "end": 1476.22,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1476.38,
+   "end": 1477.94,
    "text": "Неужели? Я думаю.",
    "lang": "ru"
   },
   {
-   "start": 1477.66,
-   "end": 1477.82,
-   "text": "will.",
+   "start": 1482.22,
+   "end": 1483.52,
+   "text": "Really? I think.",
    "lang": "en"
   },
   {
-   "start": 1481.72,
-   "end": 1483.34,
-   "text": "Really? I think.",
-   "lang": "ru"
-  },
-  {
-   "start": 1486.92,
-   "end": 1489.92,
+   "start": 1487.44,
+   "end": 1490.0,
    "text": "Я думаю, что испанский легче, чем английский.",
    "lang": "ru"
   },
   {
-   "start": 1494.0,
-   "end": 1496.62,
-   "text": "I think Spanish is easier than English.",
-   "lang": "ru"
-  },
-  {
-   "start": 1501.3,
-   "end": 1503.88,
+   "start": 1494.66,
+   "end": 1496.92,
    "text": "I think Spanish is easier than English.",
    "lang": "en"
   },
   {
-   "start": 1508.1,
-   "end": 1512.38,
+   "start": 1501.9,
+   "end": 1504.16,
+   "text": "I think Spanish is easier than English.",
+   "lang": "en"
+  },
+  {
+   "start": 1508.9,
+   "end": 1512.46,
    "text": "Другой день. Вы ужинаете с одной знакомой.",
    "lang": "ru"
   },
   {
-   "start": 1513.52,
-   "end": 1516.9,
+   "start": 1513.54,
+   "end": 1517.0,
    "text": "Как официантка спросит, готовы ли вы сделать заказ.",
    "lang": "ru"
   },
   {
-   "start": 1520.74,
-   "end": 1522.28,
-   "text": "Are you ready to order?",
-   "lang": "ru"
-  },
-  {
-   "start": 1525.6,
-   "end": 1526.96,
+   "start": 1521.38,
+   "end": 1522.46,
    "text": "Are you ready to order?",
    "lang": "en"
   },
   {
-   "start": 1530.5,
-   "end": 1532.66,
+   "start": 1526.08,
+   "end": 1527.14,
+   "text": "Are you ready to order?",
+   "lang": "en"
+  },
+  {
+   "start": 1530.56,
+   "end": 1532.82,
    "text": "Спросите, что она порекомендует.",
    "lang": "ru"
   },
   {
-   "start": 1535.82,
-   "end": 1537.14,
+   "start": 1536.4,
+   "end": 1537.44,
    "text": "What do you recommend?",
-   "lang": "ru"
-  },
-  {
-   "start": 1537.14,
-   "end": 1537.4,
-   "text": "End",
    "lang": "en"
   },
   {
-   "start": 1540.18,
-   "end": 1543.2,
+   "start": 1540.74,
+   "end": 1543.42,
    "text": "Она говорит вам, что бифштекс очень хорош.",
    "lang": "ru"
   },
   {
-   "start": 1543.78,
-   "end": 1544.42,
+   "start": 1543.86,
+   "end": 1544.7,
    "text": "Бифштекс.",
    "lang": "ru"
   },
   {
-   "start": 1544.86,
-   "end": 1546.1,
+   "start": 1545.36,
+   "end": 1546.28,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1546.9,
-   "end": 1547.26,
+   "start": 1546.84,
+   "end": 1547.3,
    "text": "Steak.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1549.36,
-   "end": 1550.06,
+   "start": 1549.58,
+   "end": 1550.08,
    "text": "Steak.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1552.12,
-   "end": 1552.82,
+   "start": 1552.36,
+   "end": 1552.86,
    "text": "Steak.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1554.82,
-   "end": 1556.98,
+   "start": 1555.06,
+   "end": 1557.2,
    "text": "Скажите, что бифштекс очень хорош.",
    "lang": "ru"
   },
   {
-   "start": 1561.08,
-   "end": 1562.88,
+   "start": 1561.8,
+   "end": 1563.02,
    "text": "The steak is very good.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1566.0,
-   "end": 1566.7,
+   "start": 1566.58,
+   "end": 1567.02,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1566.96,
-   "end": 1569.34,
+   "start": 1567.32,
+   "end": 1569.5,
    "text": "Хорошо, нам бы хотелось бифштекс.",
    "lang": "ru"
   },
   {
-   "start": 1573.34,
-   "end": 1575.32,
+   "start": 1573.86,
+   "end": 1575.58,
    "text": "Okay, we'd like the steak.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1579.54,
-   "end": 1580.48,
+   "start": 1580.02,
+   "end": 1580.74,
    "text": "We'd like.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1582.72,
-   "end": 1584.94,
+   "start": 1583.28,
+   "end": 1585.2,
    "text": "Say that you'd both like the steak.",
-   "lang": "ru"
-  },
-  {
-   "start": 1584.94,
-   "end": 1585.14,
-   "text": "Take.",
    "lang": "en"
   },
   {
-   "start": 1588.58,
-   "end": 1590.36,
+   "start": 1589.08,
+   "end": 1590.58,
    "text": "We'd both like the steak.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1593.94,
-   "end": 1595.32,
+   "start": 1594.42,
+   "end": 1595.5,
    "text": "We'd both like.",
-   "lang": "ru"
-  },
-  {
-   "start": 1598.16,
-   "end": 1599.86,
-   "text": "We'd both like the steak.",
-   "lang": "ru"
-  },
-  {
-   "start": 1599.86,
-   "end": 1600.18,
-   "text": "Thank you.",
    "lang": "en"
   },
   {
-   "start": 1603.08,
-   "end": 1606.36,
+   "start": 1598.68,
+   "end": 1600.02,
+   "text": "We'd both like the steak.",
+   "lang": "en"
+  },
+  {
+   "start": 1603.64,
+   "end": 1606.5,
    "text": "Нам бы также хотелось бутылку красного вина.",
    "lang": "ru"
   },
   {
-   "start": 1610.14,
-   "end": 1612.2,
+   "start": 1610.5,
+   "end": 1612.42,
    "text": "We'd like a bottle of red wine too",
    "lang": "en"
   },
   {
-   "start": 1616.88,
-   "end": 1619.44,
+   "start": 1617.08,
+   "end": 1617.54,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1617.88,
+   "end": 1619.56,
    "text": "Я предпочитаю белое вино.",
    "lang": "ru"
   },
   {
-   "start": 1621.8,
-   "end": 1623.54,
+   "start": 1622.48,
+   "end": 1623.84,
    "text": "I prefer white wine.",
    "lang": "en"
   },
   {
-   "start": 1625.4,
-   "end": 1628.04,
+   "start": 1626.96,
+   "end": 1628.08,
    "text": "Но с бифштексом.",
    "lang": "ru"
   },
   {
-   "start": 1630.66,
-   "end": 1631.64,
+   "start": 1631.08,
+   "end": 1631.92,
    "text": "But with steak?",
    "lang": "en"
   },
   {
-   "start": 1634.24,
-   "end": 1635.72,
+   "start": 1634.8,
+   "end": 1636.0,
    "text": "Красное вино лучше.",
    "lang": "ru"
   },
   {
-   "start": 1639.28,
-   "end": 1640.9,
+   "start": 1639.9,
+   "end": 1641.04,
    "text": "Red wine is better.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1643.98,
-   "end": 1646.42,
+   "start": 1644.68,
+   "end": 1646.62,
    "text": "With steak, red wine is better.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1650.34,
-   "end": 1652.9,
+   "start": 1650.98,
+   "end": 1653.2,
    "text": "It's another evening in another restaurant.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1653.26,
-   "end": 1656.98,
+   "start": 1653.7,
+   "end": 1657.1,
    "text": "Как официантка скажет, вот наше меню.",
    "lang": "ru"
   },
   {
-   "start": 1659.72,
-   "end": 1660.96,
+   "start": 1660.26,
+   "end": 1661.14,
    "text": "Here's our menu.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1664.1,
-   "end": 1664.76,
+   "start": 1664.16,
+   "end": 1664.98,
    "text": "И карта вин.",
    "lang": "ru"
   },
   {
-   "start": 1667.76,
-   "end": 1669.18,
+   "start": 1668.32,
+   "end": 1669.42,
    "text": "and the wine list.",
    "lang": "en"
   },
   {
-   "start": 1672.7,
-   "end": 1677.32,
-   "text": "Как она спросит, готовы ли вы сделать заказ?",
+   "start": 1672.72,
+   "end": 1674.56,
+   "text": "A few minutes later she comes back.",
+   "lang": "en"
+  },
+  {
+   "start": 1674.86,
+   "end": 1677.42,
+   "text": "Как она спросит, готовы ли вы сделать заказ.",
    "lang": "ru"
   },
   {
-   "start": 1680.64,
-   "end": 1681.78,
+   "start": 1680.98,
+   "end": 1681.96,
    "text": "Are you ready to order?",
    "lang": "en"
   },
   {
-   "start": 1684.9,
-   "end": 1686.28,
+   "start": 1685.08,
+   "end": 1686.44,
    "text": "Ответьте кратко, что да.",
    "lang": "ru"
   },
   {
-   "start": 1688.5,
-   "end": 1690.6,
+   "start": 1689.86,
+   "end": 1690.8,
    "text": "Yes we are",
    "lang": "en"
   },
   {
-   "start": 1690.6,
-   "end": 1694.62,
+   "start": 1693.96,
+   "end": 1694.88,
    "text": "Yes we are",
    "lang": "en"
   },
   {
-   "start": 1697.66,
-   "end": 1701.6,
+   "start": 1698.04,
+   "end": 1698.5,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1698.86,
+   "end": 1701.7,
    "text": "Сначала нам бы хотелось бутылочку красного вина.",
    "lang": "ru"
   },
   {
-   "start": 1706.0,
-   "end": 1708.22,
+   "start": 1706.46,
+   "end": 1708.52,
    "text": "First we'd like a bottle of red wine.",
    "lang": "en"
   },
   {
-   "start": 1712.62,
-   "end": 1714.58,
+   "start": 1713.12,
+   "end": 1715.08,
    "text": "Ask her which one she recommends.",
    "lang": "en"
   },
   {
-   "start": 1717.68,
-   "end": 1720.26,
+   "start": 1719.26,
+   "end": 1720.56,
    "text": "Which one do you recommend?",
-   "lang": "ru"
-  },
-  {
-   "start": 1720.26,
-   "end": 1720.54,
-   "text": "End",
    "lang": "en"
   },
   {
-   "start": 1724.02,
-   "end": 1724.4,
+   "start": 1724.1,
+   "end": 1724.66,
    "text": "Which one?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1729.58,
-   "end": 1731.22,
-   "text": "This one is very good.",
-   "lang": "ru"
-  },
-  {
-   "start": 1734.28,
-   "end": 1735.84,
+   "start": 1730.12,
+   "end": 1731.36,
    "text": "This one is very good.",
    "lang": "en"
   },
   {
-   "start": 1736.28,
-   "end": 1736.8,
-   "text": "Say.",
-   "lang": "ru"
+   "start": 1734.8,
+   "end": 1736.04,
+   "text": "This one is very good.",
+   "lang": "en"
   },
   {
-   "start": 1738.36,
-   "end": 1739.76,
+   "start": 1739.48,
+   "end": 1739.92,
    "text": "Say",
    "lang": "en"
   },
   {
-   "start": 1740.28,
-   "end": 1743.36,
+   "start": 1740.34,
+   "end": 1743.54,
    "text": "Хорошо, тогда нам бы хотелось бутылку этого вина.",
    "lang": "ru"
   },
   {
-   "start": 1748.62,
-   "end": 1751.2,
+   "start": 1748.94,
+   "end": 1751.48,
    "text": "Okay, then we'd like a bottle of this wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1755.54,
-   "end": 1758.8,
+   "start": 1756.74,
+   "end": 1758.98,
    "text": "И нам обоим хотелось бы бифштекс.",
    "lang": "ru"
   },
   {
-   "start": 1761.94,
-   "end": 1763.68,
+   "start": 1762.42,
+   "end": 1763.9,
    "text": "And we'd both like the steak.",
    "lang": "en"
   },
   {
-   "start": 1766.4,
-   "end": 1769.38,
+   "start": 1767.6,
+   "end": 1769.56,
    "text": "Это конец шестого урока.",
    "lang": "ru"
   }

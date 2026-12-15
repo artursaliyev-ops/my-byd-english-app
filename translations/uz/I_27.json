@@ -1,0 +1,781 @@
+{
+ "id": "I_27",
+ "cut_start": 0.0,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 3.7,
+   "end": 9.4,
+   "ru": "Американский английский язык по методу доктора Пимслера. Урок номер 27.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili. Yigirma yettinchi dars."
+  },
+  {
+   "start": 28.08,
+   "end": 30.48,
+   "ru": "Вы слышали, как женщина сказала?",
+   "uz": "Ayolning qanday deganini eshitdingizmi?"
+  },
+  {
+   "start": 32.18,
+   "end": 34.34,
+   "ru": "Что означает «скажите мне».",
+   "uz": "Bu «menga ayting» degani."
+  },
+  {
+   "start": 53.84,
+   "end": 54.88,
+   "ru": "Доброе утро!",
+   "uz": "Xayrli tong!"
+  },
+  {
+   "start": 104.48,
+   "end": 105.76,
+   "ru": "Потому что уже поздно.",
+   "uz": "Chunki allaqachon kech."
+  },
+  {
+   "start": 143.74,
+   "end": 144.72,
+   "ru": "Вы думаете?",
+   "uz": "Shunday deb oʻylaysizmi?"
+  },
+  {
+   "start": 155.54,
+   "end": 156.74,
+   "ru": "Вы так не думаете.",
+   "uz": "Siz unday deb oʻylamaysiz."
+  },
+  {
+   "start": 180.2,
+   "end": 188.28,
+   "ru": "Не забывайте, что в английском языке слово going может быть использовано для обозначения различных способов передвижения.",
+   "uz": "Unutmang, ingliz tilida going soʻzi turli usullarda borishni bildirish uchun ishlatilishi mumkin."
+  },
+  {
+   "start": 189.54,
+   "end": 190.76,
+   "ru": "«Вы едете в Нью-Йорк?»",
+   "uz": "«Nyu-Yorkka boryapsizmi?»"
+  },
+  {
+   "start": 206.56,
+   "end": 207.32,
+   "ru": "Может быть.",
+   "uz": "Balki."
+  },
+  {
+   "start": 214.98,
+   "end": 220.22,
+   "ru": "Вот как произносится название еще одного американского города, Бостона.",
+   "uz": "Yana bir Amerika shahri, Bostonning nomi mana bunday talaffuz qilinadi."
+  },
+  {
+   "start": 242.36,
+   "end": 244.5,
+   "ru": "А как сказать «я так думаю»?",
+   "uz": "«Men shunday deb oʻylayman» qanday aytiladi?"
+  },
+  {
+   "start": 256.14,
+   "end": 258.08,
+   "ru": "Я думаю, что я еду в Бостон.",
+   "uz": "Menimcha, men Bostonga boryapman."
+  },
+  {
+   "start": 333.78,
+   "end": 335.18,
+   "ru": "Я собираюсь работать.",
+   "uz": "Men ishlamoqchiman."
+  },
+  {
+   "start": 344.32,
+   "end": 345.04,
+   "ru": "Может быть.",
+   "uz": "Balki."
+  },
+  {
+   "start": 351.74,
+   "end": 353.78,
+   "ru": "Я думаю, что я собираюсь работать.",
+   "uz": "Menimcha, men ishlamoqchiman."
+  },
+  {
+   "start": 370.54,
+   "end": 373.78,
+   "ru": "Помните, как сказать по-английски число 80?",
+   "uz": "«Sakson» sonini inglizcha qanday aytishni eslaysizmi?"
+  },
+  {
+   "start": 380.98,
+   "end": 382.06,
+   "ru": "85",
+   "uz": "Sakson besh."
+  },
+  {
+   "start": 394.22,
+   "end": 395.02,
+   "ru": "Девяносто.",
+   "uz": "Toʻqson."
+  },
+  {
+   "start": 402.78,
+   "end": 403.86,
+   "ru": "95",
+   "uz": "Toʻqson besh."
+  },
+  {
+   "start": 413.5,
+   "end": 414.6,
+   "ru": "92",
+   "uz": "Toʻqson ikki."
+  },
+  {
+   "start": 424.34,
+   "end": 425.62,
+   "ru": "99",
+   "uz": "Toʻqson toʻqqiz."
+  },
+  {
+   "start": 436.58,
+   "end": 437.84,
+   "ru": "89",
+   "uz": "Sakson toʻqqiz."
+  },
+  {
+   "start": 443.84,
+   "end": 445.8,
+   "ru": "Спросите, сколько вы мне должны?",
+   "uz": "Menga qancha toʻlashingiz kerakligini soʻrang."
+  },
+  {
+   "start": 455.06,
+   "end": 456.42,
+   "ru": "90 долларов.",
+   "uz": "Toʻqson dollar."
+  },
+  {
+   "start": 463.0,
+   "end": 464.18,
+   "ru": "Вот сто долларов.",
+   "uz": "Mana yuz dollar."
+  },
+  {
+   "start": 487.4,
+   "end": 488.28,
+   "ru": "100 долларов.",
+   "uz": "Yuz dollar."
+  },
+  {
+   "start": 497.54,
+   "end": 498.92,
+   "ru": "150 долларов.",
+   "uz": "Bir yuz ellik dollar."
+  },
+  {
+   "start": 516.68,
+   "end": 517.68,
+   "ru": "180",
+   "uz": "Bir yuz sakson."
+  },
+  {
+   "start": 525.04,
+   "end": 526.02,
+   "ru": "190",
+   "uz": "Bir yuz toʻqson."
+  },
+  {
+   "start": 534.68,
+   "end": 535.96,
+   "ru": "Это слишком много.",
+   "uz": "Bu haddan tashqari koʻp."
+  },
+  {
+   "start": 536.34,
+   "end": 538.18,
+   "ru": "Имею в виду конкретную сумму.",
+   "uz": "Muayyan summani nazarda tutyapman."
+  },
+  {
+   "start": 549.1,
+   "end": 550.0,
+   "ru": "170",
+   "uz": "Bir yuz yetmish."
+  },
+  {
+   "start": 557.62,
+   "end": 558.88,
+   "ru": "165",
+   "uz": "Bir yuz oltmish besh."
+  },
+  {
+   "start": 568.96,
+   "end": 570.04,
+   "ru": "147",
+   "uz": "Bir yuz qirq yetti."
+  },
+  {
+   "start": 579.64,
+   "end": 581.92,
+   "ru": "Спросите, сколько вы мне должны.",
+   "uz": "Menga qancha toʻlashingiz kerakligini soʻrang."
+  },
+  {
+   "start": 591.32,
+   "end": 592.86,
+   "ru": "Вы ничего мне не должны.",
+   "uz": "Siz menga hech narsa toʻlashingiz kerak emas."
+  },
+  {
+   "start": 618.28,
+   "end": 619.78,
+   "ru": "Вы ничего мне не должны.",
+   "uz": "Siz menga hech narsa toʻlashingiz kerak emas."
+  },
+  {
+   "start": 630.52,
+   "end": 631.46,
+   "ru": "100 долларов.",
+   "uz": "Yuz dollar."
+  },
+  {
+   "start": 640.48,
+   "end": 641.66,
+   "ru": "90 долларов",
+   "uz": "Toʻqson dollar."
+  },
+  {
+   "start": 649.44,
+   "end": 650.84,
+   "ru": "Вы ничего мне не должны.",
+   "uz": "Siz menga hech narsa toʻlashingiz kerak emas."
+  },
+  {
+   "start": 659.6,
+   "end": 660.16,
+   "ru": "Почему?",
+   "uz": "Nega?"
+  },
+  {
+   "start": 664.7,
+   "end": 665.56,
+   "ru": "Потому что?",
+   "uz": "Chunki."
+  },
+  {
+   "start": 671.18,
+   "end": 672.56,
+   "ru": "Вы ничего мне не должны.",
+   "uz": "Siz menga hech narsa toʻlashingiz kerak emas."
+  },
+  {
+   "start": 693.36,
+   "end": 694.62,
+   "ru": "Я ничего не хочу.",
+   "uz": "Men hech narsa xohlamayman."
+  },
+  {
+   "start": 710.62,
+   "end": 711.74,
+   "ru": "У меня ничего нет.",
+   "uz": "Menda hech narsa yoʻq."
+  },
+  {
+   "start": 726.58,
+   "end": 727.54,
+   "ru": "Что у вас есть?",
+   "uz": "Sizda nima bor?"
+  },
+  {
+   "start": 734.62,
+   "end": 735.76,
+   "ru": "У меня ничего нет.",
+   "uz": "Menda hech narsa yoʻq."
+  },
+  {
+   "start": 745.14,
+   "end": 746.46,
+   "ru": "И я ничего не хочу.",
+   "uz": "Va men hech narsa xohlamayman."
+  },
+  {
+   "start": 756.48,
+   "end": 757.66,
+   "ru": "Я хочу уехать.",
+   "uz": "Men ketishni xohlayman."
+  },
+  {
+   "start": 782.62,
+   "end": 783.94,
+   "ru": "Я не хочу уезжать.",
+   "uz": "Men ketishni xohlamayman."
+  },
+  {
+   "start": 793.32,
+   "end": 795.94,
+   "ru": "А сейчас скажите просто, что вы не хотите.",
+   "uz": "Endi shunchaki xohlamasligingizni ayting."
+  },
+  {
+   "start": 808.08,
+   "end": 809.96,
+   "ru": "Я собираюсь уехать завтра.",
+   "uz": "Men ertaga ketmoqchiman."
+  },
+  {
+   "start": 828.26,
+   "end": 830.78,
+   "ru": "Я думаю, что я собираюсь уехать завтра.",
+   "uz": "Menimcha, men ertaga ketmoqchiman."
+  },
+  {
+   "start": 850.16,
+   "end": 851.56,
+   "ru": "Мы собираемся уехать.",
+   "uz": "Biz ketmoqchimiz."
+  },
+  {
+   "start": 870.0,
+   "end": 872.06,
+   "ru": "Это сокращенная форма от...",
+   "uz": "Bu quyidagining qisqartirilgan shakli..."
+  },
+  {
+   "start": 874.92,
+   "end": 876.94,
+   "ru": "Мы собираемся уехать завтра.",
+   "uz": "Biz ertaga ketmoqchimiz."
+  },
+  {
+   "start": 895.72,
+   "end": 897.52,
+   "ru": "Мы собираемся уехать вместе.",
+   "uz": "Biz birga ketmoqchimiz."
+  },
+  {
+   "start": 916.64,
+   "end": 919.64,
+   "ru": "Удается ли вам точно копировать произношение диктора?",
+   "uz": "Diktorning talaffuziga aniq taqlid qila olyapsizmi?"
+  },
+  {
+   "start": 931.9,
+   "end": 933.66,
+   "ru": "Мы едем в Бостон вместе.",
+   "uz": "Biz Bostonga birga boryapmiz."
+  },
+  {
+   "start": 950.8,
+   "end": 952.08,
+   "ru": "Моя жена и я",
+   "uz": "Xotinim va men."
+  },
+  {
+   "start": 959.8,
+   "end": 961.08,
+   "ru": "Мы едем в Бостон",
+   "uz": "Biz Bostonga boryapmiz."
+  },
+  {
+   "start": 968.9,
+   "end": 969.6,
+   "ru": "Вместе",
+   "uz": "Birga."
+  },
+  {
+   "start": 974.34,
+   "end": 976.8,
+   "ru": "Моя жена хочет увидеть нескольких друзей.",
+   "uz": "Xotinim bir necha doʻstlarini koʻrishni xohlaydi."
+  },
+  {
+   "start": 997.18,
+   "end": 998.48,
+   "ru": "А я собираюсь работать.",
+   "uz": "Men esa ishlamoqchiman."
+  },
+  {
+   "start": 1008.7,
+   "end": 1010.3,
+   "ru": "Я хочу уехать с вами.",
+   "uz": "Men siz bilan ketishni xohlayman."
+  },
+  {
+   "start": 1021.54,
+   "end": 1022.48,
+   "ru": "Но я не могу.",
+   "uz": "Lekin men qila olmayman."
+  },
+  {
+   "start": 1032.12,
+   "end": 1033.22,
+   "ru": "Я так не думаю.",
+   "uz": "Men unday deb oʻylamayman."
+  },
+  {
+   "start": 1044.76,
+   "end": 1045.28,
+   "ru": "Почему?",
+   "uz": "Nega?"
+  },
+  {
+   "start": 1049.94,
+   "end": 1050.72,
+   "ru": "Потому что?",
+   "uz": "Chunki."
+  },
+  {
+   "start": 1056.04,
+   "end": 1056.94,
+   "ru": "У меня нет денег.",
+   "uz": "Menda pul yoʻq."
+  },
+  {
+   "start": 1068.48,
+   "end": 1069.6,
+   "ru": "У меня ничего нет.",
+   "uz": "Menda hech narsa yoʻq."
+  },
+  {
+   "start": 1083.34,
+   "end": 1084.48,
+   "ru": "У меня много денег.",
+   "uz": "Menda koʻp pul bor."
+  },
+  {
+   "start": 1093.22,
+   "end": 1094.96,
+   "ru": "У меня есть 90 долларов.",
+   "uz": "Menda toʻqson dollar bor."
+  },
+  {
+   "start": 1104.2,
+   "end": 1105.16,
+   "ru": "Или $100.",
+   "uz": "Yoki yuz dollar."
+  },
+  {
+   "start": 1114.9,
+   "end": 1116.46,
+   "ru": "Вы можете уехать с нами.",
+   "uz": "Siz biz bilan keta olasiz."
+  },
+  {
+   "start": 1130.86,
+   "end": 1131.44,
+   "ru": "Завтра.",
+   "uz": "Ertaga."
+  },
+  {
+   "start": 1137.68,
+   "end": 1139.7,
+   "ru": "Моя жена хочет уехать завтра.",
+   "uz": "Xotinim ertaga ketishni xohlaydi."
+  },
+  {
+   "start": 1151.66,
+   "end": 1152.9,
+   "ru": "Мы едем в Бостон.",
+   "uz": "Biz Bostonga boryapmiz."
+  },
+  {
+   "start": 1161.74,
+   "end": 1162.42,
+   "ru": "Вместе.",
+   "uz": "Birga."
+  },
+  {
+   "start": 1167.9,
+   "end": 1168.4,
+   "ru": "Потом...",
+   "uz": "Keyin..."
+  },
+  {
+   "start": 1175.84,
+   "end": 1177.22,
+   "ru": "Мы едем в Вашингтон.",
+   "uz": "Biz Vashingtonga boryapmiz."
+  },
+  {
+   "start": 1187.16,
+   "end": 1187.86,
+   "ru": "Может быть.",
+   "uz": "Balki."
+  },
+  {
+   "start": 1193.08,
+   "end": 1195.04,
+   "ru": "Мы хотели бы увидеть нашу подругу",
+   "uz": "Biz doʻstimiz"
+  },
+  {
+   "start": 1195.28,
+   "end": 1195.84,
+   "ru": "Мэри.",
+   "uz": "Merini koʻrishni xohlardik."
+  },
+  {
+   "start": 1216.76,
+   "end": 1218.26,
+   "ru": "Она живет в Вашингтоне.",
+   "uz": "U ayol Vashingtonda yashaydi."
+  },
+  {
+   "start": 1230.24,
+   "end": 1231.46,
+   "ru": "И она работает там.",
+   "uz": "Va u ayol oʻsha yerda ishlaydi."
+  },
+  {
+   "start": 1243.3,
+   "end": 1244.44,
+   "ru": "У нее нет машины.",
+   "uz": "U ayolning mashinasi yoʻq."
+  },
+  {
+   "start": 1272.56,
+   "end": 1277.62,
+   "ru": "Doesn't – это сокращенная форма от словосочетания does not.",
+   "uz": "doesn't — does not birikmasining qisqartirilgan shakli."
+  },
+  {
+   "start": 1278.0,
+   "end": 1279.1,
+   "ru": "Скажите еще раз.",
+   "uz": "Yana bir marta ayting."
+  },
+  {
+   "start": 1279.48,
+   "end": 1280.5,
+   "ru": "У нее нет машины.",
+   "uz": "U ayolning mashinasi yoʻq."
+  },
+  {
+   "start": 1297.02,
+   "end": 1298.84,
+   "ru": "Она работает в Вашингтоне?",
+   "uz": "U ayol Vashingtonda ishlaydi."
+  },
+  {
+   "start": 1307.56,
+   "end": 1308.96,
+   "ru": "И у нее нет машины?",
+   "uz": "Va u ayolning mashinasi yoʻqmi?"
+  },
+  {
+   "start": 1320.34,
+   "end": 1321.68,
+   "ru": "Ей не нужна машина.",
+   "uz": "U ayolga mashina kerak emas."
+  },
+  {
+   "start": 1338.2,
+   "end": 1342.1,
+   "ru": "Слушайте вместе утвердительную и отрицательную формы.",
+   "uz": "Tasdiq va inkor shakllarini birga tinglang."
+  },
+  {
+   "start": 1351.24,
+   "end": 1352.38,
+   "ru": "У нее нет машины.",
+   "uz": "U ayolning mashinasi yoʻq."
+  },
+  {
+   "start": 1363.86,
+   "end": 1365.9,
+   "ru": "Я не думаю, что ей нужна машина.",
+   "uz": "Menimcha, u ayolga mashina kerak emas."
+  },
+  {
+   "start": 1384.16,
+   "end": 1387.06,
+   "ru": "Спросите его, достаточно ли у него денег.",
+   "uz": "U kishidan pulingiz yetarlimi, deb soʻrang."
+  },
+  {
+   "start": 1397.02,
+   "end": 1398.26,
+   "ru": "Да, я так думаю.",
+   "uz": "Ha, men shunday deb oʻylayman."
+  },
+  {
+   "start": 1412.52,
+   "end": 1413.8,
+   "ru": "Нам ничего не нужно.",
+   "uz": "Bizga hech narsa kerak emas."
+  },
+  {
+   "start": 1431.96,
+   "end": 1434.12,
+   "ru": "И нашей подруге тоже ничего не нужно.",
+   "uz": "Doʻstimizga ham hech narsa kerak emas."
+  },
+  {
+   "start": 1457.2,
+   "end": 1458.8,
+   "ru": "Мы собираемся уехать.",
+   "uz": "Biz ketmoqchimiz."
+  },
+  {
+   "start": 1467.04,
+   "end": 1468.08,
+   "ru": "Завтра ночью.",
+   "uz": "Ertaga kechasi."
+  },
+  {
+   "start": 1475.28,
+   "end": 1476.98,
+   "ru": "Мы хотели бы увидеть Вашингтон.",
+   "uz": "Biz Vashingtonni koʻrishni xohlardik."
+  },
+  {
+   "start": 1488.0,
+   "end": 1489.42,
+   "ru": "Наша подруга живет там.",
+   "uz": "Doʻstimiz oʻsha yerda yashaydi."
+  },
+  {
+   "start": 1501.46,
+   "end": 1502.9,
+   "ru": "Она там работает тоже.",
+   "uz": "U ayol oʻsha yerda ham ishlaydi."
+  },
+  {
+   "start": 1518.68,
+   "end": 1519.54,
+   "ru": "Куда вы едете?",
+   "uz": "Qayerga boryapsiz?"
+  },
+  {
+   "start": 1547.34,
+   "end": 1548.36,
+   "ru": "Я так не думаю.",
+   "uz": "Men unday deb oʻylamayman."
+  },
+  {
+   "start": 1561.56,
+   "end": 1563.08,
+   "ru": "Моя жена хочет?",
+   "uz": "Xotinim xohlaydi."
+  },
+  {
+   "start": 1572.8,
+   "end": 1574.38,
+   "ru": "Что хочет делать ваша жена?",
+   "uz": "Xotiningiz nima qilishni xohlaydi?"
+  },
+  {
+   "start": 1590.82,
+   "end": 1592.18,
+   "ru": "Нам ничего не нужно.",
+   "uz": "Bizga hech narsa kerak emas."
+  },
+  {
+   "start": 1607.12,
+   "end": 1608.76,
+   "ru": "Но мы хотим кое-что купить.",
+   "uz": "Lekin biz bir narsa sotib olishni xohlaymiz."
+  },
+  {
+   "start": 1618.82,
+   "end": 1622.52,
+   "ru": "В магазине, имея в виду какой-нибудь магазин вообще.",
+   "uz": "Doʻkonda, umuman biror doʻkonni nazarda tutib."
+  },
+  {
+   "start": 1632.26,
+   "end": 1633.7,
+   "ru": "Мы хотим кое-что купить.",
+   "uz": "Biz bir narsa sotib olishni xohlaymiz."
+  },
+  {
+   "start": 1642.56,
+   "end": 1643.8,
+   "ru": "Для нашей подруги",
+   "uz": "Doʻstimiz uchun."
+  },
+  {
+   "start": 1659.54,
+   "end": 1660.32,
+   "ru": "простите.",
+   "uz": "Uzr."
+  },
+  {
+   "start": 1667.48,
+   "end": 1669.14,
+   "ru": "Вы ничего не сможете купить?",
+   "uz": "Siz hech narsa sotib ololmaysiz."
+  },
+  {
+   "start": 1684.0,
+   "end": 1685.12,
+   "ru": "Для вашей подруги.",
+   "uz": "Doʻstingiz uchun."
+  },
+  {
+   "start": 1693.78,
+   "end": 1694.36,
+   "ru": "Почему?",
+   "uz": "Nega?"
+  },
+  {
+   "start": 1700.74,
+   "end": 1702.3,
+   "ru": "Сейчас слишком поздно.",
+   "uz": "Hozir juda kech."
+  },
+  {
+   "start": 1713.74,
+   "end": 1716.46,
+   "ru": "Скажите, что универмаги сейчас закрыты.",
+   "uz": "Hozir univermaglar yopiq ekanini ayting."
+  },
+  {
+   "start": 1735.08,
+   "end": 1737.68,
+   "ru": "Скажите, что завтра они будут открыты.",
+   "uz": "Ertaga ular ochiq boʻlishini ayting."
+  },
+  {
+   "start": 1746.74,
+   "end": 1748.74,
+   "ru": "Мы собираемся уехать завтра.",
+   "uz": "Biz ertaga ketmoqchimiz."
+  },
+  {
+   "start": 1759.3,
+   "end": 1759.96,
+   "ru": "Вместе.",
+   "uz": "Birga."
+  },
+  {
+   "start": 1765.82,
+   "end": 1769.74,
+   "ru": "Бостон дорогой, имея в виду дорогой город.",
+   "uz": "Boston qimmat, qimmat shaharni nazarda tutyapman."
+  },
+  {
+   "start": 1784.46,
+   "end": 1786.2,
+   "ru": "И Вашингтон тоже дорогой.",
+   "uz": "Vashington ham qimmat."
+  },
+  {
+   "start": 1798.34,
+   "end": 1800.36,
+   "ru": "Урок номер 27 окончен.",
+   "uz": "Yigirma yettinchi dars tugadi."
+  },
+  {
+   "start": 1803.18,
+   "end": 1805.42,
+   "ru": "На этом сегодняшний урок окончен.",
+   "uz": "Bugungi dars shu bilan tugadi."
+  },
+  {
+   "start": 1806.12,
+   "end": 1811.7,
+   "ru": "Приступая завтра к работе над следующим уроком, начните, пожалуйста, со второй дорожки.",
+   "uz": "Ertaga keyingi dars ustida ishlashni boshlaganda, iltimos, ikkinchi trekdan boshlang."
+  }
+ ]
+}

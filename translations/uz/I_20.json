@@ -1,0 +1,817 @@
+{
+ "id": "I_20",
+ "cut_start": 0.0,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 1.16,
+   "end": 6.84,
+   "ru": "Американский английский язык по методу доктора Пимпслера. Урок номер 20.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili. Yigirmanchi dars."
+  },
+  {
+   "start": 13.44,
+   "end": 17.5,
+   "ru": "Господин Иванов приехал в дом мистера и миссис Джоунс.",
+   "uz": "Janob Ivanov mister va missis Jonsning uyiga keldi."
+  },
+  {
+   "start": 56.14,
+   "end": 59.92,
+   "ru": "Вы только что услышали два географических названия.",
+   "uz": "Siz hozirgina ikkita geografik nomni eshitdingiz."
+  },
+  {
+   "start": 95.88,
+   "end": 98.32,
+   "ru": "Помните, как сказать «войдите»?",
+   "uz": "«Kiring» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 106.46,
+   "end": 110.06,
+   "ru": "Представьте, что вас только что познакомили с господином...",
+   "uz": "Tasavvur qiling, sizni hozirgina janob..."
+  },
+  {
+   "start": 110.32,
+   "end": 111.02,
+   "ru": "Джонс.",
+   "uz": "Jons bilan tanishtirishdi."
+  },
+  {
+   "start": 111.26,
+   "end": 112.76,
+   "ru": "Что вы скажете после этого?",
+   "uz": "Shundan keyin nima deysiz?"
+  },
+  {
+   "start": 122.66,
+   "end": 126.52,
+   "ru": "А что вы скажете после того, как вас представили его жене?",
+   "uz": "Uning xotini bilan tanishtirishganidan keyin-chi, nima deysiz?"
+  },
+  {
+   "start": 140.56,
+   "end": 143.56,
+   "ru": "Сейчас скажите. Очень приятно, мисс Джоунс.",
+   "uz": "Endi ayting: tanishganimdan xursandman, miss Jons."
+  },
+  {
+   "start": 158.3,
+   "end": 166.42,
+   "ru": "Слушайте и повторяйте, что нужно сказать после знакомства с женщиной, о которой вы не знаете точно, замужем она или нет.",
+   "uz": "Turmushga chiqqan-chiqmaganini aniq bilmaydigan ayol bilan tanishgandan keyin nima deyish kerakligini tinglang va takrorlang."
+  },
+  {
+   "start": 183.12,
+   "end": 192.74,
+   "ru": "Многие американки сегодня предпочитают эту, более современную форму обращения. Поздоровайтесь с ней еще раз, используя эту форму.",
+   "uz": "Bugun koʻp amerikalik ayollar murojaatning shu zamonaviyroq shaklini afzal koʻradi. Shu shaklni ishlatib, u bilan yana bir marta salomlashing."
+  },
+  {
+   "start": 200.38,
+   "end": 203.7,
+   "ru": "Сейчас спросите, хотела ли бы она что-нибудь выпить?",
+   "uz": "Endi u ayoldan soʻrang: biror narsa ichishni xohlarmidingiz?"
+  },
+  {
+   "start": 214.08,
+   "end": 216.32,
+   "ru": "Скажите, у меня есть кофе?",
+   "uz": "Ayting: menda qahva bor."
+  },
+  {
+   "start": 226.38,
+   "end": 227.08,
+   "ru": "Или вода?",
+   "uz": "Yoki suv."
+  },
+  {
+   "start": 237.94,
+   "end": 242.84,
+   "ru": "Помните, как сказать «кофе дороже», имея в виду «кофе вообще».",
+   "uz": "«Qahva qimmatroq» qanday aytilishini eslaysizmi? Umuman qahvani nazarda tutyapmiz."
+  },
+  {
+   "start": 258.48,
+   "end": 260.18,
+   "ru": "Как спросить, кто это?",
+   "uz": "«Bu kim?» deb qanday soʻraladi?"
+  },
+  {
+   "start": 272.2,
+   "end": 273.98,
+   "ru": "Скажите, это мой муж.",
+   "uz": "Ayting: bu mening erim."
+  },
+  {
+   "start": 285.54,
+   "end": 288.04,
+   "ru": "Спросите, что хочет пить ваш муж?",
+   "uz": "Soʻrang: eringiz nima ichishni xohlaydi?"
+  },
+  {
+   "start": 308.48,
+   "end": 311.78,
+   "ru": "А как спросить, что хочет пить мистер Джонс?",
+   "uz": "«Mister Jons nima ichishni xohlaydi?» deb qanday soʻraladi?"
+  },
+  {
+   "start": 324.72,
+   "end": 325.72,
+   "ru": "Он хочет воды?",
+   "uz": "U kishi biroz suv xohlaydimi?"
+  },
+  {
+   "start": 340.8,
+   "end": 343.42,
+   "ru": "Спросите, или ему хотелось бы кофе?",
+   "uz": "Soʻrang: yoki u kishi biroz qahva xohlarmidi?"
+  },
+  {
+   "start": 358.7,
+   "end": 359.48,
+   "ru": "Отвечайте.",
+   "uz": "Javob bering."
+  },
+  {
+   "start": 359.82,
+   "end": 361.4,
+   "ru": "Ему хотелось бы кофе.",
+   "uz": "U kishi biroz qahva xohlardi."
+  },
+  {
+   "start": 372.02,
+   "end": 372.78,
+   "ru": "Спросите.",
+   "uz": "Soʻrang."
+  },
+  {
+   "start": 373.12,
+   "end": 374.02,
+   "ru": "А ваша жена?",
+   "uz": "Xotiningiz-chi?"
+  },
+  {
+   "start": 384.0,
+   "end": 385.12,
+   "ru": "Что она хочет пить?",
+   "uz": "U ayol nima ichishni xohlaydi?"
+  },
+  {
+   "start": 393.92,
+   "end": 399.1,
+   "ru": "Имея в виду кофе вообще, попробуйте спросить, она тоже хочет кофе?",
+   "uz": "Umuman qahvani nazarda tutib, soʻrab koʻring: u ayol ham qahva xohlaydimi?"
+  },
+  {
+   "start": 412.84,
+   "end": 416.38,
+   "ru": "А как сказать «Да, она тоже хотела бы кофе»?",
+   "uz": "«Ha, u ayol ham biroz qahva xohlardi» qanday aytiladi?"
+  },
+  {
+   "start": 431.88,
+   "end": 434.74,
+   "ru": "Попробуйте сказать, здесь кофе дороже.",
+   "uz": "Aytib koʻring: bu yerda qahva qimmatroq."
+  },
+  {
+   "start": 449.96,
+   "end": 453.04,
+   "ru": "Помните, как спросить, где мистер Джонс?",
+   "uz": "«Mister Jons qayerda?» deb qanday soʻrashni eslaysizmi?"
+  },
+  {
+   "start": 461.6,
+   "end": 464.86,
+   "ru": "Сейчас спросите у женщины, где ее муж?",
+   "uz": "Endi ayoldan soʻrang: eringiz qayerda?"
+  },
+  {
+   "start": 477.66,
+   "end": 479.3,
+   "ru": "Спросите. Мой муж?",
+   "uz": "Soʻrang: erimmi?"
+  },
+  {
+   "start": 487.92,
+   "end": 490.76,
+   "ru": "Помните, как сказать «Он тоже здесь».",
+   "uz": "«U kishi ham shu yerda» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 499.76,
+   "end": 502.78,
+   "ru": "Спросите у нее еще раз, где ее муж?",
+   "uz": "Undan yana bir marta soʻrang: eringiz qayerda?"
+  },
+  {
+   "start": 512.22,
+   "end": 513.64,
+   "ru": "Скажите, он там?",
+   "uz": "Ayting: u kishi ana u yerda."
+  },
+  {
+   "start": 520.04,
+   "end": 523.16,
+   "ru": "Сейчас она отвечает, я не знаю, где он.",
+   "uz": "Endi u ayol javob beradi: u kishi qayerdaligini bilmayman."
+  },
+  {
+   "start": 535.76,
+   "end": 537.92,
+   "ru": "Скажите, мой муж не здесь.",
+   "uz": "Ayting: erim bu yerda emas."
+  },
+  {
+   "start": 545.72,
+   "end": 548.16,
+   "ru": "Спросите у мужчины, где его жена.",
+   "uz": "Erkak kishidan soʻrang: xotiningiz qayerda?"
+  },
+  {
+   "start": 557.46,
+   "end": 559.78,
+   "ru": "Скажите, она с вашим мужем?",
+   "uz": "Ayting: u ayol eringiz bilan."
+  },
+  {
+   "start": 575.24,
+   "end": 577.18,
+   "ru": "Спросите, где вы живете?",
+   "uz": "Soʻrang: qayerda yashaysiz?"
+  },
+  {
+   "start": 587.78,
+   "end": 590.22,
+   "ru": "Отвечайте. Мы живем в Москве.",
+   "uz": "Javob bering. Biz Moskvada yashaymiz."
+  },
+  {
+   "start": 603.96,
+   "end": 606.64,
+   "ru": "Попробуйте сказать, мы живем в России.",
+   "uz": "Aytib koʻring: biz Rossiyada yashaymiz."
+  },
+  {
+   "start": 623.56,
+   "end": 624.7,
+   "ru": "У вас есть дети?",
+   "uz": "Bolalaringiz bormi?"
+  },
+  {
+   "start": 653.5,
+   "end": 656.14,
+   "ru": "Спросите его, есть ли у него дети?",
+   "uz": "Undan soʻrang: bolalaringiz bormi?"
+  },
+  {
+   "start": 664.5,
+   "end": 667.82,
+   "ru": "Попробуйте сказать, да, у нас есть дети.",
+   "uz": "Aytib koʻring: ha, bizning bolalarimiz bor."
+  },
+  {
+   "start": 681.04,
+   "end": 683.3,
+   "ru": "Как сказать, у нас нет детей.",
+   "uz": "«Bizning bolalarimiz yoʻq» qanday aytiladi?"
+  },
+  {
+   "start": 694.6,
+   "end": 696.88,
+   "ru": "Спросите, сколько у вас долларов?",
+   "uz": "Soʻrang: sizda necha dollar bor?"
+  },
+  {
+   "start": 706.24,
+   "end": 709.38,
+   "ru": "Сейчас попробуйте спросить, сколько у вас детей?",
+   "uz": "Endi soʻrab koʻring: nechta bolangiz bor?"
+  },
+  {
+   "start": 722.68,
+   "end": 725.0,
+   "ru": "Скажите, у нас трое детей.",
+   "uz": "Ayting: bizning uchta bolamiz bor."
+  },
+  {
+   "start": 733.46,
+   "end": 734.5,
+   "ru": "Два мальчика.",
+   "uz": "Ikkita oʻgʻil bola."
+  },
+  {
+   "start": 745.6,
+   "end": 747.58,
+   "ru": "Скажите, два мальчика.",
+   "uz": "Ayting: ikkita oʻgʻil bola."
+  },
+  {
+   "start": 753.8,
+   "end": 756.02,
+   "ru": "Спросите, сколько у него детей?",
+   "uz": "Undan soʻrang: nechta bolangiz bor?"
+  },
+  {
+   "start": 767.24,
+   "end": 769.56,
+   "ru": "Скажите, у нас два мальчика?",
+   "uz": "Ayting: bizning ikkita oʻgʻil bolamiz bor."
+  },
+  {
+   "start": 783.48,
+   "end": 784.58,
+   "ru": "И одна девочка.",
+   "uz": "Va bitta qiz bola."
+  },
+  {
+   "start": 798.74,
+   "end": 801.36,
+   "ru": "Скажите, у нас одна девочка.",
+   "uz": "Ayting: bizning bitta qiz bolamiz bor."
+  },
+  {
+   "start": 809.82,
+   "end": 812.66,
+   "ru": "Попробуйте сказать «Мы хотели бы мальчика».",
+   "uz": "«Biz oʻgʻil bola xohlardik» deb aytib koʻring."
+  },
+  {
+   "start": 813.02,
+   "end": 814.5,
+   "ru": "Используйте «a».",
+   "uz": "a soʻzini ishlating."
+  },
+  {
+   "start": 824.82,
+   "end": 830.68,
+   "ru": "Слово «one» используется, когда нужно точно указать число «a».",
+   "uz": "one soʻzi sonni aniq koʻrsatish kerak boʻlganda ishlatiladi, a esa"
+  },
+  {
+   "start": 830.92,
+   "end": 834.68,
+   "ru": "Когда имеется в виду кто-то или что-то вообще.",
+   "uz": "umuman kimdir yoki biror narsa nazarda tutilganda."
+  },
+  {
+   "start": 835.1,
+   "end": 836.28,
+   "ru": "Скажите еще раз.",
+   "uz": "Yana bir marta ayting."
+  },
+  {
+   "start": 836.66,
+   "end": 838.12,
+   "ru": "Мы хотели бы мальчика.",
+   "uz": "Biz oʻgʻil bola xohlardik."
+  },
+  {
+   "start": 848.5,
+   "end": 850.32,
+   "ru": "Скажите, но у нас...",
+   "uz": "Ayting: lekin bizning..."
+  },
+  {
+   "start": 856.72,
+   "end": 859.88,
+   "ru": "Попробуйте сказать, но у нас три девочки.",
+   "uz": "Aytib koʻring: lekin bizning uchta qiz bolamiz bor."
+  },
+  {
+   "start": 870.46,
+   "end": 872.38,
+   "ru": "Спросите, сколько детей?",
+   "uz": "Soʻrang: nechta bola?"
+  },
+  {
+   "start": 878.96,
+   "end": 880.88,
+   "ru": "Спросите, трое детей?",
+   "uz": "Soʻrang: uchta bolami?"
+  },
+  {
+   "start": 891.6,
+   "end": 893.98,
+   "ru": "Скажите, у нас пятеро детей.",
+   "uz": "Ayting: bizning beshta bolamiz bor."
+  },
+  {
+   "start": 903.3,
+   "end": 904.24,
+   "ru": "Три мальчика.",
+   "uz": "Uchta oʻgʻil bola."
+  },
+  {
+   "start": 915.02,
+   "end": 916.16,
+   "ru": "И две девочки.",
+   "uz": "Va ikkita qiz bola."
+  },
+  {
+   "start": 924.28,
+   "end": 926.26,
+   "ru": "Скажите, это много?",
+   "uz": "Ayting: bu koʻp."
+  },
+  {
+   "start": 936.98,
+   "end": 940.1,
+   "ru": "Сейчас скажите, у нас одна девочка?",
+   "uz": "Endi ayting: bizning bitta qiz bolamiz bor."
+  },
+  {
+   "start": 951.2,
+   "end": 952.22,
+   "ru": "И один мальчик.",
+   "uz": "Va bitta oʻgʻil bola."
+  },
+  {
+   "start": 962.78,
+   "end": 963.9,
+   "ru": "Мальчик большой.",
+   "uz": "Oʻgʻil bola katta."
+  },
+  {
+   "start": 980.82,
+   "end": 983.32,
+   "ru": "Скажите мне, что мальчик большой.",
+   "uz": "Menga oʻgʻil bola katta ekanini ayting."
+  },
+  {
+   "start": 991.68,
+   "end": 1003.64,
+   "ru": "В английском языке слово «большой» может относиться и к возрасту ребенка, а не только к его физическим габаритам. Помни об этом. Попробуйте сказать «девочка большая».",
+   "uz": "Ingliz tilida «katta» soʻzi bolaning faqat jussasiga emas, yoshiga ham tegishli boʻlishi mumkin. Buni eslab qoling. «Qiz bola katta» deb aytib koʻring."
+  },
+  {
+   "start": 1016.98,
+   "end": 1019.28,
+   "ru": "Спросите, большой ли мальчик?",
+   "uz": "Soʻrang: oʻgʻil bola kattami?"
+  },
+  {
+   "start": 1030.7,
+   "end": 1033.18,
+   "ru": "Скажите, да, он большой.",
+   "uz": "Ayting: ha, u katta."
+  },
+  {
+   "start": 1043.76,
+   "end": 1045.66,
+   "ru": "Скажите, он небольшой?",
+   "uz": "Oʻgʻil bola haqida ayting: u katta emas."
+  },
+  {
+   "start": 1058.26,
+   "end": 1060.62,
+   "ru": "Спросите, большая ли девочка?",
+   "uz": "Soʻrang: qiz bola kattami?"
+  },
+  {
+   "start": 1067.84,
+   "end": 1069.84,
+   "ru": "Скажите, она небольшая?",
+   "uz": "Qiz bola haqida ayting: u katta emas."
+  },
+  {
+   "start": 1088.98,
+   "end": 1091.6,
+   "ru": "Скажите, мальчик очень большой?",
+   "uz": "Ayting: oʻgʻil bola juda katta."
+  },
+  {
+   "start": 1101.62,
+   "end": 1104.24,
+   "ru": "Спросите его, сколько у него детей?",
+   "uz": "Undan soʻrang: nechta bolangiz bor?"
+  },
+  {
+   "start": 1120.12,
+   "end": 1123.18,
+   "ru": "Помните, как сказать «Я живу в Москве»?",
+   "uz": "«Men Moskvada yashayman» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 1134.5,
+   "end": 1137.44,
+   "ru": "Сейчас скажите, я живу в России?",
+   "uz": "Endi ayting: men Rossiyada yashayman."
+  },
+  {
+   "start": 1153.12,
+   "end": 1155.76,
+   "ru": "Скажите, и у меня четверо детей.",
+   "uz": "Ayting: va mening toʻrtta bolam bor."
+  },
+  {
+   "start": 1165.34,
+   "end": 1168.88,
+   "ru": "Скажите, нет, у нас четверо детей.",
+   "uz": "Ayting: yoʻq, bizning toʻrtta bolamiz bor."
+  },
+  {
+   "start": 1180.54,
+   "end": 1183.12,
+   "ru": "Он говорит, мальчики большие.",
+   "uz": "U kishi aytadi: oʻgʻil bolalar katta."
+  },
+  {
+   "start": 1201.56,
+   "end": 1204.6,
+   "ru": "Скажите еще раз, мальчики большие?",
+   "uz": "Yana bir marta ayting: oʻgʻil bolalar katta."
+  },
+  {
+   "start": 1212.88,
+   "end": 1215.16,
+   "ru": "Скажите, мальчик большой?",
+   "uz": "Ayting: oʻgʻil bola katta."
+  },
+  {
+   "start": 1223.68,
+   "end": 1226.46,
+   "ru": "Повторяйте эти две формы вслед за диктором.",
+   "uz": "Bu ikki shaklni diktordan keyin takrorlang."
+  },
+  {
+   "start": 1236.22,
+   "end": 1239.06,
+   "ru": "Скажите еще раз, что мальчики большие.",
+   "uz": "Yana bir marta oʻgʻil bolalar katta ekanini ayting."
+  },
+  {
+   "start": 1252.92,
+   "end": 1253.82,
+   "ru": "Они большие.",
+   "uz": "Ular katta."
+  },
+  {
+   "start": 1271.56,
+   "end": 1274.16,
+   "ru": "Скажите еще раз. Они большие.",
+   "uz": "Yana bir marta ayting. Ular katta."
+  },
+  {
+   "start": 1284.24,
+   "end": 1288.32,
+   "ru": "Вы обратили внимание на сокращенную форму от they are?",
+   "uz": "they are birikmasining qisqartirilgan shakliga eʼtibor berdingizmi?"
+  },
+  {
+   "start": 1288.84,
+   "end": 1293.62,
+   "ru": "По звучанию она сходна со словом there в выражении там.",
+   "uz": "Talaffuzi jihatidan u «u yerda» maʼnosidagi there soʻziga oʻxshaydi."
+  },
+  {
+   "start": 1294.04,
+   "end": 1298.82,
+   "ru": "Используя это сокращение, скажите мне еще раз, что они большие.",
+   "uz": "Shu qisqartmadan foydalanib, menga yana bir marta ular katta ekanini ayting."
+  },
+  {
+   "start": 1305.52,
+   "end": 1307.36,
+   "ru": "Скажите, они здесь?",
+   "uz": "Ayting: ular shu yerda."
+  },
+  {
+   "start": 1318.54,
+   "end": 1320.36,
+   "ru": "Скажите, они не там?",
+   "uz": "Ayting: ular ana u yerda emas."
+  },
+  {
+   "start": 1329.58,
+   "end": 1331.44,
+   "ru": "Спросите, они здесь?",
+   "uz": "Soʻrang: ular shu yerdami?"
+  },
+  {
+   "start": 1340.72,
+   "end": 1344.8,
+   "ru": "Слушайте и повторяйте краткий утвердительный ответ на этот вопрос.",
+   "uz": "Bu savolga qisqa tasdiq javobini tinglang va takrorlang."
+  },
+  {
+   "start": 1353.04,
+   "end": 1355.64,
+   "ru": "Попробуйте сказать, они не в России.",
+   "uz": "Aytib koʻring: ular Rossiyada emas."
+  },
+  {
+   "start": 1368.16,
+   "end": 1370.5,
+   "ru": "Помните, как спросить, кто это?",
+   "uz": "«Bu kim?» deb qanday soʻrashni eslaysizmi?"
+  },
+  {
+   "start": 1382.72,
+   "end": 1383.84,
+   "ru": "Это моя жена.",
+   "uz": "Bu mening xotinim."
+  },
+  {
+   "start": 1390.84,
+   "end": 1393.06,
+   "ru": "Как сказать, очень приятно.",
+   "uz": "«Tanishganimdan xursandman» qanday aytiladi?"
+  },
+  {
+   "start": 1404.02,
+   "end": 1406.94,
+   "ru": "А сейчас скажите, войдите, пожалуйста.",
+   "uz": "Endi ayting: kiring, iltimos."
+  },
+  {
+   "start": 1416.36,
+   "end": 1418.64,
+   "ru": "Спросите, сколько у него детей.",
+   "uz": "Undan soʻrang: nechta bolangiz bor?"
+  },
+  {
+   "start": 1427.76,
+   "end": 1430.16,
+   "ru": "Скажите, у меня трое детей.",
+   "uz": "Ayting: mening uchta bolam bor."
+  },
+  {
+   "start": 1438.46,
+   "end": 1441.48,
+   "ru": "Скажите, нет, у нас трое детей.",
+   "uz": "Ayting: yoʻq, bizning uchta bolamiz bor."
+  },
+  {
+   "start": 1452.32,
+   "end": 1454.82,
+   "ru": "Скажите, у нас два мальчика.",
+   "uz": "Ayting: bizning ikkita oʻgʻil bolamiz bor."
+  },
+  {
+   "start": 1468.94,
+   "end": 1471.02,
+   "ru": "Спросите, большие ли они?",
+   "uz": "Soʻrang: ular kattami?"
+  },
+  {
+   "start": 1476.82,
+   "end": 1480.02,
+   "ru": "Дайте краткий утвердительный ответ на этот вопрос.",
+   "uz": "Bu savolga qisqa tasdiq javobini bering."
+  },
+  {
+   "start": 1489.9,
+   "end": 1490.78,
+   "ru": "Они большие.",
+   "uz": "Ular katta."
+  },
+  {
+   "start": 1502.64,
+   "end": 1505.32,
+   "ru": "Скажите, у нас одна девочка.",
+   "uz": "Ayting: bizning bitta qiz bolamiz bor."
+  },
+  {
+   "start": 1515.94,
+   "end": 1517.96,
+   "ru": "Спросите, она большая?",
+   "uz": "Qiz bola haqida soʻrang: u kattami?"
+  },
+  {
+   "start": 1528.7,
+   "end": 1530.7,
+   "ru": "Скажите, она небольшая?",
+   "uz": "Ayting: u katta emas."
+  },
+  {
+   "start": 1543.0,
+   "end": 1545.94,
+   "ru": "Скажите, мальчики очень большие?",
+   "uz": "Ayting: oʻgʻil bolalar juda katta."
+  },
+  {
+   "start": 1556.18,
+   "end": 1557.38,
+   "ru": "Они очень большие?",
+   "uz": "Ular juda kattami?"
+  },
+  {
+   "start": 1565.4,
+   "end": 1568.58,
+   "ru": "Дайте краткий утвердительный ответ на этот вопрос.",
+   "uz": "Bu savolga qisqa tasdiq javobini bering."
+  },
+  {
+   "start": 1579.2,
+   "end": 1580.94,
+   "ru": "Ваша девочка тоже большая?",
+   "uz": "Qizingiz ham kattami?"
+  },
+  {
+   "start": 1590.1,
+   "end": 1592.56,
+   "ru": "Попробуйте коротко ответить, что нет.",
+   "uz": "Yoʻq deb qisqa javob berib koʻring."
+  },
+  {
+   "start": 1603.24,
+   "end": 1608.96,
+   "ru": "Сейчас представьте, что вас зовут Петр Сидоров, и вы приехали в Америку из Москвы.",
+   "uz": "Endi tasavvur qiling, ismingiz Pyotr Sidorov va siz Amerikaga Moskvadan kelgansiz."
+  },
+  {
+   "start": 1609.4,
+   "end": 1615.96,
+   "ru": "Ваша семья, жена и трое детей, два мальчика и одна девочка, тоже приехала вместе с вами в Америку.",
+   "uz": "Oilangiz — xotiningiz va uchta bolangiz, ikkita oʻgʻil va bitta qiz — ham siz bilan birga Amerikaga kelgan."
+  },
+  {
+   "start": 1616.38,
+   "end": 1620.08,
+   "ru": "Вы находитесь в Нью-Йорке, в своем гостиничном номере.",
+   "uz": "Siz Nyu-Yorkda, mehmonxona xonangizdasiz."
+  },
+  {
+   "start": 1620.5,
+   "end": 1623.08,
+   "ru": "К вам скоро должна прийти посетительница.",
+   "uz": "Tez orada oldingizga bir ayol mehmon kelishi kerak."
+  },
+  {
+   "start": 1623.48,
+   "end": 1624.96,
+   "ru": "Раздается стук в дверь.",
+   "uz": "Eshik taqillaydi."
+  },
+  {
+   "start": 1625.38,
+   "end": 1626.34,
+   "ru": "Что вы скажете?",
+   "uz": "Nima deysiz?"
+  },
+  {
+   "start": 1634.12,
+   "end": 1635.52,
+   "ru": "Входит ваша гостья.",
+   "uz": "Mehmoningiz kiradi."
+  },
+  {
+   "start": 1635.92,
+   "end": 1640.74,
+   "ru": "Поздоровавшись с вами, она представляется как Нэнси Джонс.",
+   "uz": "Siz bilan salomlashib, u oʻzini Nensi Jons deb tanishtiradi."
+  },
+  {
+   "start": 1640.98,
+   "end": 1643.28,
+   "ru": "Что вы скажете, пожимая ее руку?",
+   "uz": "Uning qoʻlini siqib, nima deysiz?"
+  },
+  {
+   "start": 1643.74,
+   "end": 1645.52,
+   "ru": "Обращайтесь к ней по имени.",
+   "uz": "Unga familiyasi bilan murojaat qiling."
+  },
+  {
+   "start": 1661.44,
+   "end": 1664.46,
+   "ru": "Отвечайте, когда она будет обращаться к вам.",
+   "uz": "U sizga murojaat qilganda javob bering."
+  },
+  {
+   "start": 1733.54,
+   "end": 1736.68,
+   "ru": "Дайте краткий утвердительный ответ на этот вопрос.",
+   "uz": "Bu savolga qisqa tasdiq javobini bering."
+  },
+  {
+   "start": 1743.02,
+   "end": 1745.66,
+   "ru": "Как она спросит, где миссис Сидорова?",
+   "uz": "U «Missis Sidorova qayerda?» deb qanday soʻraydi?"
+  },
+  {
+   "start": 1755.14,
+   "end": 1757.96,
+   "ru": "Приготовьтесь ответить на ее следующий вопрос.",
+   "uz": "Uning keyingi savoliga javob berishga tayyorlaning."
+  },
+  {
+   "start": 1777.24,
+   "end": 1780.1,
+   "ru": "Скажите, нет, не очень хорошо.",
+   "uz": "Ayting: yoʻq, unchalik yaxshi emas."
+  },
+  {
+   "start": 1795.04,
+   "end": 1797.12,
+   "ru": "Урок номер 20 окончен.",
+   "uz": "Yigirmanchi dars tugadi."
+  }
+ ]
+}

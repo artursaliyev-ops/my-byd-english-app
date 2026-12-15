@@ -4,2165 +4,2304 @@
  "duration": 1801.61,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 135,
+ "repaired": true,
  "segments": [
   {
-   "start": 1.9,
-   "end": 7.82,
+   "start": 2.14,
+   "end": 8.22,
    "text": "Американский английский язык по методу доктора Пимпслера. Урок номер 11.",
    "lang": "ru"
   },
   {
-   "start": 7.82,
-   "end": 10.28,
+   "start": 8.68,
+   "end": 10.86,
    "text": "Listen to this English conversation.",
    "lang": "en"
   },
   {
-   "start": 10.9,
-   "end": 14.18,
+   "start": 11.34,
+   "end": 14.32,
    "text": "Слушайте этот разговор на английском языке.",
    "lang": "ru"
   },
   {
-   "start": 14.18,
-   "end": 16.82,
+   "start": 15.04,
+   "end": 17.24,
    "text": "Listen to this English conversation.",
    "lang": "en"
   },
   {
-   "start": 44.18,
-   "end": 44.52,
+   "start": 18.14,
+   "end": 42.58,
+   "text": "Michelle, at what time would you like to have something to eat with me? At 1 o'clock, okay? No, not at 1 o'clock. At 2 o'clock? No, not at 2 o'clock, but at 3 o'clock. Oh, no, not at 3 o'clock. At 4 o'clock? No, thank you. At 5 o'clock? No, later, please. Okay. At 8 o'clock? No, not at 8 o'clock, but at 9 o'clock, okay?",
+   "lang": "en"
+  },
+  {
+   "start": 43.0,
+   "end": 44.76,
    "text": "It's too late.",
    "lang": "en"
   },
   {
-   "start": 45.24,
-   "end": 49.86,
-   "text": "В какой-то момент мужчина сказал",
+   "start": 45.22,
+   "end": 46.84,
+   "text": "I don't want to eat with you, John.",
+   "lang": "en"
+  },
+  {
+   "start": 47.82,
+   "end": 50.3,
+   "text": "В какой-то момент мужчина сказал.",
    "lang": "ru"
   },
   {
-   "start": 49.86,
-   "end": 54.38,
+   "start": 50.78,
+   "end": 54.52,
    "text": "что означает слишком поздно.",
    "lang": "ru"
   },
   {
-   "start": 56.64,
-   "end": 57.92,
-   "text": "Слушайте еще раз.",
-   "lang": "ru"
-  },
-  {
-   "start": 58.4,
-   "end": 59.26,
+   "start": 55.08,
+   "end": 55.82,
    "text": "Listen again.",
    "lang": "en"
   },
   {
-   "start": 59.9,
-   "end": 63.22,
+   "start": 56.62,
+   "end": 58.2,
+   "text": "Слушайте еще раз.",
+   "lang": "ru"
+  },
+  {
+   "start": 58.68,
+   "end": 59.62,
+   "text": "Listen again.",
+   "lang": "en"
+  },
+  {
+   "start": 60.2,
+   "end": 63.38,
    "text": "Michelle, at what time would you like to have something to eat with me?",
    "lang": "en"
   },
   {
-   "start": 63.56,
-   "end": 64.94,
+   "start": 63.88,
+   "end": 65.22,
    "text": "At one o'clock, okay?",
    "lang": "en"
   },
   {
-   "start": 65.42,
-   "end": 68.06,
+   "start": 65.72,
+   "end": 68.26,
    "text": "No, not at one o'clock. At two o'clock?",
    "lang": "en"
   },
   {
-   "start": 68.26,
-   "end": 71.04,
+   "start": 68.54,
+   "end": 71.28,
    "text": "No, not at two o'clock, but at three o'clock.",
    "lang": "en"
   },
   {
-   "start": 71.36,
-   "end": 74.34,
+   "start": 71.64,
+   "end": 74.52,
    "text": "Oh, no, not at three o'clock. At four o'clock?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 74.58,
-   "end": 75.42,
+   "start": 74.9,
+   "end": 75.6,
    "text": "No, thank you.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 75.8,
-   "end": 76.92,
+   "start": 76.18,
+   "end": 77.12,
    "text": "At five o'clock?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 77.14,
-   "end": 78.34,
+   "start": 77.38,
+   "end": 78.72,
    "text": "No, later, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 78.96,
-   "end": 80.56,
+   "start": 79.24,
+   "end": 80.76,
    "text": "Okay, at eight o'clock?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 80.88,
-   "end": 84.36,
+   "start": 81.2,
+   "end": 84.64,
    "text": "No, not at eight o'clock, but at nine o'clock, okay?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 84.82,
-   "end": 86.62,
+   "start": 85.06,
+   "end": 86.82,
    "text": "No, nine o'clock is too late.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 86.94,
-   "end": 88.64,
+   "start": 87.28,
+   "end": 88.9,
    "text": "I don't want to eat with you, John.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 89.6,
-   "end": 91.86,
+   "start": 89.64,
+   "end": 92.2,
    "text": "Помните, как спросить, который час?",
    "lang": "ru"
   },
   {
-   "start": 94.52,
-   "end": 95.62,
+   "start": 94.9,
+   "end": 95.7,
    "text": "What time is it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 98.06,
-   "end": 99.14,
+   "start": 98.42,
+   "end": 99.26,
    "text": "What time is it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 101.98,
-   "end": 103.8,
+   "end": 104.14,
    "text": "Ответьте, что вы не знаете.",
    "lang": "ru"
   },
   {
-   "start": 106.4,
-   "end": 107.28,
+   "start": 106.84,
+   "end": 107.52,
    "text": "I don't know.",
    "lang": "en"
   },
   {
-   "start": 109.56,
-   "end": 111.38,
+   "start": 110.2,
+   "end": 111.7,
    "text": "А, да, я знаю.",
    "lang": "ru"
   },
   {
-   "start": 114.58,
-   "end": 116.06,
+   "start": 115.08,
+   "end": 116.34,
    "text": "Oh, yes, I know.",
    "lang": "en"
   },
   {
-   "start": 119.52,
-   "end": 122.24,
+   "start": 119.72,
+   "end": 122.3,
    "text": "Скажите ему, что сейчас 3 часа.",
    "lang": "ru"
   },
   {
-   "start": 124.78,
-   "end": 125.98,
+   "start": 125.16,
+   "end": 126.22,
    "text": "It's three o'clock.",
    "lang": "en"
   },
   {
-   "start": 128.82,
-   "end": 130.92,
+   "start": 129.08,
+   "end": 131.3,
    "text": "Скажите ему, что сейчас 5 часов.",
    "lang": "ru"
   },
   {
-   "start": 134.14,
-   "end": 135.46,
+   "start": 134.56,
+   "end": 135.66,
    "text": "It's five o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 138.52,
-   "end": 139.12,
+   "start": 138.94,
+   "end": 139.54,
    "text": "Five.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 141.78,
-   "end": 143.48,
+   "start": 141.74,
+   "end": 143.88,
    "text": "Спросите, вы знаете?",
    "lang": "ru"
   },
   {
-   "start": 146.22,
-   "end": 147.24,
+   "start": 146.72,
+   "end": 147.54,
    "text": "Do you know?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 149.84,
-   "end": 151.62,
+   "start": 150.38,
+   "end": 151.96,
    "text": "Вы знаете, который час?",
    "lang": "ru"
   },
   {
-   "start": 152.38,
-   "end": 154.24,
+   "start": 152.48,
+   "end": 154.34,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 154.44,
-   "end": 156.28,
+   "start": 155.0,
+   "end": 156.48,
    "text": "Do you know what time it is?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 156.28,
-   "end": 161.8,
+   "start": 160.86,
+   "end": 161.94,
    "text": "What time it is?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 164.9,
-   "end": 165.8,
+   "start": 164.96,
+   "end": 165.98,
    "text": "What time it is?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 168.46,
-   "end": 170.52,
+   "start": 169.1,
+   "end": 170.72,
    "text": "Do you know what time it is?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 174.84,
-   "end": 176.06,
+   "start": 175.02,
+   "end": 176.28,
    "text": "Спросите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 176.24,
-   "end": 178.22,
+   "start": 176.78,
+   "end": 178.52,
    "text": "Вы знаете, который час?",
    "lang": "ru"
   },
   {
-   "start": 178.84,
-   "end": 182.72,
+   "start": 179.08,
+   "end": 182.8,
    "text": "Обратите внимание на порядок слов в конце этого вопроса.",
    "lang": "ru"
   },
   {
-   "start": 186.84,
-   "end": 188.8,
+   "start": 187.32,
+   "end": 189.02,
    "text": "Do you know what time it is?",
    "lang": "en"
   },
   {
-   "start": 192.44,
-   "end": 195.12,
+   "start": 193.54,
+   "end": 195.18,
    "text": "Сейчас четыре часа.",
    "lang": "ru"
   },
   {
-   "start": 198.04,
-   "end": 199.3,
+   "start": 198.46,
+   "end": 199.52,
    "text": "It's four o'clock.",
    "lang": "en"
   },
   {
-   "start": 202.54,
-   "end": 203.1,
+   "start": 202.78,
+   "end": 203.28,
    "text": "Four.",
    "lang": "en"
   },
   {
-   "start": 205.04,
-   "end": 207.78,
+   "start": 205.56,
+   "end": 208.14,
    "text": "Скажите, сейчас один час.",
    "lang": "ru"
   },
   {
-   "start": 211.2,
-   "end": 212.34,
+   "start": 211.48,
+   "end": 212.6,
    "text": "It's one o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 215.54,
-   "end": 216.06,
+   "start": 215.94,
+   "end": 216.42,
    "text": "One.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 219.1,
-   "end": 221.48,
+   "start": 218.54,
+   "end": 221.78,
    "text": "Спросите, собирается ли он сейчас пообедать?",
    "lang": "ru"
   },
   {
-   "start": 225.26,
-   "end": 227.0,
+   "start": 225.76,
+   "end": 227.18,
    "text": "Are you going to have lunch now?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 230.72,
-   "end": 232.56,
+   "start": 231.26,
+   "end": 232.72,
    "text": "Are you going to have lunch now?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 235.7,
-   "end": 241.04,
+   "start": 236.8,
+   "end": 241.12,
    "text": "Как ему ответить «Нет, я собираюсь поесть позже»?",
    "lang": "ru"
   },
   {
-   "start": 245.06,
-   "end": 247.74,
+   "start": 246.02,
+   "end": 247.92,
    "text": "No, I'm going to eat later.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 251.86,
-   "end": 254.06,
+   "start": 252.8,
+   "end": 254.3,
    "text": "I'm going to eat later.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 257.14,
-   "end": 260.46,
+   "start": 258.24,
+   "end": 260.52,
    "text": "Он добавляет «Восемь часов».",
    "lang": "ru"
   },
   {
-   "start": 262.66,
-   "end": 264.0,
+   "start": 263.28,
+   "end": 264.24,
    "text": "At eight o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 266.64,
-   "end": 269.72,
+   "start": 267.0,
+   "end": 269.86,
    "text": "Позже я собираюсь выпить немного вина.",
    "lang": "ru"
   },
   {
-   "start": 270.34,
-   "end": 272.18,
+   "start": 270.5,
+   "end": 272.3,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 272.5,
-   "end": 274.6,
+   "start": 272.96,
+   "end": 274.78,
    "text": "I'm going to have some wine later.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 279.24,
-   "end": 279.88,
+   "start": 279.68,
+   "end": 280.24,
    "text": "Have.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 281.78,
-   "end": 283.5,
+   "start": 282.42,
+   "end": 283.82,
    "text": "To have some wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 287.06,
-   "end": 288.82,
+   "start": 287.56,
+   "end": 289.18,
    "text": "I'm going to have some wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 292.94,
-   "end": 297.24,
+   "start": 293.46,
+   "end": 297.5,
    "text": "Скажите, что позже вы собираетесь выпить немного вина.",
    "lang": "ru"
   },
   {
-   "start": 302.0,
-   "end": 303.44,
+   "start": 302.28,
+   "end": 304.3,
    "text": "I'm going to have some wine.",
    "lang": "en"
   },
   {
-   "start": 303.64,
-   "end": 312.24,
+   "start": 309.08,
+   "end": 312.38,
    "text": "А как сказать «Я собираюсь что-нибудь поесть»?",
    "lang": "ru"
   },
   {
-   "start": 316.54,
-   "end": 318.46,
+   "start": 316.82,
+   "end": 318.78,
    "text": "I'm going to have something to eat.",
    "lang": "en"
   },
   {
-   "start": 322.56,
-   "end": 332.58,
+   "start": 323.22,
+   "end": 332.78,
    "text": "В английском языке слово «иметь» часто может употребляться в значении «есть» или «пить», применительно к конкретным еде и напиткам.",
    "lang": "ru"
   },
   {
-   "start": 333.34,
-   "end": 336.46,
+   "start": 333.28,
+   "end": 336.64,
    "text": "Скажите еще раз, что вы хотели бы выпить вина.",
    "lang": "ru"
   },
   {
-   "start": 340.72,
-   "end": 342.2,
+   "start": 341.0,
+   "end": 342.52,
    "text": "I'd like to have some wine.",
    "lang": "en"
   },
   {
-   "start": 346.52,
-   "end": 352.02,
+   "start": 346.88,
+   "end": 352.12,
    "text": "Используя эту модель, попробуйте сказать, что вы собираетесь выпить пиво.",
    "lang": "ru"
   },
   {
-   "start": 356.22,
-   "end": 357.66,
+   "start": 356.52,
+   "end": 357.92,
    "text": "I'm going to have some beer.",
    "lang": "en"
   },
   {
-   "start": 362.04,
-   "end": 364.02,
+   "start": 362.34,
+   "end": 364.34,
    "text": "Скажите, в девять часов?",
    "lang": "ru"
   },
   {
-   "start": 366.92,
-   "end": 368.34,
+   "start": 367.6,
+   "end": 368.6,
    "text": "At 9 o'clock.",
    "lang": "en"
   },
   {
-   "start": 371.34,
-   "end": 372.16,
-   "text": "Найн.",
-   "lang": "ru"
+   "start": 371.88,
+   "end": 372.46,
+   "text": "9.",
+   "lang": "en"
   },
   {
-   "start": 374.6,
-   "end": 376.9,
+   "start": 374.86,
+   "end": 377.02,
    "text": "Спросите, в котором часу?",
    "lang": "ru"
   },
   {
-   "start": 379.28,
-   "end": 380.78,
+   "start": 380.02,
+   "end": 380.92,
    "text": "At what time?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 383.5,
-   "end": 385.0,
+   "start": 384.22,
+   "end": 385.1,
    "text": "At what time?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 388.06,
-   "end": 389.76,
+   "start": 388.12,
+   "end": 390.08,
    "text": "Спросите, который час.",
    "lang": "ru"
   },
   {
-   "start": 390.24,
-   "end": 396.14,
+   "start": 390.64,
+   "end": 396.62,
    "text": "Давая понять, что вам нужно узнать точное время, добавьте в конце слово сейчас.",
    "lang": "ru"
   },
   {
-   "start": 400.44,
-   "end": 401.42,
+   "start": 400.5,
+   "end": 401.76,
    "text": "What time is it now?",
-   "lang": "ru"
-  },
-  {
-   "start": 405.6,
-   "end": 406.64,
-   "text": "What time is it now?",
-   "lang": "ru"
-  },
-  {
-   "start": 406.64,
-   "end": 406.9,
-   "text": "Now.",
    "lang": "en"
   },
   {
-   "start": 409.94,
-   "end": 413.44,
+   "start": 405.64,
+   "end": 407.02,
+   "text": "What time is it now?",
+   "lang": "en"
+  },
+  {
+   "start": 410.9,
+   "end": 413.76,
    "text": "А как спросить, вы знаете, который час?",
    "lang": "ru"
   },
   {
-   "start": 417.76,
-   "end": 419.56,
+   "start": 418.26,
+   "end": 419.72,
    "text": "Do you know what time it is?",
    "lang": "en"
   },
   {
-   "start": 423.8,
-   "end": 425.06,
+   "start": 424.22,
+   "end": 425.32,
    "text": "What time it is?",
    "lang": "en"
   },
   {
-   "start": 427.92,
-   "end": 429.78,
+   "start": 428.38,
+   "end": 429.94,
    "text": "Do you know what time it is?",
    "lang": "en"
   },
   {
-   "start": 433.8,
-   "end": 435.58,
+   "start": 434.14,
+   "end": 436.02,
    "text": "Скажите, пять часов.",
    "lang": "ru"
   },
   {
-   "start": 437.98,
-   "end": 439.3,
+   "start": 438.62,
+   "end": 439.54,
    "text": "Five o'clock.",
    "lang": "en"
   },
   {
-   "start": 441.88,
-   "end": 442.54,
+   "start": 442.18,
+   "end": 442.78,
    "text": "Five.",
    "lang": "en"
   },
   {
-   "start": 443.74,
-   "end": 445.72,
+   "start": 445.04,
+   "end": 445.78,
    "text": "Три часа.",
    "lang": "ru"
   },
   {
-   "start": 445.72,
-   "end": 449.02,
+   "start": 448.34,
+   "end": 449.22,
    "text": "3 o'clock",
    "lang": "en"
   },
   {
-   "start": 452.66,
-   "end": 456.04,
+   "start": 451.76,
+   "end": 452.3,
+   "text": "3",
+   "lang": "en"
+  },
+  {
+   "start": 454.44,
+   "end": 456.12,
    "text": "Сейчас четыре часа.",
    "lang": "ru"
   },
   {
-   "start": 459.32,
-   "end": 460.58,
+   "start": 459.66,
+   "end": 460.84,
    "text": "It's four o'clock.",
    "lang": "en"
   },
   {
-   "start": 463.76,
-   "end": 464.94,
+   "start": 464.38,
+   "end": 465.06,
    "text": "Ответьте.",
    "lang": "ru"
   },
   {
-   "start": 465.52,
-   "end": 466.94,
+   "start": 465.58,
+   "end": 467.28,
    "text": "Сейчас один час.",
    "lang": "ru"
   },
   {
-   "start": 467.98,
-   "end": 470.08,
+   "start": 467.9,
+   "end": 470.54,
    "text": "Добавьте в конце фразы слово сейчас.",
    "lang": "ru"
   },
   {
-   "start": 470.08,
-   "end": 480.34,
-   "text": "chess. It's one o'clock now. It's one o'clock now.",
+   "start": 474.24,
+   "end": 475.58,
+   "text": "It's one o'clock now.",
    "lang": "en"
   },
   {
-   "start": 483.76,
-   "end": 484.94,
+   "start": 479.28,
+   "end": 480.6,
+   "text": "It's one o'clock now.",
+   "lang": "en"
+  },
+  {
+   "start": 484.4,
+   "end": 485.06,
    "text": "Скажите.",
    "lang": "ru"
   },
   {
-   "start": 486.04,
-   "end": 487.82,
+   "start": 485.52,
+   "end": 487.88,
    "text": "Я собираюсь пообедать в 2 часа.",
    "lang": "ru"
   },
   {
-   "start": 492.7,
-   "end": 495.06,
+   "start": 493.12,
+   "end": 495.3,
    "text": "I'm going to have lunch at 2 o'clock",
    "lang": "en"
   },
   {
-   "start": 499.74,
-   "end": 504.06,
+   "start": 500.52,
+   "end": 504.18,
    "text": "Как сказать в ресторане на Парковом проспекте?",
    "lang": "ru"
   },
   {
-   "start": 507.9,
-   "end": 510.24,
+   "start": 508.7,
+   "end": 510.52,
    "text": "In the restaurant on Park Avenue.",
    "lang": "en"
   },
   {
-   "start": 514.24,
-   "end": 515.84,
+   "start": 515.02,
+   "end": 516.12,
    "text": "On Park Avenue.",
    "lang": "en"
   },
   {
-   "start": 520.02,
-   "end": 522.82,
+   "start": 519.46,
+   "end": 523.1,
    "text": "Спросите, хотела ли бы она что-нибудь выпить с вами?",
    "lang": "ru"
   },
   {
-   "start": 528.1,
-   "end": 530.56,
+   "start": 528.72,
+   "end": 530.86,
    "text": "Would you like to have something to drink with me?",
    "lang": "en"
   },
   {
-   "start": 535.66,
-   "end": 540.26,
+   "start": 536.5,
+   "end": 540.46,
    "text": "А сейчас спросите, хотела ли бы она выпить немного вина?",
    "lang": "ru"
   },
   {
-   "start": 544.16,
-   "end": 545.62,
+   "start": 544.5,
+   "end": 545.96,
    "text": "Would you like to have some wine?",
    "lang": "en"
   },
   {
-   "start": 549.0,
-   "end": 551.2,
+   "start": 549.98,
+   "end": 551.5,
    "text": "Would you like to have some wine?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 555.52,
-   "end": 557.18,
+   "start": 555.54,
+   "end": 556.7,
    "text": "Как ей спросить когда?",
    "lang": "ru"
   },
   {
-   "start": 559.06,
-   "end": 560.06,
-   "text": "When?",
+   "start": 557.06,
+   "end": 557.56,
+   "text": "Когда?",
    "lang": "ru"
   },
   {
-   "start": 562.1,
-   "end": 563.96,
+   "start": 559.76,
+   "end": 560.2,
+   "text": "When?",
+   "lang": "en"
+  },
+  {
+   "start": 562.4,
+   "end": 564.4,
    "text": "Как ей спросить где?",
    "lang": "ru"
   },
   {
-   "start": 565.94,
-   "end": 566.94,
+   "start": 566.74,
+   "end": 567.22,
    "text": "Where?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 569.14,
-   "end": 571.82,
+   "start": 569.56,
+   "end": 572.22,
    "text": "Спросите, когда? Сейчас?",
    "lang": "ru"
   },
   {
-   "start": 574.58,
-   "end": 575.58,
-   "text": "When?",
-   "lang": "ru"
-  },
-  {
-   "start": 575.58,
-   "end": 576.12,
+   "start": 575.46,
+   "end": 576.56,
    "text": "Now?",
    "lang": "en"
   },
   {
-   "start": 579.4,
-   "end": 583.02,
+   "start": 579.8,
+   "end": 583.52,
    "text": "Ответьте. Не сейчас. Позже, пожалуйста.",
    "lang": "ru"
   },
   {
-   "start": 587.84,
-   "end": 590.1,
+   "start": 588.5,
+   "end": 590.46,
    "text": "Not now. Later, please.",
    "lang": "en"
   },
   {
-   "start": 593.88,
-   "end": 597.6,
+   "start": 595.44,
+   "end": 597.92,
    "text": "Вот как сказать в шесть часов.",
    "lang": "ru"
   },
   {
-   "start": 599.64,
-   "end": 601.96,
+   "start": 598.48,
+   "end": 599.58,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 600.06,
+   "end": 602.08,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 601.96,
-   "end": 605.5,
+   "start": 602.62,
+   "end": 605.72,
    "text": "Listen and repeat at 6 o'clock.",
    "lang": "en"
   },
   {
-   "start": 611.04,
-   "end": 624.52,
-   "text": "Six. Six. Six o'clock. At six o'clock. At six o'clock.",
-   "lang": "ru"
+   "start": 608.86,
+   "end": 609.52,
+   "text": "6.",
+   "lang": "en"
   },
   {
-   "start": 628.06,
-   "end": 630.34,
+   "start": 611.86,
+   "end": 612.58,
+   "text": "6.",
+   "lang": "en"
+  },
+  {
+   "start": 614.92,
+   "end": 615.88,
+   "text": "6 o'clock.",
+   "lang": "en"
+  },
+  {
+   "start": 619.02,
+   "end": 620.2,
+   "text": "at six o'clock.",
+   "lang": "en"
+  },
+  {
+   "start": 623.58,
+   "end": 624.8,
+   "text": "at six o'clock.",
+   "lang": "en"
+  },
+  {
+   "start": 628.18,
+   "end": 630.6,
    "text": "Скажите, в шесть часов, мисс?",
    "lang": "ru"
   },
   {
-   "start": 633.88,
-   "end": 635.66,
-   "text": "At six o'clock, мисс.",
-   "lang": "ru"
+   "start": 634.44,
+   "end": 635.94,
+   "text": "At six o'clock, Miss.",
+   "lang": "en"
   },
   {
-   "start": 639.06,
-   "end": 640.62,
+   "start": 639.78,
+   "end": 641.0,
    "text": "Или в 7 часов.",
    "lang": "ru"
   },
   {
-   "start": 642.44,
-   "end": 644.58,
+   "start": 641.44,
+   "end": 642.42,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 642.76,
+   "end": 644.7,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 644.58,
-   "end": 646.5,
+   "start": 645.26,
+   "end": 646.68,
    "text": "Or at 7 o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 655.22,
-   "end": 657.04,
+   "start": 650.7,
+   "end": 651.2,
+   "text": "7.",
+   "lang": "en"
+  },
+  {
+   "start": 653.26,
+   "end": 653.84,
+   "text": "7.",
+   "lang": "en"
+  },
+  {
+   "start": 656.16,
+   "end": 657.3,
    "text": "At 7 o'clock.",
    "lang": "en"
   },
   {
-   "start": 659.84,
-   "end": 661.72,
+   "start": 660.58,
+   "end": 662.04,
    "text": "Or at 7 o'clock.",
    "lang": "en"
   },
   {
-   "start": 666.12,
-   "end": 667.94,
+   "start": 666.32,
+   "end": 668.26,
    "text": "Скажите, в 7 часов?",
    "lang": "ru"
   },
   {
-   "start": 670.98,
-   "end": 672.68,
+   "start": 671.76,
+   "end": 672.94,
    "text": "at 7 o'clock.",
    "lang": "en"
   },
   {
-   "start": 676.2,
-   "end": 678.9,
+   "start": 676.46,
+   "end": 679.14,
    "text": "Скажите, в 6 часов или в 7 часов?",
    "lang": "ru"
   },
   {
-   "start": 684.04,
-   "end": 686.26,
-   "text": "В 6 часов.",
-   "lang": "ru"
+   "start": 685.46,
+   "end": 688.22,
+   "text": "At 6 o'clock or at 7 o'clock.",
+   "lang": "en"
   },
   {
-   "start": 693.96,
-   "end": 697.12,
+   "start": 694.56,
+   "end": 697.3,
    "text": "At 6 o'clock or at 7 o'clock?",
    "lang": "en"
   },
   {
-   "start": 709.2,
-   "end": 710.84,
-   "text": "Not at six o'clock.",
+   "start": 703.64,
+   "end": 705.98,
+   "text": "Скажите, не в шесть часов?",
    "lang": "ru"
   },
   {
-   "start": 714.18,
-   "end": 715.88,
+   "start": 709.74,
+   "end": 711.02,
    "text": "Not at six o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 719.48,
-   "end": 720.16,
+   "start": 714.8,
+   "end": 716.06,
+   "text": "Not at six o'clock.",
+   "lang": "en"
+  },
+  {
+   "start": 719.84,
+   "end": 720.44,
    "text": "Позже.",
    "lang": "ru"
   },
   {
-   "start": 721.94,
-   "end": 722.62,
+   "start": 722.38,
+   "end": 722.88,
    "text": "Later.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 724.38,
-   "end": 725.06,
+   "start": 724.84,
+   "end": 725.32,
    "text": "Later.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 727.2,
-   "end": 728.5,
+   "start": 727.28,
+   "end": 728.94,
    "text": "Спросите, хорошо?",
    "lang": "ru"
   },
   {
-   "start": 730.64,
-   "end": 731.32,
+   "start": 731.1,
+   "end": 731.66,
    "text": "Okay.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 733.26,
-   "end": 733.94,
-   "text": "Okay.",
-   "lang": "ru"
+   "start": 733.8,
+   "end": 734.42,
+   "text": "Okay?",
+   "lang": "en"
   },
   {
-   "start": 736.8,
-   "end": 737.68,
+   "start": 736.82,
+   "end": 738.0,
    "text": "Тогда в семь часов.",
    "lang": "ru"
   },
   {
-   "start": 739.4,
-   "end": 741.66,
+   "start": 738.5,
+   "end": 739.44,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 739.78,
+   "end": 741.76,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 742.14,
-   "end": 743.6,
+   "start": 742.5,
+   "end": 743.82,
    "text": "Then at seven o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 747.14,
-   "end": 748.88,
+   "start": 747.62,
+   "end": 749.12,
    "text": "Then at 7 o'clock.",
    "lang": "en"
   },
   {
-   "start": 751.34,
-   "end": 755.28,
+   "start": 752.92,
+   "end": 755.38,
    "text": "Как сказать по-английски «тогда»?",
    "lang": "ru"
   },
   {
-   "start": 755.28,
-   "end": 757.92,
+   "start": 757.72,
+   "end": 758.32,
    "text": "Then",
    "lang": "en"
   },
   {
-   "start": 757.92,
-   "end": 760.12,
-   "text": "Then",
+   "start": 760.68,
+   "end": 761.32,
+   "text": "Then.",
    "lang": "en"
   },
   {
-   "start": 763.22,
-   "end": 765.8,
+   "start": 763.66,
+   "end": 766.18,
    "text": "Скажите, тогда в восемь часов.",
    "lang": "ru"
   },
   {
-   "start": 769.38,
-   "end": 770.86,
+   "start": 769.84,
+   "end": 771.06,
    "text": "Then at 8 o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 774.22,
-   "end": 775.82,
+   "start": 774.72,
+   "end": 776.08,
    "text": "Then at 8 o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 779.5,
-   "end": 782.56,
+   "start": 780.0,
+   "end": 782.76,
    "text": "Вот как сказать сегодня вечером.",
    "lang": "ru"
   },
   {
-   "start": 782.8,
-   "end": 783.98,
+   "start": 783.24,
+   "end": 784.28,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 784.62,
-   "end": 785.24,
+   "start": 785.06,
+   "end": 785.68,
    "text": "Tonight.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 787.48,
-   "end": 788.1,
+   "start": 787.94,
+   "end": 788.48,
    "text": "Night.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 789.92,
-   "end": 790.54,
-   "text": "To.",
-   "lang": "ru"
+   "start": 790.56,
+   "end": 790.96,
+   "text": "2.",
+   "lang": "en"
   },
   {
-   "start": 792.64,
-   "end": 793.26,
+   "start": 793.06,
+   "end": 793.66,
    "text": "Tonight.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 795.52,
-   "end": 796.14,
+   "start": 795.98,
+   "end": 796.54,
    "text": "Tonight.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 798.9,
-   "end": 800.9,
+   "start": 798.98,
+   "end": 801.06,
    "text": "Скажите, сегодня вечером.",
    "lang": "ru"
   },
   {
-   "start": 800.9,
-   "end": 803.56,
+   "start": 803.38,
+   "end": 803.94,
    "text": "Tonight.",
    "lang": "en"
   },
   {
-   "start": 804.5,
-   "end": 808.52,
+   "start": 806.24,
+   "end": 808.58,
    "text": "А вот как сказать поужинать.",
    "lang": "ru"
   },
   {
-   "start": 808.56,
-   "end": 809.78,
-   "text": "Послушайте и повторите.",
-   "lang": "ru"
-  },
-  {
-   "start": 810.24,
-   "end": 811.46,
-   "text": "To have dinner.",
-   "lang": "ru"
-  },
-  {
-   "start": 813.48,
-   "end": 820.5,
-   "text": "dinner dinner dinner to have dinner",
+   "start": 809.14,
+   "end": 810.0,
+   "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 823.42,
-   "end": 825.4,
+   "start": 810.76,
+   "end": 811.76,
+   "text": "To have dinner.",
+   "lang": "en"
+  },
+  {
+   "start": 814.9,
+   "end": 815.34,
+   "text": "Dinner",
+   "lang": "en"
+  },
+  {
+   "start": 817.32,
+   "end": 817.9,
+   "text": "Dinner",
+   "lang": "en"
+  },
+  {
+   "start": 819.84,
+   "end": 820.8,
+   "text": "to have dinner.",
+   "lang": "en"
+  },
+  {
+   "start": 823.86,
+   "end": 825.58,
    "text": "Скажите, поужинать.",
    "lang": "ru"
   },
   {
-   "start": 827.9,
-   "end": 829.34,
+   "start": 828.68,
+   "end": 829.66,
    "text": "To have dinner.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 831.88,
-   "end": 833.44,
+   "start": 832.76,
+   "end": 833.72,
    "text": "to have dinner",
    "lang": "en"
   },
   {
-   "start": 836.58,
-   "end": 840.24,
+   "start": 836.8,
+   "end": 840.42,
    "text": "Скажите, я собираюсь поужинать сегодня вечером.",
    "lang": "ru"
   },
   {
-   "start": 843.78,
-   "end": 845.7,
+   "start": 844.42,
+   "end": 846.0,
    "text": "I'm going to have dinner tonight.",
-   "lang": "ru"
-  },
-  {
-   "start": 845.7,
-   "end": 845.86,
-   "text": "night.",
    "lang": "en"
   },
   {
-   "start": 849.22,
-   "end": 853.96,
+   "start": 850.0,
+   "end": 854.14,
    "text": "А сейчас скажите, я хотел бы поужинать сегодня вечером.",
    "lang": "ru"
   },
   {
-   "start": 858.28,
-   "end": 860.1,
+   "start": 858.74,
+   "end": 860.38,
    "text": "I'd like to have dinner tonight.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 864.9,
-   "end": 867.88,
+   "start": 864.98,
+   "end": 868.42,
    "text": "Слушайте и повторяйте эти выражения вместе.",
    "lang": "ru"
   },
   {
-   "start": 868.68,
-   "end": 869.82,
+   "start": 869.06,
+   "end": 870.08,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 870.38,
-   "end": 872.82,
+   "start": 870.84,
+   "end": 873.08,
    "text": "I'd like to. I'm going to.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 878.14,
-   "end": 880.64,
+   "start": 878.58,
+   "end": 880.92,
    "text": "I'd like to. I'm going to.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 885.96,
-   "end": 887.8,
+   "start": 886.42,
+   "end": 888.08,
    "text": "I'd like to have dinner tonight.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 891.86,
-   "end": 893.84,
+   "start": 892.34,
+   "end": 894.14,
    "text": "I'm going to have dinner tonight.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 898.96,
-   "end": 901.08,
+   "end": 901.34,
    "text": "Скажите, тогда в 7 часов.",
    "lang": "ru"
   },
   {
-   "start": 901.08,
-   "end": 901.26,
-   "text": "So.",
+   "start": 904.82,
+   "end": 906.16,
+   "text": "Then at 7 o'clock.",
    "lang": "en"
   },
   {
-   "start": 904.36,
-   "end": 905.9,
-   "text": "Then at 7 o'clock.",
-   "lang": "ru"
-  },
-  {
-   "start": 909.5,
-   "end": 911.92,
+   "start": 909.64,
+   "end": 912.16,
    "text": "Женщина говорит, в 10 часов.",
    "lang": "ru"
   },
   {
-   "start": 912.26,
-   "end": 913.42,
+   "start": 912.72,
+   "end": 913.7,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 916.52,
-   "end": 918.08,
+   "start": 917.14,
+   "end": 918.22,
    "text": "At ten o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 921.14,
-   "end": 934.96,
-   "text": "10. 10. 10 o'clock. 10 o'clock. At 10 o'clock.",
-   "lang": "ru"
+   "start": 921.66,
+   "end": 922.18,
+   "text": "10.",
+   "lang": "en"
   },
   {
-   "start": 938.3,
-   "end": 940.36,
+   "start": 924.28,
+   "end": 924.9,
+   "text": "10.",
+   "lang": "en"
+  },
+  {
+   "start": 927.06,
+   "end": 927.84,
+   "text": "10 o'clock.",
+   "lang": "en"
+  },
+  {
+   "start": 930.56,
+   "end": 931.36,
+   "text": "10 o'clock",
+   "lang": "en"
+  },
+  {
+   "start": 933.96,
+   "end": 935.18,
+   "text": "at 10 o'clock",
+   "lang": "en"
+  },
+  {
+   "start": 938.58,
+   "end": 940.68,
    "text": "Скажите, в 10 часов?",
    "lang": "ru"
   },
   {
-   "start": 942.82,
-   "end": 944.34,
+   "start": 943.56,
+   "end": 944.58,
    "text": "At 10 o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 947.24,
-   "end": 949.5,
+   "start": 947.46,
+   "end": 949.7,
    "text": "Скажите, сегодня вечером?",
    "lang": "ru"
   },
   {
-   "start": 951.12,
-   "end": 952.14,
-   "text": "Tonight.",
-   "lang": "ru"
-  },
-  {
-   "start": 952.14,
-   "end": 954.72,
+   "start": 951.9,
+   "end": 952.54,
    "text": "Tonight.",
    "lang": "en"
   },
   {
-   "start": 956.86,
-   "end": 963.38,
+   "start": 954.72,
+   "end": 955.36,
+   "text": "Tonight.",
+   "lang": "en"
+  },
+  {
+   "start": 957.56,
+   "end": 963.02,
    "text": "Попробуйте сказать «Сегодня вечером я собираюсь поужинать в 10 часов».",
    "lang": "ru"
   },
   {
-   "start": 968.94,
-   "end": 971.38,
+   "start": 969.08,
+   "end": 971.62,
    "text": "Tonight I'm going to have dinner at 10 o'clock.",
    "lang": "en"
   },
   {
-   "start": 977.42,
-   "end": 980.02,
+   "start": 977.64,
+   "end": 980.26,
    "text": "Tonight I'm going to have dinner at 10 o'clock.",
    "lang": "en"
   },
   {
-   "start": 985.58,
-   "end": 992.28,
+   "start": 986.3,
+   "end": 992.36,
    "text": "Чтобы выделить время или место события, американцы часто ставят его в начале фразы.",
    "lang": "ru"
   },
   {
-   "start": 992.9,
-   "end": 993.82,
+   "start": 992.86,
+   "end": 994.04,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 994.56,
-   "end": 998.04,
+   "start": 994.52,
+   "end": 998.4,
    "text": "Сегодня вечером я собираюсь поужинать в 10 часов.",
    "lang": "ru"
   },
   {
-   "start": 1003.96,
-   "end": 1006.66,
+   "start": 1004.32,
+   "end": 1006.9,
    "text": "Tonight I'm going to have dinner at 10 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1012.1,
-   "end": 1014.92,
+   "start": 1012.82,
+   "end": 1015.08,
    "text": "Вот как сказать завтра.",
    "lang": "ru"
   },
   {
-   "start": 1014.92,
-   "end": 1016.28,
+   "start": 1015.56,
+   "end": 1016.54,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 1031.18,
-   "end": 1033.1,
+   "start": 1017.3,
+   "end": 1017.92,
+   "text": "Tomorrow.",
+   "lang": "en"
+  },
+  {
+   "start": 1020.2,
+   "end": 1020.86,
+   "text": "Morrow.",
+   "lang": "en"
+  },
+  {
+   "start": 1023.0,
+   "end": 1023.62,
+   "text": "Morrow.",
+   "lang": "en"
+  },
+  {
+   "start": 1025.8,
+   "end": 1026.2,
+   "text": "2.",
+   "lang": "en"
+  },
+  {
+   "start": 1028.2,
+   "end": 1028.9,
+   "text": "Tomorrow.",
+   "lang": "en"
+  },
+  {
+   "start": 1031.52,
+   "end": 1033.28,
    "text": "Спросите, а завтра?",
    "lang": "ru"
   },
   {
-   "start": 1035.5,
-   "end": 1037.18,
+   "start": 1036.52,
+   "end": 1037.58,
    "text": "And tomorrow?",
    "lang": "en"
   },
   {
-   "start": 1040.42,
-   "end": 1041.46,
+   "start": 1040.82,
+   "end": 1041.92,
    "text": "And tomorrow?",
    "lang": "en"
   },
   {
-   "start": 1044.72,
-   "end": 1045.72,
+   "start": 1045.14,
+   "end": 1045.98,
    "text": "Отвечайте.",
    "lang": "ru"
   },
   {
-   "start": 1046.46,
-   "end": 1048.76,
+   "start": 1046.48,
+   "end": 1049.1,
    "text": "Завтра я собираюсь поужинать с вами.",
    "lang": "ru"
   },
   {
-   "start": 1055.12,
-   "end": 1057.14,
+   "start": 1055.0,
+   "end": 1057.38,
    "text": "Tomorrow, I'm going to have dinner with you.",
    "lang": "en"
   },
   {
-   "start": 1062.82,
-   "end": 1065.06,
+   "start": 1063.3,
+   "end": 1065.12,
    "text": "Скажите, в три часа.",
    "lang": "ru"
   },
   {
-   "start": 1068.06,
-   "end": 1069.58,
+   "start": 1068.64,
+   "end": 1069.82,
    "text": "At 3 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1075.94,
-   "end": 1077.88,
+   "start": 1073.36,
+   "end": 1073.88,
+   "text": "3",
+   "lang": "en"
+  },
+  {
+   "start": 1076.28,
+   "end": 1077.96,
    "text": "Скажите, в 4 часа?",
    "lang": "ru"
   },
   {
-   "start": 1080.9,
-   "end": 1082.28,
+   "start": 1081.4,
+   "end": 1082.48,
    "text": "at 4 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1085.64,
-   "end": 1089.9,
+   "start": 1085.92,
+   "end": 1090.2,
    "text": "Скажите, нет, в 6 часов или в 7 часов?",
    "lang": "ru"
   },
   {
-   "start": 1096.62,
-   "end": 1099.92,
+   "start": 1097.1,
+   "end": 1100.12,
    "text": "No, at 6 o'clock or at 7 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1106.4,
-   "end": 1107.86,
+   "start": 1107.04,
+   "end": 1108.24,
    "text": "Не в девять часов.",
    "lang": "ru"
   },
   {
-   "start": 1111.22,
-   "end": 1112.66,
+   "start": 1111.7,
+   "end": 1112.88,
    "text": "Not at 9 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1116.04,
-   "end": 1117.38,
+   "start": 1116.36,
+   "end": 1117.62,
    "text": "Not at 9 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1119.92,
-   "end": 1123.96,
+   "start": 1121.08,
+   "end": 1124.32,
    "text": "Она говорит, тогда в десять часов, хорошо?",
    "lang": "ru"
   },
   {
-   "start": 1128.4,
-   "end": 1130.34,
+   "start": 1128.92,
+   "end": 1130.68,
    "text": "Then at 10 o'clock, okay?",
    "lang": "en"
   },
   {
-   "start": 1134.8,
-   "end": 1136.76,
+   "start": 1135.26,
+   "end": 1137.06,
    "text": "Then at 10 o'clock, okay?",
    "lang": "en"
   },
   {
-   "start": 1139.22,
-   "end": 1143.26,
+   "start": 1141.64,
+   "end": 1143.42,
    "text": "Как сказать завтра?",
    "lang": "ru"
   },
   {
-   "start": 1144.78,
-   "end": 1146.18,
+   "start": 1145.94,
+   "end": 1146.58,
    "text": "Tomorrow",
    "lang": "en"
   },
   {
-   "start": 1146.52,
-   "end": 1151.28,
+   "start": 1149.12,
+   "end": 1151.44,
    "text": "А как сказать сегодня вечером?",
    "lang": "ru"
   },
   {
-   "start": 1151.28,
-   "end": 1153.88,
+   "start": 1153.68,
+   "end": 1154.24,
    "text": "Tonight.",
    "lang": "en"
   },
   {
-   "start": 1155.32,
-   "end": 1159.48,
+   "start": 1156.48,
+   "end": 1159.68,
    "text": "Сейчас попробуйте сказать завтра вечером.",
    "lang": "ru"
   },
   {
-   "start": 1162.12,
-   "end": 1163.26,
-   "text": "Tomorrow night.",
-   "lang": "ru"
-  },
-  {
-   "start": 1166.0,
-   "end": 1167.08,
+   "start": 1162.6,
+   "end": 1163.56,
    "text": "Tomorrow night.",
    "lang": "en"
   },
   {
-   "start": 1170.48,
-   "end": 1173.76,
+   "start": 1166.46,
+   "end": 1167.4,
+   "text": "Tomorrow night.",
+   "lang": "en"
+  },
+  {
+   "start": 1170.6,
+   "end": 1174.04,
    "text": "Скажите, завтра вечером в 7 часов?",
    "lang": "ru"
   },
   {
-   "start": 1173.76,
-   "end": 1173.94,
-   "text": "off.",
+   "start": 1179.06,
+   "end": 1180.88,
+   "text": "Tomorrow night at 7 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1178.36,
-   "end": 1180.6,
-   "text": "Tomorrow night at 7 o'clock.",
-   "lang": "ru"
-  },
-  {
-   "start": 1185.64,
-   "end": 1188.48,
+   "start": 1185.9,
+   "end": 1188.72,
    "text": "Скажите, нет, в 10 часов?",
    "lang": "ru"
   },
   {
-   "start": 1192.12,
-   "end": 1193.98,
+   "start": 1192.7,
+   "end": 1194.18,
    "text": "No, at ten o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1197.5,
-   "end": 1199.48,
+   "start": 1198.16,
+   "end": 1199.72,
    "text": "No, at ten o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1202.92,
-   "end": 1206.42,
+   "start": 1203.68,
+   "end": 1206.56,
    "text": "Как сказать по-английски «слушайте»?",
    "lang": "ru"
   },
   {
-   "start": 1208.36,
-   "end": 1209.12,
+   "start": 1208.86,
+   "end": 1209.5,
    "text": "Listen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1211.2,
-   "end": 1211.96,
+   "start": 1211.8,
+   "end": 1212.62,
    "text": "Listen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1214.16,
-   "end": 1217.06,
+   "start": 1214.94,
+   "end": 1217.18,
    "text": "А как сказать «повторяйте»?",
    "lang": "ru"
   },
   {
-   "start": 1219.04,
-   "end": 1219.8,
+   "start": 1219.62,
+   "end": 1220.2,
    "text": "Repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1222.12,
-   "end": 1222.76,
+   "start": 1222.64,
+   "end": 1223.22,
    "text": "Repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1224.6,
-   "end": 1226.24,
+   "start": 1225.68,
+   "end": 1226.6,
    "text": "Repeat, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1228.42,
-   "end": 1235.86,
+   "start": 1229.62,
+   "end": 1236.04,
    "text": "В следующих уроках все больше и больше указаний вы будете получать по-английски.",
    "lang": "ru"
   },
   {
-   "start": 1235.9,
-   "end": 1238.22,
+   "start": 1236.66,
+   "end": 1238.7,
    "text": "Вот как сказать сегодня.",
    "lang": "ru"
   },
   {
-   "start": 1238.22,
-   "end": 1240.02,
+   "start": 1239.3,
+   "end": 1240.22,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
    "start": 1240.88,
-   "end": 1241.12,
+   "end": 1241.48,
    "text": "Today.",
    "lang": "en"
   },
   {
-   "start": 1242.68,
-   "end": 1244.04,
+   "start": 1243.8,
+   "end": 1244.34,
    "text": "Day.",
    "lang": "en"
   },
   {
-   "start": 1246.28,
-   "end": 1246.44,
-   "text": "Day.",
+   "start": 1246.36,
+   "end": 1246.86,
+   "text": "day",
    "lang": "en"
   },
   {
-   "start": 1250.72,
-   "end": 1251.3,
+   "start": 1248.72,
+   "end": 1249.16,
+   "text": "2.",
+   "lang": "en"
+  },
+  {
+   "start": 1251.14,
+   "end": 1251.76,
    "text": "Today.",
    "lang": "en"
   },
   {
-   "start": 1253.72,
-   "end": 1253.92,
-   "text": "Today.",
+   "start": 1253.82,
+   "end": 1254.44,
+   "text": "today",
    "lang": "en"
   },
   {
-   "start": 1255.7,
-   "end": 1257.88,
+   "start": 1256.6,
+   "end": 1258.42,
    "text": "Скажите сегодня.",
    "lang": "ru"
   },
   {
-   "start": 1257.88,
-   "end": 1260.52,
+   "start": 1260.5,
+   "end": 1261.12,
    "text": "Today.",
    "lang": "en"
   },
   {
-   "start": 1262.26,
-   "end": 1264.58,
+   "start": 1263.22,
+   "end": 1264.78,
    "text": "Скажите завтра.",
    "lang": "ru"
   },
   {
-   "start": 1266.02,
-   "end": 1267.42,
+   "start": 1267.16,
+   "end": 1267.8,
    "text": "Tomorrow.",
    "lang": "en"
   },
   {
-   "start": 1269.26,
-   "end": 1272.12,
+   "start": 1270.18,
+   "end": 1272.36,
    "text": "Скажите завтра вечером.",
    "lang": "ru"
   },
   {
-   "start": 1274.42,
-   "end": 1275.56,
+   "start": 1275.0,
+   "end": 1275.88,
    "text": "Tomorrow night.",
    "lang": "en"
   },
   {
-   "start": 1277.84,
-   "end": 1279.1,
+   "start": 1278.54,
+   "end": 1279.48,
    "text": "Tomorrow night.",
    "lang": "en"
   },
   {
-   "start": 1282.12,
-   "end": 1283.84,
+   "start": 1282.14,
+   "end": 1284.0,
    "text": "Скажите сегодня вечером.",
    "lang": "ru"
   },
   {
-   "start": 1285.26,
-   "end": 1286.66,
+   "start": 1286.4,
+   "end": 1287.04,
    "text": "Tonight.",
    "lang": "en"
   },
   {
-   "start": 1288.18,
-   "end": 1289.58,
+   "start": 1289.44,
+   "end": 1290.04,
    "text": "Tonight.",
    "lang": "en"
   },
   {
-   "start": 1290.6,
-   "end": 1294.0,
+   "start": 1292.48,
+   "end": 1294.68,
    "text": "А как сказать сегодня?",
    "lang": "ru"
   },
   {
-   "start": 1294.0,
-   "end": 1296.7,
+   "start": 1296.76,
+   "end": 1297.5,
    "text": "Today.",
    "lang": "en"
   },
   {
-   "start": 1298.28,
-   "end": 1299.68,
-   "text": "Today.",
+   "start": 1299.58,
+   "end": 1300.24,
+   "text": "today",
    "lang": "en"
   },
   {
-   "start": 1301.8,
-   "end": 1306.1,
+   "start": 1302.42,
+   "end": 1306.5,
    "text": "Спросите женщину, хотела ли бы она поужинать с вами сегодня?",
    "lang": "ru"
   },
   {
-   "start": 1310.42,
-   "end": 1312.6,
+   "start": 1311.02,
+   "end": 1312.92,
    "text": "Would you like to have dinner with me today?",
    "lang": "en"
   },
   {
-   "start": 1316.78,
-   "end": 1320.8,
+   "start": 1317.42,
+   "end": 1320.98,
    "text": "А как вы спросите, вы хотели бы выпить немного вина?",
    "lang": "ru"
   },
   {
-   "start": 1324.38,
-   "end": 1325.94,
+   "start": 1324.74,
+   "end": 1326.24,
    "text": "Would you like to have some wine?",
    "lang": "en"
   },
   {
-   "start": 1329.64,
-   "end": 1331.18,
+   "start": 1330.0,
+   "end": 1331.6,
    "text": "Would you like to have some wine?",
    "lang": "en"
   },
   {
-   "start": 1335.16,
-   "end": 1339.1,
+   "start": 1335.36,
+   "end": 1339.22,
    "text": "Спросите ее, хотела ли бы она выпить немного пива?",
    "lang": "ru"
   },
   {
-   "start": 1342.66,
-   "end": 1344.12,
+   "start": 1342.96,
+   "end": 1344.42,
    "text": "Would you like to have some beer?",
    "lang": "en"
   },
   {
-   "start": 1347.64,
-   "end": 1348.8,
+   "start": 1348.16,
+   "end": 1349.02,
    "text": "Отвечайте.",
    "lang": "ru"
   },
   {
-   "start": 1348.9,
-   "end": 1351.24,
+   "start": 1349.42,
+   "end": 1351.46,
    "text": "Не сегодня, завтра.",
    "lang": "ru"
   },
   {
-   "start": 1354.78,
-   "end": 1356.58,
+   "start": 1355.4,
+   "end": 1357.06,
    "text": "Not today, tomorrow.",
    "lang": "en"
   },
   {
-   "start": 1360.38,
-   "end": 1362.18,
+   "start": 1360.98,
+   "end": 1362.56,
    "text": "Not today, tomorrow.",
    "lang": "en"
   },
   {
-   "start": 1365.9,
-   "end": 1367.06,
+   "start": 1366.5,
+   "end": 1367.24,
    "text": "Спросите.",
    "lang": "ru"
   },
   {
-   "start": 1367.64,
-   "end": 1368.56,
+   "start": 1367.66,
+   "end": 1368.66,
    "text": "В котором часу?",
    "lang": "ru"
   },
   {
-   "start": 1371.26,
-   "end": 1372.42,
+   "start": 1371.5,
+   "end": 1372.5,
+   "text": "At what time?",
+   "lang": "en"
+  },
+  {
+   "start": 1375.32,
+   "end": 1376.08,
    "text": "Отвечайте.",
    "lang": "ru"
   },
   {
-   "start": 1374.08,
-   "end": 1375.48,
-   "text": "Answer.",
-   "lang": "en"
-  },
-  {
-   "start": 1376.4,
-   "end": 1378.44,
+   "start": 1376.48,
+   "end": 1378.76,
    "text": "В шесть часов или в семь часов?",
    "lang": "ru"
   },
   {
-   "start": 1383.86,
-   "end": 1386.66,
+   "start": 1384.4,
+   "end": 1386.88,
    "text": "At 6 o'clock or at 7 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1392.18,
-   "end": 1397.88,
+   "start": 1392.54,
+   "end": 1398.2,
    "text": "Скажите, я сейчас собираюсь поужинать. Не забудьте о порядке слов.",
    "lang": "ru"
   },
   {
-   "start": 1401.8,
-   "end": 1403.52,
+   "start": 1402.2,
+   "end": 1403.84,
    "text": "I'm going to have dinner now.",
    "lang": "en"
   },
   {
-   "start": 1407.38,
-   "end": 1409.12,
+   "start": 1407.82,
+   "end": 1409.5,
    "text": "I'm going to have dinner now.",
    "lang": "en"
   },
   {
-   "start": 1412.2,
-   "end": 1418.42,
+   "start": 1413.5,
+   "end": 1418.7,
    "text": "Вы помните, как спросить, который час? Желаю узнать точное время.",
    "lang": "ru"
   },
   {
-   "start": 1421.88,
-   "end": 1423.38,
+   "start": 1422.4,
+   "end": 1423.72,
    "text": "What time is it now?",
    "lang": "en"
   },
   {
-   "start": 1426.94,
-   "end": 1428.44,
+   "start": 1427.42,
+   "end": 1428.72,
    "text": "What time is it now?",
    "lang": "en"
   },
   {
-   "start": 1431.82,
-   "end": 1435.42,
+   "start": 1432.4,
+   "end": 1435.68,
    "text": "Скажите просто, сейчас 10 часов, мисс.",
    "lang": "ru"
   },
   {
-   "start": 1439.54,
-   "end": 1440.84,
+   "start": 1439.64,
+   "end": 1441.16,
    "text": "It's ten o'clock, miss.",
    "lang": "en"
   },
   {
-   "start": 1444.74,
-   "end": 1448.94,
+   "start": 1445.14,
+   "end": 1449.1,
    "text": "Скажите, я хотела бы поужинать с вами сегодня вечером.",
    "lang": "ru"
   },
   {
-   "start": 1453.74,
-   "end": 1455.6,
+   "start": 1454.04,
+   "end": 1456.02,
    "text": "I'd like to have dinner with you tonight.",
    "lang": "en"
   },
   {
-   "start": 1460.18,
-   "end": 1463.34,
+   "start": 1460.96,
+   "end": 1463.52,
    "text": "Не сегодня вечером, завтра вечером.",
    "lang": "ru"
   },
   {
-   "start": 1467.32,
-   "end": 1469.5,
+   "start": 1467.96,
+   "end": 1469.68,
    "text": "Not tonight, tomorrow night.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1473.52,
-   "end": 1475.64,
+   "start": 1474.14,
+   "end": 1475.86,
    "text": "Not tonight. Tomorrow night.",
    "lang": "en"
   },
   {
-   "start": 1480.12,
-   "end": 1485.24,
+   "start": 1480.32,
+   "end": 1485.44,
    "text": "Скажите, тогда в восемь часов в ресторане Парковый проспект.",
    "lang": "ru"
   },
   {
-   "start": 1491.7,
-   "end": 1495.2,
+   "start": 1492.32,
+   "end": 1495.54,
    "text": "Then at eight o'clock at the Park Avenue restaurant.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1501.82,
-   "end": 1502.64,
+   "start": 1502.42,
+   "end": 1502.98,
    "text": "Хорошо.",
    "lang": "ru"
   },
   {
-   "start": 1504.56,
-   "end": 1505.38,
-   "text": "Хорошо.",
-   "lang": "ru"
+   "start": 1504.98,
+   "end": 1505.5,
+   "text": "Okay.",
+   "lang": "en"
   },
   {
-   "start": 1507.14,
-   "end": 1509.88,
+   "start": 1507.48,
+   "end": 1510.2,
    "text": "Now you will have a conversation with a man.",
    "lang": "en"
   },
   {
-   "start": 1510.16,
-   "end": 1513.88,
+   "start": 1510.34,
+   "end": 1510.48,
+   "text": "Thank you.",
+   "lang": "en"
+  },
+  {
+   "start": 1510.98,
+   "end": 1513.98,
    "text": "Сейчас вы будете разговаривать с мужчиной.",
    "lang": "ru"
   },
   {
-   "start": 1514.62,
-   "end": 1518.64,
+   "start": 1514.6,
+   "end": 1518.74,
    "text": "Я подскажу вам, что говорить ему, а он будет вам отвечать.",
    "lang": "ru"
   },
   {
    "start": 1519.26,
-   "end": 1521.88,
+   "end": 1522.16,
    "text": "Прежде всего, спросите, как он поживает.",
    "lang": "ru"
   },
   {
-   "start": 1524.12,
-   "end": 1524.92,
+   "start": 1524.5,
+   "end": 1525.1,
    "text": "How are you?",
    "lang": "en"
   },
   {
-   "start": 1526.7,
-   "end": 1528.26,
+   "start": 1527.58,
+   "end": 1528.56,
    "text": "How are you today?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1530.86,
-   "end": 1532.08,
+   "start": 1531.28,
+   "end": 1532.4,
    "text": "I'm fine, thanks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1533.28,
-   "end": 1535.26,
+   "start": 1533.2,
+   "end": 1535.48,
    "text": "Спросите, что он хочет делать.",
    "lang": "ru"
   },
   {
-   "start": 1538.16,
-   "end": 1539.54,
-   "text": "What do you want to do?",
-   "lang": "ru"
-  },
-  {
-   "start": 1542.64,
-   "end": 1543.78,
+   "start": 1538.68,
+   "end": 1539.78,
    "text": "What do you want to do?",
    "lang": "en"
   },
   {
-   "start": 1543.94,
-   "end": 1548.08,
-   "text": "When? Now?",
-   "lang": "ru"
+   "start": 1542.96,
+   "end": 1544.06,
+   "text": "What do you want to do?",
+   "lang": "en"
   },
   {
-   "start": 1549.22,
-   "end": 1550.5,
+   "start": 1547.3,
+   "end": 1548.36,
+   "text": "When? Now?",
+   "lang": "en"
+  },
+  {
+   "start": 1549.16,
+   "end": 1550.8,
    "text": "Спросите, который час.",
    "lang": "ru"
   },
   {
-   "start": 1552.48,
-   "end": 1553.6,
+   "start": 1552.96,
+   "end": 1553.72,
    "text": "What time is it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1555.5,
-   "end": 1556.76,
+   "start": 1555.9,
+   "end": 1557.1,
    "text": "What time is it now?",
    "lang": "en"
   },
   {
-   "start": 1559.34,
-   "end": 1561.48,
+   "start": 1560.22,
+   "end": 1561.82,
    "text": "Вы знаете, который час?",
    "lang": "ru"
   },
   {
-   "start": 1565.06,
-   "end": 1566.72,
+   "start": 1565.5,
+   "end": 1566.96,
    "text": "Do you know what time it is?",
    "lang": "en"
   },
   {
-   "start": 1570.0,
-   "end": 1571.9,
+   "start": 1570.46,
+   "end": 1572.26,
    "text": "Do you know what time it is now?",
    "lang": "en"
   },
   {
-   "start": 1576.22,
-   "end": 1579.02,
+   "start": 1576.36,
+   "end": 1579.28,
    "text": "Спросите, что он хочет делать сегодня вечером?",
    "lang": "ru"
   },
   {
-   "start": 1582.52,
-   "end": 1583.84,
+   "start": 1582.78,
+   "end": 1584.22,
    "text": "What do you want to do tonight?",
    "lang": "en"
   },
   {
-   "start": 1587.04,
-   "end": 1588.86,
+   "start": 1587.76,
+   "end": 1589.18,
    "text": "I don't know. And you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1590.36,
-   "end": 1593.36,
+   "start": 1589.92,
+   "end": 1593.68,
    "text": "Спросите, хотел ли бы он что-нибудь выпить в гостинице?",
    "lang": "ru"
   },
   {
-   "start": 1593.96,
-   "end": 1595.98,
+   "start": 1594.18,
+   "end": 1596.2,
    "text": "Имею в виду конкретную гостиницу.",
    "lang": "ru"
   },
   {
-   "start": 1601.44,
-   "end": 1603.94,
+   "start": 1601.88,
+   "end": 1604.28,
    "text": "Would you like to have something to drink at the hotel?",
-   "lang": "ru"
-  },
-  {
-   "start": 1603.94,
-   "end": 1604.18,
-   "text": "tell?",
    "lang": "en"
   },
   {
-   "start": 1609.48,
-   "end": 1611.96,
+   "start": 1609.96,
+   "end": 1612.34,
    "text": "Would you like to have something to drink at the hotel?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1611.96,
-   "end": 1619.58,
+   "start": 1618.02,
+   "end": 1619.92,
    "text": "tell? Yes, I would, but not tonight.",
    "lang": "en"
   },
   {
-   "start": 1620.24,
-   "end": 1622.88,
+   "start": 1620.56,
+   "end": 1623.1,
    "text": "Спросите, тогда завтра вечером?",
    "lang": "ru"
   },
   {
-   "start": 1625.46,
-   "end": 1627.1,
+   "start": 1626.14,
+   "end": 1627.32,
    "text": "Then tomorrow night?",
    "lang": "en"
   },
   {
-   "start": 1629.7,
-   "end": 1631.3,
+   "start": 1630.38,
+   "end": 1631.52,
    "text": "Then tomorrow night?",
    "lang": "en"
   },
   {
-   "start": 1633.88,
-   "end": 1636.0,
+   "start": 1634.58,
+   "end": 1636.4,
    "text": "Yes, tomorrow night is fine.",
    "lang": "en"
   },
   {
-   "start": 1636.1,
-   "end": 1639.06,
+   "start": 1637.18,
+   "end": 1639.5,
    "text": "Он собирается задать вам вопрос.",
    "lang": "ru"
   },
   {
-   "start": 1639.34,
-   "end": 1642.92,
+   "start": 1640.1,
+   "end": 1643.18,
    "text": "В своем ответе скажите в 6 часов.",
    "lang": "ru"
   },
   {
-   "start": 1643.6,
-   "end": 1646.12,
-   "text": "At what time are you going to have dinner tonight?",
-   "lang": "ru"
-  },
-  {
-   "start": 1646.12,
-   "end": 1649.28,
+   "start": 1643.86,
+   "end": 1646.34,
    "text": "At what time are you going to have dinner tonight?",
    "lang": "en"
   },
   {
-   "start": 1651.64,
-   "end": 1653.38,
+   "start": 1647.0,
+   "end": 1649.54,
+   "text": "At what time are you going to have dinner tonight?",
+   "lang": "en"
+  },
+  {
+   "start": 1652.62,
+   "end": 1653.64,
    "text": "At six o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1656.2,
-   "end": 1658.5,
+   "start": 1656.72,
+   "end": 1658.72,
    "text": "I'm going to have dinner at six o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1663.24,
-   "end": 1667.08,
+   "start": 1663.7,
+   "end": 1667.42,
    "text": "В следующем ответе употребите слова в семь часов.",
    "lang": "ru"
   },
   {
-   "start": 1667.58,
-   "end": 1668.5,
+   "start": 1668.08,
+   "end": 1668.86,
    "text": "And tomorrow?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1671.48,
-   "end": 1672.98,
+   "start": 1672.06,
+   "end": 1673.2,
    "text": "At seven o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1676.24,
-   "end": 1678.74,
+   "start": 1676.4,
+   "end": 1678.96,
    "text": "Tomorrow I'm going to have dinner at 7 o'clock.",
    "lang": "en"
   },
   {
-   "start": 1684.4,
-   "end": 1689.02,
+   "start": 1684.88,
+   "end": 1689.3,
    "text": "Отвечая на следующий вопрос, скажите в 10 часов.",
    "lang": "ru"
   },
   {
-   "start": 1689.54,
-   "end": 1692.7,
+   "start": 1689.98,
+   "end": 1692.86,
    "text": "At what time would you like to have something to drink with me?",
    "lang": "en"
   },
   {
-   "start": 1696.74,
-   "end": 1699.64,
+   "start": 1693.52,
+   "end": 1696.32,
+   "text": "At what time would you like to have something to drink with me?",
+   "lang": "en"
+  },
+  {
+   "start": 1698.94,
+   "end": 1699.88,
    "text": "At ten o'clock.",
    "lang": "en"
   },
   {
-   "start": 1702.12,
-   "end": 1704.84,
+   "start": 1702.5,
+   "end": 1705.12,
    "text": "I'd like to have something to drink with you at ten o'clock.",
    "lang": "en"
   },
   {
-   "start": 1709.22,
-   "end": 1712.48,
+   "start": 1710.34,
+   "end": 1712.86,
    "text": "А на этот вопрос ответьте сами.",
    "lang": "ru"
   },
   {
-   "start": 1712.48,
-   "end": 1714.64,
+   "start": 1713.64,
+   "end": 1714.92,
    "text": "What would you like to drink?",
    "lang": "en"
   },
   {
-   "start": 1718.94,
-   "end": 1720.9,
+   "start": 1719.4,
+   "end": 1721.2,
    "text": "I'd like to have some wine, please.",
    "lang": "en"
   },
   {
-   "start": 1725.3,
-   "end": 1726.72,
+   "start": 1725.76,
+   "end": 1727.04,
    "text": "Some beer, please.",
    "lang": "en"
   },
   {
-   "start": 1729.6,
-   "end": 1730.98,
+   "start": 1730.04,
+   "end": 1731.28,
    "text": "Some coffee, please.",
    "lang": "en"
   },
   {
-   "start": 1733.72,
-   "end": 1736.62,
+   "start": 1734.22,
+   "end": 1736.9,
    "text": "Would you like to have some wine or some beer?",
    "lang": "en"
   },
   {
-   "start": 1737.06,
-   "end": 1739.98,
+   "start": 1737.6,
+   "end": 1740.24,
    "text": "Would you like to have some wine or some beer?",
    "lang": "en"
   },
   {
-   "start": 1739.98,
-   "end": 1741.16,
-   "text": "But it's...",
-   "lang": "en"
-  },
-  {
-   "start": 1741.38,
-   "end": 1747.64,
+   "start": 1740.9,
+   "end": 1747.42,
    "text": "Представьте, что вы не поняли. Как вы скажете «Простите, повторите, пожалуйста».",
    "lang": "ru"
   },
   {
-   "start": 1751.02,
-   "end": 1753.1,
+   "start": 1751.56,
+   "end": 1753.36,
    "text": "I'm sorry, repeat, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1757.02,
-   "end": 1759.12,
+   "start": 1757.54,
+   "end": 1759.34,
    "text": "I'm sorry, repeat, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1763.6,
-   "end": 1767.26,
+   "start": 1763.48,
+   "end": 1767.24,
    "text": "Скажите «Хорошо, но слушайте, пожалуйста».",
    "lang": "ru"
   },
   {
-   "start": 1770.92,
-   "end": 1772.84,
+   "start": 1771.34,
+   "end": 1773.2,
    "text": "Okay, but listen please.",
    "lang": "en"
   },
   {
-   "start": 1776.84,
-   "end": 1778.92,
+   "start": 1777.3,
+   "end": 1779.26,
    "text": "Okay, but listen, please.",
    "lang": "en"
   },
   {
-   "start": 1781.32,
-   "end": 1784.4,
+   "start": 1783.36,
+   "end": 1784.46,
    "text": "Сейчас он скажет.",
    "lang": "ru"
   },
   {
-   "start": 1784.42,
-   "end": 1787.56,
+   "start": 1784.96,
+   "end": 1787.84,
    "text": "До свидания, мисс. Ответьте ему.",
    "lang": "ru"
   },
   {
-   "start": 1788.24,
-   "end": 1789.12,
+   "start": 1788.56,
+   "end": 1789.48,
    "text": "Goodbye, Miss.",
    "lang": "en"
   },
   {
-   "start": 1791.66,
-   "end": 1792.56,
+   "start": 1792.0,
+   "end": 1792.8,
    "text": "Goodbye, sir.",
    "lang": "en"
   },
   {
-   "start": 1794.96,
-   "end": 1795.46,
+   "start": 1795.32,
+   "end": 1795.86,
    "text": "Goodbye.",
    "lang": "en"
   },
   {
-   "start": 1797.04,
-   "end": 1800.14,
+   "start": 1797.84,
+   "end": 1800.24,
    "text": "Урок номер одиннадцать окончен.",
-   "lang": "ru"
-  },
-  {
-   "start": 1801.38,
-   "end": 1801.58,
-   "text": "Продолжение следует...",
    "lang": "ru"
   }
  ]

@@ -4,2158 +4,2213 @@
  "duration": 1814.88,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 148,
+ "repaired": true,
  "segments": [
   {
-   "start": 0.0,
-   "end": 4.8,
+   "start": 0.76,
+   "end": 4.88,
    "text": "Двадцать третий урок английского языка по методу доктора Пимслера.",
    "lang": "ru"
   },
   {
-   "start": 6.62,
-   "end": 8.5,
-   "text": "Вы услышите",
+   "start": 5.66,
+   "end": 7.04,
+   "text": "Listen to this conversation.",
+   "lang": "en"
+  },
+  {
+   "start": 7.68,
+   "end": 8.7,
+   "text": "Вы услышите?",
    "lang": "ru"
   },
   {
-   "start": 8.5,
-   "end": 13.68,
+   "start": 9.52,
+   "end": 13.62,
    "text": "что означает «Моя машина сломалась».",
    "lang": "ru"
   },
   {
-   "start": 13.68,
-   "end": 14.1,
+   "start": 13.9,
+   "end": 14.28,
    "text": "Listen.",
    "lang": "en"
   },
   {
-   "start": 15.42,
-   "end": 17.14,
+   "start": 15.76,
+   "end": 17.32,
    "text": "Hi, Miguel. Can you help me?",
    "lang": "en"
   },
   {
-   "start": 17.22,
-   "end": 20.7,
+   "start": 17.6,
+   "end": 20.82,
    "text": "My car isn't working and I have to go into town this morning.",
    "lang": "en"
   },
   {
-   "start": 20.98,
-   "end": 23.4,
+   "start": 21.36,
+   "end": 23.54,
    "text": "So do I. Why don't you come with me?",
    "lang": "en"
   },
   {
-   "start": 23.48,
-   "end": 25.12,
+   "start": 23.88,
+   "end": 25.42,
    "text": "We can both go in my car.",
    "lang": "en"
   },
   {
-   "start": 25.74,
-   "end": 27.4,
+   "start": 25.86,
+   "end": 27.64,
    "text": "Thanks. That's very nice of you.",
    "lang": "en"
   },
   {
-   "start": 27.56,
-   "end": 30.24,
+   "start": 28.0,
+   "end": 30.52,
    "text": "Then maybe later we can have a cup of coffee together.",
    "lang": "en"
   },
   {
-   "start": 31.16,
-   "end": 34.28,
+   "start": 31.84,
+   "end": 34.48,
    "text": "Она сказала, очень мило с вашей стороны.",
    "lang": "ru"
   },
   {
-   "start": 34.6,
-   "end": 35.9,
+   "start": 34.94,
+   "end": 36.1,
    "text": "That's very nice of you.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 36.1,
-   "end": 38.74,
+   "start": 36.4,
+   "end": 39.1,
    "text": "Lo que quiere decir, muy amable de su parte.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 39.44,
-   "end": 40.26,
+   "start": 39.84,
+   "end": 40.58,
    "text": "Listen again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 41.7,
-   "end": 43.42,
+   "start": 42.04,
+   "end": 43.62,
    "text": "Hi, Miguel, can you help me?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 43.54,
-   "end": 46.98,
+   "start": 43.88,
+   "end": 47.1,
    "text": "My car isn't working and I have to go into town this morning.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 47.3,
-   "end": 49.7,
+   "start": 47.64,
+   "end": 49.82,
    "text": "So do I. Why don't you come with me?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 49.78,
-   "end": 51.42,
+   "start": 50.18,
+   "end": 51.7,
    "text": "We can both go in my car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 51.92,
-   "end": 53.7,
+   "start": 52.14,
+   "end": 53.9,
    "text": "Thanks, that's very nice of you.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 53.86,
-   "end": 56.56,
+   "start": 54.26,
+   "end": 56.82,
    "text": "Then maybe later we can have a cup of coffee together.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 56.56,
-   "end": 63.0,
+   "start": 57.98,
+   "end": 62.98,
    "text": "Сейчас представьте, что вы разговариваете со своей знакомой. Скажите «в пятницу».",
    "lang": "ru"
   },
   {
-   "start": 65.36,
-   "end": 66.38,
+   "start": 65.88,
+   "end": 66.78,
    "text": "on Friday.",
    "lang": "en"
   },
   {
-   "start": 68.16,
-   "end": 72.16,
+   "start": 69.44,
+   "end": 72.18,
    "text": "Я собираюсь навестить мою дочь во Флориде.",
    "lang": "ru"
   },
   {
-   "start": 77.5,
-   "end": 79.96,
+   "start": 77.96,
+   "end": 80.3,
    "text": "I'm going to visit my daughter in Florida.",
    "lang": "en"
   },
   {
-   "start": 84.7,
-   "end": 87.02,
+   "start": 85.58,
+   "end": 87.06,
    "text": "Я часто ее навещаю.",
    "lang": "ru"
   },
   {
-   "start": 89.74,
-   "end": 91.58,
+   "start": 90.48,
+   "end": 91.78,
    "text": "I often visit her.",
    "lang": "en"
   },
   {
-   "start": 98.84,
-   "end": 102.1,
+   "start": 94.88,
+   "end": 96.16,
+   "text": "I often visit her.",
+   "lang": "en"
+  },
+  {
+   "start": 99.32,
+   "end": 102.14,
    "text": "Потому что ее мужу не нравится путешествовать.",
    "lang": "ru"
   },
   {
-   "start": 106.94,
-   "end": 109.64,
+   "start": 107.5,
+   "end": 109.84,
    "text": "because her husband doesn't like to travel.",
    "lang": "en"
   },
   {
-   "start": 114.24,
-   "end": 116.28,
+   "start": 114.84,
+   "end": 116.54,
    "text": "Он предпочитает сидеть дома.",
    "lang": "ru"
   },
   {
-   "start": 120.1,
-   "end": 121.56,
+   "start": 120.56,
+   "end": 121.8,
    "text": "He'd rather stay home.",
    "lang": "en"
   },
   {
-   "start": 124.88,
-   "end": 125.9,
+   "start": 125.4,
+   "end": 126.2,
    "text": "Try to say it.",
    "lang": "en"
   },
   {
-   "start": 125.92,
-   "end": 129.06,
+   "start": 126.56,
+   "end": 129.2,
    "text": "Он предпочитает сидеть дома, а не путешествовать.",
    "lang": "ru"
   },
   {
-   "start": 133.66,
-   "end": 136.24,
+   "start": 134.34,
+   "end": 136.46,
    "text": "He'd rather stay home than travel.",
    "lang": "en"
   },
   {
-   "start": 147.22,
-   "end": 150.02,
+   "start": 141.26,
+   "end": 143.36,
+   "text": "He'd rather stay home than travel.",
+   "lang": "en"
+  },
+  {
+   "start": 148.06,
+   "end": 149.06,
+   "text": "Your friend says.",
+   "lang": "en"
+  },
+  {
+   "start": 149.38,
+   "end": 150.26,
    "text": "Как жаль.",
    "lang": "ru"
   },
   {
-   "start": 153.22,
-   "end": 154.18,
+   "start": 153.54,
+   "end": 154.38,
    "text": "That's too bad.",
    "lang": "en"
   },
   {
-   "start": 157.06,
-   "end": 158.92,
+   "start": 157.5,
+   "end": 159.16,
    "text": "Say that you like to visit your daughter.",
    "lang": "en"
   },
   {
-   "start": 162.58,
-   "end": 164.46,
+   "start": 163.08,
+   "end": 164.72,
    "text": "I like to visit my daughter.",
    "lang": "en"
   },
   {
-   "start": 168.2,
-   "end": 169.62,
+   "start": 168.64,
+   "end": 170.04,
    "text": "Say that you email her.",
    "lang": "en"
   },
   {
-   "start": 169.64,
-   "end": 173.0,
+   "start": 170.18,
+   "end": 170.54,
+   "text": "2.",
+   "lang": "en"
+  },
+  {
+   "start": 171.18,
+   "end": 173.16,
    "text": "Скажите во множественном числе.",
    "lang": "ru"
   },
   {
-   "start": 177.0,
-   "end": 178.9,
+   "start": 177.64,
+   "end": 179.16,
    "text": "We email a lot too.",
    "lang": "en"
   },
   {
-   "start": 182.54,
-   "end": 184.14,
+   "start": 183.36,
+   "end": 184.32,
    "text": "Now she asks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 184.32,
-   "end": 186.3,
+   "start": 184.56,
+   "end": 186.5,
    "text": "Можете дать мне название?",
    "lang": "ru"
   },
   {
-   "start": 189.74,
-   "end": 191.32,
+   "start": 190.2,
+   "end": 191.54,
    "text": "Can you give me the name?",
    "lang": "en"
   },
   {
-   "start": 194.64,
-   "end": 196.44,
+   "start": 194.92,
+   "end": 196.58,
    "text": "Хорошего отеля в Майами.",
    "lang": "ru"
   },
   {
-   "start": 196.44,
-   "end": 197.22,
+   "start": 196.92,
+   "end": 197.48,
    "text": "Miami.",
    "lang": "en"
   },
   {
-   "start": 201.08,
-   "end": 203.14,
+   "start": 201.7,
+   "end": 203.42,
    "text": "Of a good hotel in Miami?",
    "lang": "en"
   },
   {
-   "start": 206.88,
-   "end": 213.14,
+   "start": 207.32,
+   "end": 214.34,
    "text": "Немного позже, в этот же день, вы везете на машине вашу знакомую в магазин в центре города.",
    "lang": "ru"
   },
   {
-   "start": 213.44,
+   "start": 214.98,
    "end": 216.6,
    "text": "Скажите, вот Гарвардская площадь.",
    "lang": "ru"
   },
   {
-   "start": 219.92,
-   "end": 221.18,
+   "start": 220.3,
+   "end": 221.54,
    "text": "Here's Harvard Square.",
    "lang": "en"
   },
   {
-   "start": 224.24,
-   "end": 225.34,
+   "start": 224.82,
+   "end": 225.64,
    "text": "How do you say?",
    "lang": "en"
   },
   {
-   "start": 225.84,
-   "end": 227.18,
+   "start": 226.08,
+   "end": 227.44,
    "text": "Больше двух минут.",
    "lang": "ru"
   },
   {
-   "start": 230.4,
-   "end": 232.22,
+   "start": 231.04,
+   "end": 232.38,
    "text": "More than two minutes.",
    "lang": "en"
   },
   {
-   "start": 234.98,
-   "end": 236.58,
+   "start": 235.6,
+   "end": 236.8,
    "text": "More than two minutes.",
    "lang": "en"
   },
   {
-   "start": 239.58,
-   "end": 240.7,
+   "start": 240.18,
+   "end": 240.9,
    "text": "Try to say",
    "lang": "en"
   },
   {
-   "start": 241.2,
-   "end": 243.6,
+   "start": 241.26,
+   "end": 243.8,
    "text": "Магазин не более чем в двух минутах отсюда.",
    "lang": "ru"
   },
   {
-   "start": 249.24,
-   "end": 252.26,
+   "start": 250.0,
+   "end": 252.44,
    "text": "The store isn't more than two minutes from here.",
-   "lang": "ru"
-  },
-  {
-   "start": 257.68,
-   "end": 260.52,
-   "text": "The store is not more than two minutes from here.",
-   "lang": "ru"
-  },
-  {
-   "start": 266.36,
-   "end": 267.78,
-   "text": "Ask where the store is.",
-   "lang": "ru"
-  },
-  {
-   "start": 267.78,
-   "end": 268.04,
-   "text": "is.",
    "lang": "en"
   },
   {
-   "start": 271.3,
-   "end": 272.5,
-   "text": "Where is the store?",
-   "lang": "ru"
+   "start": 258.24,
+   "end": 260.72,
+   "text": "The store is not more than two minutes from here.",
+   "lang": "en"
   },
   {
-   "start": 275.54,
-   "end": 276.46,
+   "start": 266.78,
+   "end": 268.1,
+   "text": "Ask where the store is.",
+   "lang": "en"
+  },
+  {
+   "start": 271.8,
+   "end": 272.82,
+   "text": "Where is the store?",
+   "lang": "en"
+  },
+  {
+   "start": 276.12,
+   "end": 276.86,
    "text": "Try to say",
    "lang": "en"
   },
   {
-   "start": 276.58,
-   "end": 278.08,
+   "start": 277.2,
+   "end": 278.32,
    "text": "Я ищу его.",
    "lang": "ru"
   },
   {
-   "start": 281.34,
-   "end": 282.94,
+   "start": 281.9,
+   "end": 282.96,
    "text": "I'm looking for it.",
    "lang": "en"
   },
   {
-   "start": 289.64,
-   "end": 291.66,
+   "start": 286.36,
+   "end": 287.42,
+   "text": "I'm looking for it.",
+   "lang": "en"
+  },
+  {
+   "start": 290.7,
+   "end": 291.78,
    "text": "Но я его не вижу.",
    "lang": "ru"
   },
   {
-   "start": 293.62,
-   "end": 299.04,
+   "start": 294.56,
+   "end": 295.42,
+   "text": "but I don't see it.",
+   "lang": "en"
+  },
+  {
+   "start": 298.06,
+   "end": 299.08,
    "text": "Но вижу почту.",
    "lang": "ru"
   },
   {
-   "start": 302.28,
-   "end": 303.78,
+   "start": 302.68,
+   "end": 303.98,
    "text": "But I see the post office",
    "lang": "en"
   },
   {
-   "start": 306.72,
-   "end": 310.9,
+   "start": 307.42,
+   "end": 310.98,
    "text": "Она говорит, мне бы хотелось отнести эти письма на почту.",
    "lang": "ru"
   },
   {
-   "start": 310.9,
-   "end": 313.06,
+   "start": 311.2,
+   "end": 313.16,
    "text": "Сначала эти письма.",
    "lang": "ru"
   },
   {
-   "start": 313.06,
-   "end": 314.68,
+   "start": 314.04,
+   "end": 314.86,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
    "start": 316.14,
-   "end": 316.66,
+   "end": 316.92,
    "text": "These letters.",
    "lang": "en"
   },
   {
-   "start": 319.58,
-   "end": 320.3,
+   "start": 320.12,
+   "end": 320.62,
    "text": "These.",
    "lang": "en"
   },
   {
-   "start": 322.52,
-   "end": 323.66,
+   "start": 323.16,
+   "end": 323.94,
    "text": "These letters.",
    "lang": "en"
   },
   {
-   "start": 325.62,
-   "end": 329.06,
+   "start": 326.74,
+   "end": 329.22,
    "text": "Мне бы хотелось отнести эти письма.",
    "lang": "ru"
   },
   {
-   "start": 329.06,
-   "end": 330.72,
+   "start": 329.76,
+   "end": 331.04,
    "text": "Listen and repeat again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 332.16,
-   "end": 333.34,
+   "start": 332.14,
+   "end": 333.56,
    "text": "I'd like to take these letters.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 337.72,
-   "end": 338.36,
+   "start": 338.22,
+   "end": 338.56,
    "text": "Take.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 340.22,
-   "end": 341.5,
+   "start": 340.8,
+   "end": 341.78,
    "text": "Take these letters.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 344.2,
-   "end": 345.92,
+   "start": 344.72,
+   "end": 346.12,
    "text": "I'd like to take these letters.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 350.54,
-   "end": 353.88,
+   "start": 350.64,
+   "end": 354.0,
    "text": "Скажите, мне бы хотелось отнести эти письма.",
    "lang": "ru"
   },
   {
-   "start": 358.08,
-   "end": 359.78,
+   "start": 358.42,
+   "end": 360.1,
    "text": "I'd like to take these letters.",
    "lang": "en"
   },
   {
-   "start": 362.08,
-   "end": 364.88,
+   "start": 364.18,
+   "end": 364.96,
    "text": "на почту",
    "lang": "ru"
   },
   {
-   "start": 367.34,
-   "end": 368.36,
+   "start": 367.62,
+   "end": 368.58,
    "text": "to the post office.",
    "lang": "en"
   },
   {
-   "start": 369.96,
-   "end": 373.62,
+   "start": 371.46,
+   "end": 373.66,
    "text": "вы пишете много писем.",
    "lang": "ru"
   },
   {
-   "start": 377.46,
-   "end": 379.12,
+   "start": 377.92,
+   "end": 379.48,
    "text": "You write a lot of letters.",
    "lang": "en"
   },
   {
-   "start": 381.18,
-   "end": 385.72,
+   "start": 383.1,
+   "end": 385.94,
    "text": "Я предпочитаю отправлять электронную почту.",
    "lang": "ru"
   },
   {
-   "start": 388.9,
-   "end": 390.36,
+   "start": 389.56,
+   "end": 390.78,
    "text": "I'd rather email.",
    "lang": "en"
   },
   {
-   "start": 393.36,
-   "end": 396.58,
+   "start": 394.22,
+   "end": 395.42,
+   "text": "Now your friend says.",
+   "lang": "en"
+  },
+  {
+   "start": 395.74,
+   "end": 396.92,
    "text": "Вы быстро едете.",
    "lang": "ru"
   },
   {
-   "start": 396.58,
-   "end": 401.7,
+   "start": 400.84,
+   "end": 402.02,
    "text": "You drive fast.",
    "lang": "en"
   },
   {
-   "start": 404.54,
-   "end": 406.3,
+   "start": 405.56,
+   "end": 406.66,
    "text": "You drive fast.",
    "lang": "en"
   },
   {
-   "start": 409.22,
-   "end": 410.48,
+   "start": 410.14,
+   "end": 410.78,
    "text": "Tell her.",
    "lang": "en"
   },
   {
-   "start": 410.7,
-   "end": 413.6,
+   "start": 411.08,
+   "end": 413.68,
    "text": "Мексиканцы водят быстрее, чем американцы.",
    "lang": "ru"
   },
   {
-   "start": 419.54,
-   "end": 422.06,
+   "start": 419.94,
+   "end": 422.5,
    "text": "Mexicans drive faster than Americans.",
    "lang": "en"
   },
   {
-   "start": 427.86,
-   "end": 430.36,
+   "start": 428.28,
+   "end": 430.84,
    "text": "Mexicans drive faster than Americans.",
    "lang": "en"
   },
   {
-   "start": 436.9,
-   "end": 439.86,
+   "start": 436.68,
+   "end": 437.42,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 437.66,
+   "end": 440.08,
    "text": "Но сейчас вы едете слишком быстро.",
    "lang": "ru"
   },
   {
-   "start": 443.78,
-   "end": 446.62,
-   "text": "Но теперь вы едете слишком быстро.",
-   "lang": "ru"
+   "start": 444.78,
+   "end": 446.7,
+   "text": "But now you're driving too fast.",
+   "lang": "en"
   },
   {
-   "start": 450.56,
-   "end": 452.58,
+   "start": 451.18,
+   "end": 452.94,
    "text": "Now you're driving too fast",
    "lang": "en"
   },
   {
-   "start": 455.26,
-   "end": 458.38,
+   "start": 457.02,
+   "end": 458.48,
    "text": "Вы можете ехать медленнее.",
    "lang": "ru"
   },
   {
-   "start": 461.94,
-   "end": 463.94,
+   "start": 462.72,
+   "end": 464.18,
    "text": "Can you drive more slowly?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 467.44,
-   "end": 468.66,
+   "start": 468.16,
+   "end": 468.94,
    "text": "More slowly",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 471.0,
-   "end": 473.38,
+   "start": 471.88,
+   "end": 473.54,
    "text": "Вы можете сбавить скорость?",
    "lang": "ru"
   },
   {
-   "start": 473.52,
-   "end": 474.52,
+   "start": 473.82,
+   "end": 474.78,
    "text": "Listen and repeat",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 474.52,
-   "end": 476.72,
-   "text": "Can you slow down?",
-   "lang": "ru"
-  },
-  {
-   "start": 479.98,
-   "end": 480.78,
-   "text": "Down",
-   "lang": "ru"
-  },
-  {
-   "start": 482.5,
-   "end": 483.3,
-   "text": "Down",
-   "lang": "ru"
-  },
-  {
-   "start": 485.52,
-   "end": 486.72,
-   "text": "Slow down",
-   "lang": "ru"
-  },
-  {
-   "start": 489.38,
-   "end": 490.82,
+   "start": 475.98,
+   "end": 476.98,
    "text": "Can you slow down?",
    "lang": "en"
   },
   {
-   "start": 494.24,
-   "end": 497.12,
+   "start": 480.58,
+   "end": 481.02,
+   "text": "Down",
+   "lang": "en"
+  },
+  {
+   "start": 483.34,
+   "end": 483.8,
+   "text": "Down Down",
+   "lang": "en"
+  },
+  {
+   "start": 486.22,
+   "end": 487.04,
+   "text": "Slow down",
+   "lang": "en"
+  },
+  {
+   "start": 490.02,
+   "end": 491.1,
+   "text": "Can you slow down?",
+   "lang": "en"
+  },
+  {
+   "start": 494.5,
+   "end": 495.28,
+   "text": "She asks.",
+   "lang": "en"
+  },
+  {
+   "start": 495.62,
+   "end": 497.42,
    "text": "Вы можете сбавить скорость, пожалуйста?",
    "lang": "ru"
   },
   {
-   "start": 501.08,
-   "end": 503.4,
+   "start": 502.22,
+   "end": 503.68,
    "text": "Can you slow down please?",
    "lang": "en"
   },
   {
-   "start": 506.82,
-   "end": 510.16,
+   "start": 508.14,
+   "end": 510.4,
    "text": "Я знаю, что мексиканцы ездят быстро.",
    "lang": "ru"
   },
   {
-   "start": 514.78,
-   "end": 517.42,
+   "start": 515.62,
+   "end": 517.74,
    "text": "I know Mexicans drive fast.",
    "lang": "en"
   },
   {
-   "start": 521.98,
-   "end": 524.24,
+   "start": 522.88,
+   "end": 524.44,
    "text": "И эти улицы неплохие.",
    "lang": "ru"
   },
   {
-   "start": 527.72,
-   "end": 529.86,
+   "start": 528.5,
+   "end": 530.1,
    "text": "And these streets aren't bad.",
    "lang": "en"
   },
   {
-   "start": 534.04,
-   "end": 535.84,
+   "start": 534.74,
+   "end": 536.12,
    "text": "These streets aren't bad.",
    "lang": "en"
   },
   {
-   "start": 538.06,
-   "end": 541.64,
+   "start": 539.54,
+   "end": 542.02,
    "text": "Но вы не можете сбавить скорость немного?",
    "lang": "ru"
   },
   {
-   "start": 546.26,
-   "end": 548.18,
+   "start": 546.66,
+   "end": 548.32,
    "text": "But can't you slow down a little?",
    "lang": "en"
   },
   {
-   "start": 552.66,
-   "end": 554.24,
+   "start": 552.92,
+   "end": 554.38,
    "text": "Can't you slow down a little?",
    "lang": "en"
   },
   {
-   "start": 556.62,
-   "end": 561.06,
+   "start": 558.24,
+   "end": 561.26,
    "text": "Вы сбавляете скорость и едете по кольцевой",
    "lang": "ru"
   },
   {
-   "start": 561.06,
-   "end": 564.78,
+   "start": 561.68,
+   "end": 564.94,
    "text": "Она говорит, сейчас вы двигаетесь слишком медленно",
    "lang": "ru"
   },
   {
-   "start": 569.3,
-   "end": 571.66,
+   "start": 570.0,
+   "end": 571.96,
    "text": "Now you're driving too slowly.",
    "lang": "en"
   },
   {
-   "start": 575.72,
-   "end": 579.72,
+   "start": 576.98,
+   "end": 579.8,
    "text": "Теперь она вспомнила, где находится магазин.",
    "lang": "ru"
   },
   {
-   "start": 579.76,
-   "end": 583.32,
+   "start": 579.94,
+   "end": 583.36,
    "text": "Она говорит, на первом повороте поверните направо.",
    "lang": "ru"
   },
   {
-   "start": 586.5,
-   "end": 588.28,
+   "start": 587.3,
+   "end": 588.42,
    "text": "Take the first right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 591.14,
-   "end": 592.9,
+   "start": 591.96,
+   "end": 593.08,
    "text": "Take the first right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 596.04,
-   "end": 599.22,
+   "start": 596.42,
+   "end": 596.9,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 597.16,
+   "end": 599.24,
    "text": "Сначала направо или налево?",
    "lang": "ru"
   },
   {
-   "start": 604.84,
-   "end": 607.4,
+   "start": 605.4,
+   "end": 607.72,
    "text": "The first right or the first left?",
    "lang": "en"
   },
   {
-   "start": 610.96,
-   "end": 614.12,
-   "text": "Она говорит снова,",
-   "lang": "ru"
+   "start": 613.44,
+   "end": 614.5,
+   "text": "She says again.",
+   "lang": "en"
   },
   {
-   "start": 614.32,
+   "start": 614.68,
    "end": 616.38,
    "text": "Поверните сначала направо.",
    "lang": "ru"
   },
   {
-   "start": 619.6,
-   "end": 621.08,
+   "start": 620.08,
+   "end": 621.28,
    "text": "Take the first right.",
    "lang": "en"
   },
   {
-   "start": 624.18,
-   "end": 626.72,
+   "start": 624.56,
+   "end": 626.94,
    "text": "Наконец, вы доезжаете до магазина.",
    "lang": "ru"
   },
   {
-   "start": 626.74,
-   "end": 629.26,
+   "start": 627.18,
+   "end": 629.38,
    "text": "Она говорит вам, что задержится ненадолго.",
    "lang": "ru"
   },
   {
-   "start": 629.78,
-   "end": 631.78,
+   "start": 629.76,
+   "end": 632.04,
    "text": "Она говорит, всего пять минут.",
    "lang": "ru"
   },
   {
-   "start": 634.76,
-   "end": 636.76,
+   "start": 635.78,
+   "end": 636.98,
    "text": "Only five minutes.",
    "lang": "en"
   },
   {
-   "start": 639.54,
-   "end": 640.78,
+   "start": 640.42,
+   "end": 640.98,
    "text": "Tell her.",
    "lang": "en"
   },
   {
-   "start": 640.94,
-   "end": 643.3,
+   "start": 641.22,
+   "end": 643.62,
    "text": "Хорошо, дословно, это хорошо.",
    "lang": "ru"
   },
   {
-   "start": 646.38,
-   "end": 647.3,
-   "text": "That's fine.",
-   "lang": "ru"
-  },
-  {
-   "start": 649.82,
-   "end": 650.6,
+   "start": 646.7,
+   "end": 647.56,
    "text": "That's fine.",
    "lang": "en"
   },
   {
-   "start": 653.38,
-   "end": 656.56,
+   "start": 650.1,
+   "end": 651.02,
+   "text": "That's fine.",
+   "lang": "en"
+  },
+  {
+   "start": 653.62,
+   "end": 658.32,
    "text": "Другой день. Вы разговариваете со своей знакомой.",
    "lang": "ru"
   },
   {
-   "start": 656.6,
-   "end": 659.62,
-   "text": "Как бы она спросила вас, вы можете мне помочь?",
-   "lang": "ru"
-  },
-  {
-   "start": 662.6,
-   "end": 663.82,
-   "text": "Can you help me?",
-   "lang": "ru"
-  },
-  {
-   "start": 666.7,
-   "end": 667.88,
-   "text": "Try to ask.",
-   "lang": "ru"
-  },
-  {
-   "start": 668.04,
-   "end": 670.16,
-   "text": "Вы можете отвезти меня в аптеку?",
-   "lang": "ru"
-  },
-  {
-   "start": 674.3,
-   "end": 676.3,
-   "text": "Can you take me to the drugstore?",
-   "lang": "ru"
-  },
-  {
-   "start": 680.78,
-   "end": 682.52,
-   "text": "Can you take me to the drugstore?",
-   "lang": "en"
-  },
-  {
-   "start": 686.84,
-   "end": 688.78,
-   "text": "Потому что моя машина сломана.",
-   "lang": "ru"
-  },
-  {
-   "start": 688.96,
-   "end": 690.2,
-   "text": "Listen and repeat.",
-   "lang": "ru"
-  },
-  {
-   "start": 691.28,
-   "end": 693.22,
-   "text": "Because my car isn't working.",
-   "lang": "ru"
-  },
-  {
-   "start": 697.28,
-   "end": 697.92,
-   "text": "Working.",
-   "lang": "ru"
-  },
-  {
-   "start": 700.16,
-   "end": 701.08,
-   "text": "isn't working.",
-   "lang": "ru"
-  },
-  {
-   "start": 703.28,
-   "end": 705.1,
-   "text": "My car isn't working.",
-   "lang": "ru"
-  },
-  {
-   "start": 708.6,
-   "end": 711.44,
-   "text": "Скажите, потому что моя машина не работает.",
-   "lang": "ru"
-  },
-  {
-   "start": 715.62,
-   "end": 717.58,
-   "text": "Because my car isn't working.",
-   "lang": "ru"
-  },
-  {
-   "start": 721.32,
-   "end": 724.06,
-   "text": "Try to ask, почему она не работает.",
-   "lang": "ru"
-  },
-  {
-   "start": 724.06,
-   "end": 724.2,
-   "text": "it.",
-   "lang": "en"
-  },
-  {
-   "start": 727.72,
-   "end": 729.2,
-   "text": "Why isn't it working?",
-   "lang": "ru"
-  },
-  {
-   "start": 732.32,
-   "end": 733.78,
-   "text": "Why isn't it working?",
-   "lang": "en"
-  },
-  {
-   "start": 737.52,
-   "end": 739.08,
-   "text": "Я не знаю.",
-   "lang": "ru"
-  },
-  {
-   "start": 739.32,
-   "end": 742.52,
-   "text": "I don't know.",
-   "lang": "ru"
-  },
-  {
-   "start": 744.44,
-   "end": 746.58,
-   "text": "Я не знаю, почему она не работает.",
-   "lang": "ru"
-  },
-  {
-   "start": 746.58,
-   "end": 752.0,
-   "text": "I don't know why it isn't working.",
-   "lang": "en"
-  },
-  {
-   "start": 755.16,
-   "end": 757.06,
-   "text": "I don't know why it's not working.",
-   "lang": "en"
-  },
-  {
-   "start": 760.76,
-   "end": 763.76,
-   "text": "Я могу отвезти вас в центр.",
-   "lang": "ru"
-  },
-  {
-   "start": 767.48,
-   "end": 769.1,
-   "text": "I can take you into town.",
-   "lang": "en"
-  },
-  {
-   "start": 771.84,
-   "end": 774.24,
-   "text": "Сегодня праздничный день.",
-   "lang": "ru"
-  },
-  {
-   "start": 777.38,
-   "end": 778.52,
-   "text": "Today's a holiday.",
-   "lang": "en"
-  },
-  {
-   "start": 780.96,
-   "end": 783.08,
-   "text": "Но аптеки открыты.",
-   "lang": "ru"
-  },
-  {
-   "start": 786.98,
-   "end": 788.96,
-   "text": "but the drugstores are open",
-   "lang": "en"
-  },
-  {
-   "start": 792.48,
-   "end": 803.16,
-   "text": "Сейчас вы везете свою знакомую в аптеку, но она считает, что вы едете слишком быстро. Она говорит, помедленнее, пожалуйста, или сбавьте скорость, пожалуйста.",
-   "lang": "ru"
-  },
-  {
-   "start": 806.34,
-   "end": 807.92,
-   "text": "Slow down, please.",
-   "lang": "ru"
-  },
-  {
-   "start": 810.88,
-   "end": 812.46,
-   "text": "Slow down, please.",
-   "lang": "ru"
-  },
-  {
-   "start": 815.16,
-   "end": 821.98,
-   "text": "Вы останавливаетесь и спрашиваете дорогу у пешехода. Скажите, я ищу аптеку.",
-   "lang": "ru"
-  },
-  {
-   "start": 825.96,
-   "end": 827.82,
-   "text": "I'm looking for the drugstore.",
-   "lang": "en"
-  },
-  {
-   "start": 837.26,
-   "end": 840.4,
-   "text": "Say that you're looking for the drugstore in Copley Square.",
-   "lang": "en"
-  },
-  {
-   "start": 846.14,
-   "end": 849.0,
-   "text": "I'm looking for the drugstore in Copley Square.",
-   "lang": "ru"
-  },
-  {
-   "start": 849.0,
-   "end": 849.26,
-   "text": "square.",
-   "lang": "en"
-  },
-  {
-   "start": 854.54,
-   "end": 856.14,
-   "text": "In Copley Square.",
-   "lang": "ru"
-  },
-  {
-   "start": 859.66,
-   "end": 860.88,
-   "text": "Try to ask.",
-   "lang": "ru"
-  },
-  {
-   "start": 861.18,
-   "end": 864.76,
-   "text": "Аптека на площади Копли открыта сегодня, не так ли?",
-   "lang": "ru"
-  },
-  {
-   "start": 871.6,
-   "end": 875.48,
-   "text": "The drugstore in Copley Square is open today, isn't it?",
-   "lang": "en"
-  },
-  {
-   "start": 882.08,
-   "end": 882.84,
-   "text": "Isn't it?",
-   "lang": "en"
-  },
-  {
-   "start": 884.64,
-   "end": 888.46,
-   "text": "The drugstore in Copley Square is open today, isn't it?",
-   "lang": "en"
-  },
-  {
-   "start": 891.94,
-   "end": 894.74,
-   "text": "Продолжение следует...",
-   "lang": "ru"
-  },
-  {
-   "start": 894.76,
-   "end": 900.86,
-   "text": "Вы подъезжаете к аптеке. Ваша знакомая говорит «Всего несколько минут».",
-   "lang": "ru"
-  },
-  {
-   "start": 903.94,
-   "end": 905.2,
-   "text": "Only a few minutes.",
-   "lang": "en"
-  },
-  {
-   "start": 906.72,
-   "end": 912.32,
-   "text": "Она дает вам газету и говорит «Это сегодняшняя газета».",
-   "lang": "ru"
-  },
-  {
-   "start": 912.32,
-   "end": 913.2,
-   "text": "Listen and repeat.",
-   "lang": "en"
-  },
-  {
-   "start": 914.1,
-   "end": 915.46,
-   "text": "Here's today's paper.",
-   "lang": "en"
-  },
-  {
-   "start": 919.22,
-   "end": 919.9,
-   "text": "Paper.",
-   "lang": "en"
-  },
-  {
-   "start": 921.82,
-   "end": 922.84,
-   "text": "Today's paper.",
-   "lang": "en"
-  },
-  {
-   "start": 925.62,
-   "end": 927.06,
-   "text": "Here's today's paper.",
-   "lang": "en"
-  },
-  {
-   "start": 930.74,
-   "end": 933.94,
-   "text": "Американцы иногда говорят о газете таким образом.",
-   "lang": "ru"
-  },
-  {
-   "start": 934.34,
-   "end": 937.48,
-   "text": "Скажите, вот, держите сегодняшнюю газету.",
-   "lang": "ru"
-  },
-  {
-   "start": 940.92,
-   "end": 942.34,
-   "text": "Here's today's paper.",
-   "lang": "en"
-  },
-  {
-   "start": 945.04,
-   "end": 947.36,
-   "text": "Я купила ее для вас.",
-   "lang": "ru"
-  },
-  {
-   "start": 950.44,
-   "end": 951.78,
-   "text": "I bought it for you.",
-   "lang": "en"
-  },
-  {
-   "start": 954.52,
-   "end": 955.78,
-   "text": "I bought it for you.",
-   "lang": "en"
-  },
-  {
-   "start": 958.34,
-   "end": 960.0,
-   "text": "Хотите прочитать?",
-   "lang": "ru"
-  },
-  {
-   "start": 963.16,
-   "end": 964.32,
-   "text": "Do you want to read it?",
-   "lang": "en"
-  },
-  {
-   "start": 966.98,
-   "end": 972.96,
-   "text": "Спасибо, я бы хотела прочитать эту газету. Используйте сокращенную форму.",
-   "lang": "ru"
-  },
-  {
-   "start": 977.92,
-   "end": 979.76,
-   "text": "Thanks, I'd like to read the paper.",
-   "lang": "en"
-  },
-  {
-   "start": 984.16,
-   "end": 987.62,
-   "text": "Вернувшись, она говорит, сейчас мне нужно купить вино",
-   "lang": "ru"
-  },
-  {
-   "start": 991.7,
-   "end": 993.42,
-   "text": "Now I have to buy some wine.",
-   "lang": "en"
-  },
-  {
-   "start": 997.08,
-   "end": 998.54,
+   "start": 658.52,
+   "end": 659.78,
    "text": "Вы можете мне помочь?",
    "lang": "ru"
   },
   {
-   "start": 1001.52,
-   "end": 1002.52,
+   "start": 663.14,
+   "end": 663.96,
    "text": "Can you help me?",
    "lang": "en"
   },
   {
-   "start": 1005.1,
-   "end": 1007.1,
-   "text": "Можете отвезти меня в магазин?",
-   "lang": "ru"
-  },
-  {
-   "start": 1010.62,
-   "end": 1012.2,
-   "text": "Can you take me to the store?",
+   "start": 667.2,
+   "end": 668.04,
+   "text": "Try to ask.",
    "lang": "en"
   },
   {
-   "start": 1014.84,
-   "end": 1019.42,
-   "text": "Вы можете отвезти меня в магазин, который находится на улице Чарльза?",
+   "start": 668.3,
+   "end": 670.2,
+   "text": "Вы можете отвезти меня в аптеку?",
    "lang": "ru"
   },
   {
-   "start": 1025.02,
-   "end": 1028.0,
-   "text": "Can you take me to the store on Charles Street?",
+   "start": 674.92,
+   "end": 676.5,
+   "text": "Can you take me to the drugstore?",
    "lang": "en"
   },
   {
-   "start": 1033.16,
-   "end": 1035.16,
-   "text": "The store on Charles Street.",
+   "start": 681.16,
+   "end": 682.74,
+   "text": "Can you take me to the drugstore?",
    "lang": "en"
   },
   {
-   "start": 1037.82,
-   "end": 1039.92,
-   "text": "Это не далеко отсюда.",
+   "start": 687.08,
+   "end": 688.9,
+   "text": "Потому что моя машина сломана.",
    "lang": "ru"
   },
   {
-   "start": 1043.44,
-   "end": 1044.9,
-   "text": "It's not far from here.",
-   "lang": "en"
-  },
-  {
-   "start": 1046.12,
-   "end": 1050.34,
-   "text": "И мы можем отвезти эти письма",
-   "lang": "ru"
-  },
-  {
-   "start": 1054.82,
-   "end": 1056.72,
-   "text": "And can we take these letters?",
-   "lang": "en"
-  },
-  {
-   "start": 1059.28,
-   "end": 1061.84,
-   "text": "на почту.",
-   "lang": "ru"
-  },
-  {
-   "start": 1064.68,
-   "end": 1065.82,
-   "text": "to the post office?",
-   "lang": "en"
-  },
-  {
-   "start": 1068.6,
-   "end": 1071.78,
-   "text": "Но сегодня праздничный день.",
-   "lang": "ru"
-  },
-  {
-   "start": 1074.8,
-   "end": 1076.72,
-   "text": "but today's a holiday",
-   "lang": "en"
-  },
-  {
-   "start": 1078.14,
-   "end": 1081.56,
-   "text": "И почта закрыта.",
-   "lang": "ru"
-  },
-  {
-   "start": 1085.38,
-   "end": 1087.34,
-   "text": "And the post office is closed.",
-   "lang": "ru"
-  },
-  {
-   "start": 1091.28,
-   "end": 1095.08,
-   "text": "She says, Ну, тогда давайте выпьем по чашке кофе.",
-   "lang": "ru"
-  },
-  {
-   "start": 1100.36,
-   "end": 1102.8,
-   "text": "Well then, let's have a cup of coffee.",
-   "lang": "ru"
-  },
-  {
-   "start": 1107.78,
-   "end": 1108.84,
-   "text": "У меня дома.",
-   "lang": "ru"
-  },
-  {
-   "start": 1111.56,
-   "end": 1112.26,
-   "text": "At my place.",
-   "lang": "ru"
-  },
-  {
-   "start": 1114.84,
-   "end": 1118.08,
-   "text": "Now your friend says, Мексиканцы ездят очень быстро.",
-   "lang": "ru"
-  },
-  {
-   "start": 1122.56,
-   "end": 1124.48,
-   "text": "Mexicans drive very fast.",
-   "lang": "ru"
-  },
-  {
-   "start": 1128.98,
-   "end": 1130.7,
-   "text": "Американцы ездят медленнее.",
-   "lang": "ru"
-  },
-  {
-   "start": 1134.96,
-   "end": 1136.86,
-   "text": "Americans drive more slowly.",
-   "lang": "ru"
-  },
-  {
-   "start": 1136.86,
-   "end": 1137.12,
-   "text": "slowly.",
-   "lang": "en"
-  },
-  {
-   "start": 1140.38,
-   "end": 1142.78,
-   "text": "И бензин стоит...",
-   "lang": "ru"
-  },
-  {
-   "start": 1142.78,
-   "end": 1150.88,
-   "text": "И газ стоит...",
-   "lang": "ru"
-  },
-  {
-   "start": 1150.88,
-   "end": 1151.1,
-   "text": "Hmm.",
-   "lang": "en"
-  },
-  {
-   "start": 1156.06,
-   "end": 1159.66,
-   "text": "Газ не больше 2 доллара за галан.",
-   "lang": "ru"
-  },
-  {
-   "start": 1166.86,
-   "end": 1169.52,
-   "text": "Газ не больше, чем 2 доллара за галл.",
-   "lang": "ru"
-  },
-  {
-   "start": 1174.96,
-   "end": 1176.32,
-   "text": "Теперь она спрашивает.",
-   "lang": "ru"
-  },
-  {
-   "start": 1176.58,
-   "end": 1178.62,
-   "text": "Вы можете немного сбавить скорость?",
-   "lang": "ru"
-  },
-  {
-   "start": 1182.42,
-   "end": 1183.48,
-   "text": "Можете немного спрятаться?",
-   "lang": "ru"
-  },
-  {
-   "start": 1183.48,
-   "end": 1184.06,
-   "text": "down a little?",
-   "lang": "en"
-  },
-  {
-   "start": 1187.66,
-   "end": 1188.78,
-   "text": "Можете немного спрятаться?",
-   "lang": "ru"
-  },
-  {
-   "start": 1188.78,
-   "end": 1189.28,
-   "text": "down a little?",
-   "lang": "en"
-  },
-  {
-   "start": 1192.94,
-   "end": 1193.7,
-   "text": "Скажите ей.",
-   "lang": "ru"
-  },
-  {
-   "start": 1193.98,
-   "end": 1195.72,
-   "text": "Я медленно еду сейчас.",
-   "lang": "ru"
-  },
-  {
-   "start": 1199.76,
-   "end": 1202.0,
-   "text": "I'm driving slowly now.",
-   "lang": "en"
-  },
-  {
-   "start": 1205.34,
-   "end": 1209.5,
-   "text": "Сейчас вы разговариваете с другой своей знакомой.",
-   "lang": "ru"
-  },
-  {
-   "start": 1209.52,
-   "end": 1213.66,
-   "text": "Показывая на машину, скажите, это американская машина, не так ли?",
-   "lang": "ru"
-  },
-  {
-   "start": 1219.24,
-   "end": 1221.28,
-   "text": "That's an American car, isn't it?",
-   "lang": "en"
-  },
-  {
-   "start": 1226.26,
-   "end": 1226.84,
-   "text": "Isn't it?",
-   "lang": "en"
-  },
-  {
-   "start": 1229.16,
-   "end": 1233.08,
-   "text": "Она добавляет «но сейчас».",
-   "lang": "ru"
-  },
-  {
-   "start": 1236.0,
-   "end": 1237.62,
-   "text": "But at the moment...",
-   "lang": "en"
-  },
-  {
-   "start": 1238.36,
-   "end": 1242.2,
-   "text": "Она не очень хорошо работает.",
-   "lang": "ru"
-  },
-  {
-   "start": 1245.96,
-   "end": 1247.86,
-   "text": "It isn't working very well.",
-   "lang": "ru"
-  },
-  {
-   "start": 1251.1,
-   "end": 1253.0,
-   "text": "It's not working very well.",
-   "lang": "ru"
-  },
-  {
-   "start": 1256.2,
-   "end": 1257.36,
-   "text": "Try to say",
-   "lang": "ru"
-  },
-  {
-   "start": 1257.36,
-   "end": 1258.88,
-   "text": "Ей десять лет.",
-   "lang": "ru"
-  },
-  {
-   "start": 1262.66,
-   "end": 1264.2,
-   "text": "It's ten years old.",
-   "lang": "ru"
-  },
-  {
-   "start": 1267.4,
-   "end": 1268.4,
-   "text": "She says",
-   "lang": "ru"
-  },
-  {
-   "start": 1268.4,
-   "end": 1270.96,
-   "text": "У меня эта машина уже десять лет.",
-   "lang": "ru"
-  },
-  {
-   "start": 1271.54,
-   "end": 1272.2,
-   "text": "Listen.",
-   "lang": "ru"
-  },
-  {
-   "start": 1272.92,
-   "end": 1275.18,
-   "text": "I've had this car for ten years.",
-   "lang": "ru"
-  },
-  {
-   "start": 1276.06,
-   "end": 1277.7,
-   "text": "Дословно, у меня была.",
-   "lang": "ru"
-  },
-  {
-   "start": 1277.7,
-   "end": 1279.52,
+   "start": 689.48,
+   "end": 690.48,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 1280.62,
-   "end": 1281.68,
-   "text": "I've had.",
+   "start": 691.76,
+   "end": 693.42,
+   "text": "Because my car isn't working.",
    "lang": "en"
   },
   {
-   "start": 1284.44,
-   "end": 1285.08,
-   "text": "Had.",
+   "start": 697.7,
+   "end": 698.16,
+   "text": "Working.",
    "lang": "en"
   },
   {
-   "start": 1286.66,
-   "end": 1299.02,
-   "text": "Had. Had. I have had. I've had. I've had.",
-   "lang": "ru"
-  },
-  {
-   "start": 1301.28,
-   "end": 1304.98,
-   "text": "Try to say. У меня эта машина уже 10 лет.",
-   "lang": "ru"
-  },
-  {
-   "start": 1309.98,
-   "end": 1312.38,
-   "text": "I've had this car for 10 years.",
-   "lang": "ru"
-  },
-  {
-   "start": 1317.24,
-   "end": 1318.36,
-   "text": "Try to ask",
+   "start": 700.52,
+   "end": 701.26,
+   "text": "isn't working.",
    "lang": "en"
   },
   {
-   "start": 1318.48,
-   "end": 1321.12,
-   "text": "Сколько времени уже у вас эта машина?",
-   "lang": "ru"
-  },
-  {
-   "start": 1325.16,
-   "end": 1327.24,
-   "text": "How long have you had this car?",
-   "lang": "ru"
-  },
-  {
-   "start": 1331.34,
-   "end": 1333.26,
-   "text": "How long have you had this car?",
+   "start": 703.96,
+   "end": 705.34,
+   "text": "My car isn't working.",
    "lang": "en"
   },
   {
-   "start": 1336.9,
-   "end": 1338.68,
-   "text": "Вот уже 10 лет.",
+   "start": 708.78,
+   "end": 711.82,
+   "text": "Скажите, потому что моя машина не работает.",
    "lang": "ru"
   },
   {
-   "start": 1341.42,
-   "end": 1342.84,
-   "text": "For 10 years.",
-   "lang": "ru"
-  },
-  {
-   "start": 1345.16,
-   "end": 1347.48,
-   "text": "У меня эта машина уже 10 лет.",
-   "lang": "ru"
-  },
-  {
-   "start": 1352.96,
-   "end": 1355.26,
-   "text": "I've had this car for 10 years",
+   "start": 716.14,
+   "end": 717.8,
+   "text": "Because my car isn't working.",
    "lang": "en"
   },
   {
-   "start": 1359.06,
-   "end": 1362.38,
-   "text": "Сейчас она не очень хорошо работает.",
-   "lang": "ru"
-  },
-  {
-   "start": 1367.68,
-   "end": 1369.74,
-   "text": "Now it isn't working very well.",
+   "start": 721.92,
+   "end": 722.76,
+   "text": "Try to ask.",
    "lang": "en"
   },
   {
-   "start": 1373.38,
-   "end": 1376.38,
-   "text": "Но машины очень дорогие.",
+   "start": 722.96,
+   "end": 724.36,
+   "text": "Почему она не работает?",
    "lang": "ru"
   },
   {
-   "start": 1380.58,
-   "end": 1383.16,
-   "text": "Но машины очень дорого.",
-   "lang": "ru"
-  },
-  {
-   "start": 1387.02,
-   "end": 1389.72,
-   "text": "Они менее дорогие в Мексике?",
-   "lang": "ru"
-  },
-  {
-   "start": 1393.66,
-   "end": 1396.38,
-   "text": "Они менее дорогие в Мексике?",
-   "lang": "ru"
-  },
-  {
-   "start": 1400.56,
-   "end": 1402.54,
-   "text": "Чем в Соединенных Штатах?",
-   "lang": "ru"
-  },
-  {
-   "start": 1406.38,
-   "end": 1408.08,
-   "text": "Then in the United States?",
-   "lang": "ru"
-  },
-  {
-   "start": 1411.54,
-   "end": 1413.2,
-   "text": "Then in the United States?",
-   "lang": "ru"
-  },
-  {
-   "start": 1417.04,
-   "end": 1419.14,
-   "text": "Скажите, что на самом деле вы не знаете.",
-   "lang": "ru"
-  },
-  {
-   "start": 1419.14,
-   "end": 1419.28,
-   "text": "you",
+   "start": 728.36,
+   "end": 729.5,
+   "text": "Why isn't it working?",
    "lang": "en"
   },
   {
-   "start": 1423.04,
-   "end": 1424.5,
-   "text": "I really don't know.",
-   "lang": "ru"
-  },
-  {
-   "start": 1427.64,
-   "end": 1431.22,
-   "text": "Сейчас она спрашивает, как долго у вас машина.",
-   "lang": "ru"
-  },
-  {
-   "start": 1436.68,
-   "end": 1438.76,
-   "text": "How long have you had your car?",
-   "lang": "ru"
-  },
-  {
-   "start": 1443.52,
-   "end": 1445.4,
-   "text": "How long have you had your car?",
+   "start": 732.88,
+   "end": 734.06,
+   "text": "Why isn't it working?",
    "lang": "en"
   },
   {
-   "start": 1450.1,
-   "end": 1451.06,
+   "start": 737.56,
+   "end": 738.35,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 738.35,
+   "end": 739.34,
+   "text": "Я не знаю.",
+   "lang": "ru"
+  },
+  {
+   "start": 742.02,
+   "end": 742.72,
+   "text": "I don't know.",
+   "lang": "en"
+  },
+  {
+   "start": 744.94,
+   "end": 746.94,
+   "text": "Я не знаю, почему она не работает.",
+   "lang": "ru"
+  },
+  {
+   "start": 750.62,
+   "end": 752.22,
+   "text": "I don't know why it isn't working.",
+   "lang": "en"
+  },
+  {
+   "start": 755.64,
+   "end": 757.28,
+   "text": "I don't know why it's not working.",
+   "lang": "en"
+  },
+  {
+   "start": 761.5,
+   "end": 761.96,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 762.4,
+   "end": 764.08,
+   "text": "Я могу отвезти вас в центр.",
+   "lang": "ru"
+  },
+  {
+   "start": 767.94,
+   "end": 769.38,
+   "text": "I can take you into town.",
+   "lang": "en"
+  },
+  {
+   "start": 773.04,
+   "end": 774.4,
+   "text": "Сегодня праздничный день.",
+   "lang": "ru"
+  },
+  {
+   "start": 777.74,
+   "end": 778.86,
+   "text": "Today's a holiday.",
+   "lang": "en"
+  },
+  {
+   "start": 781.94,
+   "end": 783.22,
+   "text": "Но аптеки открыты.",
+   "lang": "ru"
+  },
+  {
+   "start": 787.6,
+   "end": 789.18,
+   "text": "but the drugstores are open",
+   "lang": "en"
+  },
+  {
+   "start": 792.98,
+   "end": 803.42,
+   "text": "Сейчас вы везете свою знакомую в аптеку, но она считает, что вы едете слишком быстро. Она говорит, помедленнее, пожалуйста, или сбавьте скорость, пожалуйста.",
+   "lang": "ru"
+  },
+  {
+   "start": 806.92,
+   "end": 808.26,
+   "text": "Slow down, please.",
+   "lang": "en"
+  },
+  {
+   "start": 811.46,
+   "end": 812.82,
+   "text": "Slow down, please.",
+   "lang": "en"
+  },
+  {
+   "start": 816.4,
+   "end": 822.0,
+   "text": "Вы останавливаетесь и спрашиваете дорогу у пешехода. Скажите, я ищу аптеку.",
+   "lang": "ru"
+  },
+  {
+   "start": 826.36,
+   "end": 828.08,
+   "text": "I'm looking for the drugstore.",
+   "lang": "en"
+  },
+  {
+   "start": 831.98,
+   "end": 833.7,
+   "text": "I'm looking for the drugstore.",
+   "lang": "en"
+  },
+  {
+   "start": 837.6,
+   "end": 840.8,
+   "text": "Say that you're looking for the drugstore in Copley Square.",
+   "lang": "en"
+  },
+  {
+   "start": 846.64,
+   "end": 849.36,
+   "text": "I'm looking for the drugstore in Copley Square.",
+   "lang": "en"
+  },
+  {
+   "start": 855.2,
+   "end": 856.5,
+   "text": "In Copley Square.",
+   "lang": "en"
+  },
+  {
+   "start": 860.24,
+   "end": 861.08,
+   "text": "Try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 861.44,
+   "end": 865.08,
+   "text": "Аптека на площади Копли открыта сегодня, не так ли?",
+   "lang": "ru"
+  },
+  {
+   "start": 872.26,
+   "end": 875.52,
+   "text": "The drugstore in Copley Square is open today, isn't it?",
+   "lang": "en"
+  },
+  {
+   "start": 882.5,
+   "end": 882.94,
+   "text": "Isn't it?",
+   "lang": "en"
+  },
+  {
+   "start": 885.28,
+   "end": 888.54,
+   "text": "The drugstore in Copley Square is open today, isn't it?",
+   "lang": "en"
+  },
+  {
+   "start": 895.64,
+   "end": 900.6,
+   "text": "Вы подъезжаете к аптеке. Ваша знакомая говорит «Всего несколько минут».",
+   "lang": "ru"
+  },
+  {
+   "start": 904.22,
+   "end": 905.46,
+   "text": "Only a few minutes.",
+   "lang": "en"
+  },
+  {
+   "start": 908.56,
+   "end": 912.28,
+   "text": "Она дает вам газету и говорит «Это сегодняшняя газета».",
+   "lang": "ru"
+  },
+  {
+   "start": 912.54,
+   "end": 913.38,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 914.52,
+   "end": 915.74,
+   "text": "Here's today's paper.",
+   "lang": "en"
+  },
+  {
+   "start": 919.72,
+   "end": 920.14,
+   "text": "Paper.",
+   "lang": "en"
+  },
+  {
+   "start": 922.18,
+   "end": 923.06,
+   "text": "Today's paper.",
+   "lang": "en"
+  },
+  {
+   "start": 926.04,
+   "end": 927.28,
+   "text": "Here's today's paper.",
+   "lang": "en"
+  },
+  {
+   "start": 930.98,
+   "end": 934.28,
+   "text": "Американцы иногда говорят о газете таким образом.",
+   "lang": "ru"
+  },
+  {
+   "start": 934.66,
+   "end": 937.58,
+   "text": "Скажите, вот, держите сегодняшнюю газету.",
+   "lang": "ru"
+  },
+  {
+   "start": 941.42,
+   "end": 942.66,
+   "text": "Here's today's paper.",
+   "lang": "en"
+  },
+  {
+   "start": 946.06,
+   "end": 947.56,
+   "text": "Я купила ее для вас.",
+   "lang": "ru"
+  },
+  {
+   "start": 950.9,
+   "end": 951.88,
+   "text": "I bought it for you.",
+   "lang": "en"
+  },
+  {
+   "start": 954.96,
+   "end": 955.96,
+   "text": "I bought it for you.",
+   "lang": "en"
+  },
+  {
+   "start": 959.14,
+   "end": 960.06,
+   "text": "Хотите прочитать?",
+   "lang": "ru"
+  },
+  {
+   "start": 963.46,
+   "end": 964.42,
+   "text": "Do you want to read it?",
+   "lang": "en"
+  },
+  {
+   "start": 967.66,
+   "end": 968.1,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 968.4,
+   "end": 973.16,
+   "text": "Спасибо. Я бы хотела прочитать эту газету. Используйте сокращенную форму.",
+   "lang": "ru"
+  },
+  {
+   "start": 978.06,
+   "end": 979.94,
+   "text": "Thanks, I'd like to read the paper.",
+   "lang": "en"
+  },
+  {
+   "start": 984.44,
+   "end": 987.76,
+   "text": "Вернувшись, она говорит, сейчас мне нужно купить вино",
+   "lang": "ru"
+  },
+  {
+   "start": 992.08,
+   "end": 993.64,
+   "text": "Now I have to buy some wine.",
+   "lang": "en"
+  },
+  {
+   "start": 997.54,
+   "end": 998.68,
+   "text": "Вы можете мне помочь?",
+   "lang": "ru"
+  },
+  {
+   "start": 1001.88,
+   "end": 1002.64,
+   "text": "Can you help me?",
+   "lang": "en"
+  },
+  {
+   "start": 1005.56,
+   "end": 1007.16,
+   "text": "Можете отвезти меня в магазин?",
+   "lang": "ru"
+  },
+  {
+   "start": 1011.02,
+   "end": 1012.44,
+   "text": "Can you take me to the store?",
+   "lang": "en"
+  },
+  {
+   "start": 1016.04,
+   "end": 1019.58,
+   "text": "Вы можете отвезти меня в магазин, который находится на улице Чарльза?",
+   "lang": "ru"
+  },
+  {
+   "start": 1025.64,
+   "end": 1028.12,
+   "text": "Can you take me to the store on Charles Street?",
+   "lang": "en"
+  },
+  {
+   "start": 1033.76,
+   "end": 1035.3,
+   "text": "The store on Charles Street.",
+   "lang": "en"
+  },
+  {
+   "start": 1039.0,
+   "end": 1040.12,
+   "text": "Это не далеко отсюда.",
+   "lang": "ru"
+  },
+  {
+   "start": 1043.84,
+   "end": 1045.08,
+   "text": "It's not far from here.",
+   "lang": "en"
+  },
+  {
+   "start": 1048.56,
+   "end": 1050.52,
+   "text": "И мы можем отвезти эти письма",
+   "lang": "ru"
+  },
+  {
+   "start": 1055.28,
+   "end": 1056.98,
+   "text": "And can we take these letters?",
+   "lang": "en"
+  },
+  {
+   "start": 1061.24,
+   "end": 1061.9,
+   "text": "на почту.",
+   "lang": "ru"
+  },
+  {
+   "start": 1065.08,
+   "end": 1066.1,
+   "text": "to the post office?",
+   "lang": "en"
+  },
+  {
+   "start": 1069.66,
+   "end": 1071.88,
+   "text": "Но сегодня праздничный день.",
+   "lang": "ru"
+  },
+  {
+   "start": 1075.7,
+   "end": 1077.08,
+   "text": "but today's a holiday",
+   "lang": "en"
+  },
+  {
+   "start": 1080.58,
+   "end": 1081.64,
+   "text": "И почта закрыта.",
+   "lang": "ru"
+  },
+  {
+   "start": 1086.0,
+   "end": 1087.76,
+   "text": "And the post office is closed.",
+   "lang": "en"
+  },
+  {
+   "start": 1091.8,
+   "end": 1092.54,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1092.78,
+   "end": 1095.22,
+   "text": "Ну, тогда давайте выпьем по чашке кофе.",
+   "lang": "ru"
+  },
+  {
+   "start": 1100.9,
+   "end": 1102.96,
+   "text": "Well then, let's have a cup of coffee.",
+   "lang": "en"
+  },
+  {
+   "start": 1108.38,
+   "end": 1109.14,
+   "text": "У меня дома.",
+   "lang": "ru"
+  },
+  {
+   "start": 1111.66,
+   "end": 1112.34,
+   "text": "At my place.",
+   "lang": "en"
+  },
+  {
+   "start": 1114.9,
+   "end": 1116.08,
+   "text": "Now your friend says.",
+   "lang": "en"
+  },
+  {
+   "start": 1116.3,
+   "end": 1118.34,
+   "text": "Мексиканцы ездят очень быстро.",
+   "lang": "ru"
+  },
+  {
+   "start": 1122.92,
+   "end": 1124.82,
+   "text": "Mexicans drive very fast.",
+   "lang": "en"
+  },
+  {
+   "start": 1129.16,
+   "end": 1130.82,
+   "text": "Американцы ездят медленнее.",
+   "lang": "ru"
+  },
+  {
+   "start": 1135.4,
+   "end": 1137.2,
+   "text": "Americans drive more slowly.",
+   "lang": "en"
+  },
+  {
+   "start": 1141.6,
+   "end": 1143.6,
+   "text": "И бензин стоит...",
+   "lang": "ru"
+  },
+  {
+   "start": 1149.42,
+   "end": 1150.6,
+   "text": "and gases.",
+   "lang": "en"
+  },
+  {
+   "start": 1150.8,
+   "end": 1151.48,
+   "text": "Hmm.",
+   "lang": "en"
+  },
+  {
+   "start": 1157.1,
+   "end": 1159.82,
+   "text": "Say that gas isn't more than $2 per gallon.",
+   "lang": "en"
+  },
+  {
+   "start": 1167.26,
+   "end": 1169.7,
+   "text": "Gas isn't more than $2 per gallon.",
+   "lang": "en"
+  },
+  {
+   "start": 1175.46,
+   "end": 1176.42,
+   "text": "Now she asks,",
+   "lang": "en"
+  },
+  {
+   "start": 1176.82,
+   "end": 1178.72,
+   "text": "Вы можете немного сбавить скорость?",
+   "lang": "ru"
+  },
+  {
+   "start": 1182.86,
+   "end": 1184.22,
+   "text": "Can you slow down a little?",
+   "lang": "en"
+  },
+  {
+   "start": 1188.04,
+   "end": 1189.42,
+   "text": "Can you slow down a little?",
+   "lang": "en"
+  },
+  {
+   "start": 1193.32,
+   "end": 1193.9,
    "text": "Tell her.",
    "lang": "en"
   },
   {
-   "start": 1451.34,
-   "end": 1454.02,
+   "start": 1194.56,
+   "end": 1196.02,
+   "text": "Я медленно еду сейчас.",
+   "lang": "ru"
+  },
+  {
+   "start": 1200.58,
+   "end": 1202.38,
+   "text": "I'm driving slowly now.",
+   "lang": "en"
+  },
+  {
+   "start": 1206.56,
+   "end": 1211.72,
+   "text": "Сейчас вы разговариваете с другой своей знакомой.",
+   "lang": "ru"
+  },
+  {
+   "start": 1211.86,
+   "end": 1213.82,
+   "text": "Это американская машина, не так ли?",
+   "lang": "ru"
+  },
+  {
+   "start": 1219.44,
+   "end": 1221.3,
+   "text": "That's an American car, isn't it?",
+   "lang": "en"
+  },
+  {
+   "start": 1226.5,
+   "end": 1226.92,
+   "text": "Isn't it?",
+   "lang": "en"
+  },
+  {
+   "start": 1229.64,
+   "end": 1230.34,
+   "text": "Yes it is.",
+   "lang": "en"
+  },
+  {
+   "start": 1231.14,
+   "end": 1233.02,
+   "text": "Она добавляет, но сейчас...",
+   "lang": "ru"
+  },
+  {
+   "start": 1236.68,
+   "end": 1237.64,
+   "text": "But at the moment...",
+   "lang": "en"
+  },
+  {
+   "start": 1240.74,
+   "end": 1242.48,
+   "text": "Она не очень хорошо работает.",
+   "lang": "ru"
+  },
+  {
+   "start": 1246.64,
+   "end": 1248.02,
+   "text": "It isn't working very well.",
+   "lang": "en"
+  },
+  {
+   "start": 1251.62,
+   "end": 1253.16,
+   "text": "It's not working very well.",
+   "lang": "en"
+  },
+  {
+   "start": 1256.78,
+   "end": 1257.6,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1258.1,
+   "end": 1259.14,
+   "text": "Ей десять лет.",
+   "lang": "ru"
+  },
+  {
+   "start": 1263.2,
+   "end": 1264.38,
+   "text": "It's ten years old.",
+   "lang": "en"
+  },
+  {
+   "start": 1267.98,
+   "end": 1268.66,
+   "text": "She says",
+   "lang": "en"
+  },
+  {
+   "start": 1269.04,
+   "end": 1271.14,
+   "text": "У меня эта машина уже десять лет.",
+   "lang": "ru"
+  },
+  {
+   "start": 1272.0,
+   "end": 1272.4,
+   "text": "Listen.",
+   "lang": "en"
+  },
+  {
+   "start": 1273.46,
+   "end": 1275.42,
+   "text": "I've had this car for ten years.",
+   "lang": "en"
+  },
+  {
+   "start": 1276.2,
+   "end": 1278.1,
+   "text": "Дословно, у меня была.",
+   "lang": "ru"
+  },
+  {
+   "start": 1278.88,
+   "end": 1279.8,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 1281.06,
+   "end": 1281.76,
+   "text": "I've had.",
+   "lang": "en"
+  },
+  {
+   "start": 1284.9,
+   "end": 1285.36,
+   "text": "Had.",
+   "lang": "en"
+  },
+  {
+   "start": 1287.86,
+   "end": 1288.34,
+   "text": "had",
+   "lang": "en"
+  },
+  {
+   "start": 1290.98,
+   "end": 1291.9,
+   "text": "I have had.",
+   "lang": "en"
+  },
+  {
+   "start": 1294.72,
+   "end": 1295.56,
+   "text": "I've had.",
+   "lang": "en"
+  },
+  {
+   "start": 1298.4,
+   "end": 1299.28,
+   "text": "I've had",
+   "lang": "en"
+  },
+  {
+   "start": 1301.94,
+   "end": 1302.64,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1303.06,
+   "end": 1305.24,
+   "text": "У меня эта машина уже 10 лет.",
+   "lang": "ru"
+  },
+  {
+   "start": 1310.52,
+   "end": 1312.66,
+   "text": "I've had this car for 10 years.",
+   "lang": "en"
+  },
+  {
+   "start": 1317.8,
+   "end": 1318.66,
+   "text": "Try to ask",
+   "lang": "en"
+  },
+  {
+   "start": 1318.98,
+   "end": 1321.24,
+   "text": "Сколько времени уже у вас эта машина?",
+   "lang": "ru"
+  },
+  {
+   "start": 1325.8,
+   "end": 1327.52,
+   "text": "How long have you had this car?",
+   "lang": "en"
+  },
+  {
+   "start": 1331.82,
+   "end": 1333.54,
+   "text": "How long have you had this car?",
+   "lang": "en"
+  },
+  {
+   "start": 1337.72,
+   "end": 1338.88,
+   "text": "Вот уже 10 лет.",
+   "lang": "ru"
+  },
+  {
+   "start": 1341.98,
+   "end": 1343.04,
+   "text": "For 10 years.",
+   "lang": "en"
+  },
+  {
+   "start": 1345.78,
+   "end": 1347.72,
+   "text": "У меня эта машина уже 10 лет.",
+   "lang": "ru"
+  },
+  {
+   "start": 1353.36,
+   "end": 1355.48,
+   "text": "I've had this car for 10 years",
+   "lang": "en"
+  },
+  {
+   "start": 1360.7,
+   "end": 1362.54,
+   "text": "Сейчас она не очень хорошо работает.",
+   "lang": "ru"
+  },
+  {
+   "start": 1368.1,
+   "end": 1369.94,
+   "text": "Now it isn't working very well.",
+   "lang": "en"
+  },
+  {
+   "start": 1375.0,
+   "end": 1376.56,
+   "text": "Но машины очень дорогие.",
+   "lang": "ru"
+  },
+  {
+   "start": 1381.58,
+   "end": 1383.32,
+   "text": "But cars are very expensive.",
+   "lang": "en"
+  },
+  {
+   "start": 1387.94,
+   "end": 1389.84,
+   "text": "Они менее дорогие в Мексике?",
+   "lang": "ru"
+  },
+  {
+   "start": 1394.58,
+   "end": 1396.64,
+   "text": "Are they less expensive in Mexico?",
+   "lang": "en"
+  },
+  {
+   "start": 1401.36,
+   "end": 1402.6,
+   "text": "Чем в Соединенных Штатах?",
+   "lang": "ru"
+  },
+  {
+   "start": 1406.88,
+   "end": 1408.34,
+   "text": "Then in the United States?",
+   "lang": "en"
+  },
+  {
+   "start": 1412.12,
+   "end": 1413.48,
+   "text": "Then in the United States?",
+   "lang": "en"
+  },
+  {
+   "start": 1417.24,
+   "end": 1419.36,
+   "text": "Скажите, что на самом деле вы не знаете.",
+   "lang": "ru"
+  },
+  {
+   "start": 1423.6,
+   "end": 1424.76,
+   "text": "I really don't know.",
+   "lang": "en"
+  },
+  {
+   "start": 1427.92,
+   "end": 1431.34,
+   "text": "Сейчас она спрашивает, как долго у вас машина.",
+   "lang": "ru"
+  },
+  {
+   "start": 1437.28,
+   "end": 1439.02,
+   "text": "How long have you had your car?",
+   "lang": "en"
+  },
+  {
+   "start": 1444.0,
+   "end": 1445.68,
+   "text": "How long have you had your car?",
+   "lang": "en"
+  },
+  {
+   "start": 1450.74,
+   "end": 1451.32,
+   "text": "Tell her.",
+   "lang": "en"
+  },
+  {
+   "start": 1451.76,
+   "end": 1454.14,
    "text": "Всего лишь год. Используйте число.",
    "lang": "ru"
   },
   {
-   "start": 1457.66,
-   "end": 1459.42,
+   "start": 1458.34,
+   "end": 1459.66,
    "text": "for only one year.",
    "lang": "en"
   },
   {
-   "start": 1461.42,
-   "end": 1464.52,
+   "start": 1463.2,
+   "end": 1464.7,
    "text": "У меня машина всего лишь год.",
    "lang": "ru"
   },
   {
-   "start": 1470.0,
-   "end": 1472.86,
+   "start": 1470.56,
+   "end": 1473.06,
    "text": "I've had my car for only one year.",
    "lang": "en"
   },
   {
-   "start": 1478.38,
-   "end": 1479.68,
+   "start": 1478.58,
+   "end": 1479.86,
    "text": "Наступил другой день.",
    "lang": "ru"
   },
   {
-   "start": 1479.8,
-   "end": 1484.18,
+   "start": 1480.24,
+   "end": 1484.4,
    "text": "Вы ждете такси, но ваша знакомая замечает, что вы что-то ищете.",
    "lang": "ru"
   },
   {
-   "start": 1484.36,
-   "end": 1487.1,
+   "start": 1484.72,
+   "end": 1487.3,
    "text": "Как бы она спросила, что вы ищете?",
    "lang": "ru"
   },
   {
-   "start": 1490.48,
-   "end": 1492.46,
+   "start": 1491.52,
+   "end": 1492.68,
    "text": "What are you looking for?",
    "lang": "en"
   },
   {
-   "start": 1496.02,
-   "end": 1497.52,
+   "start": 1496.56,
+   "end": 1497.72,
    "text": "What are you looking for?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1501.24,
-   "end": 1501.8,
+   "start": 1501.5,
+   "end": 1501.96,
    "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1502.22,
+   "end": 1503.04,
+   "text": "свои деньги.",
    "lang": "ru"
   },
   {
-   "start": 1501.88,
-   "end": 1506.24,
+   "start": 1505.9,
+   "end": 1506.56,
    "text": "My money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1508.64,
-   "end": 1510.86,
+   "start": 1509.06,
+   "end": 1511.18,
    "text": "Say that you need some money for the taxi.",
-   "lang": "ru"
-  },
-  {
-   "start": 1510.86,
-   "end": 1511.12,
-   "text": "Taxi.",
    "lang": "en"
   },
   {
-   "start": 1516.3,
-   "end": 1518.52,
+   "start": 1516.86,
+   "end": 1518.86,
    "text": "I need some money for the taxi.",
-   "lang": "ru"
-  },
-  {
-   "start": 1518.52,
-   "end": 1520.7,
-   "text": "See you next time.",
    "lang": "en"
   },
   {
-   "start": 1522.8,
-   "end": 1524.8,
-   "text": "Скажите, что вы ищете свои деньги.",
-   "lang": "ru"
-  },
-  {
-   "start": 1528.8,
-   "end": 1530.78,
-   "text": "Я ищу свои деньги.",
-   "lang": "ru"
-  },
-  {
-   "start": 1530.78,
-   "end": 1533.52,
-   "text": "© 2020, New Thinking Allowed Foundation",
+   "start": 1523.28,
+   "end": 1525.0,
+   "text": "Say that you're looking for your money.",
    "lang": "en"
   },
   {
-   "start": 1534.0,
-   "end": 1537.6,
+   "start": 1529.5,
+   "end": 1530.96,
+   "text": "I'm looking for my money.",
+   "lang": "en"
+  },
+  {
+   "start": 1534.48,
+   "end": 1537.66,
    "text": "Сейчас вы нашли свои деньги и уже сидите в такси.",
    "lang": "ru"
   },
   {
-   "start": 1537.76,
+   "start": 1538.1,
    "end": 1541.6,
    "text": "Скажите водителю, что вы хотите поехать на Гарвардскую площадь.",
    "lang": "ru"
   },
   {
-   "start": 1545.9,
-   "end": 1548.24,
-   "text": "Я хочу поехать в Гарвардскую площадь.",
-   "lang": "ru"
+   "start": 1546.64,
+   "end": 1548.44,
+   "text": "I want to go to Harvard Square.",
+   "lang": "en"
   },
   {
-   "start": 1552.16,
-   "end": 1555.46,
+   "start": 1553.36,
+   "end": 1555.48,
    "text": "На первом повороте поверните направо.",
    "lang": "ru"
   },
   {
-   "start": 1558.82,
-   "end": 1560.5,
+   "start": 1559.52,
+   "end": 1560.7,
    "text": "Take the first right",
    "lang": "en"
   },
   {
-   "start": 1563.14,
-   "end": 1565.46,
+   "start": 1564.4,
+   "end": 1565.72,
    "text": "Take the first right",
    "lang": "en"
   },
   {
-   "start": 1568.52,
-   "end": 1570.36,
+   "start": 1569.3,
+   "end": 1570.66,
    "text": "Потом следуйте прямо.",
    "lang": "ru"
   },
   {
-   "start": 1574.26,
-   "end": 1576.04,
+   "start": 1574.94,
+   "end": 1576.38,
    "text": "Then go straight ahead.",
    "lang": "en"
   },
   {
-   "start": 1580.28,
-   "end": 1584.58,
+   "start": 1580.46,
+   "end": 1584.62,
    "text": "Попросите вежливо, чтобы он ехал медленнее, чтобы он сбросил скорость.",
    "lang": "ru"
   },
   {
-   "start": 1588.08,
-   "end": 1589.66,
+   "start": 1588.86,
+   "end": 1590.1,
    "text": "Slow down please",
    "lang": "en"
   },
   {
-   "start": 1592.56,
-   "end": 1594.36,
+   "start": 1593.38,
+   "end": 1594.64,
    "text": "Please slow down",
    "lang": "en"
   },
   {
-   "start": 1597.6,
-   "end": 1599.44,
-   "text": "Сейчас перейдем к чтению.",
-   "lang": "ru"
-  },
-  {
-   "start": 1599.58,
-   "end": 1606.54,
+   "start": 1597.94,
+   "end": 1610.2,
    "text": "Если вы хотите заняться этим прямо сейчас, достаньте свою книжку для чтения и откройте ее на странице с 23 уроком.",
    "lang": "ru"
   },
   {
-   "start": 1608.52,
-   "end": 1610.14,
-   "text": "Упражнение номер один. Слух.",
-   "lang": "ru"
-  },
-  {
-   "start": 1614.36,
-   "end": 1615.82,
+   "start": 1614.38,
+   "end": 1616.0,
    "text": "Jack has a good job.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1620.38,
-   "end": 1620.58,
+   "start": 1620.36,
+   "end": 1620.78,
    "text": "Два.",
    "lang": "ru"
   },
   {
-   "start": 1623.5,
-   "end": 1625.2,
+   "start": 1624.38,
+   "end": 1625.44,
    "text": "He makes fudge.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1628.44,
-   "end": 1629.32,
+   "start": 1629.02,
+   "end": 1629.58,
    "text": "Fudge.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1631.4,
-   "end": 1636.88,
+   "start": 1632.4,
+   "end": 1638.86,
    "text": "В упражнениях три и четыре вы услышите два разных произношения буквы G.",
    "lang": "ru"
   },
   {
-   "start": 1636.88,
-   "end": 1636.98,
-   "text": "G.",
-   "lang": "en"
-  },
-  {
-   "start": 1642.56,
-   "end": 1644.44,
+   "start": 1643.12,
+   "end": 1644.72,
    "text": "That gal is a gem.",
    "lang": "en"
   },
   {
-   "start": 1648.74,
-   "end": 1649.5,
+   "start": 1649.04,
+   "end": 1649.62,
    "text": "Четыре.",
    "lang": "ru"
   },
   {
-   "start": 1653.7,
-   "end": 1655.98,
+   "start": 1654.4,
+   "end": 1656.32,
    "text": "go gently into that good night",
    "lang": "en"
   },
   {
-   "start": 1660.52,
-   "end": 1667.34,
+   "start": 1661.5,
+   "end": 1667.18,
    "text": "Вы помните другую букву, которая часто звучит мягче, если стоит перед Y или E?",
    "lang": "ru"
   },
   {
-   "start": 1667.34,
-   "end": 1669.64,
+   "start": 1667.36,
+   "end": 1669.94,
    "text": "И. Прочитайте номер пять.",
    "lang": "ru"
   },
   {
-   "start": 1673.36,
-   "end": 1675.18,
+   "start": 1673.94,
+   "end": 1675.48,
    "text": "She can't save a cent.",
    "lang": "en"
   },
   {
-   "start": 1679.1,
-   "end": 1688.18,
+   "start": 1679.64,
+   "end": 1688.28,
    "text": "Иногда вы будете встречать слова, которые начинаются с буквы G, после которой будет стоять сочетание U с любым другим гласным звуком.",
    "lang": "ru"
   },
   {
-   "start": 1688.86,
-   "end": 1693.28,
+   "start": 1688.52,
+   "end": 1693.44,
    "text": "Тогда буква U обычно не произносится, а G звучит звонко.",
    "lang": "ru"
   },
   {
-   "start": 1693.44,
-   "end": 1695.6,
+   "start": 1693.66,
+   "end": 1695.72,
    "text": "Попробуйте прочитать номер шесть.",
    "lang": "ru"
   },
   {
-   "start": 1698.0,
-   "end": 1699.66,
+   "start": 1698.86,
+   "end": 1699.9,
    "text": "Be my guest.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1703.42,
-   "end": 1703.66,
+   "start": 1703.36,
+   "end": 1703.96,
    "text": "Guest.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1706.1,
-   "end": 1707.06,
+   "start": 1706.62,
+   "end": 1707.12,
    "text": "Семь.",
    "lang": "ru"
   },
   {
-   "start": 1709.38,
-   "end": 1710.9,
+   "start": 1710.28,
+   "end": 1711.24,
    "text": "Can you guess?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1714.2,
-   "end": 1715.16,
+   "start": 1714.6,
+   "end": 1715.1,
    "text": "Восемь.",
    "lang": "ru"
   },
   {
-   "start": 1718.64,
-   "end": 1720.7,
+   "start": 1719.52,
+   "end": 1721.18,
    "text": "Have you seen our guide?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1725.34,
-   "end": 1726.98,
+   "end": 1726.72,
    "text": "Иногда комбинация G.",
    "lang": "ru"
   },
   {
-   "start": 1727.34,
-   "end": 1730.22,
+   "start": 1726.88,
+   "end": 1730.34,
    "text": "U-A в начале слова звучит как гуа.",
    "lang": "ru"
   },
   {
-   "start": 1731.42,
-   "end": 1733.16,
+   "start": 1731.58,
+   "end": 1733.44,
    "text": "Попробуйте прочитать номер 9.",
    "lang": "ru"
   },
   {
-   "start": 1735.92,
-   "end": 1737.84,
+   "start": 1736.88,
+   "end": 1738.16,
    "text": "We like Guam.",
    "lang": "en"
   },
   {
-   "start": 1741.1,
-   "end": 1742.06,
+   "start": 1741.72,
+   "end": 1742.32,
    "text": "Guam.",
    "lang": "en"
   },
   {
-   "start": 1744.8,
-   "end": 1750.0,
+   "start": 1745.12,
+   "end": 1750.42,
    "text": "Часто буква U произносится как уа, когда она стоит сразу после Q.",
    "lang": "ru"
   },
   {
-   "start": 1750.62,
-   "end": 1752.74,
+   "start": 1750.78,
+   "end": 1752.9,
    "text": "Прочитайте номер 10 после диктора.",
    "lang": "ru"
   },
   {
-   "start": 1755.74,
-   "end": 1757.14,
+   "start": 1757.0,
+   "end": 1757.54,
    "text": "Queen",
    "lang": "en"
   },
   {
-   "start": 1759.82,
-   "end": 1761.86,
+   "start": 1760.36,
+   "end": 1762.2,
    "text": "Попробуйте прочитать номер 11.",
    "lang": "ru"
   },
   {
-   "start": 1765.64,
-   "end": 1767.8,
+   "start": 1766.6,
+   "end": 1768.06,
    "text": "He didn't quite quit.",
-   "lang": "ru"
-  },
-  {
-   "start": 1767.8,
-   "end": 1767.98,
-   "text": "it.",
    "lang": "en"
   },
   {
-   "start": 1771.58,
-   "end": 1773.26,
+   "start": 1772.32,
+   "end": 1772.82,
    "text": "Quite quit.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1773.26,
-   "end": 1773.46,
+   "start": 1773.24,
+   "end": 1773.7,
    "text": "Quit.",
    "lang": "en"
   },
   {
-   "start": 1777.74,
-   "end": 1780.68,
+   "start": 1778.44,
+   "end": 1781.12,
    "text": "Сейчас попробуйте прочитать номер 12.",
    "lang": "ru"
   },
   {
-   "start": 1781.54,
-   "end": 1785.22,
+   "start": 1781.38,
+   "end": 1785.4,
    "text": "В этом упражнении вы встретите название одного местечка в Бостоне.",
    "lang": "ru"
   },
   {
-   "start": 1789.02,
-   "end": 1790.86,
+   "start": 1789.64,
+   "end": 1791.22,
    "text": "We went to Copley Square.",
    "lang": "en"
   },
   {
-   "start": 1794.64,
-   "end": 1797.5,
+   "start": 1795.7,
+   "end": 1797.66,
    "text": "Это конец двадцать третьего урока.",
    "lang": "ru"
   },
   {
-   "start": 1797.88,
-   "end": 1802.58,
+   "start": 1798.28,
+   "end": 1802.76,
    "text": "Завтра, когда вы будете готовы, мы начнем изучать двадцать четвертый урок.",
    "lang": "ru"
   }

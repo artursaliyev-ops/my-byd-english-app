@@ -4,2524 +4,2561 @@
  "duration": 1772.17,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 126,
+ "repaired": true,
  "segments": [
   {
-   "start": 4.02,
-   "end": 11.44,
+   "start": 0.16,
+   "end": 11.7,
    "text": "Американский английский язык по методу доктора Пимпслера. Урок номер один. Слушайте этот разговор.",
    "lang": "ru"
   },
   {
-   "start": 11.44,
-   "end": 14.76,
+   "start": 12.3,
+   "end": 15.1,
    "text": "Excuse me, miss. Do you understand Russian?",
    "lang": "en"
   },
   {
-   "start": 15.04,
-   "end": 17.6,
+   "start": 15.52,
+   "end": 17.92,
    "text": "No, sir. I don't understand Russian.",
    "lang": "en"
   },
   {
-   "start": 17.84,
-   "end": 20.0,
+   "start": 18.32,
+   "end": 20.2,
    "text": "I understand English a little.",
    "lang": "en"
   },
   {
-   "start": 20.16,
-   "end": 21.32,
+   "start": 20.7,
+   "end": 21.5,
    "text": "Are you Russian?",
    "lang": "en"
   },
   {
-   "start": 21.48,
-   "end": 22.28,
+   "start": 21.94,
+   "end": 22.64,
    "text": "Yes, miss.",
    "lang": "en"
   },
   {
-   "start": 22.66,
-   "end": 29.82,
+   "start": 23.26,
+   "end": 29.88,
    "text": "Через несколько минут вы не только поймете смысл этого разговора, но и сами сможете принять в нем участие.",
    "lang": "ru"
   },
   {
-   "start": 30.0,
-   "end": 33.52,
+   "start": 30.38,
+   "end": 33.58,
    "text": "Давайте представим русского мужчину, приехавшего в Америку.",
    "lang": "ru"
   },
   {
    "start": 34.04,
-   "end": 37.36,
+   "end": 37.5,
    "text": "Он хочет заговорить с американкой, которая стоит рядом с ним.",
    "lang": "ru"
   },
   {
-   "start": 37.6,
-   "end": 40.54,
+   "start": 37.98,
+   "end": 40.14,
    "text": "Для начала он говорит «Извините».",
    "lang": "ru"
   },
   {
-   "start": 41.94,
-   "end": 46.52,
+   "start": 40.7,
+   "end": 41.48,
+   "text": "Excuse me.",
+   "lang": "en"
+  },
+  {
+   "start": 42.04,
+   "end": 46.72,
    "text": "Американский диктор будет повторять эту фразу по частям, начиная с конца.",
    "lang": "ru"
   },
   {
-   "start": 46.88,
-   "end": 50.52,
+   "start": 47.22,
+   "end": 50.72,
    "text": "Повторяйте за ним, стараясь точно следовать его произношению.",
    "lang": "ru"
   },
   {
-   "start": 50.62,
-   "end": 53.04,
+   "start": 51.16,
+   "end": 53.18,
    "text": "И обязательно говорите вслух.",
    "lang": "ru"
   },
   {
-   "start": 53.04,
-   "end": 62.24,
-   "text": "Me. Me. Use. Use.",
+   "start": 53.82,
+   "end": 54.3,
+   "text": "Me.",
    "lang": "en"
   },
   {
-   "start": 62.94,
-   "end": 69.14,
-   "text": "use, excuse, excuse,",
-   "lang": "ru"
+   "start": 56.34,
+   "end": 56.82,
+   "text": "Me.",
+   "lang": "en"
   },
   {
-   "start": 71.28,
-   "end": 78.08,
-   "text": "excuse, excuse, excuse,",
-   "lang": "ru"
+   "start": 58.84,
+   "end": 59.62,
+   "text": "Use.",
+   "lang": "en"
   },
   {
-   "start": 80.74,
-   "end": 89.66,
-   "text": "Excuse. Excuse. Excuse me. Excuse me.",
-   "lang": "ru"
+   "start": 62.08,
+   "end": 62.84,
+   "text": "Use.",
+   "lang": "en"
   },
   {
-   "start": 91.48,
-   "end": 95.02,
+   "start": 65.3,
+   "end": 66.18,
+   "text": "SKUS",
+   "lang": "en"
+  },
+  {
+   "start": 68.84,
+   "end": 69.72,
+   "text": "SKUS",
+   "lang": "en"
+  },
+  {
+   "start": 72.38,
+   "end": 72.94,
+   "text": "X.",
+   "lang": "en"
+  },
+  {
+   "start": 75.06,
+   "end": 75.62,
+   "text": "X.",
+   "lang": "en"
+  },
+  {
+   "start": 77.74,
+   "end": 78.74,
+   "text": "Excuse.",
+   "lang": "en"
+  },
+  {
+   "start": 81.56,
+   "end": 82.58,
+   "text": "Excuse.",
+   "lang": "en"
+  },
+  {
+   "start": 85.46,
+   "end": 86.32,
+   "text": "Excuse me.",
+   "lang": "en"
+  },
+  {
+   "start": 88.94,
+   "end": 89.88,
+   "text": "Excuse me.",
+   "lang": "en"
+  },
+  {
+   "start": 92.5,
+   "end": 95.12,
    "text": "Как сказать по-английски «извините»?",
    "lang": "ru"
   },
   {
-   "start": 96.66,
-   "end": 101.62,
-   "text": "Excuse me. Excuse me.",
-   "lang": "ru"
+   "start": 97.52,
+   "end": 98.48,
+   "text": "Excuse me.",
+   "lang": "en"
   },
   {
-   "start": 103.58,
-   "end": 111.76,
+   "start": 100.86,
+   "end": 101.84,
+   "text": "Excuse me.",
+   "lang": "en"
+  },
+  {
+   "start": 104.22,
+   "end": 111.84,
    "text": "Сейчас он хочет спросить, понимает ли она по-русски. Начнем со слова по-русски. Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 112.1,
-   "end": 112.8,
+   "start": 112.54,
+   "end": 113.08,
    "text": "Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 114.64,
-   "end": 115.44,
+   "start": 115.12,
+   "end": 115.68,
    "text": "Shun.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 117.28,
-   "end": 118.08,
+   "start": 117.76,
+   "end": 118.36,
    "text": "Shun.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 119.68,
-   "end": 120.48,
+   "start": 120.42,
+   "end": 120.78,
+   "text": "Ruh.",
+   "lang": "en"
+  },
+  {
+   "start": 122.74,
+   "end": 123.12,
    "text": "Ra.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 122.1,
-   "end": 122.9,
-   "text": "Ra.",
-   "lang": "ru"
-  },
-  {
-   "start": 124.68,
-   "end": 125.48,
+   "start": 125.12,
+   "end": 125.76,
    "text": "Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 127.42,
-   "end": 128.22,
-   "text": "Russian.",
-   "lang": "ru"
+   "start": 128.02,
+   "end": 128.66,
+   "text": "Russian",
+   "lang": "en"
   },
   {
-   "start": 128.22,
-   "end": 128.46,
-   "text": "Русский.",
-   "lang": "ru"
-  },
-  {
-   "start": 130.44,
-   "end": 133.0,
+   "start": 130.9,
+   "end": 133.1,
    "text": "Скажите еще раз. По-русски.",
    "lang": "ru"
   },
   {
-   "start": 135.06,
-   "end": 135.94,
-   "text": "Русский.",
-   "lang": "ru"
+   "start": 135.56,
+   "end": 136.2,
+   "text": "Russian",
+   "lang": "en"
   },
   {
-   "start": 137.86,
-   "end": 144.5,
+   "start": 138.66,
+   "end": 144.78,
    "text": "Вы заметили, что английский звук Р в начале этого слова отличается от русского Р.",
    "lang": "ru"
   },
   {
-   "start": 144.68,
-   "end": 146.5,
+   "start": 145.18,
+   "end": 146.72,
    "text": "Сейчас только слушайте.",
    "lang": "ru"
   },
   {
-   "start": 146.96,
-   "end": 147.84,
-   "text": "Русский.",
-   "lang": "ru"
+   "start": 147.46,
+   "end": 148.1,
+   "text": "Russian",
+   "lang": "en"
   },
   {
-   "start": 150.34,
-   "end": 154.48,
+   "start": 148.6,
+   "end": 150.0,
+   "text": "Russian.",
+   "lang": "en"
+  },
+  {
+   "start": 150.7,
+   "end": 154.72,
    "text": "Слушайте и повторяйте, стараясь подражать произношению диктора.",
    "lang": "ru"
   },
   {
-   "start": 154.72,
-   "end": 155.46,
-   "text": "Русский.",
-   "lang": "ru"
-  },
-  {
-   "start": 157.46,
-   "end": 158.32,
+   "start": 155.14,
+   "end": 155.76,
    "text": "Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 160.94,
-   "end": 162.66,
+   "start": 158.14,
+   "end": 158.78,
+   "text": "Russian.",
+   "lang": "en"
+  },
+  {
+   "start": 160.98,
+   "end": 162.38,
    "text": "Скажите «извините».",
    "lang": "ru"
   },
   {
-   "start": 164.52,
-   "end": 165.72,
+   "start": 165.1,
+   "end": 165.98,
    "text": "Excuse me.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 168.3,
-   "end": 172.36,
+   "start": 168.68,
+   "end": 172.62,
    "text": "Повторяйте за диктором, стараясь точно копировать его произношение.",
    "lang": "ru"
   },
   {
-   "start": 172.8,
-   "end": 174.06,
+   "start": 173.3,
+   "end": 174.24,
    "text": "Excuse me.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 177.1,
-   "end": 177.94,
+   "start": 177.16,
+   "end": 178.18,
    "text": "Excuse me.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 180.64,
-   "end": 183.06,
+   "start": 181.12,
+   "end": 183.22,
    "text": "Скажите еще раз, по-русски.",
    "lang": "ru"
   },
   {
-   "start": 184.56,
-   "end": 185.96,
+   "start": 185.66,
+   "end": 186.32,
    "text": "Russian",
    "lang": "en"
   },
   {
-   "start": 187.06,
-   "end": 190.44,
+   "start": 188.76,
+   "end": 190.5,
    "text": "Сейчас он хочет спросить.",
    "lang": "ru"
   },
   {
-   "start": 190.96,
-   "end": 195.5,
+   "start": 191.02,
+   "end": 195.68,
    "text": "Вы понимаете? Вот как сказать понимаете. Только слушайте.",
    "lang": "ru"
   },
   {
-   "start": 197.36,
-   "end": 200.42,
+   "start": 196.38,
+   "end": 197.44,
+   "text": "Understand.",
+   "lang": "en"
+  },
+  {
+   "start": 198.1,
+   "end": 200.54,
    "text": "Повторяйте за диктором, шаг за шагом.",
    "lang": "ru"
   },
   {
-   "start": 200.42,
-   "end": 201.5,
+   "start": 201.16,
+   "end": 201.92,
    "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 203.14,
-   "end": 204.54,
+   "start": 204.32,
+   "end": 205.08,
    "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 206.64,
-   "end": 207.82,
-   "text": "Дер.",
-   "lang": "ru"
+   "start": 207.6,
+   "end": 208.1,
+   "text": "Durr.",
+   "lang": "en"
   },
   {
-   "start": 209.24,
-   "end": 210.42,
-   "text": "Дер.",
-   "lang": "ru"
+   "start": 210.14,
+   "end": 210.56,
+   "text": "Durr.",
+   "lang": "en"
   },
   {
-   "start": 211.88,
-   "end": 213.06,
-   "text": "Дерстенд.",
-   "lang": "ru"
+   "start": 212.54,
+   "end": 213.32,
+   "text": "Der Stand",
+   "lang": "en"
   },
   {
-   "start": 215.66,
-   "end": 225.18,
-   "text": "Un. Under. Understand. Understand.",
-   "lang": "ru"
+   "start": 215.84,
+   "end": 216.24,
+   "text": "Fun.",
+   "lang": "en"
   },
   {
-   "start": 228.06,
-   "end": 231.16,
+   "start": 218.28,
+   "end": 218.76,
+   "text": "under",
+   "lang": "en"
+  },
+  {
+   "start": 220.88,
+   "end": 221.9,
+   "text": "Understand.",
+   "lang": "en"
+  },
+  {
+   "start": 224.96,
+   "end": 226.0,
+   "text": "Understand.",
+   "lang": "en"
+  },
+  {
+   "start": 229.04,
+   "end": 231.46,
    "text": "Скажите еще раз. Понимаете?",
    "lang": "ru"
   },
   {
-   "start": 231.16,
-   "end": 231.38,
-   "text": "you.",
-   "lang": "en"
-  },
-  {
-   "start": 234.6,
-   "end": 234.84,
+   "start": 234.4,
+   "end": 235.42,
    "text": "Understand.",
    "lang": "en"
   },
   {
-   "start": 235.72,
-   "end": 238.52,
-   "text": "Understand. Understand.",
-   "lang": "ru"
+   "start": 238.36,
+   "end": 239.4,
+   "text": "Understand.",
+   "lang": "en"
   },
   {
-   "start": 241.08,
-   "end": 244.78,
+   "start": 242.38,
+   "end": 244.96,
    "text": "Вот как сказать «Вы понимаете».",
    "lang": "ru"
   },
   {
-   "start": 245.46,
-   "end": 247.0,
+   "start": 245.48,
+   "end": 247.1,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 247.46,
-   "end": 248.96,
-   "text": "Вы понимаете.",
-   "lang": "ru"
+   "start": 247.68,
+   "end": 248.98,
+   "text": "You understand.",
+   "lang": "en"
   },
   {
-   "start": 251.18,
-   "end": 252.58,
+   "start": 252.52,
+   "end": 252.92,
    "text": "you",
    "lang": "en"
   },
   {
-   "start": 252.58,
-   "end": 254.4,
-   "text": "you",
+   "start": 255.08,
+   "end": 255.58,
+   "text": "You.",
    "lang": "en"
   },
   {
-   "start": 255.42,
-   "end": 258.46,
+   "start": 257.8,
+   "end": 258.98,
+   "text": "You understand.",
+   "lang": "en"
+  },
+  {
+   "start": 262.08,
+   "end": 263.26,
    "text": "you understand",
    "lang": "en"
   },
   {
-   "start": 258.46,
-   "end": 262.58,
-   "text": "you understand",
-   "lang": "en"
-  },
-  {
-   "start": 265.6,
-   "end": 268.34,
+   "start": 266.42,
+   "end": 268.58,
    "text": "Скажите, вы понимаете.",
    "lang": "ru"
   },
   {
-   "start": 270.6,
-   "end": 273.04,
-   "text": "Вы понимаете.",
-   "lang": "ru"
+   "start": 272.02,
+   "end": 273.18,
+   "text": "You understand.",
+   "lang": "en"
   },
   {
-   "start": 275.66,
-   "end": 278.62,
+   "start": 276.6,
+   "end": 278.74,
    "text": "Помните, как сказать по-русски.",
    "lang": "ru"
   },
   {
-   "start": 278.62,
-   "end": 281.34,
+   "start": 281.02,
+   "end": 281.92,
    "text": "Russian",
    "lang": "en"
   },
   {
-   "start": 283.04,
-   "end": 286.34,
+   "start": 283.94,
+   "end": 286.56,
    "text": "Скажите еще раз. Вы понимаете.",
    "lang": "ru"
   },
   {
-   "start": 289.16,
-   "end": 290.6,
+   "start": 290.06,
+   "end": 291.26,
    "text": "You understand.",
    "lang": "en"
   },
   {
-   "start": 293.6,
-   "end": 298.84,
+   "start": 294.78,
+   "end": 298.36,
    "text": "А сейчас попробуйте сказать «Вы понимаете по-русски».",
    "lang": "ru"
   },
   {
-   "start": 301.56,
-   "end": 304.12,
+   "start": 302.78,
+   "end": 304.46,
    "text": "You understand Russian.",
    "lang": "en"
   },
   {
-   "start": 307.68,
-   "end": 310.22,
+   "start": 308.88,
+   "end": 310.58,
    "text": "You understand Russian.",
    "lang": "en"
   },
   {
-   "start": 313.16,
-   "end": 319.78,
+   "start": 315.0,
+   "end": 319.82,
    "text": "А это слово часто используется для того, чтобы задать вопрос по-английски.",
    "lang": "ru"
   },
   {
-   "start": 320.38,
-   "end": 321.84,
+   "start": 320.36,
+   "end": 321.94,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 322.48,
-   "end": 322.7,
-   "text": "Do.",
-   "lang": "ru"
+   "start": 322.68,
+   "end": 323.08,
+   "text": "do",
+   "lang": "en"
   },
   {
-   "start": 325.06,
-   "end": 325.3,
+   "start": 325.14,
+   "end": 325.62,
    "text": "Do.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 327.6,
-   "end": 327.76,
+   "start": 327.68,
+   "end": 328.18,
    "text": "Do.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 327.76,
-   "end": 338.38,
+   "start": 330.24,
+   "end": 338.42,
    "text": "В английском языке повествовательные предложения часто можно превратить в вопрос, всего-навсего поставив это слово в начале фразы.",
    "lang": "ru"
   },
   {
-   "start": 339.04,
-   "end": 339.9,
+   "start": 339.02,
+   "end": 340.04,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 340.02,
-   "end": 341.3,
+   "start": 340.44,
+   "end": 341.5,
    "text": "Вы понимаете?",
    "lang": "ru"
   },
   {
-   "start": 343.76,
-   "end": 345.44,
+   "start": 344.96,
+   "end": 346.1,
    "text": "You understand.",
    "lang": "en"
   },
   {
-   "start": 348.88,
-   "end": 350.46,
+   "start": 349.54,
+   "end": 350.6,
    "text": "Попробуйте спросить.",
    "lang": "ru"
   },
   {
-   "start": 350.5,
-   "end": 351.72,
+   "start": 351.08,
+   "end": 352.0,
    "text": "Вы понимаете?",
    "lang": "ru"
   },
   {
-   "start": 354.84,
-   "end": 356.56,
+   "start": 355.8,
+   "end": 357.14,
    "text": "Do you understand?",
    "lang": "en"
   },
   {
-   "start": 360.04,
-   "end": 361.76,
+   "start": 360.94,
+   "end": 362.4,
    "text": "Do you understand?",
    "lang": "en"
   },
   {
-   "start": 365.8,
-   "end": 367.58,
+   "start": 366.2,
+   "end": 367.78,
    "text": "Скажите, извините.",
    "lang": "ru"
   },
   {
-   "start": 367.58,
-   "end": 374.34,
-   "text": "you. Excuse me. Excuse me.",
+   "start": 370.34,
+   "end": 371.16,
+   "text": "Excuse me.",
    "lang": "en"
   },
   {
-   "start": 376.7,
-   "end": 378.5,
+   "start": 373.7,
+   "end": 374.58,
+   "text": "Excuse me.",
+   "lang": "en"
+  },
+  {
+   "start": 377.14,
+   "end": 378.62,
    "text": "Спросите, понимаю ли я.",
    "lang": "ru"
   },
   {
-   "start": 381.88,
-   "end": 383.36,
+   "start": 382.48,
+   "end": 383.78,
    "text": "Do you understand?",
-   "lang": "ru"
-  },
-  {
-   "start": 383.36,
-   "end": 383.68,
-   "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 387.48,
-   "end": 389.6,
+   "start": 387.68,
+   "end": 389.76,
    "text": "Спросите меня, понимаю ли я по-русски?",
    "lang": "ru"
   },
   {
-   "start": 394.32,
-   "end": 396.48,
+   "start": 394.92,
+   "end": 396.74,
    "text": "Do you understand Russian?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 401.3,
-   "end": 403.38,
+   "start": 401.92,
+   "end": 403.74,
    "text": "Do you understand Russian?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 408.5,
-   "end": 412.92,
+   "start": 408.92,
+   "end": 413.0,
    "text": "Женщина отвечает «нет». Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 412.92,
-   "end": 413.84,
+   "start": 413.76,
+   "end": 414.22,
    "text": "No.",
    "lang": "en"
   },
   {
-   "start": 415.1,
-   "end": 416.36,
+   "start": 416.24,
+   "end": 416.68,
    "text": "No.",
    "lang": "en"
   },
   {
-   "start": 418.62,
-   "end": 419.08,
+   "start": 419.02,
+   "end": 419.52,
    "text": "No.",
    "lang": "en"
   },
   {
-   "start": 419.56,
-   "end": 427.16,
+   "start": 421.7,
+   "end": 427.28,
    "text": "А сейчас она отвечает более вежливо. «Нет, сэр». Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 427.16,
-   "end": 428.46,
+   "start": 428.04,
+   "end": 428.72,
    "text": "No, sir.",
    "lang": "en"
   },
   {
-   "start": 431.08,
-   "end": 431.64,
+   "start": 431.44,
+   "end": 431.96,
    "text": "Sir.",
    "lang": "en"
   },
   {
-   "start": 433.86,
-   "end": 434.42,
+   "start": 434.2,
+   "end": 434.72,
    "text": "Sir.",
    "lang": "en"
   },
   {
-   "start": 436.5,
-   "end": 437.46,
+   "start": 437.02,
+   "end": 437.74,
    "text": "No, sir.",
    "lang": "en"
   },
   {
-   "start": 439.5,
-   "end": 443.46,
+   "start": 440.52,
+   "end": 443.6,
    "text": "Это вежливая форма обращения к незнакомому мужчине.",
    "lang": "ru"
   },
   {
-   "start": 444.06,
-   "end": 445.86,
+   "start": 444.12,
+   "end": 445.9,
    "text": "Скажите еще раз «сэр».",
    "lang": "ru"
   },
   {
-   "start": 445.86,
-   "end": 449.86,
+   "start": 446.42,
+   "end": 450.14,
    "text": "Обратите внимание на звук «р» в конце слова.",
    "lang": "ru"
   },
   {
-   "start": 452.54,
-   "end": 453.02,
-   "text": "Сэр.",
-   "lang": "ru"
+   "start": 452.56,
+   "end": 453.12,
+   "text": "Sir.",
+   "lang": "en"
   },
   {
-   "start": 454.98,
-   "end": 456.06,
-   "text": "Сэр.",
-   "lang": "ru"
+   "start": 455.52,
+   "end": 456.1,
+   "text": "Sir.",
+   "lang": "en"
   },
   {
-   "start": 457.92,
-   "end": 460.94,
+   "start": 458.54,
+   "end": 460.84,
    "text": "Скажите мужчине вежливое «нет».",
    "lang": "ru"
   },
   {
-   "start": 462.78,
-   "end": 464.2,
-   "text": "Нет, сэр.",
-   "lang": "ru"
+   "start": 463.68,
+   "end": 464.42,
+   "text": "No, sir.",
+   "lang": "en"
   },
   {
-   "start": 466.24,
-   "end": 469.1,
+   "start": 467.26,
+   "end": 469.14,
    "text": "Как вы скажете «Извините, сэр»?",
    "lang": "ru"
   },
   {
-   "start": 472.82,
-   "end": 473.88,
+   "start": 473.02,
+   "end": 474.12,
    "text": "Excuse me, sir.",
    "lang": "en"
   },
   {
-   "start": 477.7,
-   "end": 478.9,
+   "start": 478.0,
+   "end": 479.16,
    "text": "Excuse me, sir.",
    "lang": "en"
   },
   {
-   "start": 481.76,
-   "end": 485.5,
+   "start": 483.04,
+   "end": 485.68,
    "text": "Как вы спросите кого-то, понимает ли он?",
    "lang": "ru"
   },
   {
-   "start": 488.74,
-   "end": 490.22,
+   "start": 489.5,
+   "end": 490.66,
    "text": "Do you understand?",
    "lang": "en"
   },
   {
-   "start": 493.64,
-   "end": 495.02,
+   "start": 494.46,
+   "end": 495.64,
    "text": "Do you understand?",
    "lang": "en"
   },
   {
-   "start": 498.64,
-   "end": 500.66,
+   "start": 499.46,
+   "end": 500.82,
    "text": "Вы понимаете по-русски?",
    "lang": "ru"
   },
   {
-   "start": 504.04,
-   "end": 505.98,
+   "start": 504.8,
+   "end": 506.24,
    "text": "Do you understand Russian?",
    "lang": "en"
   },
   {
-   "start": 509.46,
-   "end": 511.48,
+   "start": 510.2,
+   "end": 511.8,
    "text": "Do you understand Russian?",
    "lang": "en"
   },
   {
-   "start": 514.78,
-   "end": 518.02,
+   "start": 515.78,
+   "end": 518.04,
    "text": "Мужчина отвечает «Я понимаю».",
    "lang": "ru"
   },
   {
-   "start": 518.02,
-   "end": 520.08,
+   "start": 518.46,
+   "end": 520.14,
    "text": "Вначале слово «я».",
    "lang": "ru"
   },
   {
-   "start": 520.66,
-   "end": 522.26,
+   "start": 520.76,
+   "end": 522.34,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 522.82,
-   "end": 523.02,
+   "start": 522.96,
+   "end": 523.44,
    "text": "I.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 524.64,
-   "end": 526.0,
-   "text": "I.",
-   "lang": "ru"
+   "start": 525.9,
+   "end": 526.4,
+   "text": "Bye.",
+   "lang": "en"
   },
   {
-   "start": 528.0,
-   "end": 528.92,
+   "start": 528.86,
+   "end": 529.34,
    "text": "I.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 530.44,
-   "end": 533.76,
+   "start": 531.82,
+   "end": 533.8,
    "text": "А теперь слово «понимаю».",
    "lang": "ru"
   },
   {
-   "start": 533.76,
-   "end": 534.8,
+   "start": 534.42,
+   "end": 535.3,
    "text": "Understand.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 537.22,
-   "end": 538.62,
+   "start": 538.1,
+   "end": 539.1,
    "text": "Understand",
    "lang": "en"
   },
   {
-   "start": 538.62,
-   "end": 542.46,
+   "start": 541.9,
+   "end": 543.18,
    "text": "I understand",
    "lang": "en"
   },
   {
-   "start": 545.74,
-   "end": 553.12,
+   "start": 546.82,
+   "end": 553.26,
    "text": "Вы заметили, что «понимаю» и «понимаете» в английском языке обозначаются одним и тем же словом?",
    "lang": "ru"
   },
   {
-   "start": 553.18,
-   "end": 554.68,
+   "start": 553.8,
+   "end": 554.76,
    "text": "Сейчас скажите.",
    "lang": "ru"
   },
   {
-   "start": 554.7,
-   "end": 555.72,
+   "start": 555.22,
+   "end": 556.08,
    "text": "Я понимаю.",
    "lang": "ru"
   },
   {
-   "start": 560.1,
-   "end": 561.82,
+   "start": 560.88,
+   "end": 561.34,
    "text": "I understand.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 561.82,
-   "end": 562.36,
+   "start": 561.56,
+   "end": 562.6,
    "text": "stand.",
    "lang": "en"
   },
   {
-   "start": 566.5,
-   "end": 567.94,
-   "text": "I understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 570.62,
-   "end": 571.7,
+   "start": 567.4,
+   "end": 568.4,
    "text": "I understand.",
    "lang": "en"
   },
   {
-   "start": 574.2,
-   "end": 578.86,
+   "start": 571.34,
+   "end": 572.38,
+   "text": "I understand.",
+   "lang": "en"
+  },
+  {
+   "start": 575.48,
+   "end": 578.98,
    "text": "Вы слышите, что эти два слова произносятся почти слитно.",
    "lang": "ru"
   },
   {
    "start": 579.54,
-   "end": 580.14,
+   "end": 580.5,
    "text": "Попробуйте сказать.",
    "lang": "ru"
   },
   {
-   "start": 580.52,
-   "end": 582.34,
+   "start": 581.1,
+   "end": 582.46,
    "text": "Я понимаю по-русски.",
    "lang": "ru"
   },
   {
-   "start": 586.8,
-   "end": 588.14,
+   "start": 586.88,
+   "end": 588.38,
    "text": "I understand Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 592.74,
-   "end": 593.92,
+   "start": 592.82,
+   "end": 594.24,
    "text": "I understand Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 597.94,
-   "end": 600.84,
+   "start": 598.66,
+   "end": 601.04,
    "text": "Сейчас скажите, вы понимаете?",
    "lang": "ru"
   },
   {
-   "start": 603.72,
-   "end": 605.28,
+   "start": 604.56,
+   "end": 605.8,
    "text": "You understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 605.28,
-   "end": 605.64,
-   "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 609.34,
-   "end": 611.16,
+   "start": 609.32,
+   "end": 611.46,
    "text": "Скажите еще раз, я понимаю.",
    "lang": "ru"
   },
   {
-   "start": 613.86,
-   "end": 615.2,
+   "start": 614.68,
+   "end": 615.76,
    "text": "I understand.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 618.22,
-   "end": 621.24,
+   "start": 619.1,
+   "end": 621.36,
    "text": "Вы помните, как задать вопрос по-английски?",
    "lang": "ru"
   },
   {
-   "start": 621.52,
-   "end": 623.6,
+   "start": 621.94,
+   "end": 623.86,
    "text": "Спросите, вы понимаете?",
    "lang": "ru"
   },
   {
-   "start": 626.84,
-   "end": 628.62,
+   "start": 627.82,
+   "end": 629.06,
    "text": "Do you understand?",
-   "lang": "ru"
-  },
-  {
-   "start": 628.62,
-   "end": 628.96,
-   "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 632.4,
-   "end": 635.78,
+   "start": 633.02,
+   "end": 635.92,
    "text": "Спросите у женщины, вы понимаете по-русски?",
    "lang": "ru"
   },
   {
-   "start": 639.4,
-   "end": 641.7,
+   "start": 640.32,
+   "end": 641.96,
    "text": "Do you understand Russian?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 645.8,
-   "end": 649.82,
+   "start": 646.34,
+   "end": 649.94,
    "text": "Слушайте и повторяйте для отработки правильного произношения.",
    "lang": "ru"
   },
   {
    "start": 650.78,
-   "end": 651.98,
-   "text": "Do you understand Russian?",
-   "lang": "ru"
-  },
-  {
-   "start": 657.14,
-   "end": 660.6,
+   "end": 652.32,
    "text": "Do you understand Russian?",
    "lang": "en"
   },
   {
-   "start": 663.78,
-   "end": 666.68,
+   "start": 656.78,
+   "end": 657.26,
+   "text": "Russian",
+   "lang": "en"
+  },
+  {
+   "start": 659.42,
+   "end": 660.98,
+   "text": "Do you understand Russian?",
+   "lang": "en"
+  },
+  {
+   "start": 665.28,
+   "end": 666.8,
    "text": "Она вежливо отвечает.",
    "lang": "ru"
   },
   {
-   "start": 666.78,
-   "end": 667.7,
+   "start": 667.24,
+   "end": 667.86,
    "text": "Нет, сэр.",
    "lang": "ru"
   },
   {
-   "start": 670.06,
-   "end": 670.8,
+   "start": 670.42,
+   "end": 671.04,
    "text": "No, sir.",
    "lang": "en"
   },
   {
-   "start": 673.22,
-   "end": 674.02,
+   "start": 673.6,
+   "end": 674.26,
    "text": "No, sir.",
    "lang": "en"
   },
   {
-   "start": 675.12,
-   "end": 678.46,
+   "start": 676.82,
+   "end": 678.86,
    "text": "Как сказать, я понимаю?",
    "lang": "ru"
   },
   {
-   "start": 681.26,
-   "end": 682.76,
+   "start": 682.28,
+   "end": 683.42,
    "text": "I understand.",
    "lang": "en"
   },
   {
-   "start": 686.58,
-   "end": 692.48,
+   "start": 687.22,
+   "end": 692.54,
    "text": "Сейчас она хочет сказать «Я не понимаю». Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 692.48,
-   "end": 694.12,
-   "text": "I don't understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 694.12,
+   "start": 693.2,
    "end": 694.48,
-   "text": "End",
-   "lang": "en"
-  },
-  {
-   "start": 697.24,
-   "end": 698.4,
-   "text": "Don't.",
-   "lang": "ru"
-  },
-  {
-   "start": 699.98,
-   "end": 701.14,
-   "text": "Don't.",
-   "lang": "ru"
-  },
-  {
-   "start": 702.42,
-   "end": 704.0,
-   "text": "Don't understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 706.96,
-   "end": 708.56,
-   "text": "Don't understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 711.34,
-   "end": 713.14,
-   "text": "I don't.",
-   "lang": "ru"
-  },
-  {
-   "start": 714.54,
-   "end": 716.22,
-   "text": "I don't.",
-   "lang": "ru"
-  },
-  {
-   "start": 717.74,
-   "end": 719.74,
    "text": "I don't understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 719.74,
-   "end": 720.1,
-   "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 724.18,
-   "end": 727.84,
+   "start": 698.16,
+   "end": 698.56,
+   "text": "Don't.",
+   "lang": "en"
+  },
+  {
+   "start": 700.78,
+   "end": 701.18,
+   "text": "Don't.",
+   "lang": "en"
+  },
+  {
+   "start": 703.34,
+   "end": 704.46,
+   "text": "Don't understand.",
+   "lang": "en"
+  },
+  {
+   "start": 707.94,
+   "end": 709.02,
+   "text": "Don't understand.",
+   "lang": "en"
+  },
+  {
+   "start": 712.5,
+   "end": 713.18,
+   "text": "I don't.",
+   "lang": "en"
+  },
+  {
+   "start": 715.6,
+   "end": 716.28,
+   "text": "I don't.",
+   "lang": "en"
+  },
+  {
+   "start": 718.88,
+   "end": 720.18,
+   "text": "I don't understand.",
+   "lang": "en"
+  },
+  {
+   "start": 724.26,
+   "end": 727.9,
    "text": "Отрицательным эту фразу делает слово don't.",
    "lang": "ru"
   },
   {
-   "start": 727.88,
-   "end": 730.08,
+   "start": 728.3,
+   "end": 730.38,
    "text": "Обратите внимание на произношение.",
    "lang": "ru"
   },
   {
-   "start": 730.66,
-   "end": 735.06,
+   "start": 730.88,
+   "end": 735.22,
    "text": "Заметьте, что звук t в конце слова почти исчезает.",
    "lang": "ru"
   },
   {
-   "start": 735.44,
-   "end": 737.38,
+   "start": 735.78,
+   "end": 737.48,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 737.38,
-   "end": 743.88,
-   "text": "Don't. Don't. I don't understand.",
+   "start": 738.12,
+   "end": 738.6,
+   "text": "Don't.",
    "lang": "en"
   },
   {
-   "start": 747.54,
-   "end": 750.18,
+   "start": 740.68,
+   "end": 741.14,
+   "text": "Don't.",
+   "lang": "en"
+  },
+  {
+   "start": 743.2,
+   "end": 744.42,
+   "text": "I don't understand.",
+   "lang": "en"
+  },
+  {
+   "start": 747.94,
+   "end": 750.54,
    "text": "Скажите еще раз. Я не понимаю.",
    "lang": "ru"
   },
   {
-   "start": 750.18,
-   "end": 753.22,
-   "text": "I'll see you next time.",
-   "lang": "en"
-  },
-  {
-   "start": 753.24,
-   "end": 754.76,
+   "start": 753.98,
+   "end": 755.16,
    "text": "I don't understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 754.76,
-   "end": 755.1,
-   "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 758.22,
-   "end": 758.98,
+   "start": 758.6,
+   "end": 759.02,
    "text": "Don't.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 760.4,
-   "end": 764.82,
+   "start": 761.16,
+   "end": 764.96,
    "text": "В английском языке немало звуков, которые, как звук",
    "lang": "ru"
   },
   {
-   "start": 764.82,
-   "end": 767.86,
+   "start": 765.32,
+   "end": 767.92,
    "text": "t, исчезают при быстром темпе речи.",
    "lang": "ru"
   },
   {
-   "start": 768.5,
-   "end": 771.38,
+   "start": 768.48,
+   "end": 770.22,
    "text": "Однако очень важно замечать их, поскольку они часто",
    "lang": "ru"
   },
   {
-   "start": 771.38,
-   "end": 773.1,
+   "start": 770.54,
+   "end": 773.12,
    "text": "меняют смысл всей фразы.",
    "lang": "ru"
   },
   {
-   "start": 773.22,
-   "end": 774.52,
+   "start": 773.62,
+   "end": 774.66,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 774.54,
-   "end": 775.64,
+   "start": 775.04,
+   "end": 775.98,
    "text": "Я не понимаю.",
    "lang": "ru"
   },
   {
-   "start": 778.8,
-   "end": 780.22,
+   "start": 779.48,
+   "end": 780.66,
    "text": "I don't understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 780.22,
-   "end": 780.48,
-   "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 783.64,
-   "end": 785.52,
+   "start": 784.14,
+   "end": 785.66,
    "text": "Скажите по-русски.",
    "lang": "ru"
   },
   {
-   "start": 785.52,
-   "end": 788.08,
+   "start": 787.82,
+   "end": 788.34,
    "text": "Russian",
    "lang": "en"
   },
   {
-   "start": 788.08,
-   "end": 790.58,
+   "start": 790.52,
+   "end": 791.04,
    "text": "Russian",
    "lang": "en"
   },
   {
-   "start": 792.54,
-   "end": 794.5,
+   "start": 793.22,
+   "end": 795.26,
    "text": "Помните английский звук?",
    "lang": "ru"
   },
   {
-   "start": 795.24,
-   "end": 797.9,
+   "start": 795.66,
+   "end": 798.06,
    "text": "Скажите, я не понимаю по-русски.",
    "lang": "ru"
   },
   {
-   "start": 802.2,
-   "end": 804.06,
+   "start": 801.8,
+   "end": 804.4,
    "text": "I don't understand Russian.",
    "lang": "en"
   },
   {
-   "start": 808.74,
-   "end": 810.7,
+   "start": 809.12,
+   "end": 810.96,
    "text": "Спросите, вы понимаете?",
    "lang": "ru"
   },
   {
-   "start": 813.52,
-   "end": 815.32,
+   "start": 814.5,
+   "end": 815.72,
    "text": "Do you understand?",
-   "lang": "ru"
-  },
-  {
-   "start": 815.32,
-   "end": 815.62,
-   "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 818.38,
-   "end": 822.36,
-   "text": "Do you understand?",
-   "lang": "ru"
-  },
-  {
-   "start": 822.36,
-   "end": 822.94,
-   "text": "Understand?",
+   "start": 819.26,
+   "end": 819.7,
+   "text": "do",
    "lang": "en"
   },
   {
-   "start": 826.3,
-   "end": 829.18,
+   "start": 821.74,
+   "end": 823.08,
+   "text": "Do you understand?",
+   "lang": "en"
+  },
+  {
+   "start": 826.82,
+   "end": 829.34,
    "text": "Спросите меня, понимаю ли я по-русски?",
    "lang": "ru"
   },
   {
-   "start": 832.92,
-   "end": 835.22,
+   "start": 833.92,
+   "end": 835.5,
    "text": "Do you understand Russian?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 839.04,
-   "end": 841.3,
+   "start": 840.08,
+   "end": 841.6,
    "text": "Do you understand Russian?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 845.78,
-   "end": 847.18,
+   "start": 846.18,
+   "end": 847.28,
    "text": "Попробуйте ответить.",
    "lang": "ru"
   },
   {
-   "start": 847.24,
-   "end": 849.0,
+   "start": 847.74,
+   "end": 849.3,
    "text": "Нет, я не понимаю.",
    "lang": "ru"
   },
   {
-   "start": 849.0,
-   "end": 854.9,
+   "start": 853.72,
+   "end": 855.32,
    "text": "mile. No, I don't understand.",
    "lang": "en"
   },
   {
-   "start": 859.64,
-   "end": 861.48,
-   "text": "«Я понимаю».",
-   "lang": "ru"
+   "start": 859.74,
+   "end": 861.54,
+   "text": "No, I don't understand.",
+   "lang": "en"
   },
   {
-   "start": 866.18,
-   "end": 873.08,
+   "start": 866.5,
+   "end": 873.14,
    "text": "Заметьте, что в английском языке не принято опускать слова типа «я» и «вы», даже в коротких ответах.",
    "lang": "ru"
   },
   {
-   "start": 873.18,
-   "end": 874.48,
+   "start": 873.64,
+   "end": 874.64,
    "text": "Сейчас отвечайте.",
    "lang": "ru"
   },
   {
-   "start": 874.62,
-   "end": 875.86,
+   "start": 875.14,
+   "end": 875.94,
    "text": "«Я понимаю».",
    "lang": "ru"
   },
   {
-   "start": 879.0,
-   "end": 880.22,
+   "start": 879.6,
+   "end": 880.78,
    "text": "I understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 880.22,
-   "end": 880.66,
-   "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 884.36,
-   "end": 884.58,
+   "start": 884.46,
+   "end": 884.9,
    "text": "I.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 886.08,
-   "end": 890.8,
+   "start": 887.06,
+   "end": 890.98,
    "text": "Вот как звучит по-английски название английского языка.",
    "lang": "ru"
   },
   {
-   "start": 891.44,
-   "end": 892.96,
+   "start": 891.4,
+   "end": 893.06,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 893.28,
-   "end": 894.2,
+   "start": 893.8,
+   "end": 894.44,
    "text": "English.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 896.78,
-   "end": 897.0,
+   "end": 897.32,
    "text": "Glish.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 899.34,
-   "end": 899.64,
+   "start": 899.4,
+   "end": 899.94,
    "text": "Glish.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 901.94,
-   "end": 902.08,
+   "end": 902.38,
    "text": "Ing.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 904.04,
-   "end": 904.54,
+   "start": 904.42,
+   "end": 904.86,
    "text": "Ing.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 906.8,
-   "end": 907.18,
+   "start": 906.9,
+   "end": 907.58,
    "text": "English.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 909.22,
-   "end": 910.26,
+   "start": 909.96,
+   "end": 910.56,
    "text": "English.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 912.86,
-   "end": 914.28,
+   "start": 912.76,
+   "end": 914.44,
    "text": "Скажите по-английски.",
    "lang": "ru"
   },
   {
-   "start": 916.0,
-   "end": 917.04,
+   "start": 916.8,
+   "end": 917.42,
    "text": "English.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 918.72,
-   "end": 921.58,
+   "start": 919.74,
+   "end": 921.7,
    "text": "В этом слове есть звук.",
    "lang": "ru"
   },
   {
    "start": 922.12,
-   "end": 926.64,
+   "end": 926.8,
    "text": "Один из тех звуков английского языка, которых нет в русском языке.",
    "lang": "ru"
   },
   {
-   "start": 927.38,
-   "end": 931.06,
+   "start": 927.32,
+   "end": 931.2,
    "text": "Слушайте и повторяйте для отработки правильного произношения.",
    "lang": "ru"
   },
   {
-   "start": 931.86,
-   "end": 932.0,
+   "start": 931.84,
+   "end": 932.3,
    "text": "Eng.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 934.3,
-   "end": 934.52,
+   "start": 934.38,
+   "end": 934.86,
    "text": "Eng.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 936.82,
-   "end": 937.14,
+   "start": 936.94,
+   "end": 937.6,
    "text": "English.",
+   "lang": "en"
+  },
+  {
+   "start": 939.74,
+   "end": 940.4,
+   "text": "English",
+   "lang": "en"
+  },
+  {
+   "start": 942.52,
+   "end": 944.36,
+   "text": "Скажите. Я понимаю.",
    "lang": "ru"
   },
   {
-   "start": 939.06,
-   "end": 954.64,
-   "text": "English. Скажите, я понимаю. I understand. Скажите, я понимаю по-английски.",
+   "start": 947.72,
+   "end": 948.76,
+   "text": "I understand.",
+   "lang": "en"
+  },
+  {
+   "start": 952.14,
+   "end": 954.8,
+   "text": "Скажите, я понимаю по-английски.",
    "lang": "ru"
   },
   {
-   "start": 958.36,
-   "end": 960.64,
-   "text": "I understand English.",
-   "lang": "ru"
-  },
-  {
-   "start": 964.2,
-   "end": 966.68,
+   "start": 959.28,
+   "end": 960.94,
    "text": "I understand English.",
    "lang": "en"
   },
   {
-   "start": 969.86,
-   "end": 974.92,
+   "start": 965.42,
+   "end": 967.04,
+   "text": "I understand English.",
+   "lang": "en"
+  },
+  {
+   "start": 971.52,
+   "end": 975.06,
    "text": "А сейчас скажите мне, что вы не понимаете по-английски.",
    "lang": "ru"
   },
   {
-   "start": 978.42,
-   "end": 980.7,
+   "start": 979.3,
+   "end": 981.0,
    "text": "I don't understand English.",
-   "lang": "ru"
-  },
-  {
-   "start": 980.7,
-   "end": 980.92,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 984.64,
-   "end": 986.7,
+   "start": 985.22,
+   "end": 986.98,
    "text": "I don't understand English.",
-   "lang": "ru"
-  },
-  {
-   "start": 986.7,
-   "end": 986.92,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 990.76,
-   "end": 993.58,
+   "start": 991.18,
+   "end": 993.8,
    "text": "Скажите, вы понимаете по-английски?",
    "lang": "ru"
   },
   {
-   "start": 996.82,
-   "end": 999.0,
+   "start": 997.7,
+   "end": 999.32,
    "text": "You understand English.",
-   "lang": "ru"
-  },
-  {
-   "start": 999.0,
-   "end": 999.24,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 1002.32,
-   "end": 1004.52,
+   "start": 1003.22,
+   "end": 1004.96,
    "text": "You understand English.",
-   "lang": "ru"
-  },
-  {
-   "start": 1004.52,
-   "end": 1004.82,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 1008.52,
-   "end": 1011.08,
+   "start": 1008.86,
+   "end": 1011.2,
    "text": "Спросите, понимаю ли я по-английски?",
    "lang": "ru"
   },
   {
-   "start": 1014.64,
-   "end": 1016.76,
-   "text": "Do you understand English?",
-   "lang": "ru"
-  },
-  {
-   "start": 1020.68,
-   "end": 1022.7,
+   "start": 1015.52,
+   "end": 1017.06,
    "text": "Do you understand English?",
    "lang": "en"
   },
   {
-   "start": 1026.64,
-   "end": 1029.3,
+   "start": 1021.4,
+   "end": 1023.06,
+   "text": "Do you understand English?",
+   "lang": "en"
+  },
+  {
+   "start": 1027.4,
+   "end": 1029.42,
    "text": "Вот как сказать «немного».",
    "lang": "ru"
   },
   {
-   "start": 1029.3,
-   "end": 1030.84,
+   "start": 1029.84,
+   "end": 1031.06,
    "text": "Пока только слушайте.",
    "lang": "ru"
   },
   {
-   "start": 1031.16,
-   "end": 1032.16,
+   "start": 1031.76,
+   "end": 1032.32,
    "text": "A little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1033.16,
-   "end": 1034.64,
+   "start": 1033.02,
+   "end": 1034.74,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 1034.9,
-   "end": 1035.62,
+   "start": 1035.28,
+   "end": 1035.8,
    "text": "A little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1037.88,
-   "end": 1038.0,
+   "end": 1038.24,
    "text": "All.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1040.02,
-   "end": 1040.16,
+   "start": 1040.04,
+   "end": 1040.4,
    "text": "All.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1042.32,
-   "end": 1042.44,
+   "start": 1042.28,
+   "end": 1042.62,
    "text": "Live.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1042.44,
+   "start": 1044.44,
    "end": 1044.76,
-   "text": "lit",
+   "text": "Lit.",
+   "lang": "en"
+  },
+  {
+   "start": 1046.52,
+   "end": 1046.92,
+   "text": "Lit.",
    "lang": "en"
   },
   {
    "start": 1049.14,
-   "end": 1051.7,
-   "text": "little",
-   "lang": "en"
-  },
-  {
-   "start": 1051.7,
-   "end": 1054.0,
-   "text": "little",
-   "lang": "en"
-  },
-  {
-   "start": 1054.0,
-   "end": 1056.02,
-   "text": "a",
-   "lang": "en"
-  },
-  {
-   "start": 1056.02,
-   "end": 1058.66,
-   "text": "a little",
-   "lang": "en"
-  },
-  {
-   "start": 1058.66,
-   "end": 1061.44,
-   "text": "a little",
-   "lang": "en"
-  },
-  {
-   "start": 1062.88,
-   "end": 1067.92,
-   "text": "Вы обратили внимание на звук «э» в середине этого слова?",
-   "lang": "ru"
-  },
-  {
-   "start": 1068.28,
-   "end": 1069.66,
-   "text": "Скажите еще раз.",
-   "lang": "ru"
-  },
-  {
-   "start": 1069.8,
-   "end": 1070.64,
-   "text": "Немного.",
-   "lang": "ru"
-  },
-  {
-   "start": 1072.6,
-   "end": 1073.76,
-   "text": "A little.",
-   "lang": "ru"
-  },
-  {
-   "start": 1073.76,
-   "end": 1076.28,
+   "end": 1049.52,
    "text": "Little.",
    "lang": "en"
   },
   {
-   "start": 1078.42,
-   "end": 1082.92,
+   "start": 1051.36,
+   "end": 1051.84,
+   "text": "Little.",
+   "lang": "en"
+  },
+  {
+   "start": 1053.74,
+   "end": 1054.16,
+   "text": "little",
+   "lang": "en"
+  },
+  {
+   "start": 1056.06,
+   "end": 1056.32,
+   "text": "Ah.",
+   "lang": "en"
+  },
+  {
+   "start": 1058.28,
+   "end": 1058.82,
+   "text": "A little.",
+   "lang": "en"
+  },
+  {
+   "start": 1061.1,
+   "end": 1061.68,
+   "text": "a little",
+   "lang": "en"
+  },
+  {
+   "start": 1064.0,
+   "end": 1068.2,
+   "text": "Вы обратили внимание на звук «э» в середине этого слова?",
+   "lang": "ru"
+  },
+  {
+   "start": 1068.76,
+   "end": 1069.82,
+   "text": "Скажите еще раз.",
+   "lang": "ru"
+  },
+  {
+   "start": 1070.26,
+   "end": 1070.88,
+   "text": "Немного.",
+   "lang": "ru"
+  },
+  {
+   "start": 1073.4,
+   "end": 1073.96,
+   "text": "A little.",
+   "lang": "en"
+  },
+  {
+   "start": 1076.26,
+   "end": 1076.68,
+   "text": "Little.",
+   "lang": "en"
+  },
+  {
+   "start": 1078.82,
+   "end": 1083.1,
    "text": "Обратите внимание и на звук A, который стоит в начале.",
    "lang": "ru"
   },
   {
-   "start": 1083.16,
-   "end": 1084.52,
+   "start": 1083.52,
+   "end": 1084.96,
    "text": "Скажите немного.",
    "lang": "ru"
   },
   {
-   "start": 1086.54,
-   "end": 1087.68,
+   "start": 1087.34,
+   "end": 1087.9,
    "text": "A little.",
-   "lang": "ru"
-  },
-  {
-   "start": 1087.68,
-   "end": 1090.26,
-   "text": "A",
    "lang": "en"
   },
   {
-   "start": 1090.26,
-   "end": 1092.76,
-   "text": "A little",
+   "start": 1090.28,
+   "end": 1090.56,
+   "text": "Ah.",
    "lang": "en"
   },
   {
-   "start": 1094.04,
-   "end": 1097.68,
+   "start": 1092.46,
+   "end": 1092.98,
+   "text": "A little.",
+   "lang": "en"
+  },
+  {
+   "start": 1095.28,
+   "end": 1098.08,
    "text": "Вы хотите сказать, я немного понимаю.",
    "lang": "ru"
   },
   {
-   "start": 1098.34,
-   "end": 1100.3,
+   "start": 1098.68,
+   "end": 1100.42,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 1100.3,
-   "end": 1102.36,
-   "text": "I understand a little.",
-   "lang": "ru"
-  },
-  {
-   "start": 1105.44,
-   "end": 1107.36,
+   "start": 1101.08,
+   "end": 1102.52,
    "text": "I understand a little.",
    "lang": "en"
   },
   {
-   "start": 1110.68,
-   "end": 1112.86,
+   "start": 1106.16,
+   "end": 1107.54,
+   "text": "I understand a little.",
+   "lang": "en"
+  },
+  {
+   "start": 1111.18,
+   "end": 1113.16,
    "text": "Обратите внимание на порядок слов.",
    "lang": "ru"
   },
   {
-   "start": 1113.38,
-   "end": 1117.1,
+   "start": 1113.66,
+   "end": 1117.18,
    "text": "Дословно вы говорите «я понимаю немного».",
    "lang": "ru"
   },
   {
-   "start": 1117.1,
-   "end": 1119.76,
+   "start": 1117.68,
+   "end": 1119.98,
    "text": "Скажите, что вы немного понимаете.",
    "lang": "ru"
   },
   {
-   "start": 1122.98,
-   "end": 1125.06,
+   "start": 1123.86,
+   "end": 1125.22,
    "text": "I understand a little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1128.14,
-   "end": 1130.34,
+   "start": 1129.1,
+   "end": 1130.48,
    "text": "I understand a little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1134.02,
-   "end": 1136.52,
+   "start": 1134.38,
+   "end": 1136.6,
    "text": "Спросите, понимаю ли я по-английски?",
    "lang": "ru"
   },
   {
-   "start": 1140.02,
-   "end": 1142.18,
+   "start": 1140.96,
+   "end": 1142.46,
    "text": "Do you understand English?",
-   "lang": "ru"
-  },
-  {
-   "start": 1145.82,
-   "end": 1148.08,
-   "text": "Do you understand English?",
-   "lang": "ru"
-  },
-  {
-   "start": 1148.08,
-   "end": 1148.36,
-   "text": "English?",
    "lang": "en"
   },
   {
-   "start": 1151.6,
-   "end": 1156.08,
+   "start": 1146.82,
+   "end": 1148.42,
+   "text": "Do you understand English?",
+   "lang": "en"
+  },
+  {
+   "start": 1152.76,
+   "end": 1155.66,
    "text": "Сейчас скажите «Я понимаю по-английски».",
    "lang": "ru"
   },
   {
-   "start": 1158.52,
-   "end": 1160.88,
+   "start": 1159.6,
+   "end": 1161.16,
    "text": "I understand English.",
    "lang": "en"
   },
   {
-   "start": 1163.96,
-   "end": 1166.28,
+   "start": 1165.1,
+   "end": 1166.7,
    "text": "I understand English.",
    "lang": "en"
   },
   {
-   "start": 1169.66,
+   "start": 1170.64,
    "end": 1172.64,
    "text": "Скажите еще раз «Немного».",
    "lang": "ru"
   },
   {
-   "start": 1172.64,
-   "end": 1175.24,
+   "start": 1174.92,
+   "end": 1175.46,
    "text": "A little",
    "lang": "en"
   },
   {
-   "start": 1177.26,
-   "end": 1181.3,
+   "start": 1177.74,
+   "end": 1181.42,
    "text": "Слушайте и повторяйте, я немного понимаю по-английски.",
    "lang": "ru"
   },
   {
-   "start": 1181.3,
-   "end": 1183.96,
+   "start": 1182.22,
+   "end": 1184.1,
    "text": "I understand English a little.",
    "lang": "en"
   },
   {
-   "start": 1188.0,
-   "end": 1190.78,
+   "start": 1189.06,
+   "end": 1191.02,
    "text": "I understand English a little.",
    "lang": "en"
   },
   {
-   "start": 1194.92,
-   "end": 1197.7,
+   "start": 1195.98,
+   "end": 1197.92,
    "text": "I understand English a little.",
    "lang": "en"
   },
   {
-   "start": 1202.64,
-   "end": 1205.8,
+   "start": 1202.88,
+   "end": 1205.88,
    "text": "Скажите мне, что вы немного понимаете по-английски.",
    "lang": "ru"
   },
   {
-   "start": 1210.64,
-   "end": 1213.3,
+   "start": 1211.44,
+   "end": 1213.48,
    "text": "I understand English a little.",
    "lang": "en"
   },
   {
-   "start": 1218.22,
-   "end": 1220.84,
+   "start": 1219.02,
+   "end": 1221.02,
    "text": "I understand English a little.",
    "lang": "en"
   },
   {
-   "start": 1226.32,
-   "end": 1229.06,
+   "start": 1226.58,
+   "end": 1229.2,
    "text": "Женщина хочет спросить его, вы русский?",
    "lang": "ru"
   },
   {
-   "start": 1229.06,
-   "end": 1232.66,
+   "start": 1229.96,
+   "end": 1232.74,
    "text": "Вы помните, как сказать «я понимаю по-русски»?",
    "lang": "ru"
   },
   {
-   "start": 1235.66,
-   "end": 1238.14,
+   "start": 1237.0,
+   "end": 1238.5,
    "text": "I understand Russian.",
    "lang": "en"
   },
   {
-   "start": 1241.7,
-   "end": 1243.1,
+   "start": 1242.78,
+   "end": 1243.32,
    "text": "Russian",
    "lang": "en"
   },
   {
-   "start": 1245.3,
-   "end": 1250.76,
+   "start": 1245.64,
+   "end": 1251.04,
    "text": "Словам «русский» и «по-русски» в английском языке соответствует одно и то же слово.",
    "lang": "ru"
   },
   {
-   "start": 1251.16,
-   "end": 1253.06,
+   "start": 1251.42,
+   "end": 1252.86,
    "text": "Скажите «русский».",
    "lang": "ru"
   },
   {
-   "start": 1253.06,
-   "end": 1258.2,
+   "start": 1255.18,
+   "end": 1255.74,
    "text": "Russian Russian",
    "lang": "en"
   },
   {
-   "start": 1259.92,
-   "end": 1265.42,
+   "start": 1258.08,
+   "end": 1258.66,
+   "text": "Russian",
+   "lang": "en"
+  },
+  {
+   "start": 1261.02,
+   "end": 1265.5,
    "text": "Вот как сказать «Вы русский». Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 1265.42,
-   "end": 1267.0,
+   "start": 1266.22,
+   "end": 1267.26,
    "text": "You are Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1270.32,
-   "end": 1270.54,
+   "start": 1270.4,
+   "end": 1270.88,
    "text": "Are.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1273.0,
-   "end": 1273.2,
-   "text": "Are.",
-   "lang": "ru"
+   "start": 1273.1,
+   "end": 1273.58,
+   "text": "are",
+   "lang": "en"
   },
   {
-   "start": 1275.1,
-   "end": 1275.94,
+   "start": 1275.8,
+   "end": 1276.34,
    "text": "You.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1277.72,
-   "end": 1278.88,
+   "start": 1278.44,
+   "end": 1279.18,
    "text": "You are.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1281.08,
-   "end": 1282.24,
+   "start": 1281.8,
+   "end": 1282.6,
    "text": "You are.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1284.46,
-   "end": 1286.06,
+   "start": 1285.28,
+   "end": 1286.34,
    "text": "You are Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1289.44,
-   "end": 1295.4,
+   "start": 1289.76,
+   "end": 1297.2,
    "text": "Слово are в середине этой фразы соответствует обычно опускаемому в русском языке.",
    "lang": "ru"
   },
   {
-   "start": 1295.42,
-   "end": 1301.48,
+   "start": 1297.7,
+   "end": 1300.62,
    "text": "языке слову есть но в английском это слово всегда используется так что",
    "lang": "ru"
   },
   {
-   "start": 1301.48,
-   "end": 1310.06,
-   "text": "дословно вы говорите вы есть русский скажите это еще раз и у а ваше",
+   "start": 1301.22,
+   "end": 1306.42,
+   "text": "Так что дословно вы говорите «вы есть русский». Скажите это еще раз.",
    "lang": "ru"
   },
   {
-   "start": 1312.34,
-   "end": 1322.18,
-   "text": "you are ваше поменяйте первые два слова местами и сейчас вы уже можете спросить",
+   "start": 1309.42,
+   "end": 1310.4,
+   "text": "You are Russian.",
+   "lang": "en"
+  },
+  {
+   "start": 1313.4,
+   "end": 1314.54,
+   "text": "You are Russian.",
+   "lang": "en"
+  },
+  {
+   "start": 1317.54,
+   "end": 1322.24,
+   "text": "Поменяйте первые два слова местами, и сейчас вы уже можете спросить.",
    "lang": "ru"
   },
   {
-   "start": 1322.18,
-   "end": 1324.9,
+   "start": 1322.68,
+   "end": 1325.08,
    "text": "Вы русский? Попробуйте сделать это.",
    "lang": "ru"
   },
   {
-   "start": 1327.48,
-   "end": 1328.76,
+   "start": 1328.12,
+   "end": 1329.04,
    "text": "Are you Russian?",
    "lang": "en"
   },
   {
-   "start": 1331.6,
-   "end": 1332.44,
+   "start": 1332.1,
+   "end": 1332.72,
    "text": "Are you?",
    "lang": "en"
   },
   {
-   "start": 1334.34,
-   "end": 1335.58,
+   "start": 1334.94,
+   "end": 1335.84,
    "text": "Are you Russian?",
    "lang": "en"
   },
   {
-   "start": 1338.06,
-   "end": 1340.98,
+   "start": 1338.72,
+   "end": 1341.1,
    "text": "Помните, как сказать «извините»?",
    "lang": "ru"
   },
   {
-   "start": 1343.48,
-   "end": 1344.38,
+   "start": 1343.78,
+   "end": 1344.58,
    "text": "Excuse me.",
    "lang": "en"
   },
   {
-   "start": 1346.84,
-   "end": 1349.66,
+   "start": 1347.3,
+   "end": 1349.78,
    "text": "Спросите, вы понимаете по-английски?",
    "lang": "ru"
   },
   {
-   "start": 1353.34,
-   "end": 1355.54,
-   "text": "Do you understand English?",
-   "lang": "ru"
-  },
-  {
-   "start": 1359.52,
-   "end": 1361.64,
+   "start": 1354.2,
+   "end": 1355.86,
    "text": "Do you understand English?",
    "lang": "en"
   },
   {
-   "start": 1366.16,
-   "end": 1367.94,
+   "start": 1360.28,
+   "end": 1362.04,
+   "text": "Do you understand English?",
+   "lang": "en"
+  },
+  {
+   "start": 1366.44,
+   "end": 1368.12,
    "text": "Спросите, вы русский?",
    "lang": "ru"
   },
   {
-   "start": 1369.76,
-   "end": 1371.64,
+   "start": 1371.06,
+   "end": 1371.86,
    "text": "Are you Russian?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1374.46,
-   "end": 1375.16,
+   "start": 1374.84,
+   "end": 1375.4,
    "text": "Are you?",
    "lang": "en"
   },
   {
-   "start": 1377.06,
-   "end": 1378.06,
+   "start": 1377.52,
+   "end": 1378.36,
    "text": "Are you Russian?",
    "lang": "en"
   },
   {
-   "start": 1379.26,
-   "end": 1383.04,
+   "start": 1381.4,
+   "end": 1383.14,
    "text": "Вот как ответить «да».",
    "lang": "ru"
   },
   {
-   "start": 1383.66,
-   "end": 1385.3,
+   "start": 1383.82,
+   "end": 1385.36,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 1385.3,
-   "end": 1386.3,
+   "start": 1386.02,
+   "end": 1386.6,
    "text": "Yes.",
    "lang": "en"
   },
   {
-   "start": 1387.58,
-   "end": 1388.94,
+   "start": 1388.8,
+   "end": 1389.48,
    "text": "Yes.",
    "lang": "en"
   },
   {
-   "start": 1391.16,
-   "end": 1391.74,
+   "start": 1391.68,
+   "end": 1392.3,
    "text": "Yes.",
    "lang": "en"
   },
   {
-   "start": 1393.66,
-   "end": 1396.36,
+   "start": 1394.52,
+   "end": 1396.48,
    "text": "Скажите еще раз «да».",
    "lang": "ru"
   },
   {
-   "start": 1396.36,
-   "end": 1398.98,
+   "start": 1398.82,
+   "end": 1399.46,
    "text": "Yes.",
    "lang": "en"
   },
   {
-   "start": 1400.06,
-   "end": 1407.26,
+   "start": 1401.82,
+   "end": 1407.6,
    "text": "В Америке принято, обращаясь к незнакомой молодой женщине, называть ее мисс.",
    "lang": "ru"
   },
   {
-   "start": 1407.5,
-   "end": 1409.46,
+   "start": 1408.02,
+   "end": 1409.56,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 1409.46,
-   "end": 1416.08,
-   "text": "Miss. Miss. Miss.",
+   "start": 1410.18,
+   "end": 1410.76,
+   "text": "Miss.",
    "lang": "en"
   },
   {
-   "start": 1418.16,
-   "end": 1420.5,
+   "start": 1413.02,
+   "end": 1413.66,
+   "text": "Miss.",
+   "lang": "en"
+  },
+  {
+   "start": 1415.92,
+   "end": 1416.52,
+   "text": "Miss.",
+   "lang": "en"
+  },
+  {
+   "start": 1418.8,
+   "end": 1420.52,
    "text": "Скажите «Да, мисс».",
    "lang": "ru"
   },
   {
-   "start": 1422.62,
-   "end": 1423.62,
+   "start": 1423.08,
+   "end": 1423.96,
    "text": "Yes, miss.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1425.98,
-   "end": 1427.1,
+   "start": 1426.52,
+   "end": 1427.46,
    "text": "Yes, Miss.",
    "lang": "en"
   },
   {
-   "start": 1430.0,
-   "end": 1431.6,
+   "start": 1430.02,
+   "end": 1431.76,
    "text": "Спросите, вы русский?",
    "lang": "ru"
   },
   {
-   "start": 1434.08,
-   "end": 1435.28,
+   "start": 1434.64,
+   "end": 1435.56,
    "text": "Are you Russian?",
    "lang": "en"
   },
   {
-   "start": 1437.9,
-   "end": 1439.12,
+   "start": 1438.44,
+   "end": 1439.42,
    "text": "Are you Russian?",
    "lang": "en"
   },
   {
-   "start": 1442.2,
-   "end": 1443.78,
+   "start": 1442.32,
+   "end": 1444.02,
    "text": "Отвечайте, да, мисс.",
    "lang": "ru"
   },
   {
-   "start": 1446.28,
-   "end": 1447.16,
+   "start": 1446.62,
+   "end": 1447.46,
    "text": "Yes, miss.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1449.58,
-   "end": 1450.64,
+   "start": 1450.08,
+   "end": 1450.98,
    "text": "Yes, Miss.",
    "lang": "en"
   },
   {
-   "start": 1453.1,
-   "end": 1455.82,
+   "start": 1453.56,
+   "end": 1455.98,
    "text": "Спросите, понимаю ли я по-английски?",
    "lang": "ru"
   },
   {
-   "start": 1459.58,
-   "end": 1461.56,
+   "start": 1460.32,
+   "end": 1461.86,
    "text": "Do you understand English?",
    "lang": "en"
   },
   {
-   "start": 1465.36,
-   "end": 1467.38,
+   "start": 1466.18,
+   "end": 1467.78,
    "text": "Do you understand English?",
    "lang": "en"
   },
   {
-   "start": 1471.22,
-   "end": 1475.62,
+   "start": 1472.12,
+   "end": 1475.78,
    "text": "Сейчас скажите. Да, я понимаю по-английски.",
    "lang": "ru"
   },
   {
-   "start": 1480.68,
-   "end": 1482.96,
+   "start": 1481.22,
+   "end": 1483.22,
    "text": "Yes, I understand English.",
-   "lang": "ru"
-  },
-  {
-   "start": 1488.04,
-   "end": 1490.32,
-   "text": "Yes, I understand English.",
-   "lang": "ru"
-  },
-  {
-   "start": 1490.32,
-   "end": 1490.6,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 1495.46,
-   "end": 1502.46,
+   "start": 1488.66,
+   "end": 1490.74,
+   "text": "Yes, I understand English.",
+   "lang": "en"
+  },
+  {
+   "start": 1496.16,
+   "end": 1502.64,
    "text": "А сейчас послушайте тот же самый разговор, который вы слышали в начале урока, всего несколько минут назад.",
    "lang": "ru"
   },
   {
-   "start": 1502.94,
-   "end": 1505.9,
+   "start": 1503.38,
+   "end": 1506.26,
    "text": "Excuse me, miss, do you understand Russian?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1505.9,
-   "end": 1508.86,
+   "start": 1506.84,
+   "end": 1509.18,
    "text": "No, sir. I don't understand Russian.",
    "lang": "en"
   },
   {
    "start": 1509.76,
-   "end": 1511.54,
+   "end": 1511.7,
    "text": "I understand English a little.",
    "lang": "en"
   },
   {
-   "start": 1511.68,
-   "end": 1512.84,
+   "start": 1512.2,
+   "end": 1513.04,
    "text": "Are you Russian?",
    "lang": "en"
   },
   {
-   "start": 1513.18,
-   "end": 1513.96,
+   "start": 1513.62,
+   "end": 1514.32,
    "text": "Yes, miss.",
    "lang": "en"
   },
   {
-   "start": 1514.74,
-   "end": 1516.12,
+   "start": 1515.02,
+   "end": 1516.34,
    "text": "Слушайте еще раз.",
    "lang": "ru"
   },
   {
-   "start": 1516.12,
-   "end": 1519.74,
+   "start": 1517.2,
+   "end": 1520.1,
    "text": "Excuse me, miss. Do you understand Russian?",
    "lang": "en"
   },
   {
-   "start": 1520.06,
-   "end": 1522.82,
+   "start": 1520.56,
+   "end": 1523.16,
    "text": "No, sir. I don't understand Russian.",
    "lang": "en"
   },
   {
-   "start": 1523.68,
-   "end": 1525.5,
+   "start": 1523.78,
+   "end": 1525.68,
    "text": "I understand English a little.",
    "lang": "en"
   },
   {
-   "start": 1526.24,
-   "end": 1526.98,
+   "start": 1526.26,
+   "end": 1527.18,
    "text": "Are you Russian?",
    "lang": "en"
   },
   {
-   "start": 1527.26,
-   "end": 1528.1,
+   "start": 1527.74,
+   "end": 1528.46,
    "text": "Yes, miss.",
    "lang": "en"
   },
   {
-   "start": 1528.92,
-   "end": 1533.2,
+   "start": 1529.28,
+   "end": 1533.3,
    "text": "Сейчас представьте, что рядом с вами сидит молодая американка.",
    "lang": "ru"
   },
   {
-   "start": 1533.98,
-   "end": 1535.2,
+   "start": 1533.94,
+   "end": 1535.36,
    "text": "Вы хотите заговорить с ней.",
    "lang": "ru"
   },
   {
-   "start": 1535.9,
-   "end": 1536.9,
+   "start": 1536.0,
+   "end": 1537.12,
    "text": "С чего вы начнете?",
    "lang": "ru"
   },
   {
-   "start": 1539.56,
-   "end": 1540.74,
+   "start": 1540.1,
+   "end": 1540.9,
    "text": "Excuse me.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1543.22,
-   "end": 1544.78,
+   "start": 1543.88,
+   "end": 1545.06,
    "text": "Excuse me, miss.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1547.88,
-   "end": 1549.52,
+   "start": 1548.58,
+   "end": 1549.6,
    "text": "Она не отвечает.",
    "lang": "ru"
   },
   {
-   "start": 1549.76,
-   "end": 1552.2,
+   "start": 1550.16,
+   "end": 1552.42,
    "text": "Попробуйте спросить, понимает ли она.",
    "lang": "ru"
   },
   {
-   "start": 1555.54,
-   "end": 1557.06,
+   "start": 1556.32,
+   "end": 1557.48,
    "text": "Do you understand?",
-   "lang": "ru"
-  },
-  {
-   "start": 1557.06,
-   "end": 1557.38,
-   "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 1560.58,
-   "end": 1562.22,
+   "start": 1561.4,
+   "end": 1562.7,
    "text": "Do you understand?",
-   "lang": "ru"
-  },
-  {
-   "start": 1562.22,
-   "end": 1562.6,
-   "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 1566.46,
-   "end": 1569.28,
+   "start": 1566.62,
+   "end": 1569.36,
    "text": "Спросите ее, понимает ли она по-английски.",
    "lang": "ru"
   },
   {
-   "start": 1573.28,
-   "end": 1575.24,
+   "start": 1573.88,
+   "end": 1575.52,
    "text": "Do you understand English?",
-   "lang": "ru"
-  },
-  {
-   "start": 1579.44,
-   "end": 1581.28,
-   "text": "Do you understand English?",
-   "lang": "ru"
-  },
-  {
-   "start": 1581.28,
-   "end": 1581.56,
-   "text": "English.",
    "lang": "en"
   },
   {
-   "start": 1585.5,
-   "end": 1587.22,
+   "start": 1580.02,
+   "end": 1581.62,
+   "text": "Do you understand English?",
+   "lang": "en"
+  },
+  {
+   "start": 1586.14,
+   "end": 1587.36,
    "text": "И снова нет ответа.",
    "lang": "ru"
   },
   {
-   "start": 1587.74,
-   "end": 1589.92,
+   "start": 1587.82,
+   "end": 1590.06,
    "text": "Спросите, понимает ли она по-русски.",
    "lang": "ru"
   },
   {
-   "start": 1593.96,
-   "end": 1596.1,
+   "start": 1594.76,
+   "end": 1596.42,
    "text": "Do you understand Russian?",
    "lang": "en"
   },
   {
-   "start": 1600.24,
-   "end": 1602.36,
+   "start": 1601.12,
+   "end": 1602.78,
    "text": "Do you understand Russian?",
    "lang": "en"
   },
   {
-   "start": 1606.78,
-   "end": 1607.62,
+   "start": 1607.48,
+   "end": 1607.94,
    "text": "No.",
    "lang": "en"
   },
   {
-   "start": 1609.18,
-   "end": 1610.38,
+   "start": 1609.94,
+   "end": 1610.62,
    "text": "No, sir.",
    "lang": "en"
   },
   {
-   "start": 1612.04,
-   "end": 1615.52,
+   "start": 1612.96,
+   "end": 1615.66,
    "text": "Как ей сказать, что она не понимает по-русски?",
    "lang": "ru"
   },
   {
-   "start": 1619.92,
-   "end": 1621.38,
+   "start": 1620.04,
+   "end": 1621.6,
    "text": "I don't understand Russian.",
-   "lang": "ru"
-  },
-  {
-   "start": 1625.66,
-   "end": 1627.24,
-   "text": "I don't understand Russian.",
-   "lang": "ru"
-  },
-  {
-   "start": 1627.24,
-   "end": 1627.46,
-   "text": "session.",
    "lang": "en"
   },
   {
-   "start": 1631.12,
-   "end": 1634.46,
+   "start": 1625.96,
+   "end": 1627.6,
+   "text": "I don't understand Russian.",
+   "lang": "en"
+  },
+  {
+   "start": 1631.96,
+   "end": 1634.58,
    "text": "Как она спрашивает, понимаете ли вы по-английски?",
    "lang": "ru"
   },
   {
-   "start": 1638.02,
-   "end": 1640.02,
+   "start": 1638.86,
+   "end": 1640.34,
    "text": "Do you understand English?",
-   "lang": "ru"
-  },
-  {
-   "start": 1640.02,
-   "end": 1640.28,
-   "text": "English?",
    "lang": "en"
   },
   {
-   "start": 1643.7,
-   "end": 1646.18,
+   "start": 1644.58,
+   "end": 1646.4,
    "text": "Do you understand English, sir?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1650.32,
-   "end": 1653.08,
+   "start": 1650.64,
+   "end": 1653.18,
    "text": "Скажите ей, что вы немного понимаете.",
    "lang": "ru"
   },
   {
-   "start": 1656.46,
-   "end": 1658.38,
+   "start": 1657.26,
+   "end": 1658.56,
    "text": "I understand a little.",
    "lang": "en"
   },
   {
-   "start": 1662.18,
-   "end": 1663.9,
+   "start": 1662.64,
+   "end": 1664.06,
    "text": "I understand a little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1667.58,
-   "end": 1670.12,
+   "start": 1668.14,
+   "end": 1670.24,
    "text": "Как она спрашивает, русские ли вы?",
    "lang": "ru"
   },
   {
-   "start": 1672.94,
-   "end": 1674.12,
-   "text": "Are you Russian?",
-   "lang": "ru"
-  },
-  {
-   "start": 1676.88,
-   "end": 1678.12,
+   "start": 1673.44,
+   "end": 1674.28,
    "text": "Are you Russian?",
    "lang": "en"
   },
   {
-   "start": 1681.5,
-   "end": 1682.06,
+   "start": 1677.46,
+   "end": 1678.4,
+   "text": "Are you Russian?",
+   "lang": "en"
+  },
+  {
+   "start": 1681.56,
+   "end": 1682.32,
    "text": "Отвечайте.",
    "lang": "ru"
   },
   {
-   "start": 1682.32,
-   "end": 1683.2,
+   "start": 1682.74,
+   "end": 1683.42,
    "text": "Да, мисс.",
    "lang": "ru"
   },
   {
-   "start": 1685.78,
-   "end": 1686.58,
+   "start": 1686.12,
+   "end": 1686.84,
    "text": "Yes, miss.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1689.12,
-   "end": 1690.08,
+   "start": 1689.56,
+   "end": 1690.38,
    "text": "Yes, miss.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1692.54,
-   "end": 1696.46,
+   "start": 1693.08,
+   "end": 1696.66,
    "text": "Сейчас она задаст вам вопрос. Попробуйте ответить на него.",
    "lang": "ru"
   },
   {
-   "start": 1696.46,
-   "end": 1699.16,
-   "text": "Do you understand Russian, sir?",
-   "lang": "ru"
-  },
-  {
-   "start": 1699.76,
-   "end": 1701.88,
+   "start": 1697.56,
+   "end": 1699.36,
    "text": "Do you understand Russian, sir?",
    "lang": "en"
   },
   {
-   "start": 1702.6,
-   "end": 1708.78,
+   "start": 1700.24,
+   "end": 1702.1,
+   "text": "Do you understand Russian, sir?",
+   "lang": "en"
+  },
+  {
+   "start": 1707.2,
+   "end": 1709.02,
    "text": "Yes, I understand Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1713.24,
-   "end": 1716.02,
+   "start": 1714.14,
+   "end": 1716.34,
    "text": "Yes, miss, I understand Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1721.22,
-   "end": 1723.54,
+   "start": 1721.94,
+   "end": 1723.86,
    "text": "Она задаст вам еще один вопрос.",
    "lang": "ru"
   },
   {
-   "start": 1724.24,
-   "end": 1727.1,
+   "start": 1724.42,
+   "end": 1726.94,
    "text": "Отвечайте, используя слово «немного».",
    "lang": "ru"
   },
   {
-   "start": 1727.1,
-   "end": 1729.18,
-   "text": "Do you understand English?",
-   "lang": "ru"
-  },
-  {
-   "start": 1729.18,
-   "end": 1731.66,
+   "start": 1727.82,
+   "end": 1729.48,
    "text": "Do you understand English?",
    "lang": "en"
   },
   {
-   "start": 1732.88,
-   "end": 1734.32,
+   "start": 1730.36,
+   "end": 1731.94,
+   "text": "Do you understand English?",
+   "lang": "en"
+  },
+  {
+   "start": 1734.02,
+   "end": 1734.54,
    "text": "A little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1736.52,
-   "end": 1738.34,
+   "start": 1736.64,
+   "end": 1738.54,
    "text": "I understand English a little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1742.74,
-   "end": 1744.54,
+   "start": 1743.48,
+   "end": 1744.76,
    "text": "И это действительно так.",
    "lang": "ru"
   },
   {
-   "start": 1746.02,
-   "end": 1751.78,
+   "start": 1745.22,
+   "end": 1752.46,
    "text": "немного понимаете по-английски. Не переживайте, если иногда делаете ошибки. Все, что вы учили",
    "lang": "ru"
   },
   {
-   "start": 1751.78,
-   "end": 1758.24,
+   "start": 1752.94,
+   "end": 1758.54,
    "text": "сегодня, будет повторяться в следующих уроках. Если вы овладели материалом примерно на 80%,",
    "lang": "ru"
   },
   {
-   "start": 1758.24,
-   "end": 1763.82,
+   "start": 1759.02,
+   "end": 1763.96,
    "text": "то уже можете переходить к следующему уроку. Если нет, найдите 30 минут,",
    "lang": "ru"
   },
   {
-   "start": 1763.88,
-   "end": 1769.06,
+   "start": 1764.14,
+   "end": 1769.24,
    "text": "чтобы повторить этот урок еще раз. На этом мы заканчиваем урок номер один.",
    "lang": "ru"
   }

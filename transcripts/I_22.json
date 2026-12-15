@@ -4,2585 +4,2748 @@
  "duration": 1801.46,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 136,
+ "repaired": true,
  "segments": [
   {
-   "start": 1.78,
-   "end": 7.52,
+   "start": 2.02,
+   "end": 8.08,
    "text": "Американский английский язык по методу доктора Пимпслера. Урок номер 22.",
    "lang": "ru"
   },
   {
-   "start": 10.34,
-   "end": 14.9,
+   "start": 8.78,
+   "end": 10.32,
+   "text": "Listen to this conversation.",
+   "lang": "en"
+  },
+  {
+   "start": 10.98,
+   "end": 14.98,
    "text": "Мистер Джонсон только что познакомился с госпожой Смирновой.",
    "lang": "ru"
   },
   {
-   "start": 15.62,
-   "end": 17.34,
+   "start": 15.88,
+   "end": 17.52,
    "text": "Pleased to meet you, Mrs. Smirnoff.",
    "lang": "en"
   },
   {
-   "start": 17.56,
-   "end": 19.64,
+   "start": 17.98,
+   "end": 19.9,
    "text": "Is your husband here in New York, too?",
    "lang": "en"
   },
   {
-   "start": 20.16,
-   "end": 22.88,
+   "start": 20.44,
+   "end": 23.14,
    "text": "Yes, he is. And the children are with us, too.",
    "lang": "en"
   },
   {
-   "start": 23.46,
-   "end": 25.06,
+   "start": 23.88,
+   "end": 25.32,
    "text": "How many children do you have?",
    "lang": "en"
   },
   {
-   "start": 25.38,
-   "end": 29.24,
+   "start": 25.52,
+   "end": 29.54,
    "text": "Three. We have three children, one boy and two girls.",
    "lang": "en"
   },
   {
-   "start": 30.0,
-   "end": 31.3,
+   "start": 30.04,
+   "end": 31.56,
    "text": "Is that your boy over there?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 31.58,
-   "end": 32.42,
+   "start": 31.86,
+   "end": 32.62,
    "text": "Yes, it is.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 32.72,
-   "end": 35.44,
+   "start": 33.08,
+   "end": 35.72,
    "text": "He's very big. Are your girls big, too?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 35.76,
-   "end": 37.3,
+   "start": 36.08,
+   "end": 37.52,
    "text": "No, the girls are little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 37.68,
-   "end": 38.8,
+   "start": 38.1,
+   "end": 39.08,
    "text": "Where are they now?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 39.18,
-   "end": 41.16,
+   "start": 39.5,
+   "end": 41.44,
    "text": "They're at the hotel with my husband.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 41.7,
-   "end": 42.52,
+   "start": 42.0,
+   "end": 42.98,
    "text": "Listen again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 43.3,
-   "end": 45.0,
+   "start": 43.58,
+   "end": 45.22,
    "text": "Pleased to meet you, Mrs. Smirnoff.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 45.26,
-   "end": 47.32,
+   "start": 45.68,
+   "end": 47.54,
    "text": "Is your husband here in New York, too?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 47.56,
-   "end": 50.34,
+   "start": 47.86,
+   "end": 50.54,
    "text": "Yes, he is. And the children are with us, too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 50.66,
-   "end": 52.26,
+   "start": 51.12,
+   "end": 52.54,
    "text": "How many children do you have?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 52.62,
-   "end": 56.6,
+   "start": 52.8,
+   "end": 56.86,
    "text": "Three. We have three children, one boy and two girls.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 56.9,
-   "end": 58.52,
+   "start": 57.32,
+   "end": 58.8,
    "text": "Is that your boy over there?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 58.84,
-   "end": 59.68,
+   "start": 59.08,
+   "end": 59.92,
    "text": "Yes, it is.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 60.0,
-   "end": 62.6,
+   "start": 60.38,
+   "end": 62.92,
    "text": "He's very big. Are your girls big too?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 62.92,
-   "end": 64.4,
+   "start": 63.24,
+   "end": 64.66,
    "text": "No, the girls are little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 64.66,
-   "end": 65.82,
+   "start": 65.16,
+   "end": 66.1,
    "text": "Where are they now?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 66.14,
-   "end": 68.08,
+   "start": 66.48,
+   "end": 68.42,
    "text": "They're at the hotel with my husband.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 69.04,
-   "end": 74.94,
+   "start": 69.24,
+   "end": 75.1,
    "text": "Начиная с этого урока, вы будете получать все больше и больше указаний на английском языке.",
    "lang": "ru"
   },
   {
-   "start": 75.16,
-   "end": 75.78,
+   "start": 75.58,
+   "end": 76.18,
    "text": "Например,",
    "lang": "ru"
   },
   {
-   "start": 76.12,
-   "end": 76.94,
+   "start": 76.5,
+   "end": 77.32,
    "text": "Now say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 76.94,
-   "end": 78.1,
+   "start": 77.54,
+   "end": 78.46,
    "text": "Здравствуйте",
    "lang": "ru"
   },
   {
-   "start": 78.1,
-   "end": 79.26,
+   "start": 78.78,
+   "end": 79.64,
    "text": "in English",
+   "lang": "en"
+  },
+  {
+   "start": 80.1,
+   "end": 80.62,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 80.88,
+   "end": 81.8,
+   "text": "Здравствуйте!",
    "lang": "ru"
   },
   {
-   "start": 79.26,
-   "end": 80.24,
-   "text": "Say",
-   "lang": "ru"
+   "start": 84.08,
+   "end": 84.6,
+   "text": "Hello?",
+   "lang": "en"
   },
   {
-   "start": 80.24,
-   "end": 81.46,
-   "text": "Здравствуйте",
-   "lang": "ru"
-  },
-  {
-   "start": 83.5,
-   "end": 84.14,
-   "text": "Hello",
-   "lang": "ru"
-  },
-  {
-   "start": 86.1,
-   "end": 93.24,
+   "start": 86.86,
+   "end": 93.42,
    "text": "Это важный шаг на пути к пониманию английского языка, без предварительного перевода сказанного на русский.",
    "lang": "ru"
   },
   {
-   "start": 93.64,
-   "end": 96.54,
+   "start": 93.92,
+   "end": 96.7,
    "text": "Поначалу это может показаться немного трудным.",
    "lang": "ru"
   },
   {
-   "start": 97.22,
-   "end": 101.08,
+   "start": 97.16,
+   "end": 101.32,
    "text": "Если понадобится, вы можете прослушать этот урок несколько раз.",
    "lang": "ru"
   },
   {
-   "start": 101.86,
-   "end": 103.36,
+   "start": 101.78,
+   "end": 103.68,
    "text": "Очень приятно.",
    "lang": "ru"
   },
   {
-   "start": 106.2,
-   "end": 107.06,
+   "start": 106.38,
+   "end": 107.26,
    "text": "Pleased to meet you.",
    "lang": "en"
   },
   {
-   "start": 109.76,
-   "end": 110.42,
+   "start": 109.96,
+   "end": 110.68,
    "text": "Ask me.",
    "lang": "en"
   },
   {
-   "start": 110.6,
-   "end": 111.82,
+   "start": 110.96,
+   "end": 112.1,
    "text": "Спросите у меня.",
    "lang": "ru"
   },
   {
-   "start": 114.14,
-   "end": 115.78,
+   "start": 112.44,
+   "end": 113.9,
    "text": "Ask me how I am.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 118.02,
-   "end": 118.6,
+   "start": 114.38,
+   "end": 115.86,
+   "text": "Ask me how I am.",
+   "lang": "en"
+  },
+  {
+   "start": 118.1,
+   "end": 118.78,
    "text": "How are you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 120.4,
-   "end": 122.68,
+   "start": 121.0,
+   "end": 122.88,
    "text": "Ask me again how I am.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 124.6,
-   "end": 125.8,
+   "start": 125.28,
+   "end": 125.96,
    "text": "How are you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 127.78,
-   "end": 129.14,
+   "start": 128.34,
+   "end": 129.54,
    "text": "Say in English.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 129.48,
-   "end": 130.74,
+   "start": 129.72,
+   "end": 130.86,
    "text": "Большой мальчик.",
    "lang": "ru"
   },
   {
-   "start": 130.86,
-   "end": 133.34,
+   "start": 131.3,
+   "end": 133.74,
    "text": "Имею в виду какого-то мальчика вообще.",
    "lang": "ru"
   },
   {
-   "start": 136.36,
-   "end": 137.14,
+   "start": 136.44,
+   "end": 137.4,
    "text": "A big boy.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 140.02,
-   "end": 140.8,
+   "start": 140.1,
+   "end": 141.1,
    "text": "A big boy.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 143.1,
-   "end": 146.24,
+   "start": 143.8,
+   "end": 144.4,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 144.82,
+   "end": 146.36,
    "text": "У нас большой мальчик.",
    "lang": "ru"
   },
   {
-   "start": 149.44,
-   "end": 150.86,
+   "start": 149.8,
+   "end": 151.16,
    "text": "We have a big boy.",
    "lang": "en"
   },
   {
-   "start": 153.62,
-   "end": 155.66,
+   "start": 154.62,
+   "end": 156.08,
    "text": "Наш мальчик большой.",
    "lang": "ru"
   },
   {
-   "start": 155.66,
-   "end": 160.94,
-   "text": "Our boy is big.",
-   "lang": "ru"
-  },
-  {
-   "start": 164.06,
-   "end": 165.92,
+   "start": 159.74,
+   "end": 161.16,
    "text": "Our boy is big.",
    "lang": "en"
   },
   {
-   "start": 166.26,
-   "end": 172.06,
-   "text": "Say. У нас две девочки.",
+   "start": 164.84,
+   "end": 166.22,
+   "text": "Our boy is big.",
+   "lang": "en"
+  },
+  {
+   "start": 169.88,
+   "end": 170.48,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 170.84,
+   "end": 172.24,
+   "text": "У нас две девочки.",
    "lang": "ru"
   },
   {
-   "start": 174.94,
-   "end": 176.78,
+   "start": 175.76,
+   "end": 177.18,
    "text": "We have two girls.",
+   "lang": "en"
+  },
+  {
+   "start": 180.68,
+   "end": 181.52,
+   "text": "Now say,",
+   "lang": "en"
+  },
+  {
+   "start": 181.9,
+   "end": 183.32,
+   "text": "Маленькая девочка",
    "lang": "ru"
   },
   {
-   "start": 179.9,
-   "end": 183.08,
-   "text": "Now say. Маленькая девочка.",
-   "lang": "ru"
-  },
-  {
-   "start": 185.68,
-   "end": 187.3,
-   "text": "A little girl.",
-   "lang": "ru"
-  },
-  {
-   "start": 190.2,
-   "end": 191.32,
+   "start": 186.56,
+   "end": 187.5,
    "text": "A little girl.",
    "lang": "en"
   },
   {
-   "start": 191.42,
-   "end": 198.24,
-   "text": "Say. Еще у нас есть маленькая девочка.",
+   "start": 190.74,
+   "end": 191.68,
+   "text": "A little girl.",
+   "lang": "en"
+  },
+  {
+   "start": 194.9,
+   "end": 195.48,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 195.84,
+   "end": 198.48,
+   "text": "Еще у нас есть маленькая девочка.",
    "lang": "ru"
   },
   {
-   "start": 202.46,
-   "end": 204.72,
+   "start": 203.28,
+   "end": 205.08,
    "text": "We have a little girl too.",
-   "lang": "ru"
-  },
-  {
-   "start": 204.72,
-   "end": 205.5,
-   "text": "Thank you.",
    "lang": "en"
   },
   {
-   "start": 209.16,
-   "end": 212.74,
-   "text": "Say. Наша девочка небольшая.",
+   "start": 209.88,
+   "end": 210.5,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 210.92,
+   "end": 213.0,
+   "text": "Наша девочка небольшая.",
    "lang": "ru"
   },
   {
-   "start": 216.68,
-   "end": 218.6,
+   "start": 217.32,
+   "end": 218.92,
    "text": "Our girl isn't big.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 222.7,
-   "end": 223.84,
+   "start": 223.26,
+   "end": 224.06,
    "text": "Our girl.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 225.98,
-   "end": 227.04,
+   "start": 226.5,
+   "end": 227.22,
    "text": "Ask me.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 227.34,
-   "end": 228.34,
+   "start": 227.62,
+   "end": 228.68,
    "text": "Спросите меня.",
    "lang": "ru"
   },
   {
-   "start": 228.6,
-   "end": 231.02,
+   "start": 229.08,
+   "end": 231.32,
    "text": "Ask me how many children I have.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 231.8,
-   "end": 233.9,
+   "end": 234.2,
    "text": "Ask me how many children I have.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 237.9,
-   "end": 240.04,
+   "start": 238.58,
+   "end": 240.32,
    "text": "How many children do you have?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 244.28,
-   "end": 246.48,
+   "start": 244.68,
+   "end": 246.86,
    "text": "Say that you have three children.",
    "lang": "en"
   },
   {
-   "start": 248.54,
-   "end": 252.32,
-   "text": "Мы имеем три ребенка.",
-   "lang": "ru"
+   "start": 250.84,
+   "end": 252.42,
+   "text": "We have three children.",
+   "lang": "en"
   },
   {
-   "start": 255.72,
-   "end": 261.12,
-   "text": "Мы имеем один ребенок.",
-   "lang": "ru"
+   "start": 256.4,
+   "end": 258.24,
+   "text": "Say that you have one boy.",
+   "lang": "en"
   },
   {
-   "start": 261.88,
-   "end": 267.38,
-   "text": "И две девочки.",
-   "lang": "ru"
+   "start": 261.7,
+   "end": 262.98,
+   "text": "We have one boy.",
+   "lang": "en"
   },
   {
-   "start": 270.22,
-   "end": 271.78,
+   "start": 266.44,
+   "end": 267.78,
+   "text": "and two girls.",
+   "lang": "en"
+  },
+  {
+   "start": 270.88,
+   "end": 272.08,
    "text": "And two girls.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 275.1,
-   "end": 275.84,
+   "start": 275.2,
+   "end": 276.06,
    "text": "Are they big?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 276.0,
-   "end": 278.56,
+   "start": 276.48,
+   "end": 278.88,
    "text": "Дайте короткий утвердительный ответ.",
    "lang": "ru"
   },
   {
-   "start": 279.48,
-   "end": 280.22,
+   "start": 279.56,
+   "end": 280.5,
    "text": "Are they big?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 282.94,
-   "end": 284.2,
+   "start": 283.48,
+   "end": 284.42,
    "text": "Yes, they are.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 286.76,
-   "end": 288.24,
+   "start": 287.38,
+   "end": 288.48,
    "text": "Yes, they are.",
+   "lang": "en"
+  },
+  {
+   "start": 291.44,
+   "end": 292.0,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 292.36,
+   "end": 293.3,
+   "text": "Где туалет?",
    "lang": "ru"
   },
   {
-   "start": 290.9,
-   "end": 293.2,
-   "text": "Ask. Где туалет?",
-   "lang": "ru"
-  },
-  {
-   "start": 295.82,
-   "end": 297.26,
+   "start": 296.58,
+   "end": 297.68,
    "text": "Where is the bathroom?",
-   "lang": "ru"
-  },
-  {
-   "start": 297.26,
-   "end": 297.54,
-   "text": "room.",
    "lang": "en"
   },
   {
-   "start": 300.44,
-   "end": 302.98,
+   "start": 300.96,
+   "end": 303.26,
    "text": "Say that the bathroom is over there.",
-   "lang": "ru"
-  },
-  {
-   "start": 306.8,
-   "end": 308.72,
-   "text": "The bathroom is over there.",
-   "lang": "ru"
-  },
-  {
-   "start": 308.72,
-   "end": 308.82,
-   "text": "there.",
    "lang": "en"
   },
   {
-   "start": 312.74,
-   "end": 314.06,
+   "start": 307.52,
+   "end": 309.02,
+   "text": "The bathroom is over there.",
+   "lang": "en"
+  },
+  {
+   "start": 313.26,
+   "end": 314.38,
    "text": "It's over there.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 317.14,
-   "end": 318.56,
+   "start": 317.62,
+   "end": 318.94,
    "text": "Ask in English.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 318.94,
-   "end": 319.62,
+   "start": 319.3,
+   "end": 319.9,
    "text": "Правда?",
    "lang": "ru"
   },
   {
-   "start": 321.72,
-   "end": 322.4,
+   "start": 322.14,
+   "end": 322.72,
    "text": "Really?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 324.48,
-   "end": 325.16,
+   "start": 324.96,
+   "end": 325.56,
    "text": "Really?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 327.3,
-   "end": 327.98,
+   "start": 327.82,
+   "end": 328.4,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 328.88,
-   "end": 329.9,
+   "start": 328.84,
+   "end": 330.02,
    "text": "Мы можем подождать.",
    "lang": "ru"
   },
   {
-   "start": 331.86,
-   "end": 333.68,
-   "text": "We can wait.",
-   "lang": "ru"
-  },
-  {
-   "start": 336.3,
-   "end": 337.42,
+   "start": 332.88,
+   "end": 333.88,
    "text": "We can wait.",
    "lang": "en"
   },
   {
-   "start": 337.56,
-   "end": 338.64,
-   "text": "Ask.",
-   "lang": "ru"
+   "start": 336.76,
+   "end": 337.8,
+   "text": "We can wait.",
+   "lang": "en"
   },
   {
-   "start": 341.18,
-   "end": 342.48,
+   "start": 340.68,
+   "end": 341.24,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 341.7,
+   "end": 342.88,
    "text": "Дети в России?",
    "lang": "ru"
   },
   {
-   "start": 342.48,
-   "end": 342.7,
-   "text": "See you.",
-   "lang": "en"
-  },
-  {
-   "start": 345.7,
-   "end": 347.9,
+   "start": 346.76,
+   "end": 348.14,
    "text": "Are the children in Russia?",
-   "lang": "ru"
-  },
-  {
-   "start": 351.52,
-   "end": 352.5,
-   "text": "Are the children",
    "lang": "en"
   },
   {
-   "start": 352.78,
-   "end": 353.86,
-   "text": "No.",
-   "lang": "ru"
-  },
-  {
-   "start": 356.0,
-   "end": 357.4,
+   "start": 352.04,
+   "end": 353.38,
    "text": "No.",
    "lang": "en"
   },
   {
-   "start": 358.46,
-   "end": 359.92,
+   "start": 357.28,
+   "end": 357.78,
+   "text": "No.",
+   "lang": "en"
+  },
+  {
+   "start": 358.52,
+   "end": 360.04,
    "text": "Моя семья в Америке.",
    "lang": "ru"
   },
   {
-   "start": 360.04,
-   "end": 361.78,
-   "text": "Слышите и повторяйте.",
-   "lang": "ru"
+   "start": 360.82,
+   "end": 362.0,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 361.78,
-   "end": 363.98,
+   "start": 362.58,
+   "end": 364.32,
    "text": "My family is in America.",
    "lang": "en"
   },
   {
-   "start": 368.74,
-   "end": 383.54,
-   "text": "America. America. In. In America. My family's in America.",
-   "lang": "en"
-  },
-  {
-   "start": 387.24,
-   "end": 390.02,
-   "text": "Say again that your family is in America.",
-   "lang": "en"
-  },
-  {
-   "start": 390.04,
-   "end": 390.68,
-   "text": "My family is in America.",
-   "lang": "ru"
-  },
-  {
-   "start": 391.28,
-   "end": 396.98,
-   "text": "My family is in America.",
-   "lang": "ru"
-  },
-  {
-   "start": 396.98,
-   "end": 397.24,
+   "start": 369.08,
+   "end": 369.86,
    "text": "America.",
    "lang": "en"
   },
   {
-   "start": 401.3,
-   "end": 403.78,
-   "text": "Now say, Они не в России.",
-   "lang": "ru"
-  },
-  {
-   "start": 403.78,
-   "end": 404.06,
-   "text": "See ya.",
+   "start": 372.48,
+   "end": 373.24,
+   "text": "America.",
    "lang": "en"
   },
   {
-   "start": 407.2,
-   "end": 408.6,
+   "start": 375.86,
+   "end": 376.28,
+   "text": "in",
+   "lang": "en"
+  },
+  {
+   "start": 378.3,
+   "end": 379.34,
+   "text": "in America.",
+   "lang": "en"
+  },
+  {
+   "start": 382.28,
+   "end": 383.98,
+   "text": "My Families in America.",
+   "lang": "en"
+  },
+  {
+   "start": 388.0,
+   "end": 391.14,
+   "text": "Say again that your family is in America.",
+   "lang": "en"
+  },
+  {
+   "start": 395.58,
+   "end": 397.36,
+   "text": "My family is in America.",
+   "lang": "en"
+  },
+  {
+   "start": 401.82,
+   "end": 402.64,
+   "text": "Now say,",
+   "lang": "en"
+  },
+  {
+   "start": 403.1,
+   "end": 404.26,
+   "text": "Они не в России.",
+   "lang": "ru"
+  },
+  {
+   "start": 407.7,
+   "end": 408.92,
    "text": "They are not in Russia.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 412.0,
-   "end": 413.52,
+   "start": 412.38,
+   "end": 413.8,
    "text": "Ask if they are here.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 414.24,
-   "end": 415.92,
+   "start": 414.2,
+   "end": 416.22,
    "text": "Спросите, здесь ли они?",
    "lang": "ru"
   },
   {
-   "start": 418.42,
-   "end": 419.54,
+   "start": 419.0,
+   "end": 419.8,
    "text": "Are they here?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 421.52,
-   "end": 424.76,
+   "start": 422.58,
+   "end": 425.04,
    "text": "Дайте короткий утвердительный ответ.",
    "lang": "ru"
   },
   {
-   "start": 427.26,
-   "end": 428.32,
+   "start": 427.68,
+   "end": 428.62,
    "text": "Yes, they are.",
    "lang": "en"
   },
   {
-   "start": 430.88,
-   "end": 432.1,
+   "start": 431.28,
+   "end": 432.48,
    "text": "Yes, they are.",
    "lang": "en"
   },
   {
-   "start": 434.82,
-   "end": 437.04,
+   "start": 435.14,
+   "end": 437.26,
    "text": "Say that your family is with you.",
    "lang": "en"
   },
   {
-   "start": 440.52,
-   "end": 442.18,
+   "start": 440.88,
+   "end": 442.44,
    "text": "My family is with me.",
    "lang": "en"
   },
   {
-   "start": 443.9,
-   "end": 448.78,
-   "text": "Now say, Наша семья с нами.",
-   "lang": "ru"
-  },
-  {
-   "start": 448.78,
-   "end": 448.94,
-   "text": "Amen.",
+   "start": 446.26,
+   "end": 447.04,
+   "text": "Now say,",
    "lang": "en"
   },
   {
-   "start": 452.4,
-   "end": 454.68,
-   "text": "Our family is with us.",
+   "start": 447.46,
+   "end": 449.08,
+   "text": "Наша семья с нами.",
    "lang": "ru"
   },
   {
-   "start": 458.36,
-   "end": 460.48,
+   "start": 453.18,
+   "end": 454.96,
+   "text": "Our family is with us.",
+   "lang": "en"
+  },
+  {
+   "start": 459.06,
+   "end": 460.76,
    "text": "Our families with us.",
    "lang": "en"
   },
   {
-   "start": 464.32,
-   "end": 465.52,
+   "start": 464.86,
+   "end": 465.96,
    "text": "Сколько человек?",
    "lang": "ru"
   },
   {
-   "start": 465.94,
-   "end": 469.16,
+   "start": 466.44,
+   "end": 469.42,
    "text": "How many people?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 469.16,
-   "end": 469.36,
+   "start": 472.56,
+   "end": 473.08,
+   "text": "People",
+   "lang": "en"
+  },
+  {
+   "start": 474.96,
+   "end": 475.5,
    "text": "People.",
    "lang": "en"
   },
   {
-   "start": 472.76,
-   "end": 472.78,
-   "text": "People.",
-   "lang": "en"
-  },
-  {
-   "start": 473.96,
-   "end": 475.12,
-   "text": "People.",
-   "lang": "en"
-  },
-  {
-   "start": 477.16,
-   "end": 478.36,
+   "start": 477.5,
+   "end": 478.8,
    "text": "Ask in English.",
    "lang": "en"
   },
   {
-   "start": 478.38,
-   "end": 480.0,
+   "start": 479.32,
+   "end": 480.42,
    "text": "Сколько человек?",
    "lang": "ru"
   },
   {
-   "start": 482.7,
-   "end": 484.26,
+   "start": 483.48,
+   "end": 484.56,
    "text": "How many people?",
    "lang": "en"
   },
   {
-   "start": 485.62,
-   "end": 488.7,
+   "start": 487.6,
+   "end": 488.84,
    "text": "В вашей семье.",
    "lang": "ru"
   },
   {
-   "start": 488.7,
-   "end": 490.3,
+   "start": 489.5,
+   "end": 490.66,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 490.66,
-   "end": 491.92,
+   "start": 491.12,
+   "end": 492.22,
    "text": "In your family.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 494.54,
-   "end": 495.48,
+   "start": 495.26,
+   "end": 495.74,
    "text": "In.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 496.84,
-   "end": 497.78,
+   "start": 497.64,
+   "end": 498.12,
    "text": "In.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 499.16,
-   "end": 500.8,
+   "start": 500.02,
+   "end": 501.16,
    "text": "In your family.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 503.44,
-   "end": 504.38,
+   "start": 504.18,
+   "end": 504.76,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 505.2,
-   "end": 506.3,
+   "start": 505.18,
+   "end": 506.46,
    "text": "В вашей семье.",
    "lang": "ru"
   },
   {
-   "start": 508.6,
-   "end": 510.22,
+   "start": 509.46,
+   "end": 510.52,
    "text": "In your family.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 512.82,
-   "end": 517.48,
+   "start": 513.5,
+   "end": 517.68,
    "text": "Сейчас она хочет спросить, сколько человек в вашей семье?",
    "lang": "ru"
   },
   {
-   "start": 519.22,
-   "end": 522.3,
-   "text": "How many people are there in your family?",
-   "lang": "ru"
-  },
-  {
-   "start": 527.76,
-   "end": 528.76,
-   "text": "Are there?",
-   "lang": "ru"
-  },
-  {
-   "start": 530.72,
-   "end": 531.62,
-   "text": "Are there?",
-   "lang": "ru"
-  },
-  {
-   "start": 533.62,
-   "end": 535.34,
-   "text": "How many people are there?",
-   "lang": "ru"
-  },
-  {
-   "start": 538.58,
-   "end": 541.02,
-   "text": "How many people are there in your family?",
-   "lang": "ru"
-  },
-  {
-   "start": 545.74,
-   "end": 546.76,
-   "text": "Ask again.",
-   "lang": "ru"
-  },
-  {
-   "start": 546.76,
-   "end": 549.34,
+   "start": 518.4,
+   "end": 522.62,
    "text": "How many people are there in your family?",
    "lang": "en"
   },
   {
-   "start": 554.08,
-   "end": 556.76,
+   "start": 528.38,
+   "end": 529.0,
+   "text": "Are there?",
+   "lang": "en"
+  },
+  {
+   "start": 531.3,
+   "end": 531.92,
+   "text": "Are there?",
+   "lang": "en"
+  },
+  {
+   "start": 534.2,
+   "end": 535.58,
+   "text": "How many people are there?",
+   "lang": "en"
+  },
+  {
+   "start": 539.16,
+   "end": 541.32,
    "text": "How many people are there in your family?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 562.04,
-   "end": 562.74,
-   "text": "Try to say",
-   "lang": "ru"
+   "start": 546.26,
+   "end": 547.14,
+   "text": "Ask again.",
+   "lang": "en"
   },
   {
-   "start": 562.74,
-   "end": 564.14,
-   "text": "Попробуйте сказать",
-   "lang": "ru"
-  },
-  {
-   "start": 564.14,
-   "end": 565.94,
-   "text": "Try to say",
-   "lang": "ru"
-  },
-  {
-   "start": 565.94,
-   "end": 567.86,
-   "text": "В моей семье",
-   "lang": "ru"
-  },
-  {
-   "start": 570.72,
-   "end": 572.22,
-   "text": "In my family",
-   "lang": "ru"
-  },
-  {
-   "start": 575.18,
-   "end": 575.94,
-   "text": "Ask",
-   "lang": "ru"
-  },
-  {
-   "start": 575.94,
-   "end": 578.62,
+   "start": 547.68,
+   "end": 549.72,
    "text": "Сколько человек в вашей семье?",
    "lang": "ru"
   },
   {
-   "start": 583.5,
-   "end": 585.66,
+   "start": 554.8,
+   "end": 557.04,
    "text": "How many people are there in your family?",
    "lang": "en"
   },
   {
-   "start": 589.2,
-   "end": 592.94,
+   "start": 562.12,
+   "end": 563.02,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 563.36,
+   "end": 564.6,
+   "text": "Попробуйте сказать",
+   "lang": "ru"
+  },
+  {
+   "start": 565.16,
+   "end": 566.26,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 566.82,
+   "end": 568.02,
+   "text": "В моей семье",
+   "lang": "ru"
+  },
+  {
+   "start": 571.36,
+   "end": 572.46,
+   "text": "In my family",
+   "lang": "en"
+  },
+  {
+   "start": 575.78,
+   "end": 576.3,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 576.74,
+   "end": 578.76,
+   "text": "Сколько человек в вашей семье?",
+   "lang": "ru"
+  },
+  {
+   "start": 583.9,
+   "end": 585.96,
+   "text": "How many people are there in your family?",
+   "lang": "en"
+  },
+  {
+   "start": 591.1,
+   "end": 593.3,
    "text": "В моей семье три человека.",
    "lang": "ru"
   },
   {
-   "start": 593.18,
-   "end": 594.6,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
-  },
-  {
-   "start": 595.48,
-   "end": 596.7,
-   "text": "В моей семье три человека.",
-   "lang": "ru"
-  },
-  {
-   "start": 597.8,
-   "end": 598.88,
-   "text": "Есть.",
-   "lang": "ru"
-  },
-  {
-   "start": 603.0,
-   "end": 603.96,
-   "text": "There are.",
-   "lang": "en"
-  },
-  {
-   "start": 605.64,
-   "end": 606.72,
-   "text": "Есть.",
-   "lang": "ru"
-  },
-  {
-   "start": 609.7,
-   "end": 611.76,
-   "text": "There are three people in my family.",
-   "lang": "ru"
-  },
-  {
-   "start": 616.3,
-   "end": 618.3,
-   "text": "Say that there are three people.",
-   "lang": "ru"
-  },
-  {
-   "start": 622.1,
-   "end": 623.76,
-   "text": "There are three people.",
-   "lang": "ru"
-  },
-  {
-   "start": 628.04,
-   "end": 630.22,
-   "text": "Say, в моей семье.",
-   "lang": "ru"
-  },
-  {
-   "start": 633.06,
-   "end": 634.4,
-   "text": "In my family.",
-   "lang": "ru"
-  },
-  {
-   "start": 637.4,
-   "end": 639.68,
-   "text": "There are three people in my family.",
-   "lang": "en"
-  },
-  {
-   "start": 644.26,
-   "end": 650.5,
-   "text": "Когда идет речь о количестве, в английском языке часто используется выражение",
-   "lang": "ru"
-  },
-  {
-   "start": 650.5,
-   "end": 655.34,
-   "text": "There are. Повторяйте вслед за диктором вопрос и ответ на него.",
-   "lang": "ru"
-  },
-  {
-   "start": 655.74,
-   "end": 658.7,
-   "text": "How many are there? There are three.",
-   "lang": "ru"
-  },
-  {
-   "start": 664.4,
-   "end": 667.94,
-   "text": "How many people are there? There are three people.",
-   "lang": "ru"
-  },
-  {
-   "start": 674.74,
-   "end": 678.32,
-   "text": "Say again that there are three people in your family.",
-   "lang": "ru"
-  },
-  {
-   "start": 683.64,
-   "end": 686.46,
-   "text": "There are three people in my family.",
-   "lang": "ru"
-  },
-  {
-   "start": 691.42,
-   "end": 693.4,
-   "text": "В моей машине.",
-   "lang": "ru"
-  },
-  {
-   "start": 695.66,
-   "end": 696.94,
-   "text": "В моем автомобиле.",
-   "lang": "ru"
-  },
-  {
-   "start": 699.44,
-   "end": 700.4,
-   "text": "Автомобиль.",
-   "lang": "ru"
-  },
-  {
-   "start": 702.04,
-   "end": 703.0,
-   "text": "Автомобиль.",
-   "lang": "ru"
-  },
-  {
-   "start": 704.62,
-   "end": 705.74,
-   "text": "Скажите снова.",
-   "lang": "ru"
-  },
-  {
-   "start": 706.1,
-   "end": 707.58,
-   "text": "В моей машине.",
-   "lang": "ru"
-  },
-  {
-   "start": 710.18,
-   "end": 712.08,
-   "text": "В моем автомобиле.",
-   "lang": "ru"
-  },
-  {
-   "start": 714.82,
-   "end": 715.94,
-   "text": "Попробуйте сказать.",
-   "lang": "ru"
-  },
-  {
-   "start": 716.76,
-   "end": 717.32,
-   "text": "машина",
-   "lang": "ru"
-  },
-  {
-   "start": 719.3,
-   "end": 719.86,
-   "text": "car",
-   "lang": "ru"
-  },
-  {
-   "start": 722.0,
-   "end": 722.96,
-   "text": "a car",
-   "lang": "ru"
-  },
-  {
-   "start": 725.56,
-   "end": 727.52,
-   "text": "Ask me if I have a car.",
-   "lang": "ru"
-  },
-  {
-   "start": 728.62,
-   "end": 730.78,
-   "text": "Спросите, есть ли у меня машина?",
-   "lang": "ru"
-  },
-  {
-   "start": 731.26,
-   "end": 731.82,
-   "text": "if",
-   "lang": "ru"
-  },
-  {
-   "start": 732.46,
-   "end": 732.56,
-   "text": "ли",
-   "lang": "ru"
-  },
-  {
-   "start": 732.56,
-   "end": 732.72,
-   "text": "Lee.",
-   "lang": "en"
-  },
-  {
-   "start": 735.88,
-   "end": 737.36,
-   "text": "Do you have a car?",
-   "lang": "ru"
-  },
-  {
-   "start": 740.7,
-   "end": 741.86,
-   "text": "How do you say",
-   "lang": "ru"
-  },
-  {
-   "start": 741.86,
-   "end": 743.98,
-   "text": "Как сказать ли?",
-   "lang": "ru"
-  },
-  {
-   "start": 745.54,
-   "end": 746.32,
-   "text": "Если.",
-   "lang": "ru"
-  },
-  {
-   "start": 746.32,
-   "end": 748.2,
-   "text": "if",
-   "lang": "en"
-  },
-  {
-   "start": 752.66,
-   "end": 755.22,
-   "text": "Попросите меня снова, если у меня есть машина.",
-   "lang": "ru"
-  },
-  {
-   "start": 758.02,
-   "end": 759.72,
-   "text": "У вас есть машина?",
-   "lang": "ru"
-  },
-  {
-   "start": 762.7,
-   "end": 765.32,
-   "text": "Дайте короткий утвердительный ответ.",
-   "lang": "ru"
-  },
-  {
-   "start": 765.32,
-   "end": 765.64,
-   "text": "Thank you.",
-   "lang": "en"
-  },
-  {
-   "start": 768.5,
-   "end": 769.7,
-   "text": "Yes, I do.",
-   "lang": "ru"
-  },
-  {
-   "start": 772.88,
-   "end": 774.24,
-   "text": "Yes, I do.",
-   "lang": "en"
-  },
-  {
-   "start": 776.98,
-   "end": 779.52,
-   "text": "Ask me if my car is here.",
-   "lang": "ru"
-  },
-  {
-   "start": 779.52,
-   "end": 782.42,
-   "text": "Ask me if my car is here.",
-   "lang": "en"
-  },
-  {
-   "start": 785.14,
-   "end": 787.02,
-   "text": "Is your car here?",
-   "lang": "ru"
-  },
-  {
-   "start": 790.14,
-   "end": 791.64,
-   "text": "Is your car here?",
-   "lang": "en"
-  },
-  {
-   "start": 794.94,
-   "end": 797.7,
-   "text": "Ask me if my family is in America.",
-   "lang": "en"
-  },
-  {
-   "start": 801.82,
-   "end": 803.16,
-   "text": "Is your family in America?",
-   "lang": "en"
-  },
-  {
-   "start": 803.18,
-   "end": 809.56,
-   "text": "Да, они здесь.",
-   "lang": "ru"
-  },
-  {
-   "start": 813.7,
-   "end": 814.9,
-   "text": "Yes, they're here.",
-   "lang": "en"
-  },
-  {
-   "start": 818.44,
-   "end": 819.32,
-   "text": "There.",
-   "lang": "ru"
-  },
-  {
-   "start": 821.72,
-   "end": 824.96,
-   "text": "How do you say Моя жена с детьми?",
-   "lang": "ru"
-  },
-  {
-   "start": 829.2,
-   "end": 831.54,
-   "text": "My wife is with the children.",
-   "lang": "ru"
-  },
-  {
-   "start": 835.94,
-   "end": 839.68,
-   "text": "Say В нашей семье пять человек.",
-   "lang": "ru"
-  },
-  {
-   "start": 844.68,
-   "end": 847.22,
-   "text": "There are five people in our family.",
-   "lang": "en"
-  },
-  {
-   "start": 852.04,
-   "end": 853.42,
-   "text": "In our family.",
-   "lang": "en"
-  },
-  {
-   "start": 855.34,
-   "end": 859.38,
-   "text": "У нас есть машина.",
-   "lang": "ru"
-  },
-  {
-   "start": 862.12,
-   "end": 863.42,
-   "text": "We have a car.",
-   "lang": "en"
-  },
-  {
-   "start": 866.44,
-   "end": 867.68,
-   "text": "We have a car.",
-   "lang": "en"
-  },
-  {
-   "start": 870.92,
-   "end": 873.92,
-   "text": "У нас большая машина.",
-   "lang": "ru"
-  },
-  {
-   "start": 877.64,
-   "end": 879.36,
-   "text": "We have a big car.",
-   "lang": "en"
-  },
-  {
-   "start": 883.42,
-   "end": 885.66,
-   "text": "Ask if it is big or little.",
-   "lang": "en"
-  },
-  {
-   "start": 892.08,
-   "end": 893.66,
-   "text": "Is it big or little?",
-   "lang": "en"
-  },
-  {
-   "start": 897.56,
-   "end": 899.14,
-   "text": "Is it big or little?",
-   "lang": "en"
-  },
-  {
-   "start": 902.46,
-   "end": 904.28,
-   "text": "Say that it isn't big.",
-   "lang": "en"
-  },
-  {
-   "start": 906.6,
-   "end": 908.64,
-   "text": "It isn't big.",
-   "lang": "ru"
-  },
-  {
-   "start": 908.64,
-   "end": 908.88,
-   "text": "Big.",
-   "lang": "en"
-  },
-  {
-   "start": 911.66,
-   "end": 914.44,
-   "text": "Say that it isn't really little.",
-   "lang": "ru"
-  },
-  {
-   "start": 917.64,
-   "end": 919.74,
-   "text": "It isn't really little.",
-   "lang": "ru"
-  },
-  {
-   "start": 922.84,
-   "end": 924.98,
-   "text": "It isn't really little.",
-   "lang": "ru"
-  },
-  {
-   "start": 927.9,
-   "end": 930.44,
-   "text": "Say – достаточно.",
-   "lang": "ru"
-  },
-  {
-   "start": 932.58,
-   "end": 933.94,
-   "text": "Enough.",
-   "lang": "ru"
-  },
-  {
-   "start": 936.94,
-   "end": 939.1,
-   "text": "Say – достаточно большая.",
-   "lang": "ru"
-  },
-  {
-   "start": 939.18,
-   "end": 945.4,
-   "text": "По-английски дословно вам придется произнести «большая достаточно».",
-   "lang": "ru"
-  },
-  {
-   "start": 947.24,
-   "end": 948.48,
-   "text": "Big enough.",
-   "lang": "ru"
-  },
-  {
-   "start": 951.68,
-   "end": 952.24,
-   "text": "Big enough.",
-   "lang": "ru"
-  },
-  {
-   "start": 954.82,
-   "end": 959.36,
-   "text": "Say. Моя машина достаточно большая?",
-   "lang": "ru"
-  },
-  {
-   "start": 963.46,
-   "end": 965.74,
-   "text": "My car is big enough.",
-   "lang": "ru"
-  },
-  {
-   "start": 970.04,
-   "end": 973.16,
-   "text": "Say. Для нашей семьи.",
-   "lang": "ru"
-  },
-  {
-   "start": 975.78,
-   "end": 977.5,
-   "text": "For our family.",
-   "lang": "ru"
-  },
-  {
-   "start": 980.26,
-   "end": 982.02,
-   "text": "For our family.",
-   "lang": "ru"
-  },
-  {
-   "start": 985.0,
-   "end": 987.2,
-   "text": "Ask me if I speak English.",
-   "lang": "ru"
-  },
-  {
-   "start": 987.2,
-   "end": 987.46,
-   "text": "English.",
-   "lang": "en"
-  },
-  {
-   "start": 990.24,
-   "end": 991.88,
-   "text": "Do you speak English?",
-   "lang": "ru"
-  },
-  {
-   "start": 991.88,
-   "end": 992.16,
-   "text": "English?",
-   "lang": "en"
-  },
-  {
-   "start": 995.06,
-   "end": 996.24,
-   "text": "Not really.",
-   "lang": "ru"
-  },
-  {
-   "start": 998.44,
-   "end": 999.6,
-   "text": "Not really.",
-   "lang": "ru"
-  },
-  {
-   "start": 1002.06,
-   "end": 1005.2,
-   "text": "Ask Ms. Jones if she speaks Russian.",
-   "lang": "ru"
-  },
-  {
-   "start": 1005.76,
-   "end": 1009.28,
-   "text": "Спросите у мисс Джонс, говорит ли она по-русски.",
-   "lang": "ru"
-  },
-  {
-   "start": 1013.38,
-   "end": 1015.6,
-   "text": "Do you speak Russian, Ms. Jones?",
-   "lang": "en"
-  },
-  {
-   "start": 1020.08,
-   "end": 1021.14,
-   "text": "Ms. Jones?",
-   "lang": "en"
-  },
-  {
-   "start": 1023.8,
-   "end": 1025.2,
-   "text": "No, I don't speak Russian.",
-   "lang": "en"
-  },
-  {
-   "start": 1025.22,
-   "end": 1028.54,
-   "text": "Я немного говорю по-английски.",
-   "lang": "ru"
-  },
-  {
-   "start": 1031.8,
-   "end": 1034.28,
-   "text": "I speak English a little.",
-   "lang": "ru"
-  },
-  {
-   "start": 1038.56,
-   "end": 1039.92,
-   "text": "Say that you can understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 1039.92,
-   "end": 1040.32,
-   "text": "Stand.",
-   "lang": "en"
-  },
-  {
-   "start": 1043.5,
-   "end": 1045.28,
-   "text": "I can understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 1045.28,
-   "end": 1045.68,
-   "text": "Stand.",
-   "lang": "en"
-  },
-  {
-   "start": 1048.76,
-   "end": 1050.5,
-   "text": "I can understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 1050.5,
-   "end": 1050.9,
-   "text": "stand.",
-   "lang": "en"
-  },
-  {
-   "start": 1054.18,
-   "end": 1056.48,
-   "text": "Say, три человека.",
-   "lang": "ru"
-  },
-  {
-   "start": 1059.16,
-   "end": 1060.68,
-   "text": "Three people.",
-   "lang": "ru"
-  },
-  {
-   "start": 1063.92,
-   "end": 1066.1,
-   "text": "Say, в нашей семье.",
-   "lang": "ru"
-  },
-  {
-   "start": 1068.48,
-   "end": 1070.22,
-   "text": "In our family.",
-   "lang": "ru"
-  },
-  {
-   "start": 1072.76,
-   "end": 1074.44,
-   "text": "In our family.",
-   "lang": "ru"
-  },
-  {
-   "start": 1077.06,
-   "end": 1081.28,
-   "text": "Now say, в нашей семье пять человек.",
-   "lang": "ru"
-  },
-  {
-   "start": 1086.52,
-   "end": 1089.2,
-   "text": "There are five people in our family.",
-   "lang": "ru"
-  },
-  {
-   "start": 1093.86,
-   "end": 1095.28,
-   "text": "There are five.",
-   "lang": "ru"
-  },
-  {
-   "start": 1098.18,
-   "end": 1100.5,
-   "text": "Say that you have three children.",
-   "lang": "ru"
-  },
-  {
-   "start": 1100.5,
-   "end": 1100.76,
-   "text": "children.",
-   "lang": "en"
-  },
-  {
-   "start": 1104.18,
-   "end": 1106.24,
-   "text": "We have three children.",
-   "lang": "ru"
-  },
-  {
-   "start": 1109.86,
-   "end": 1114.22,
-   "text": "У нас одна девочка и два мальчика.",
-   "lang": "ru"
-  },
-  {
-   "start": 1119.54,
-   "end": 1122.56,
-   "text": "Мы имеем одну девушку и двух мальчиков.",
-   "lang": "ru"
-  },
-  {
-   "start": 1127.6,
-   "end": 1129.74,
-   "text": "One girl and two boys",
-   "lang": "en"
-  },
-  {
-   "start": 1134.4,
-   "end": 1138.98,
-   "text": "Используя слово «мы», дайте утвердительный ответ на следующий вопрос.",
-   "lang": "ru"
-  },
-  {
-   "start": 1139.56,
-   "end": 1140.98,
-   "text": "Do you have a car?",
-   "lang": "ru"
-  },
-  {
-   "start": 1140.98,
-   "end": 1142.84,
-   "text": "Do you have a car?",
-   "lang": "en"
-  },
-  {
-   "start": 1146.38,
-   "end": 1147.84,
-   "text": "Yes, we have a car.",
-   "lang": "en"
-  },
-  {
-   "start": 1151.24,
-   "end": 1152.32,
-   "text": "Yes, we do.",
-   "lang": "en"
-  },
-  {
-   "start": 1154.64,
-   "end": 1157.88,
-   "text": "Мы хотели бы купить немного бензина.",
-   "lang": "ru"
-  },
-  {
-   "start": 1157.88,
-   "end": 1159.52,
+   "start": 593.78,
+   "end": 594.94,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 1160.58,
-   "end": 1161.42,
+   "start": 595.58,
+   "end": 597.88,
+   "text": "There are three people in my family.",
+   "lang": "en"
+  },
+  {
+   "start": 603.44,
+   "end": 604.24,
+   "text": "There are.",
+   "lang": "en"
+  },
+  {
+   "start": 606.62,
+   "end": 607.46,
+   "text": "There are",
+   "lang": "en"
+  },
+  {
+   "start": 609.92,
+   "end": 611.98,
+   "text": "There are three people in my family.",
+   "lang": "en"
+  },
+  {
+   "start": 616.72,
+   "end": 618.56,
+   "text": "Say that there are three people.",
+   "lang": "en"
+  },
+  {
+   "start": 622.54,
+   "end": 623.98,
+   "text": "There are three people.",
+   "lang": "en"
+  },
+  {
+   "start": 627.96,
+   "end": 628.54,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 629.2,
+   "end": 630.42,
+   "text": "В моей семье.",
+   "lang": "ru"
+  },
+  {
+   "start": 633.62,
+   "end": 634.62,
+   "text": "In my family.",
+   "lang": "en"
+  },
+  {
+   "start": 637.84,
+   "end": 639.96,
+   "text": "There are three people in my family.",
+   "lang": "en"
+  },
+  {
+   "start": 645.2,
+   "end": 650.74,
+   "text": "Когда идет речь о количестве, в английском языке часто используется выражение",
+   "lang": "ru"
+  },
+  {
+   "start": 651.2,
+   "end": 652.0,
+   "text": "There are",
+   "lang": "en"
+  },
+  {
+   "start": 652.46,
+   "end": 655.66,
+   "text": "Повторяйте вслед за диктором вопрос и ответ на него.",
+   "lang": "ru"
+  },
+  {
+   "start": 656.4,
+   "end": 659.02,
+   "text": "How many are there? There are three.",
+   "lang": "en"
+  },
+  {
+   "start": 664.78,
+   "end": 668.18,
+   "text": "How many people are there? There are three people.",
+   "lang": "en"
+  },
+  {
+   "start": 675.36,
+   "end": 678.62,
+   "text": "Say again that there are three people in your family.",
+   "lang": "en"
+  },
+  {
+   "start": 684.26,
+   "end": 686.72,
+   "text": "There are three people in my family.",
+   "lang": "en"
+  },
+  {
+   "start": 692.34,
+   "end": 693.6,
+   "text": "В моей машине.",
+   "lang": "ru"
+  },
+  {
+   "start": 694.22,
+   "end": 695.4,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 696.02,
+   "end": 697.04,
+   "text": "in my car",
+   "lang": "en"
+  },
+  {
+   "start": 700.0,
+   "end": 700.52,
+   "text": "car",
+   "lang": "en"
+  },
+  {
+   "start": 702.64,
+   "end": 703.12,
+   "text": "Car",
+   "lang": "en"
+  },
+  {
+   "start": 705.28,
+   "end": 706.14,
+   "text": "Say again.",
+   "lang": "en"
+  },
+  {
+   "start": 706.62,
+   "end": 707.88,
+   "text": "В моей машине.",
+   "lang": "ru"
+  },
+  {
+   "start": 711.22,
+   "end": 712.22,
+   "text": "in my car",
+   "lang": "en"
+  },
+  {
+   "start": 715.56,
+   "end": 716.44,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 716.76,
+   "end": 717.48,
+   "text": "машина",
+   "lang": "ru"
+  },
+  {
+   "start": 719.74,
+   "end": 720.28,
+   "text": "Car",
+   "lang": "en"
+  },
+  {
+   "start": 722.56,
+   "end": 723.36,
+   "text": "a car",
+   "lang": "en"
+  },
+  {
+   "start": 725.98,
+   "end": 727.72,
+   "text": "Ask me if I have a car.",
+   "lang": "en"
+  },
+  {
+   "start": 728.26,
+   "end": 730.98,
+   "text": "Спросите, есть ли у меня машина?",
+   "lang": "ru"
+  },
+  {
+   "start": 731.6,
+   "end": 732.1,
+   "text": "if",
+   "lang": "en"
+  },
+  {
+   "start": 732.5,
+   "end": 732.84,
+   "text": "Lee.",
+   "lang": "en"
+  },
+  {
+   "start": 736.46,
+   "end": 737.62,
+   "text": "Do you have a car?",
+   "lang": "en"
+  },
+  {
+   "start": 741.24,
+   "end": 742.18,
+   "text": "How do you say",
+   "lang": "en"
+  },
+  {
+   "start": 742.66,
+   "end": 744.3,
+   "text": "Как сказать ли?",
+   "lang": "ru"
+  },
+  {
+   "start": 744.88,
+   "end": 745.66,
+   "text": "in English.",
+   "lang": "en"
+  },
+  {
+   "start": 747.84,
+   "end": 748.32,
+   "text": "if",
+   "lang": "en"
+  },
+  {
+   "start": 750.5,
+   "end": 751.0,
+   "text": "If.",
+   "lang": "en"
+  },
+  {
+   "start": 753.18,
+   "end": 755.5,
+   "text": "Ask me again if I have a car.",
+   "lang": "en"
+  },
+  {
+   "start": 758.8,
+   "end": 759.92,
+   "text": "Do you have a car?",
+   "lang": "en"
+  },
+  {
+   "start": 763.2,
+   "end": 765.64,
+   "text": "Дайте короткий утвердительный ответ.",
+   "lang": "ru"
+  },
+  {
+   "start": 768.98,
+   "end": 770.02,
+   "text": "Yes, I do.",
+   "lang": "en"
+  },
+  {
+   "start": 773.36,
+   "end": 774.54,
+   "text": "Yes, I do.",
+   "lang": "en"
+  },
+  {
+   "start": 777.88,
+   "end": 779.84,
+   "text": "Ask me if my car is here.",
+   "lang": "en"
+  },
+  {
+   "start": 780.42,
+   "end": 782.74,
+   "text": "Ask me if my car is here.",
+   "lang": "en"
+  },
+  {
+   "start": 786.18,
+   "end": 787.36,
+   "text": "Is your car here?",
+   "lang": "en"
+  },
+  {
+   "start": 790.78,
+   "end": 792.0,
+   "text": "Is your car here?",
+   "lang": "en"
+  },
+  {
+   "start": 795.42,
+   "end": 798.08,
+   "text": "Ask me if my family is in America.",
+   "lang": "en"
+  },
+  {
+   "start": 802.42,
+   "end": 804.1,
+   "text": "Is your family in America?",
+   "lang": "en"
+  },
+  {
+   "start": 808.46,
+   "end": 809.92,
+   "text": "Да, они здесь.",
+   "lang": "ru"
+  },
+  {
+   "start": 813.84,
+   "end": 815.24,
+   "text": "Yes, they're here.",
+   "lang": "en"
+  },
+  {
+   "start": 819.16,
+   "end": 819.7,
+   "text": "There.",
+   "lang": "en"
+  },
+  {
+   "start": 821.78,
+   "end": 822.74,
+   "text": "How do you say?",
+   "lang": "en"
+  },
+  {
+   "start": 823.18,
+   "end": 825.22,
+   "text": "Моя жена с детьми.",
+   "lang": "ru"
+  },
+  {
+   "start": 830.0,
+   "end": 831.84,
+   "text": "My wife is with the children.",
+   "lang": "en"
+  },
+  {
+   "start": 836.62,
+   "end": 837.22,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 837.66,
+   "end": 840.08,
+   "text": "В нашей семье пять человек.",
+   "lang": "ru"
+  },
+  {
+   "start": 845.28,
+   "end": 847.44,
+   "text": "There are five people in our family.",
+   "lang": "en"
+  },
+  {
+   "start": 852.64,
+   "end": 853.76,
+   "text": "In our family.",
+   "lang": "en"
+  },
+  {
+   "start": 856.94,
+   "end": 857.52,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 857.92,
+   "end": 859.5,
+   "text": "У нас есть машина.",
+   "lang": "ru"
+  },
+  {
+   "start": 862.64,
+   "end": 863.74,
+   "text": "We have a car.",
+   "lang": "en"
+  },
+  {
+   "start": 866.86,
+   "end": 868.04,
+   "text": "We have a car.",
+   "lang": "en"
+  },
+  {
+   "start": 871.16,
+   "end": 872.06,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 872.6,
+   "end": 874.08,
+   "text": "У нас большая машина.",
+   "lang": "ru"
+  },
+  {
+   "start": 878.24,
+   "end": 879.72,
+   "text": "We have a big car.",
+   "lang": "en"
+  },
+  {
+   "start": 883.88,
+   "end": 885.88,
+   "text": "Ask if it is big or little.",
+   "lang": "en"
+  },
+  {
+   "start": 886.46,
+   "end": 888.46,
+   "text": "Ask if it is big or little.",
+   "lang": "en"
+  },
+  {
+   "start": 892.6,
+   "end": 893.96,
+   "text": "Is it big or little?",
+   "lang": "en"
+  },
+  {
+   "start": 898.1,
+   "end": 899.42,
+   "text": "Is it big or little?",
+   "lang": "en"
+  },
+  {
+   "start": 902.8,
+   "end": 904.58,
+   "text": "Say that it isn't big.",
+   "lang": "en"
+  },
+  {
+   "start": 907.9,
+   "end": 909.08,
+   "text": "It isn't big.",
+   "lang": "en"
+  },
+  {
+   "start": 912.4,
+   "end": 914.64,
+   "text": "Say that it isn't really little.",
+   "lang": "en"
+  },
+  {
+   "start": 918.52,
+   "end": 919.96,
+   "text": "It isn't really little.",
+   "lang": "en"
+  },
+  {
+   "start": 923.8,
+   "end": 925.24,
+   "text": "It isn't really little.",
+   "lang": "en"
+  },
+  {
+   "start": 929.1,
+   "end": 929.7,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 930.06,
+   "end": 931.1,
+   "text": "Достаточно.",
+   "lang": "ru"
+  },
+  {
+   "start": 933.62,
+   "end": 934.34,
+   "text": "Enough.",
+   "lang": "en"
+  },
+  {
+   "start": 936.88,
+   "end": 937.5,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 937.76,
+   "end": 939.38,
+   "text": "достаточно большая.",
+   "lang": "ru"
+  },
+  {
+   "start": 939.86,
+   "end": 945.18,
+   "text": "По-английски дословно вам придется произнести «большая достаточно».",
+   "lang": "ru"
+  },
+  {
+   "start": 948.0,
+   "end": 948.82,
+   "text": "Big enough.",
+   "lang": "en"
+  },
+  {
+   "start": 951.64,
+   "end": 952.66,
+   "text": "Big enough.",
+   "lang": "en"
+  },
+  {
+   "start": 955.48,
+   "end": 956.12,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 956.84,
+   "end": 959.6,
+   "text": "Моя машина достаточно большая.",
+   "lang": "ru"
+  },
+  {
+   "start": 964.26,
+   "end": 966.08,
+   "text": "My car is big enough.",
+   "lang": "en"
+  },
+  {
+   "start": 970.74,
+   "end": 971.34,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 971.94,
+   "end": 973.28,
+   "text": "Для нашей семьи.",
+   "lang": "ru"
+  },
+  {
+   "start": 976.56,
+   "end": 977.74,
+   "text": "For our family.",
+   "lang": "en"
+  },
+  {
+   "start": 981.02,
+   "end": 982.34,
+   "text": "For our family.",
+   "lang": "en"
+  },
+  {
+   "start": 985.6,
+   "end": 987.58,
+   "text": "Ask me if I speak English.",
+   "lang": "en"
+  },
+  {
+   "start": 991.0,
+   "end": 992.26,
+   "text": "Do you speak English?",
+   "lang": "en"
+  },
+  {
+   "start": 995.68,
+   "end": 996.48,
+   "text": "Not really.",
+   "lang": "en"
+  },
+  {
+   "start": 999.12,
+   "end": 999.9,
+   "text": "Not really.",
+   "lang": "en"
+  },
+  {
+   "start": 1002.66,
+   "end": 1005.44,
+   "text": "Ask Ms. Jones if she speaks Russian.",
+   "lang": "en"
+  },
+  {
+   "start": 1005.98,
+   "end": 1009.44,
+   "text": "Спросите у мисс Джонс, говорит ли она по-русски.",
+   "lang": "ru"
+  },
+  {
+   "start": 1014.02,
+   "end": 1016.02,
+   "text": "Do you speak Russian, Ms. Jones?",
+   "lang": "en"
+  },
+  {
+   "start": 1020.58,
+   "end": 1021.62,
+   "text": "Ms. Jones?",
+   "lang": "en"
+  },
+  {
+   "start": 1024.3,
+   "end": 1026.04,
+   "text": "No, I don't speak Russian.",
+   "lang": "en"
+  },
+  {
+   "start": 1026.74,
+   "end": 1028.68,
+   "text": "Я немного говорю по-английски.",
+   "lang": "ru"
+  },
+  {
+   "start": 1032.8,
+   "end": 1034.48,
+   "text": "I speak English a little.",
+   "lang": "en"
+  },
+  {
+   "start": 1038.6,
+   "end": 1040.42,
+   "text": "Say that you can understand.",
+   "lang": "en"
+  },
+  {
+   "start": 1044.34,
+   "end": 1045.78,
+   "text": "I can understand.",
+   "lang": "en"
+  },
+  {
+   "start": 1049.7,
+   "end": 1051.04,
+   "text": "I can understand.",
+   "lang": "en"
+  },
+  {
+   "start": 1054.98,
+   "end": 1055.56,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1055.9,
+   "end": 1056.92,
+   "text": "Три человека.",
+   "lang": "ru"
+  },
+  {
+   "start": 1059.92,
+   "end": 1060.92,
+   "text": "Three people.",
+   "lang": "en"
+  },
+  {
+   "start": 1063.92,
+   "end": 1064.52,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1064.92,
+   "end": 1066.24,
+   "text": "В нашей семье.",
+   "lang": "ru"
+  },
+  {
+   "start": 1069.44,
+   "end": 1070.44,
+   "text": "In our family.",
+   "lang": "en"
+  },
+  {
+   "start": 1073.64,
+   "end": 1074.74,
+   "text": "In our family.",
+   "lang": "en"
+  },
+  {
+   "start": 1077.94,
+   "end": 1078.78,
+   "text": "Now say,",
+   "lang": "en"
+  },
+  {
+   "start": 1079.28,
+   "end": 1081.74,
+   "text": "В нашей семье пять человек.",
+   "lang": "ru"
+  },
+  {
+   "start": 1087.26,
+   "end": 1089.4,
+   "text": "There are five people in our family.",
+   "lang": "en"
+  },
+  {
+   "start": 1094.56,
+   "end": 1095.74,
+   "text": "There are five.",
+   "lang": "en"
+  },
+  {
+   "start": 1098.78,
+   "end": 1100.88,
+   "text": "Say that you have three children.",
+   "lang": "en"
+  },
+  {
+   "start": 1104.96,
+   "end": 1106.58,
+   "text": "We have three children.",
+   "lang": "en"
+  },
+  {
+   "start": 1110.64,
+   "end": 1111.26,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1111.72,
+   "end": 1114.52,
+   "text": "У нас одна девочка и два мальчика.",
+   "lang": "ru"
+  },
+  {
+   "start": 1120.12,
+   "end": 1122.62,
+   "text": "We have one girl and two boys.",
+   "lang": "en"
+  },
+  {
+   "start": 1128.22,
+   "end": 1130.16,
+   "text": "One girl and two boys",
+   "lang": "en"
+  },
+  {
+   "start": 1134.44,
+   "end": 1139.4,
+   "text": "Используя слово «мы», дайте утвердительный ответ на следующий вопрос.",
+   "lang": "ru"
+  },
+  {
+   "start": 1140.1,
+   "end": 1141.24,
+   "text": "Do you have a car?",
+   "lang": "en"
+  },
+  {
+   "start": 1141.98,
+   "end": 1143.16,
+   "text": "Do you have a car?",
+   "lang": "en"
+  },
+  {
+   "start": 1146.7,
+   "end": 1148.14,
+   "text": "Yes, we have a car.",
+   "lang": "en"
+  },
+  {
+   "start": 1151.66,
+   "end": 1152.64,
+   "text": "Yes, we do.",
+   "lang": "en"
+  },
+  {
+   "start": 1155.62,
+   "end": 1158.02,
+   "text": "Мы хотели бы купить немного бензина.",
+   "lang": "ru"
+  },
+  {
+   "start": 1158.7,
+   "end": 1159.88,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 1160.56,
+   "end": 1161.88,
    "text": "We'd like some gas.",
    "lang": "en"
   },
   {
-   "start": 1165.1,
-   "end": 1165.78,
+   "start": 1165.46,
+   "end": 1166.08,
    "text": "Gas.",
    "lang": "en"
   },
   {
-   "start": 1167.74,
-   "end": 1168.42,
+   "start": 1168.32,
+   "end": 1168.96,
    "text": "Gas.",
    "lang": "en"
   },
   {
-   "start": 1170.66,
-   "end": 1171.66,
+   "start": 1171.24,
+   "end": 1172.22,
    "text": "Some gas.",
    "lang": "en"
   },
   {
-   "start": 1174.56,
-   "end": 1175.96,
+   "start": 1175.1,
+   "end": 1176.46,
    "text": "We'd like some gas.",
    "lang": "en"
   },
   {
-   "start": 1178.8,
-   "end": 1183.94,
+   "start": 1180.0,
+   "end": 1184.08,
    "text": "В подобного рода фразах слово купить можно не произносить.",
    "lang": "ru"
   },
   {
-   "start": 1184.28,
-   "end": 1187.96,
-   "text": "Say again. Мы хотели бы немного бензина.",
+   "start": 1184.68,
+   "end": 1185.58,
+   "text": "Say again.",
+   "lang": "en"
+  },
+  {
+   "start": 1186.18,
+   "end": 1188.16,
+   "text": "Мы хотели бы немного бензина.",
    "lang": "ru"
   },
   {
-   "start": 1190.94,
-   "end": 1192.58,
+   "start": 1191.7,
+   "end": 1193.04,
    "text": "We'd like some gas.",
+   "lang": "en"
+  },
+  {
+   "start": 1196.6,
+   "end": 1197.2,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1197.56,
+   "end": 1199.24,
+   "text": "Дайте мне немного бензина.",
    "lang": "ru"
   },
   {
-   "start": 1195.88,
-   "end": 1199.0,
-   "text": "Say. Дайте мне немного бензина.",
-   "lang": "ru"
-  },
-  {
-   "start": 1202.26,
-   "end": 1203.66,
+   "start": 1202.82,
+   "end": 1204.16,
    "text": "Give me some gas.",
    "lang": "en"
   },
   {
-   "start": 1206.42,
-   "end": 1211.28,
+   "start": 1207.72,
+   "end": 1211.54,
    "text": "В Америке стандартной мерой жидкости служит галлон.",
    "lang": "ru"
   },
   {
    "start": 1212.06,
-   "end": 1215.36,
+   "end": 1215.54,
    "text": "Один галлон – это примерно 3,75 литра.",
    "lang": "ru"
   },
   {
    "start": 1215.96,
-   "end": 1218.6,
+   "end": 1218.8,
    "text": "Вот как можно попросить 5 галлонов бензина.",
    "lang": "ru"
   },
   {
-   "start": 1218.6,
-   "end": 1220.3,
+   "start": 1219.48,
+   "end": 1220.7,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1220.68,
-   "end": 1222.76,
+   "start": 1221.08,
+   "end": 1223.1,
    "text": "Five gallons of gas, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1227.58,
-   "end": 1228.42,
+   "start": 1227.82,
+   "end": 1228.6,
    "text": "Gallons.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1230.52,
-   "end": 1231.36,
+   "start": 1230.88,
+   "end": 1231.64,
    "text": "Gallons.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1233.32,
-   "end": 1234.8,
+   "start": 1233.98,
+   "end": 1235.18,
    "text": "Five gallons.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1237.64,
-   "end": 1239.48,
+   "start": 1238.32,
+   "end": 1239.98,
    "text": "Five gallons of gas.",
+   "lang": "en"
+  },
+  {
+   "start": 1243.96,
+   "end": 1244.58,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1244.88,
+   "end": 1246.08,
+   "text": "10 галлонов.",
    "lang": "ru"
   },
   {
-   "start": 1243.68,
-   "end": 1245.76,
-   "text": "Say, десять галлонов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1245.76,
-   "end": 1249.12,
+   "start": 1248.58,
+   "end": 1249.54,
    "text": "of 10 gallons.",
    "lang": "en"
   },
   {
-   "start": 1251.08,
-   "end": 1252.12,
-   "text": "Try",
+   "start": 1252.04,
+   "end": 1253.12,
+   "text": "Try to ask.",
    "lang": "en"
   },
   {
-   "start": 1252.34,
-   "end": 1254.5,
+   "start": 1253.48,
+   "end": 1254.66,
    "text": "Попробуйте спросить.",
    "lang": "ru"
   },
   {
-   "start": 1256.62,
-   "end": 1257.36,
+   "start": 1255.0,
+   "end": 1256.14,
+   "text": "Try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1256.68,
+   "end": 1257.66,
    "text": "Сколько галлонов?",
    "lang": "ru"
   },
   {
-   "start": 1260.14,
-   "end": 1261.7,
+   "start": 1260.9,
+   "end": 1262.16,
    "text": "How many gallons?",
    "lang": "en"
   },
   {
-   "start": 1264.68,
-   "end": 1266.22,
+   "start": 1265.4,
+   "end": 1266.74,
    "text": "How many gallons?",
    "lang": "en"
   },
   {
-   "start": 1269.2,
-   "end": 1272.22,
+   "start": 1269.96,
+   "end": 1272.34,
    "text": "Помните, как сказать «мы хотим»?",
    "lang": "ru"
   },
   {
-   "start": 1273.8,
-   "end": 1275.28,
-   "text": "We want.",
-   "lang": "ru"
-  },
-  {
-   "start": 1277.78,
-   "end": 1278.26,
+   "start": 1274.78,
+   "end": 1275.64,
    "text": "We want.",
    "lang": "en"
   },
   {
-   "start": 1278.26,
-   "end": 1278.48,
-   "text": "We want.",
+   "start": 1278.08,
+   "end": 1278.98,
+   "text": "We want",
    "lang": "en"
   },
   {
-   "start": 1279.8,
-   "end": 1283.74,
+   "start": 1281.42,
+   "end": 1283.98,
    "text": "А сейчас скажите, мы хотели бы.",
    "lang": "ru"
   },
   {
-   "start": 1283.74,
-   "end": 1287.04,
+   "start": 1286.32,
+   "end": 1287.1,
    "text": "We'd like...",
    "lang": "en"
   },
   {
-   "start": 1288.74,
-   "end": 1290.3,
+   "start": 1289.44,
+   "end": 1290.36,
    "text": "We'd like...",
    "lang": "en"
   },
   {
-   "start": 1292.46,
-   "end": 1295.52,
+   "start": 1292.72,
+   "end": 1293.32,
+   "text": "Say",
+   "lang": "en"
+  },
+  {
+   "start": 1293.72,
+   "end": 1295.88,
    "text": "Мы хотели бы 15 галлонов.",
    "lang": "ru"
   },
   {
-   "start": 1300.2,
-   "end": 1302.46,
+   "start": 1300.92,
+   "end": 1303.06,
    "text": "We'd like 15 gallons.",
    "lang": "en"
   },
   {
-   "start": 1307.4,
-   "end": 1312.14,
-   "text": "в машине, имея в виду конкретную машину.",
+   "start": 1308.1,
+   "end": 1308.68,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1309.1,
+   "end": 1312.24,
+   "text": "В машине, имея в виду конкретную машину.",
    "lang": "ru"
   },
   {
-   "start": 1314.64,
-   "end": 1315.5,
+   "start": 1315.0,
+   "end": 1315.86,
    "text": "In the car.",
    "lang": "en"
   },
   {
-   "start": 1317.0,
-   "end": 1324.34,
-   "text": "в нашей машине.",
+   "start": 1318.64,
+   "end": 1319.56,
+   "text": "in the car",
+   "lang": "en"
+  },
+  {
+   "start": 1322.26,
+   "end": 1322.88,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1323.4,
+   "end": 1324.48,
+   "text": "В нашей машине.",
    "lang": "ru"
   },
   {
-   "start": 1326.98,
-   "end": 1328.56,
+   "start": 1327.74,
+   "end": 1328.9,
    "text": "In our car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1332.2,
-   "end": 1332.34,
-   "text": "Say.",
-   "lang": "ru"
+   "start": 1332.14,
+   "end": 1332.74,
+   "text": "Say,",
+   "lang": "en"
   },
   {
-   "start": 1333.26,
-   "end": 1334.7,
+   "start": 1333.2,
+   "end": 1334.92,
    "text": "20 галлонов бензина.",
    "lang": "ru"
   },
   {
-   "start": 1334.7,
-   "end": 1334.78,
-   "text": "Amen.",
+   "start": 1338.7,
+   "end": 1340.18,
+   "text": "20 gallons of gas.",
    "lang": "en"
   },
   {
-   "start": 1338.04,
-   "end": 1339.74,
-   "text": "20 gallons of gas.",
-   "lang": "ru"
-  },
-  {
-   "start": 1343.4,
-   "end": 1344.2,
+   "start": 1343.98,
+   "end": 1344.56,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1344.72,
-   "end": 1345.52,
+   "start": 1345.04,
+   "end": 1345.76,
    "text": "Подождите.",
    "lang": "ru"
   },
   {
-   "start": 1346.96,
-   "end": 1347.76,
+   "start": 1347.58,
+   "end": 1348.02,
    "text": "Wait.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1349.78,
-   "end": 1349.96,
+   "start": 1349.84,
+   "end": 1350.32,
    "text": "Wait.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1351.4,
-   "end": 1352.72,
+   "start": 1352.14,
+   "end": 1353.08,
    "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 1353.42,
+   "end": 1354.72,
+   "text": "Это много бензина?",
    "lang": "ru"
   },
   {
-   "start": 1357.98,
-   "end": 1359.18,
+   "start": 1358.22,
+   "end": 1359.62,
    "text": "That's a lot of gas.",
    "lang": "en"
   },
   {
-   "start": 1362.2,
-   "end": 1365.12,
-   "text": "Это слишком много.",
+   "start": 1363.14,
+   "end": 1363.72,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1364.14,
+   "end": 1365.48,
+   "text": "Это слишком много?",
    "lang": "ru"
   },
   {
-   "start": 1368.0,
-   "end": 1368.96,
+   "start": 1368.34,
+   "end": 1369.3,
    "text": "That's too much.",
    "lang": "en"
   },
   {
-   "start": 1370.96,
-   "end": 1372.72,
+   "start": 1372.14,
+   "end": 1373.34,
    "text": "Этого достаточно.",
    "lang": "ru"
   },
   {
-   "start": 1375.62,
-   "end": 1376.46,
+   "start": 1376.04,
+   "end": 1376.9,
    "text": "That's enough.",
    "lang": "en"
   },
   {
-   "start": 1379.46,
-   "end": 1381.38,
-   "text": "Этого достаточно.",
+   "start": 1379.6,
+   "end": 1380.16,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1380.68,
+   "end": 1381.92,
+   "text": "Этого достаточно?",
    "lang": "ru"
   },
   {
-   "start": 1384.34,
-   "end": 1385.54,
-   "text": "Is that enough?",
-   "lang": "ru"
-  },
-  {
-   "start": 1388.5,
-   "end": 1389.38,
+   "start": 1384.84,
+   "end": 1385.9,
    "text": "Is that enough?",
    "lang": "en"
   },
   {
-   "start": 1389.46,
-   "end": 1396.56,
-   "text": "Say, 25 галлонов? Это слишком много.",
-   "lang": "ru"
-  },
-  {
-   "start": 1402.04,
-   "end": 1405.32,
-   "text": "25 галлонов? That's too much.",
-   "lang": "ru"
-  },
-  {
-   "start": 1405.32,
-   "end": 1410.4,
-   "text": "Thank you very much.",
+   "start": 1388.84,
+   "end": 1389.82,
+   "text": "Is that enough?",
    "lang": "en"
   },
   {
-   "start": 1410.66,
-   "end": 1411.62,
-   "text": "Миллиард.",
+   "start": 1392.76,
+   "end": 1393.36,
+   "text": "Say",
+   "lang": "en"
+  },
+  {
+   "start": 1393.88,
+   "end": 1396.9,
+   "text": "25 галлонов? Это слишком много.",
    "lang": "ru"
   },
   {
-   "start": 1411.62,
-   "end": 1414.9,
+   "start": 1402.92,
+   "end": 1405.62,
+   "text": "25 gallons? That's too much.",
+   "lang": "en"
+  },
+  {
+   "start": 1411.64,
+   "end": 1415.12,
    "text": "Основной мерой длины в Америке является миля.",
    "lang": "ru"
   },
   {
-   "start": 1415.68,
-   "end": 1418.64,
+   "start": 1415.7,
+   "end": 1418.88,
    "text": "Миля – это примерно 1600 метров.",
    "lang": "ru"
   },
   {
-   "start": 1419.48,
-   "end": 1422.02,
+   "start": 1419.4,
+   "end": 1422.16,
    "text": "Вот как сказать «миля» по-английски.",
    "lang": "ru"
   },
   {
-   "start": 1422.44,
-   "end": 1423.62,
-   "text": "Слушайте и повторите.",
+   "start": 1422.82,
+   "end": 1424.0,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 1425.0,
+   "end": 1425.58,
+   "text": "Mile",
+   "lang": "en"
+  },
+  {
+   "start": 1427.72,
+   "end": 1428.34,
+   "text": "Mile",
+   "lang": "en"
+  },
+  {
+   "start": 1430.48,
+   "end": 1431.0,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1431.46,
+   "end": 1432.28,
+   "text": "Сколько миль?",
    "lang": "ru"
   },
   {
-   "start": 1424.48,
-   "end": 1425.44,
-   "text": "Миллиард.",
-   "lang": "ru"
-  },
-  {
-   "start": 1427.2,
-   "end": 1428.16,
-   "text": "Миллиард.",
-   "lang": "ru"
-  },
-  {
-   "start": 1430.0,
-   "end": 1432.14,
-   "text": "Спросите, сколько миль?",
-   "lang": "ru"
-  },
-  {
-   "start": 1435.32,
-   "end": 1436.3,
+   "start": 1435.56,
+   "end": 1436.72,
    "text": "How many miles?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1439.94,
-   "end": 1440.18,
+   "start": 1440.0,
+   "end": 1440.76,
    "text": "Miles.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1442.18,
-   "end": 1443.88,
+   "start": 1443.08,
+   "end": 1444.3,
    "text": "How many miles?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1447.18,
-   "end": 1447.56,
+   "start": 1447.28,
+   "end": 1447.94,
    "text": "Answer.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1448.02,
-   "end": 1448.94,
+   "start": 1448.42,
+   "end": 1449.26,
    "text": "Отвечайте.",
    "lang": "ru"
   },
   {
-   "start": 1449.22,
-   "end": 1450.02,
+   "start": 1449.76,
+   "end": 1450.42,
    "text": "Answer.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1450.52,
-   "end": 1451.82,
+   "start": 1450.92,
+   "end": 1452.02,
    "text": "Пятьдесят миль.",
    "lang": "ru"
   },
   {
-   "start": 1454.52,
-   "end": 1455.76,
+   "start": 1455.1,
+   "end": 1456.26,
    "text": "Fifty miles.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1458.6,
-   "end": 1459.52,
+   "start": 1459.34,
+   "end": 1459.88,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1460.44,
-   "end": 1463.0,
+   "start": 1460.5,
+   "end": 1463.14,
    "text": "Тогда я собираюсь купить немного бензина.",
    "lang": "ru"
   },
   {
-   "start": 1467.48,
-   "end": 1469.64,
+   "start": 1467.92,
+   "end": 1470.1,
    "text": "Then I'm going to buy some gas.",
    "lang": "en"
   },
   {
-   "start": 1474.26,
-   "end": 1477.38,
+   "start": 1474.88,
+   "end": 1477.62,
    "text": "Пожалуйста, дайте мне 16 галлонов.",
    "lang": "ru"
   },
   {
-   "start": 1481.42,
-   "end": 1484.38,
+   "start": 1482.68,
+   "end": 1484.8,
    "text": "Please give me 16 gallons.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1489.28,
-   "end": 1490.88,
+   "start": 1489.84,
+   "end": 1492.02,
    "text": "Please give me 16.",
    "lang": "en"
   },
   {
-   "start": 1491.28,
-   "end": 1498.88,
-   "text": "Ask. Где туалет?",
+   "start": 1497.08,
+   "end": 1497.62,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1498.06,
+   "end": 1499.02,
+   "text": "Где туалет?",
    "lang": "ru"
   },
   {
-   "start": 1500.68,
-   "end": 1502.66,
+   "start": 1501.88,
+   "end": 1503.0,
    "text": "Where is the bathroom?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1505.3,
-   "end": 1507.82,
+   "start": 1505.88,
+   "end": 1508.1,
    "text": "Say that the bathroom is over there.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1511.6,
-   "end": 1513.46,
+   "start": 1512.24,
+   "end": 1513.78,
    "text": "The bathroom is over there.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1517.3,
-   "end": 1518.38,
+   "start": 1517.9,
+   "end": 1518.64,
    "text": "Can you wait?",
+   "lang": "en"
+  },
+  {
+   "start": 1521.32,
+   "end": 1521.86,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1522.26,
+   "end": 1524.34,
+   "text": "— Да, мы можем подождать.",
    "lang": "ru"
   },
   {
-   "start": 1520.9,
-   "end": 1524.24,
-   "text": "Say, да, мы можем подождать.",
-   "lang": "ru"
-  },
-  {
-   "start": 1527.54,
-   "end": 1529.02,
+   "start": 1528.04,
+   "end": 1529.28,
    "text": "Yes, we can wait.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1532.56,
-   "end": 1533.6,
+   "start": 1532.98,
+   "end": 1533.96,
    "text": "Yes, we can.",
    "lang": "en"
   },
   {
-   "start": 1536.0,
-   "end": 1537.9,
+   "start": 1536.98,
+   "end": 1538.22,
    "text": "Сейчас он говорит.",
    "lang": "ru"
   },
   {
    "start": 1538.7,
-   "end": 1540.34,
+   "end": 1540.7,
    "text": "Я собираюсь на Long Island.",
    "lang": "ru"
   },
   {
-   "start": 1540.78,
-   "end": 1542.14,
+   "start": 1541.36,
+   "end": 1542.42,
    "text": "Long Island.",
-   "lang": "ru"
-  },
-  {
-   "start": 1542.52,
-   "end": 1543.82,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
-  },
-  {
-   "start": 1543.82,
-   "end": 1545.64,
-   "text": "8. Long Island",
    "lang": "en"
   },
   {
-   "start": 1547.66,
-   "end": 1549.06,
-   "text": "Lund",
-   "lang": "en"
-  },
-  {
-   "start": 1549.06,
-   "end": 1551.54,
-   "text": "Island",
-   "lang": "en"
-  },
-  {
-   "start": 1551.54,
-   "end": 1554.32,
-   "text": "Island",
-   "lang": "en"
-  },
-  {
-   "start": 1555.84,
-   "end": 1557.24,
-   "text": "Long",
-   "lang": "en"
-  },
-  {
-   "start": 1558.78,
-   "end": 1560.74,
-   "text": "Long Island",
-   "lang": "en"
-  },
-  {
-   "start": 1563.28,
-   "end": 1564.84,
-   "text": "Лонг-Айленд.",
-   "lang": "ru"
-  },
-  {
-   "start": 1567.14,
-   "end": 1572.06,
-   "text": "Лонг-Айленд – это часть Нью-Йорка, знаменитая своими пляжами.",
-   "lang": "ru"
-  },
-  {
-   "start": 1572.42,
-   "end": 1574.74,
-   "text": "Я собираюсь на Лонг-Айленд.",
-   "lang": "ru"
-  },
-  {
-   "start": 1574.74,
-   "end": 1576.28,
+   "start": 1542.96,
+   "end": 1544.14,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 1576.68,
-   "end": 1578.38,
-   "text": "I'm going to Long Island.",
+   "start": 1544.84,
+   "end": 1545.86,
+   "text": "8. Long Island",
    "lang": "en"
   },
   {
-   "start": 1581.52,
-   "end": 1582.94,
-   "text": "To Long Island.",
+   "start": 1548.74,
+   "end": 1549.28,
+   "text": "Lund",
    "lang": "en"
   },
   {
-   "start": 1588.04,
-   "end": 1594.3,
-   "text": "Говоря, что вы собираетесь в определенное место, нужно использовать перед его названием слово",
+   "start": 1551.36,
+   "end": 1551.96,
+   "text": "Island",
+   "lang": "en"
+  },
+  {
+   "start": 1554.32,
+   "end": 1554.88,
+   "text": "island",
+   "lang": "en"
+  },
+  {
+   "start": 1557.1,
+   "end": 1557.76,
+   "text": "Long.",
+   "lang": "en"
+  },
+  {
+   "start": 1560.04,
+   "end": 1561.0,
+   "text": "Long Island",
+   "lang": "en"
+  },
+  {
+   "start": 1563.92,
+   "end": 1564.86,
+   "text": "Long Island",
+   "lang": "en"
+  },
+  {
+   "start": 1567.8,
+   "end": 1572.28,
+   "text": "Лонг-Айленд – это часть Нью-Йорка, знаменитая своими пляжами.",
    "lang": "ru"
   },
   {
-   "start": 1594.3,
-   "end": 1599.12,
+   "start": 1572.92,
+   "end": 1574.86,
    "text": "Я собираюсь на Лонг-Айленд.",
    "lang": "ru"
   },
   {
-   "start": 1602.72,
-   "end": 1604.22,
+   "start": 1575.48,
+   "end": 1576.66,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 1577.16,
+   "end": 1578.62,
    "text": "I'm going to Long Island.",
    "lang": "en"
   },
   {
-   "start": 1607.52,
-   "end": 1609.72,
+   "start": 1582.22,
+   "end": 1583.18,
+   "text": "To Long Island.",
+   "lang": "en"
+  },
+  {
+   "start": 1585.96,
+   "end": 1586.36,
+   "text": "Two.",
+   "lang": "en"
+  },
+  {
+   "start": 1588.34,
+   "end": 1594.78,
+   "text": "Говоря, что вы собираетесь в определенное место, нужно использовать перед его названием слово",
+   "lang": "ru"
+  },
+  {
+   "start": 1595.24,
+   "end": 1597.0,
+   "text": "2. Say again.",
+   "lang": "en"
+  },
+  {
+   "start": 1597.42,
+   "end": 1599.32,
+   "text": "Я собираюсь на Лонг-Айленд.",
+   "lang": "ru"
+  },
+  {
+   "start": 1603.0,
+   "end": 1604.48,
+   "text": "I'm going to Long Island.",
+   "lang": "en"
+  },
+  {
+   "start": 1608.16,
+   "end": 1609.88,
    "text": "Сколько миль до Лонг-Айленда?",
    "lang": "ru"
   },
   {
-   "start": 1609.84,
-   "end": 1611.22,
-   "text": "Послушайте и повторите.",
-   "lang": "ru"
+   "start": 1610.36,
+   "end": 1611.52,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 1612.2,
-   "end": 1614.2,
-   "text": "Сколько миль до Лонг-Айленда?",
-   "lang": "ru"
+   "start": 1612.3,
+   "end": 1614.24,
+   "text": "How many miles to Long Island?",
+   "lang": "en"
   },
   {
-   "start": 1617.9,
-   "end": 1619.4,
+   "start": 1618.66,
+   "end": 1619.68,
    "text": "To Long Island",
    "lang": "en"
   },
   {
-   "start": 1621.86,
-   "end": 1628.32,
-   "text": "Сколько миль до Лонг-Айленда?",
-   "lang": "ru"
-  },
-  {
-   "start": 1631.42,
-   "end": 1632.82,
-   "text": "Ask.",
+   "start": 1622.42,
+   "end": 1623.52,
+   "text": "How many miles?",
    "lang": "en"
   },
   {
-   "start": 1632.94,
-   "end": 1635.58,
-   "text": "Сколько миль до Лонг-Айленда?",
-   "lang": "ru"
-  },
-  {
-   "start": 1640.2,
-   "end": 1642.22,
+   "start": 1626.48,
+   "end": 1628.38,
    "text": "How many miles to Long Island?",
    "lang": "en"
   },
   {
-   "start": 1647.52,
-   "end": 1648.92,
-   "text": "Отвечайте",
+   "start": 1632.66,
+   "end": 1633.48,
+   "text": "Ask again.",
+   "lang": "en"
+  },
+  {
+   "start": 1634.06,
+   "end": 1635.78,
+   "text": "Сколько миль до Лонг-Айленда?",
    "lang": "ru"
   },
   {
-   "start": 1648.92,
-   "end": 1651.74,
+   "start": 1640.68,
+   "end": 1642.5,
+   "text": "How many miles to Long Island?",
+   "lang": "en"
+  },
+  {
+   "start": 1647.4,
+   "end": 1648.0,
+   "text": "Answer",
+   "lang": "en"
+  },
+  {
+   "start": 1648.42,
+   "end": 1649.28,
+   "text": "Отвечайте.",
+   "lang": "ru"
+  },
+  {
+   "start": 1649.7,
+   "end": 1651.84,
    "text": "60 миль",
    "lang": "ru"
   },
   {
-   "start": 1653.94,
-   "end": 1655.92,
-   "text": "60 миль",
-   "lang": "ru"
+   "start": 1655.08,
+   "end": 1656.28,
+   "text": "60 miles",
+   "lang": "en"
   },
   {
-   "start": 1658.84,
-   "end": 1660.64,
+   "start": 1659.52,
+   "end": 1661.02,
    "text": "It's 60 miles.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1664.3,
-   "end": 1666.3,
+   "start": 1664.86,
+   "end": 1666.5,
    "text": "Сколько миль до Лонг-Айленда?",
    "lang": "ru"
   },
   {
-   "start": 1670.24,
-   "end": 1672.62,
+   "start": 1671.02,
+   "end": 1672.88,
    "text": "How many miles to Long Island?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1677.0,
-   "end": 1678.6,
+   "start": 1677.4,
+   "end": 1678.82,
    "text": "65 миль.",
    "lang": "ru"
   },
   {
-   "start": 1682.5,
-   "end": 1684.2,
+   "start": 1683.0,
+   "end": 1684.7,
    "text": "65 miles.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1688.64,
-   "end": 1689.28,
+   "start": 1688.86,
+   "end": 1689.48,
    "text": "Правда?",
    "lang": "ru"
   },
   {
-   "start": 1691.22,
-   "end": 1691.86,
+   "start": 1691.58,
+   "end": 1692.14,
    "text": "Really?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1693.8,
-   "end": 1694.44,
+   "start": 1694.24,
+   "end": 1694.82,
    "text": "Really?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1696.4,
-   "end": 1697.04,
-   "text": "Yes.",
-   "lang": "ru"
+   "start": 1696.92,
+   "end": 1698.72,
+   "text": "Yes. Say.",
+   "lang": "en"
   },
   {
-   "start": 1698.2,
-   "end": 1698.32,
-   "text": "Say.",
-   "lang": "ru"
-  },
-  {
-   "start": 1699.2,
-   "end": 1700.64,
+   "start": 1699.22,
+   "end": 1700.78,
    "text": "У меня большая машина.",
    "lang": "ru"
   },
   {
-   "start": 1703.9,
-   "end": 1705.5,
+   "start": 1704.5,
+   "end": 1705.78,
    "text": "I have a big car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1708.88,
-   "end": 1710.68,
+   "start": 1709.52,
+   "end": 1711.04,
    "text": "I have a big car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1714.54,
-   "end": 1717.86,
+   "start": 1714.76,
+   "end": 1718.14,
    "text": "Попробуйте спросить его, большая ли у него семья.",
    "lang": "ru"
   },
   {
-   "start": 1721.44,
-   "end": 1723.36,
-   "text": "Do you have a big family?",
-   "lang": "ru"
-  },
-  {
-   "start": 1727.1,
-   "end": 1728.8,
+   "start": 1722.06,
+   "end": 1723.6,
    "text": "Do you have a big family?",
    "lang": "en"
   },
   {
-   "start": 1728.94,
-   "end": 1729.54,
-   "text": "Say",
-   "lang": "ru"
+   "start": 1727.54,
+   "end": 1729.14,
+   "text": "Do you have a big family?",
+   "lang": "en"
   },
   {
-   "start": 1731.86,
-   "end": 1733.26,
+   "start": 1733.08,
+   "end": 1733.66,
    "text": "Say",
    "lang": "en"
   },
   {
-   "start": 1733.48,
-   "end": 1736.38,
+   "start": 1734.02,
+   "end": 1736.74,
    "text": "Да, в моей семье шесть человек.",
    "lang": "ru"
   },
   {
-   "start": 1741.94,
-   "end": 1744.64,
+   "start": 1742.38,
+   "end": 1744.84,
    "text": "Yes, there are six people in my family.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1750.02,
-   "end": 1752.8,
+   "start": 1750.44,
+   "end": 1753.14,
    "text": "Say that there are six people in your car.",
    "lang": "en"
   },
   {
-   "start": 1756.86,
-   "end": 1759.68,
+   "start": 1757.8,
+   "end": 1759.98,
    "text": "There are six people in my car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1763.88,
-   "end": 1767.28,
+   "start": 1764.64,
+   "end": 1765.18,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1765.62,
+   "end": 1767.4,
    "text": "Но у меня большая машина.",
    "lang": "ru"
   },
   {
-   "start": 1770.6,
-   "end": 1772.16,
+   "start": 1771.0,
+   "end": 1772.5,
    "text": "But I have a big car.",
    "lang": "en"
   },
   {
-   "start": 1774.94,
-   "end": 1777.5,
+   "start": 1776.1,
+   "end": 1777.68,
    "text": "У меня много бензина.",
    "lang": "ru"
   },
   {
-   "start": 1779.52,
-   "end": 1781.1,
-   "text": "I have",
+   "start": 1780.86,
+   "end": 1782.32,
+   "text": "I have a lot of gas.",
    "lang": "en"
   },
   {
-   "start": 1781.12,
-   "end": 1787.44,
+   "start": 1785.5,
+   "end": 1787.66,
    "text": "И мы собираемся на Лонг-Айленд.",
    "lang": "ru"
   },
   {
-   "start": 1791.06,
-   "end": 1793.38,
-   "text": "И мы идем на Лонг-Айленд.",
+   "start": 1791.74,
+   "end": 1793.44,
+   "text": "And we're going to Long Island.",
+   "lang": "en"
+  },
+  {
+   "start": 1797.54,
+   "end": 1800.12,
+   "text": "Урок номер 22 окончен.",
    "lang": "ru"
   }
  ]

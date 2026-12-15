@@ -106,7 +106,25 @@ class SettingsStore(context: Context) {
         prefs.edit { putBoolean(KEY_RECORD_ANSWERS, on) }
     }
 
+    /** Who explains the lessons, course-wide. Uzbek by default: lessons without an Uzbek file play in Russian anyway. */
+    fun narrator(): Narrator =
+        prefs.getString(KEY_NARRATOR, null)?.let { name -> Narrator.entries.firstOrNull { it.name == name } } ?: Narrator.Uzbek
+
+    fun setNarrator(narrator: Narrator) {
+        prefs.edit { putString(KEY_NARRATOR, narrator.name) }
+    }
+
+    /** Calls [onChange] when the narrator changes. Keep the returned listener referenced. */
+    fun onNarratorChanged(onChange: () -> Unit): SharedPreferences.OnSharedPreferenceChangeListener =
+        SharedPreferences.OnSharedPreferenceChangeListener { _, key -> if (key == KEY_NARRATOR) onChange() }
+            .also(prefs::registerOnSharedPreferenceChangeListener)
+
+    fun removeListener(listener: SharedPreferences.OnSharedPreferenceChangeListener) {
+        prefs.unregisterOnSharedPreferenceChangeListener(listener)
+    }
+
     private companion object {
+        const val KEY_NARRATOR = "narrator"
         const val KEY_BUTTON_MODE = "button_mode"
         const val KEY_RECORD_ANSWERS = "record_answers"
     }

@@ -4,2356 +4,2471 @@
  "duration": 1799.03,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 161,
+ "repaired": true,
  "segments": [
   {
-   "start": 2.3,
-   "end": 7.78,
+   "start": 2.42,
+   "end": 8.38,
    "text": "Американский английский язык по методу доктора Пимпслера. Урок номер 24.",
    "lang": "ru"
   },
   {
-   "start": 8.36,
-   "end": 13.16,
-   "text": "Слушайте эту разговор. Мистер Жуков говорит с миссис Джонсон.",
-   "lang": "ru"
+   "start": 8.74,
+   "end": 13.36,
+   "text": "Listen to this conversation. Mr. Zhukov is speaking with Mrs. Johnson.",
+   "lang": "en"
   },
   {
-   "start": 14.2,
-   "end": 15.66,
-   "text": "Газоэкспенсивно в Америке?",
-   "lang": "ru"
+   "start": 13.78,
+   "end": 15.84,
+   "text": "Is gas expensive in America?",
+   "lang": "en"
   },
   {
-   "start": 15.76,
-   "end": 17.94,
-   "text": "Нет, он не очень экспенсивен.",
-   "lang": "ru"
+   "start": 16.24,
+   "end": 18.14,
+   "text": "No, it's not very expensive.",
+   "lang": "en"
   },
   {
-   "start": 18.1,
-   "end": 19.7,
-   "text": "Сколько он стоит за галлон?",
-   "lang": "ru"
+   "start": 18.46,
+   "end": 19.88,
+   "text": "How much is it per gallon?",
+   "lang": "en"
   },
   {
-   "start": 19.82,
-   "end": 21.72,
-   "text": "Я не знаю, но не слишком.",
-   "lang": "ru"
+   "start": 20.24,
+   "end": 22.32,
+   "text": "I don't know, but not too much.",
+   "lang": "en"
   },
   {
-   "start": 22.18,
-   "end": 23.54,
-   "text": "У вас есть машина?",
-   "lang": "ru"
+   "start": 22.68,
+   "end": 23.82,
+   "text": "Do you have a car?",
+   "lang": "en"
   },
   {
-   "start": 23.74,
-   "end": 24.66,
-   "text": "Да, у меня есть.",
-   "lang": "ru"
+   "start": 24.14,
+   "end": 24.92,
+   "text": "Yes, I do.",
+   "lang": "en"
   },
   {
-   "start": 25.42,
-   "end": 29.04,
+   "start": 25.48,
+   "end": 29.76,
    "text": "В этом разговоре вы услышали выражение «по галлону».",
    "lang": "ru"
   },
   {
-   "start": 30.0,
-   "end": 32.04,
+   "start": 30.04,
+   "end": 32.16,
    "text": "которое означает загалон.",
    "lang": "ru"
   },
   {
-   "start": 32.12,
-   "end": 32.96,
+   "start": 32.54,
+   "end": 33.34,
    "text": "Listen again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 33.36,
-   "end": 35.52,
+   "start": 33.86,
+   "end": 35.92,
    "text": "Is gas expensive in America?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 36.02,
-   "end": 37.56,
+   "start": 36.24,
+   "end": 38.08,
    "text": "No, it's not very expensive.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 38.1,
-   "end": 39.66,
+   "start": 38.46,
+   "end": 39.92,
    "text": "How much is it per gallon?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 40.02,
-   "end": 41.82,
+   "start": 40.32,
+   "end": 42.16,
    "text": "I don't know, but not too much.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 42.18,
-   "end": 43.44,
+   "start": 42.58,
+   "end": 43.76,
    "text": "Do you have a car?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 43.86,
-   "end": 44.78,
+   "start": 44.12,
+   "end": 45.1,
    "text": "Yes, I do.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 45.16,
-   "end": 46.68,
+   "start": 45.62,
+   "end": 47.0,
    "text": "Tell me that you're Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 49.0,
-   "end": 49.82,
+   "start": 49.4,
+   "end": 50.16,
    "text": "I'm Russian.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 52.06,
-   "end": 53.9,
+   "start": 52.56,
+   "end": 54.34,
    "text": "Tell me that you live in Moscow.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 57.12,
-   "end": 58.58,
+   "start": 57.62,
+   "end": 58.92,
    "text": "I live in Moscow.",
-   "lang": "ru"
-  },
-  {
-   "start": 58.58,
-   "end": 58.7,
-   "text": "go.",
    "lang": "en"
   },
   {
-   "start": 61.7,
-   "end": 63.9,
+   "start": 62.2,
+   "end": 64.26,
    "text": "Tell me that you're going to America.",
-   "lang": "ru"
-  },
-  {
-   "start": 63.9,
-   "end": 64.12,
-   "text": "America.",
    "lang": "en"
   },
   {
-   "start": 67.34,
-   "end": 68.8,
+   "start": 67.8,
+   "end": 69.24,
    "text": "I'm going to America.",
-   "lang": "ru"
-  },
-  {
-   "start": 68.8,
-   "end": 69.1,
-   "text": "America.",
    "lang": "en"
   },
   {
-   "start": 72.42,
-   "end": 74.12,
+   "start": 72.92,
+   "end": 74.42,
    "text": "Tell me that you have a car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 76.84,
-   "end": 78.04,
+   "start": 77.32,
+   "end": 78.42,
    "text": "I have a car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 80.78,
-   "end": 82.9,
+   "start": 81.28,
+   "end": 83.24,
    "text": "Tell me that you have a small car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 86.7,
-   "end": 88.58,
+   "start": 87.24,
+   "end": 88.96,
    "text": "I have a small car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 92.24,
-   "end": 94.4,
+   "start": 92.98,
+   "end": 94.78,
    "text": "I have a small car.",
+   "lang": "en"
+  },
+  {
+   "start": 98.8,
+   "end": 99.74,
+   "text": "How do you say",
+   "lang": "en"
+  },
+  {
+   "start": 99.96,
+   "end": 100.6,
+   "text": "поменьше?",
    "lang": "ru"
   },
   {
-   "start": 98.08,
-   "end": 100.38,
-   "text": "How do you say поменьше?",
-   "lang": "ru"
-  },
-  {
-   "start": 102.78,
-   "end": 103.54,
+   "start": 102.8,
+   "end": 103.62,
    "text": "Smaller.",
+   "lang": "en"
+  },
+  {
+   "start": 105.82,
+   "end": 106.54,
+   "text": "Now say,",
+   "lang": "en"
+  },
+  {
+   "start": 106.82,
+   "end": 108.82,
+   "text": "Я хотел бы машину побольше.",
    "lang": "ru"
   },
   {
-   "start": 105.84,
-   "end": 108.56,
-   "text": "Now say Я хотел бы машину побольше.",
-   "lang": "ru"
-  },
-  {
-   "start": 112.0,
-   "end": 113.92,
+   "start": 112.62,
+   "end": 114.26,
    "text": "I'd like a bigger car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 117.3,
-   "end": 118.84,
+   "start": 118.06,
+   "end": 119.2,
    "text": "A bigger car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 122.06,
-   "end": 124.4,
+   "start": 122.42,
+   "end": 122.98,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 123.34,
+   "end": 124.58,
    "text": "Куда вы собираетесь?",
    "lang": "ru"
   },
   {
-   "start": 126.92,
-   "end": 128.18,
+   "start": 127.42,
+   "end": 128.46,
    "text": "Where are you going?",
    "lang": "en"
   },
   {
-   "start": 130.78,
-   "end": 132.02,
+   "start": 131.3,
+   "end": 132.34,
    "text": "Where are you going?",
    "lang": "en"
   },
   {
-   "start": 134.66,
-   "end": 137.72,
+   "start": 135.16,
+   "end": 138.06,
    "text": "Tell me that you are going to America with your family.",
    "lang": "en"
   },
   {
-   "start": 143.2,
-   "end": 145.8,
+   "start": 143.66,
+   "end": 146.06,
    "text": "I'm going to America with my family.",
    "lang": "en"
   },
   {
-   "start": 151.22,
-   "end": 154.34,
+   "start": 151.68,
+   "end": 154.62,
    "text": "Ask how many people there are in my family.",
    "lang": "en"
   },
   {
-   "start": 159.1,
-   "end": 160.66,
-   "text": "How many people are in my family?",
+   "start": 159.64,
+   "end": 161.92,
+   "text": "How many people are there in your family?",
    "lang": "en"
   },
   {
-   "start": 160.68,
-   "end": 168.94,
+   "start": 166.94,
+   "end": 169.32,
    "text": "В нашей семье три человека.",
    "lang": "ru"
   },
   {
-   "start": 173.32,
-   "end": 176.54,
+   "start": 174.44,
+   "end": 176.8,
    "text": "There are three people in our family.",
    "lang": "en"
   },
   {
-   "start": 180.86,
-   "end": 183.34,
+   "start": 181.92,
+   "end": 183.5,
    "text": "У нас маленькая семья.",
    "lang": "ru"
   },
   {
-   "start": 186.88,
-   "end": 188.86,
+   "start": 187.4,
+   "end": 189.14,
    "text": "We have a small family.",
    "lang": "en"
   },
   {
-   "start": 192.12,
-   "end": 195.96,
+   "start": 193.06,
+   "end": 196.24,
    "text": "Как сказать, у нас есть маленькая девочка.",
    "lang": "ru"
   },
   {
-   "start": 199.72,
-   "end": 201.6,
+   "start": 200.3,
+   "end": 201.9,
    "text": "We have a little girl.",
    "lang": "en"
   },
   {
-   "start": 205.58,
-   "end": 206.18,
+   "start": 205.98,
+   "end": 206.48,
    "text": "Little.",
    "lang": "en"
   },
   {
-   "start": 206.56,
-   "end": 209.46,
+   "start": 208.4,
+   "end": 209.78,
    "text": "Она в Америке с нами.",
    "lang": "ru"
   },
   {
-   "start": 209.46,
-   "end": 215.86,
+   "start": 214.14,
+   "end": 216.18,
    "text": "me. She's in America with us.",
    "lang": "en"
   },
   {
-   "start": 220.12,
-   "end": 223.82,
+   "start": 220.56,
+   "end": 223.96,
    "text": "Скажите еще раз, что у вас маленькая семья.",
    "lang": "ru"
   },
   {
-   "start": 227.6,
-   "end": 229.64,
+   "start": 228.18,
+   "end": 229.92,
    "text": "We have a small family.",
    "lang": "en"
   },
   {
-   "start": 234.52,
-   "end": 236.38,
+   "start": 234.14,
+   "end": 235.08,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 235.38,
+   "end": 236.9,
    "text": "Наша семья больше.",
    "lang": "ru"
   },
   {
-   "start": 239.52,
-   "end": 241.16,
+   "start": 240.14,
+   "end": 241.4,
    "text": "Our family is bigger.",
    "lang": "en"
   },
   {
-   "start": 244.28,
-   "end": 244.88,
+   "start": 244.66,
+   "end": 245.08,
    "text": "Bigger.",
    "lang": "en"
   },
   {
-   "start": 245.82,
-   "end": 248.6,
+   "start": 246.9,
+   "end": 249.08,
    "text": "В нашей семье пять человек.",
    "lang": "ru"
   },
   {
-   "start": 253.82,
-   "end": 256.34,
+   "start": 254.26,
+   "end": 256.58,
    "text": "There are five people in our family.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 261.1,
-   "end": 264.1,
-   "text": "Ask if gas is expensive in America.",
-   "lang": "ru"
-  },
-  {
-   "start": 264.1,
-   "end": 267.5,
+   "start": 261.76,
+   "end": 264.44,
    "text": "Ask if gas is expensive in America.",
    "lang": "en"
   },
   {
-   "start": 272.5,
-   "end": 274.94,
+   "start": 264.98,
+   "end": 267.8,
+   "text": "Ask if gas is expensive in America.",
+   "lang": "en"
+  },
+  {
+   "start": 273.16,
+   "end": 275.36,
    "text": "Is gas expensive in America?",
-   "lang": "ru"
-  },
-  {
-   "start": 274.94,
-   "end": 275.2,
-   "text": "America?",
    "lang": "en"
   },
   {
-   "start": 279.98,
-   "end": 283.32,
+   "start": 280.72,
+   "end": 283.8,
    "text": "No, gas isn't very expensive in America.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 283.82,
-   "end": 285.48,
+   "start": 284.38,
+   "end": 285.74,
    "text": "Ask how much it is.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 288.46,
-   "end": 289.32,
-   "text": "How much is it?",
-   "lang": "ru"
-  },
-  {
-   "start": 291.7,
-   "end": 293.1,
+   "start": 288.54,
+   "end": 289.42,
    "text": "How much is it?",
    "lang": "en"
   },
   {
-   "start": 295.36,
-   "end": 298.48,
-   "text": "Try to say один доллар за галлон.",
-   "lang": "ru"
-  },
-  {
-   "start": 299.24,
-   "end": 300.94,
-   "text": "per gallon.",
-   "lang": "ru"
-  },
-  {
-   "start": 304.6,
-   "end": 306.62,
-   "text": "One dollar per gallon.",
-   "lang": "ru"
-  },
-  {
-   "start": 310.86,
-   "end": 310.94,
-   "text": "per",
-   "lang": "ru"
-  },
-  {
-   "start": 311.88,
-   "end": 312.64,
-   "text": "per",
-   "lang": "ru"
-  },
-  {
-   "start": 312.64,
-   "end": 313.18,
-   "text": "per",
+   "start": 292.22,
+   "end": 293.22,
+   "text": "How much is it?",
    "lang": "en"
   },
   {
-   "start": 314.92,
-   "end": 315.76,
+   "start": 296.0,
+   "end": 296.9,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 297.2,
+   "end": 298.74,
+   "text": "1 доллар за галлон.",
+   "lang": "ru"
+  },
+  {
+   "start": 299.2,
+   "end": 299.96,
+   "text": "Загалон",
+   "lang": "ru"
+  },
+  {
+   "start": 300.42,
+   "end": 301.32,
    "text": "per gallon",
    "lang": "en"
   },
   {
-   "start": 318.1,
-   "end": 319.68,
+   "start": 305.3,
+   "end": 306.88,
+   "text": "One dollar per gallon.",
+   "lang": "en"
+  },
+  {
+   "start": 310.86,
+   "end": 311.28,
+   "text": "per",
+   "lang": "en"
+  },
+  {
+   "start": 313.04,
+   "end": 313.5,
+   "text": "per",
+   "lang": "en"
+  },
+  {
+   "start": 315.24,
+   "end": 316.04,
+   "text": "per gallon",
+   "lang": "en"
+  },
+  {
+   "start": 318.48,
+   "end": 319.96,
    "text": "one dollar per gallon",
    "lang": "en"
   },
   {
-   "start": 323.62,
-   "end": 327.78,
+   "start": 323.94,
+   "end": 328.06,
    "text": "Несмотря на то, что цены в разных местах отличаются друг от друга,",
    "lang": "ru"
   },
   {
-   "start": 327.98,
-   "end": 332.52,
+   "start": 328.34,
+   "end": 332.8,
    "text": "давайте считать, что галлон нашего бензина стоит доллар.",
    "lang": "ru"
   },
   {
-   "start": 332.82,
-   "end": 333.74,
+   "start": 333.26,
+   "end": 334.16,
    "text": "Say again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 334.06,
-   "end": 335.74,
+   "start": 334.48,
+   "end": 336.0,
    "text": "Один доллар за галлон.",
    "lang": "ru"
   },
   {
-   "start": 339.4,
-   "end": 341.2,
+   "start": 339.98,
+   "end": 341.54,
    "text": "One dollar per gallon.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 345.1,
-   "end": 347.38,
+   "start": 345.52,
+   "end": 347.62,
    "text": "Ask me how many gallons I want.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 351.66,
-   "end": 353.74,
+   "start": 352.2,
+   "end": 354.0,
    "text": "How many gallons do you want?",
+   "lang": "en"
+  },
+  {
+   "start": 358.56,
+   "end": 359.08,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 359.46,
+   "end": 361.28,
+   "text": "Я хочу 10 галлонов.",
    "lang": "ru"
   },
   {
-   "start": 358.42,
-   "end": 361.0,
-   "text": "Say, Я хочу 10 галлонов.",
-   "lang": "ru"
-  },
-  {
-   "start": 364.4,
-   "end": 366.12,
+   "start": 364.96,
+   "end": 366.54,
    "text": "I want 10 gallons.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 370.14,
-   "end": 370.74,
+   "start": 370.22,
+   "end": 371.04,
    "text": "Подождите.",
    "lang": "ru"
   },
   {
-   "start": 372.32,
-   "end": 372.92,
+   "start": 372.78,
+   "end": 373.22,
    "text": "Wait.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 373.82,
-   "end": 378.42,
+   "start": 374.96,
+   "end": 375.44,
+   "text": "Wait.",
+   "lang": "en"
+  },
+  {
+   "start": 377.18,
+   "end": 378.54,
    "text": "Здесь это дороже.",
    "lang": "ru"
   },
   {
-   "start": 382.28,
-   "end": 384.3,
+   "start": 382.9,
+   "end": 384.82,
    "text": "Here, it's more expensive.",
    "lang": "en"
   },
   {
-   "start": 388.54,
-   "end": 390.06,
+   "start": 389.2,
+   "end": 390.64,
    "text": "It's more expensive.",
    "lang": "en"
   },
   {
-   "start": 393.38,
-   "end": 395.38,
+   "start": 394.14,
+   "end": 395.64,
    "text": "Два доллара за галлон.",
    "lang": "ru"
   },
   {
-   "start": 399.44,
-   "end": 401.0,
+   "start": 399.72,
+   "end": 401.22,
    "text": "$2 per gallon",
    "lang": "en"
   },
   {
-   "start": 404.6,
-   "end": 411.56,
+   "start": 405.32,
+   "end": 411.34,
    "text": "Имея в виду эту конкретную цену, скажите выразительно «это слишком много».",
    "lang": "ru"
   },
   {
-   "start": 413.58,
-   "end": 415.34,
+   "start": 414.4,
+   "end": 415.52,
    "text": "That's too much.",
-   "lang": "ru"
-  },
-  {
-   "start": 419.04,
-   "end": 424.64,
-   "text": "Ask. Long Island далеко?",
-   "lang": "ru"
-  },
-  {
-   "start": 427.9,
-   "end": 430.08,
-   "text": "Is Long Island far?",
-   "lang": "ru"
-  },
-  {
-   "start": 430.08,
-   "end": 431.34,
-   "text": "Thank you.",
    "lang": "en"
   },
   {
-   "start": 433.92,
-   "end": 436.86,
+   "start": 418.56,
+   "end": 419.74,
+   "text": "That's too much.",
+   "lang": "en"
+  },
+  {
+   "start": 422.8,
+   "end": 423.34,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 423.66,
+   "end": 424.9,
+   "text": "Лонг-Айланд далеко?",
+   "lang": "ru"
+  },
+  {
+   "start": 428.94,
+   "end": 430.5,
+   "text": "Is Long Island far?",
+   "lang": "en"
+  },
+  {
+   "start": 434.36,
+   "end": 437.1,
    "text": "Вот как спросить, далеко ли это?",
    "lang": "ru"
   },
   {
-   "start": 436.86,
-   "end": 438.2,
+   "start": 437.4,
+   "end": 438.56,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 439.2,
-   "end": 440.26,
+   "start": 439.16,
+   "end": 440.34,
    "text": "How far is it?",
    "lang": "en"
   },
   {
-   "start": 443.14,
-   "end": 444.14,
+   "start": 443.68,
+   "end": 444.48,
    "text": "How far?",
    "lang": "en"
   },
   {
-   "start": 446.2,
-   "end": 446.88,
+   "start": 446.7,
+   "end": 447.28,
    "text": "Far.",
    "lang": "en"
   },
   {
-   "start": 448.48,
-   "end": 450.2,
+   "start": 449.14,
+   "end": 450.36,
    "text": "How far is it?",
    "lang": "en"
   },
   {
-   "start": 453.5,
-   "end": 458.98,
+   "start": 453.68,
+   "end": 459.32,
    "text": "Задавая этот вопрос, вы хотите узнать точное расстояние до определенного места.",
    "lang": "ru"
   },
   {
-   "start": 459.44,
-   "end": 461.9,
+   "start": 459.7,
+   "end": 462.16,
    "text": "Спросите еще раз, далеко ли это?",
    "lang": "ru"
   },
   {
-   "start": 464.7,
-   "end": 466.4,
+   "start": 465.38,
+   "end": 466.54,
    "text": "How far is it?",
    "lang": "en"
   },
   {
-   "start": 468.74,
-   "end": 470.6,
+   "start": 469.76,
+   "end": 470.94,
    "text": "Не очень далеко.",
    "lang": "ru"
   },
   {
-   "start": 473.42,
-   "end": 474.84,
+   "start": 474.02,
+   "end": 475.22,
    "text": "Not very far.",
    "lang": "en"
   },
   {
-   "start": 477.76,
-   "end": 479.42,
+   "start": 478.3,
+   "end": 479.72,
    "text": "It's not very far.",
    "lang": "en"
   },
   {
-   "start": 482.54,
-   "end": 485.54,
+   "start": 483.24,
+   "end": 485.72,
    "text": "Помните, как сказать «одна миля»?",
    "lang": "ru"
   },
   {
-   "start": 487.58,
-   "end": 488.8,
+   "start": 488.28,
+   "end": 489.06,
    "text": "One mile.",
    "lang": "en"
   },
   {
-   "start": 490.92,
-   "end": 492.16,
+   "start": 491.62,
+   "end": 492.46,
    "text": "One mile.",
    "lang": "en"
   },
   {
-   "start": 493.9,
-   "end": 497.62,
+   "start": 495.02,
+   "end": 497.8,
    "text": "Сейчас скажите 65 миль.",
    "lang": "ru"
   },
   {
-   "start": 500.96,
-   "end": 503.16,
-   "text": "65 миль.",
+   "start": 501.78,
+   "end": 503.62,
+   "text": "65 miles.",
+   "lang": "en"
+  },
+  {
+   "start": 507.58,
+   "end": 508.74,
+   "text": "65",
+   "lang": "en"
+  },
+  {
+   "start": 511.6,
+   "end": 512.2,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 512.46,
+   "end": 514.0,
+   "text": "Дорога на Лонг-Айланд",
    "lang": "ru"
   },
   {
-   "start": 506.4,
-   "end": 507.8,
-   "text": "65.",
+   "start": 517.78,
+   "end": 519.3,
+   "text": "The Road to Long Island",
+   "lang": "en"
+  },
+  {
+   "start": 523.1,
+   "end": 523.64,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 523.92,
+   "end": 526.3,
+   "text": "По какой дороге нужно ехать на Лонг-Айланд?",
    "lang": "ru"
   },
   {
-   "start": 510.62,
-   "end": 513.84,
-   "text": "Скажите, дорога на Лонг-Айленд.",
-   "lang": "ru"
-  },
-  {
-   "start": 516.96,
-   "end": 519.18,
-   "text": "Дорога на Лонг-Айленд.",
-   "lang": "ru"
-  },
-  {
-   "start": 522.62,
-   "end": 525.98,
-   "text": "Ask. По какой дороге нужно ехать на Long Island?",
-   "lang": "ru"
-  },
-  {
-   "start": 530.64,
-   "end": 532.9,
+   "start": 531.16,
+   "end": 533.12,
    "text": "Which is the road to Long Island?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 537.48,
-   "end": 538.16,
+   "start": 537.98,
+   "end": 538.54,
    "text": "Which?",
+   "lang": "en"
+  },
+  {
+   "start": 540.56,
+   "end": 541.16,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 541.5,
+   "end": 542.0,
+   "text": "Прямо.",
    "lang": "ru"
   },
   {
-   "start": 540.1,
-   "end": 541.88,
-   "text": "Say. Прямо.",
-   "lang": "ru"
-  },
-  {
-   "start": 544.26,
-   "end": 545.24,
+   "start": 544.72,
+   "end": 545.56,
    "text": "Straight ahead.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 547.74,
-   "end": 550.74,
-   "text": "How do you say далеко?",
-   "lang": "ru"
+   "start": 548.26,
+   "end": 550.98,
+   "text": "In English, how do you say, Biliko?",
+   "lang": "en"
   },
   {
-   "start": 550.74,
-   "end": 553.2,
+   "start": 553.14,
+   "end": 553.76,
    "text": "Far.",
    "lang": "en"
   },
   {
-   "start": 555.58,
-   "end": 557.58,
+   "start": 555.9,
+   "end": 557.84,
    "text": "Спросите, далеко ли это?",
    "lang": "ru"
   },
   {
-   "start": 560.84,
-   "end": 562.84,
-   "text": "How far is it?",
-   "lang": "ru"
-  },
-  {
-   "start": 566.16,
-   "end": 567.96,
+   "start": 561.64,
+   "end": 563.02,
    "text": "How far is it?",
    "lang": "en"
   },
   {
-   "start": 571.52,
-   "end": 573.36,
+   "start": 566.82,
+   "end": 568.12,
+   "text": "How far is it?",
+   "lang": "en"
+  },
+  {
+   "start": 571.92,
+   "end": 573.58,
    "text": "Шестьдесят четыре мили.",
    "lang": "ru"
   },
   {
-   "start": 576.58,
-   "end": 578.2,
+   "start": 577.14,
+   "end": 578.64,
    "text": "64 miles.",
    "lang": "en"
   },
   {
-   "start": 581.86,
-   "end": 583.0,
+   "start": 582.22,
+   "end": 583.16,
    "text": "Семьдесят миль.",
    "lang": "ru"
   },
   {
-   "start": 586.18,
-   "end": 587.02,
+   "start": 586.34,
+   "end": 587.44,
    "text": "70 miles.",
    "lang": "en"
   },
   {
-   "start": 587.18,
-   "end": 593.24,
-   "text": "Нет, семьдесят пять миль.",
+   "start": 590.62,
+   "end": 591.18,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 591.5,
+   "end": 593.42,
+   "text": "Нет, 75 миль.",
    "lang": "ru"
   },
   {
-   "start": 596.88,
-   "end": 599.76,
+   "start": 597.98,
+   "end": 600.12,
    "text": "No, 75 miles.",
    "lang": "en"
   },
   {
-   "start": 604.52,
-   "end": 607.3,
+   "start": 604.7,
+   "end": 605.64,
+   "text": "How do you say?",
+   "lang": "en"
+  },
+  {
+   "start": 605.9,
+   "end": 607.5,
    "text": "Я хотел бы бензина.",
    "lang": "ru"
   },
   {
-   "start": 607.32,
-   "end": 610.66,
+   "start": 607.84,
+   "end": 610.86,
    "text": "Имею в виду, я хотел бы купить бензина.",
    "lang": "ru"
   },
   {
-   "start": 614.02,
-   "end": 615.7,
+   "start": 614.58,
+   "end": 616.22,
    "text": "I'd like some gas.",
    "lang": "en"
   },
   {
-   "start": 619.38,
-   "end": 621.0,
+   "start": 619.92,
+   "end": 621.56,
    "text": "I'd like some gas.",
    "lang": "en"
   },
   {
-   "start": 624.64,
-   "end": 626.36,
+   "start": 625.3,
+   "end": 626.48,
    "text": "Мне нужен бензин.",
    "lang": "ru"
   },
   {
-   "start": 626.38,
-   "end": 627.64,
+   "start": 626.86,
+   "end": 628.0,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 628.6,
-   "end": 629.82,
+   "end": 630.28,
    "text": "I need some gas.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 633.66,
-   "end": 634.44,
+   "start": 634.14,
+   "end": 634.8,
    "text": "Need.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 636.74,
-   "end": 637.52,
+   "start": 637.3,
+   "end": 637.96,
    "text": "Need.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 639.78,
-   "end": 641.02,
+   "start": 640.48,
+   "end": 641.4,
    "text": "I need.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 643.48,
-   "end": 645.38,
+   "start": 644.24,
+   "end": 645.86,
    "text": "I need some gas.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 649.06,
-   "end": 650.2,
+   "start": 649.72,
+   "end": 650.66,
    "text": "Say again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 651.0,
-   "end": 652.14,
+   "start": 650.98,
+   "end": 652.3,
    "text": "Мне нужен бензин.",
    "lang": "ru"
   },
   {
-   "start": 655.42,
-   "end": 657.34,
+   "start": 656.16,
+   "end": 657.84,
    "text": "I need some gas.",
-   "lang": "ru"
-  },
-  {
-   "start": 657.34,
-   "end": 657.68,
-   "text": "Yes.",
    "lang": "en"
   },
   {
-   "start": 660.96,
-   "end": 663.68,
-   "text": "How do you say вам нужен?",
+   "start": 661.7,
+   "end": 662.66,
+   "text": "How do you say?",
+   "lang": "en"
+  },
+  {
+   "start": 663.04,
+   "end": 664.18,
+   "text": "Вам нужен.",
    "lang": "ru"
   },
   {
-   "start": 666.1,
-   "end": 667.26,
+   "start": 666.7,
+   "end": 667.7,
    "text": "You need.",
+   "lang": "en"
+  },
+  {
+   "start": 670.22,
+   "end": 671.46,
+   "text": "Now try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 671.84,
+   "end": 673.04,
+   "text": "Вам нужен бензин?",
    "lang": "ru"
   },
   {
-   "start": 669.6,
-   "end": 672.88,
-   "text": "Now try to ask вам нужен бензин?",
-   "lang": "ru"
-  },
-  {
-   "start": 675.56,
-   "end": 677.16,
+   "start": 676.32,
+   "end": 677.48,
    "text": "Do you need gas?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 679.98,
-   "end": 681.6,
+   "start": 680.76,
+   "end": 682.0,
    "text": "Do you need gas?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 684.54,
-   "end": 688.06,
+   "start": 685.26,
+   "end": 688.42,
    "text": "Дайте короткий утвердительный ответ на этот вопрос.",
    "lang": "ru"
   },
   {
-   "start": 690.64,
-   "end": 691.72,
+   "start": 691.1,
+   "end": 692.04,
    "text": "Yes, I do.",
    "lang": "en"
   },
   {
-   "start": 694.2,
-   "end": 695.76,
+   "start": 694.74,
+   "end": 696.26,
    "text": "I need some gas.",
    "lang": "en"
   },
   {
-   "start": 699.92,
-   "end": 703.66,
+   "start": 699.94,
+   "end": 700.5,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 700.76,
+   "end": 703.84,
    "text": "Пожалуйста, дайте мне 15 галлонов бензина.",
    "lang": "ru"
   },
   {
-   "start": 709.16,
-   "end": 712.28,
+   "start": 709.86,
+   "end": 712.76,
    "text": "Please give me 15 gallons of gas.",
    "lang": "en"
   },
   {
-   "start": 718.16,
-   "end": 719.34,
+   "start": 718.76,
+   "end": 719.84,
    "text": "Этого достаточно.",
    "lang": "ru"
   },
   {
-   "start": 722.14,
-   "end": 723.26,
+   "start": 722.68,
+   "end": 723.56,
    "text": "That's enough.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 725.96,
-   "end": 727.02,
+   "start": 726.4,
+   "end": 727.46,
    "text": "That's enough.",
+   "lang": "en"
+  },
+  {
+   "start": 730.3,
+   "end": 731.0,
+   "text": "Now say,",
+   "lang": "en"
+  },
+  {
+   "start": 731.36,
+   "end": 732.78,
+   "text": "У нас маленькая машина.",
    "lang": "ru"
   },
   {
-   "start": 730.24,
-   "end": 732.66,
-   "text": "Now say, У нас маленькая машина.",
-   "lang": "ru"
-  },
-  {
-   "start": 735.9,
-   "end": 737.72,
+   "start": 736.62,
+   "end": 738.1,
    "text": "We have a small car.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 741.7,
-   "end": 744.94,
+   "start": 741.94,
+   "end": 742.94,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 743.24,
+   "end": 745.18,
    "text": "Нам нужна машина побольше.",
    "lang": "ru"
   },
   {
-   "start": 748.42,
-   "end": 750.2,
+   "start": 748.96,
+   "end": 750.46,
    "text": "We need a bigger car.",
    "lang": "en"
   },
   {
-   "start": 753.66,
-   "end": 755.38,
+   "start": 754.22,
+   "end": 755.72,
    "text": "We need a bigger car.",
    "lang": "en"
   },
   {
-   "start": 759.14,
-   "end": 762.24,
+   "start": 759.5,
+   "end": 760.9,
+   "text": "And how do you say...",
+   "lang": "en"
+  },
+  {
+   "start": 761.24,
+   "end": 762.4,
    "text": "Но это дороже.",
    "lang": "ru"
   },
   {
-   "start": 765.74,
-   "end": 767.12,
+   "start": 766.24,
+   "end": 767.74,
    "text": "But it's more expensive.",
    "lang": "en"
   },
   {
-   "start": 771.04,
-   "end": 772.24,
+   "start": 771.56,
+   "end": 773.02,
    "text": "But it's more expensive.",
    "lang": "en"
   },
   {
-   "start": 772.26,
-   "end": 778.86,
-   "text": "Ask. У вас большая семья?",
+   "start": 776.84,
+   "end": 777.34,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 777.64,
+   "end": 779.04,
+   "text": "У вас большая семья?",
    "lang": "ru"
   },
   {
-   "start": 782.74,
-   "end": 784.46,
+   "start": 783.14,
+   "end": 784.8,
    "text": "Do you have a big family?",
    "lang": "en"
   },
   {
-   "start": 787.82,
-   "end": 792.94,
+   "start": 788.9,
+   "end": 793.22,
    "text": "Дайте короткий утвердительный ответ, используя слово мы.",
    "lang": "ru"
   },
   {
-   "start": 795.62,
-   "end": 796.84,
+   "start": 796.14,
+   "end": 797.16,
    "text": "Yes, we do.",
    "lang": "en"
   },
   {
-   "start": 799.44,
-   "end": 800.86,
-   "text": "Да, мы делаем.",
-   "lang": "ru"
+   "start": 800.08,
+   "end": 801.08,
+   "text": "Yes, we do.",
+   "lang": "en"
   },
   {
-   "start": 803.48,
-   "end": 805.82,
+   "start": 804.0,
+   "end": 805.96,
    "text": "Сколько человек в вашей семье?",
    "lang": "ru"
   },
   {
-   "start": 810.78,
-   "end": 813.88,
-   "text": "Как много людей в вашей семье?",
-   "lang": "ru"
+   "start": 811.62,
+   "end": 814.06,
+   "text": "How many people are there in your family?",
+   "lang": "en"
   },
   {
-   "start": 819.08,
-   "end": 821.26,
+   "start": 819.72,
+   "end": 821.66,
    "text": "В нашей семье шесть человек.",
    "lang": "ru"
   },
   {
-   "start": 821.26,
-   "end": 828.78,
+   "start": 826.74,
+   "end": 829.04,
    "text": "There are six people in our family.",
+   "lang": "en"
+  },
+  {
+   "start": 834.12,
+   "end": 834.68,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 835.02,
+   "end": 835.76,
+   "text": "извините.",
    "lang": "ru"
   },
   {
-   "start": 833.76,
-   "end": 835.48,
-   "text": "Say, извините.",
-   "lang": "ru"
-  },
-  {
-   "start": 837.64,
-   "end": 838.9,
+   "start": 838.26,
+   "end": 839.18,
    "text": "Excuse me.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 841.34,
-   "end": 843.48,
+   "start": 841.66,
+   "end": 843.68,
    "text": "Извините, по какой дороге?",
    "lang": "ru"
   },
   {
-   "start": 848.2,
-   "end": 850.9,
+   "start": 848.9,
+   "end": 851.2,
    "text": "Excuse me, which is the road?",
+   "lang": "en"
+  },
+  {
+   "start": 856.4,
+   "end": 856.94,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 857.22,
+   "end": 858.46,
+   "text": "Куда вы собираетесь?",
    "lang": "ru"
   },
   {
-   "start": 855.88,
-   "end": 858.3,
-   "text": "Ask, куда вы собираетесь?",
-   "lang": "ru"
-  },
-  {
-   "start": 861.3,
-   "end": 862.14,
+   "start": 861.38,
+   "end": 862.46,
    "text": "Where are you going?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 865.3,
-   "end": 867.46,
+   "start": 865.36,
+   "end": 867.7,
    "text": "По какой дороге можно проехать на Long Island?",
    "lang": "ru"
   },
   {
-   "start": 871.92,
-   "end": 873.94,
+   "start": 872.3,
+   "end": 874.2,
    "text": "Which is the road to Long Island?",
    "lang": "en"
   },
   {
-   "start": 878.38,
-   "end": 879.94,
+   "start": 878.78,
+   "end": 880.26,
    "text": "Это дорога на Long Island.",
    "lang": "ru"
   },
   {
-   "start": 883.98,
-   "end": 886.32,
+   "start": 884.72,
+   "end": 886.6,
    "text": "Is this the road to Long Island?",
    "lang": "en"
   },
   {
-   "start": 890.54,
-   "end": 891.28,
+   "start": 891.04,
+   "end": 891.68,
    "text": "This.",
    "lang": "en"
   },
   {
-   "start": 893.28,
-   "end": 894.5,
+   "start": 893.96,
+   "end": 894.8,
    "text": "Is this?",
    "lang": "en"
   },
   {
-   "start": 896.7,
-   "end": 897.44,
-   "text": "Is this?",
-   "lang": "en"
-  },
-  {
-   "start": 897.46,
-   "end": 899.1,
+   "start": 897.38,
+   "end": 899.34,
    "text": "Is this the road to Long Island?",
+   "lang": "en"
+  },
+  {
+   "start": 903.78,
+   "end": 904.38,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 904.68,
+   "end": 905.94,
+   "text": "Да, это прямо.",
    "lang": "ru"
   },
   {
-   "start": 903.3,
-   "end": 905.66,
-   "text": "Say, да, это прямо.",
-   "lang": "ru"
-  },
-  {
-   "start": 909.58,
-   "end": 911.46,
+   "start": 910.12,
+   "end": 911.74,
    "text": "Yes, it's straight ahead.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 915.32,
-   "end": 916.6,
+   "start": 915.92,
+   "end": 916.74,
    "text": "Это направо.",
    "lang": "ru"
   },
   {
-   "start": 916.6,
-   "end": 917.88,
+   "start": 917.06,
+   "end": 918.24,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 918.34,
-   "end": 919.76,
+   "start": 918.84,
+   "end": 920.06,
    "text": "It's to the right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 922.84,
-   "end": 923.52,
+   "start": 923.26,
+   "end": 923.82,
    "text": "Right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 925.44,
-   "end": 926.12,
+   "start": 926.02,
+   "end": 926.52,
    "text": "Right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 928.12,
-   "end": 929.1,
+   "start": 928.7,
+   "end": 929.4,
    "text": "The right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 931.02,
-   "end": 932.26,
+   "start": 931.62,
+   "end": 932.52,
    "text": "To the right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 934.76,
-   "end": 936.08,
+   "start": 935.2,
+   "end": 936.34,
    "text": "It's to the right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 939.1,
-   "end": 939.98,
+   "start": 939.54,
+   "end": 940.38,
    "text": "Say again.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 940.32,
-   "end": 941.42,
+   "start": 940.72,
+   "end": 941.52,
    "text": "Это направо.",
    "lang": "ru"
   },
   {
-   "start": 944.0,
-   "end": 945.36,
+   "start": 944.46,
+   "end": 945.5,
    "text": "It's to the right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 948.04,
-   "end": 948.66,
+   "start": 948.46,
+   "end": 949.02,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 948.9,
-   "end": 949.94,
+   "start": 949.32,
+   "end": 950.2,
    "text": "Это не прямо.",
    "lang": "ru"
   },
   {
-   "start": 949.94,
-   "end": 950.12,
-   "text": "Amen.",
+   "start": 953.82,
+   "end": 955.24,
+   "text": "It's not straight ahead.",
    "lang": "en"
   },
   {
-   "start": 953.44,
-   "end": 954.88,
+   "start": 958.88,
+   "end": 960.32,
    "text": "It's not straight ahead.",
-   "lang": "ru"
-  },
-  {
-   "start": 954.88,
-   "end": 955.16,
-   "text": "head.",
    "lang": "en"
   },
   {
-   "start": 958.36,
-   "end": 960.02,
-   "text": "It's not straight ahead.",
-   "lang": "ru"
-  },
-  {
-   "start": 963.52,
-   "end": 964.9,
+   "start": 963.94,
+   "end": 965.0,
    "text": "Поезжайте направо.",
    "lang": "ru"
   },
   {
-   "start": 964.9,
-   "end": 966.08,
+   "start": 965.32,
+   "end": 966.46,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 967.06,
-   "end": 967.82,
+   "end": 968.08,
    "text": "Go to the right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 970.94,
-   "end": 971.12,
+   "start": 971.04,
+   "end": 971.5,
+   "text": "Go!",
+   "lang": "en"
+  },
+  {
+   "start": 973.54,
+   "end": 974.0,
    "text": "Go.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 972.9,
-   "end": 973.66,
-   "text": "Go.",
-   "lang": "ru"
-  },
-  {
-   "start": 975.38,
-   "end": 976.84,
+   "start": 976.04,
+   "end": 977.06,
    "text": "Go to the right.",
+   "lang": "en"
+  },
+  {
+   "start": 980.02,
+   "end": 980.68,
+   "text": "Say",
+   "lang": "en"
+  },
+  {
+   "start": 981.0,
+   "end": 981.88,
+   "text": "— Поезжайте.",
    "lang": "ru"
   },
   {
-   "start": 980.04,
-   "end": 981.56,
-   "text": "Say, поезжайте.",
-   "lang": "ru"
-  },
-  {
-   "start": 983.1,
-   "end": 983.86,
+   "start": 983.82,
+   "end": 984.34,
    "text": "Go.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 983.86,
-   "end": 984.02,
-   "text": "Go.",
-   "lang": "ru"
-  },
-  {
-   "start": 985.78,
-   "end": 989.5,
+   "start": 986.3,
+   "end": 989.56,
    "text": "Помните, как сказать «Я собираюсь на Лонг-Айленд»?",
    "lang": "ru"
   },
   {
-   "start": 992.66,
-   "end": 994.82,
+   "start": 993.4,
+   "end": 995.02,
    "text": "I'm going to Long Island.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 998.2,
-   "end": 999.08,
+   "start": 998.86,
+   "end": 999.42,
    "text": "Going.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1000.66,
-   "end": 1008.04,
+   "start": 1001.54,
+   "end": 1008.3,
    "text": "В английском языке слово go может быть использовано для обозначения различных видов движения.",
    "lang": "ru"
   },
   {
-   "start": 1008.74,
-   "end": 1010.1,
+   "start": 1008.68,
+   "end": 1010.28,
    "text": "Сейчас скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 1010.22,
-   "end": 1011.52,
+   "start": 1010.58,
+   "end": 1011.62,
    "text": "Поезжайте направо.",
    "lang": "ru"
   },
   {
-   "start": 1014.04,
-   "end": 1015.46,
+   "start": 1014.64,
+   "end": 1015.68,
    "text": "Go to the right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1018.44,
-   "end": 1021.26,
+   "start": 1018.72,
+   "end": 1021.3,
    "text": "Помните, как сказать «вы хотите».",
    "lang": "ru"
   },
   {
-   "start": 1023.46,
-   "end": 1024.42,
+   "start": 1023.9,
+   "end": 1024.76,
    "text": "You want.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1027.28,
-   "end": 1029.42,
+   "start": 1027.36,
+   "end": 1029.78,
    "text": "Дорога, которую вы хотите найти.",
    "lang": "ru"
   },
   {
-   "start": 1029.74,
-   "end": 1030.9,
+   "start": 1030.12,
+   "end": 1031.26,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1031.9,
-   "end": 1032.88,
+   "start": 1031.88,
+   "end": 1033.16,
    "text": "The road you want.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1036.08,
-   "end": 1037.1,
+   "start": 1036.62,
+   "end": 1037.42,
    "text": "You want.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1039.32,
-   "end": 1040.92,
+   "start": 1039.9,
+   "end": 1041.2,
    "text": "The road you want.",
+   "lang": "en"
+  },
+  {
+   "start": 1044.64,
+   "end": 1045.26,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1045.56,
+   "end": 1055.54,
+   "text": "Дорога, которую вы хотите найти, обратите внимание, что по-английски слова «которую» и «найти» в данном случае не произносятся.",
    "lang": "ru"
   },
   {
-   "start": 1044.7,
-   "end": 1055.42,
-   "text": "Say. Дорога, которую вы хотите найти, обратите внимание, что по-английски слова «которую» и «найти» в данном случае не произносятся.",
-   "lang": "ru"
-  },
-  {
-   "start": 1058.48,
-   "end": 1060.18,
+   "start": 1059.18,
+   "end": 1060.5,
    "text": "The road you want.",
+   "lang": "en"
+  },
+  {
+   "start": 1064.14,
+   "end": 1065.06,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1065.38,
+   "end": 1068.52,
+   "text": "Дорога, которую вы хотите найти, направо.",
    "lang": "ru"
   },
   {
-   "start": 1063.46,
-   "end": 1068.4,
-   "text": "Try to say. Дорога, которую вы хотите найти, направо.",
-   "lang": "ru"
-  },
-  {
-   "start": 1068.4,
-   "end": 1075.26,
+   "start": 1073.36,
+   "end": 1075.46,
    "text": "The road you want is to the right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1079.9,
-   "end": 1080.54,
-   "text": "Ask",
-   "lang": "ru"
+   "start": 1080.3,
+   "end": 1080.82,
+   "text": "Ask.",
+   "lang": "en"
   },
   {
-   "start": 1080.54,
-   "end": 1081.72,
+   "start": 1081.16,
+   "end": 1081.84,
    "text": "Направо?",
    "lang": "ru"
   },
   {
-   "start": 1083.66,
-   "end": 1084.82,
+   "start": 1084.28,
+   "end": 1084.96,
    "text": "To the right?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1087.4,
-   "end": 1087.8,
+   "end": 1088.18,
    "text": "Или прямо?",
    "lang": "ru"
   },
   {
-   "start": 1091.0,
-   "end": 1092.4,
+   "start": 1091.58,
+   "end": 1092.76,
    "text": "Or straight ahead?",
-   "lang": "ru"
-  },
-  {
-   "start": 1092.4,
-   "end": 1092.64,
-   "text": "head.",
    "lang": "en"
   },
   {
-   "start": 1095.92,
-   "end": 1096.86,
+   "start": 1096.18,
+   "end": 1097.26,
    "text": "Поезжайте прямо.",
    "lang": "ru"
   },
   {
-   "start": 1099.74,
-   "end": 1101.14,
+   "start": 1100.42,
+   "end": 1101.46,
    "text": "Go straight ahead.",
-   "lang": "ru"
-  },
-  {
-   "start": 1101.14,
-   "end": 1101.36,
-   "text": "head.",
    "lang": "en"
   },
   {
-   "start": 1104.26,
-   "end": 1104.94,
+   "start": 1104.64,
+   "end": 1105.2,
    "text": "Ask.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1105.24,
-   "end": 1105.92,
+   "start": 1105.54,
+   "end": 1106.14,
    "text": "Правда?",
    "lang": "ru"
   },
   {
-   "start": 1107.58,
-   "end": 1108.26,
+   "start": 1108.06,
+   "end": 1108.56,
    "text": "Really?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1110.28,
-   "end": 1110.96,
+   "start": 1110.48,
+   "end": 1111.18,
    "text": "Подождите.",
    "lang": "ru"
   },
   {
-   "start": 1112.58,
-   "end": 1113.26,
+   "start": 1113.08,
+   "end": 1113.54,
    "text": "Wait.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1114.98,
-   "end": 1115.66,
+   "start": 1115.46,
+   "end": 1115.98,
    "text": "Wait.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1117.72,
-   "end": 1120.64,
+   "start": 1117.88,
+   "end": 1120.72,
    "text": "Дорога, которую вы хотите найти, налево.",
    "lang": "ru"
   },
   {
-   "start": 1120.68,
-   "end": 1122.0,
+   "start": 1121.24,
+   "end": 1122.4,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1122.36,
-   "end": 1124.86,
+   "start": 1123.0,
+   "end": 1125.14,
    "text": "The road you want is to the left.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1129.68,
-   "end": 1130.28,
+   "start": 1130.06,
+   "end": 1130.66,
    "text": "Left.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1132.32,
-   "end": 1132.92,
+   "start": 1132.72,
+   "end": 1133.46,
    "text": "Left.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1134.84,
-   "end": 1136.12,
+   "start": 1135.42,
+   "end": 1136.3,
    "text": "To the left.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1138.96,
-   "end": 1139.56,
+   "start": 1139.36,
+   "end": 1139.96,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1140.26,
-   "end": 1140.86,
+   "start": 1140.3,
+   "end": 1140.96,
    "text": "Налево.",
    "lang": "ru"
   },
   {
-   "start": 1143.5,
-   "end": 1144.72,
+   "start": 1144.0,
+   "end": 1144.92,
    "text": "To the left.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1144.9,
-   "end": 1146.96,
-   "text": "To the left.",
-   "lang": "ru"
-  },
-  {
-   "start": 1147.44,
-   "end": 1149.96,
+   "start": 1147.98,
+   "end": 1150.2,
    "text": "The road you want is to the left.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1154.58,
-   "end": 1155.72,
+   "start": 1155.12,
+   "end": 1156.12,
    "text": "Try to say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1155.72,
-   "end": 1158.58,
+   "start": 1156.26,
+   "end": 1158.94,
    "text": "Дорога, которую я хочу найти.",
    "lang": "ru"
   },
   {
-   "start": 1158.58,
-   "end": 1163.6,
+   "start": 1162.6,
+   "end": 1163.92,
    "text": "you the road i want",
    "lang": "en"
   },
   {
-   "start": 1167.38,
-   "end": 1173.94,
+   "start": 1167.58,
+   "end": 1168.86,
+   "text": "Now try to ask,",
+   "lang": "en"
+  },
+  {
+   "start": 1169.16,
+   "end": 1174.32,
    "text": "Налево ли дорога, которую я хочу найти? Обратите внимание на порядок слов.",
    "lang": "ru"
   },
   {
-   "start": 1173.94,
-   "end": 1181.44,
+   "start": 1179.44,
+   "end": 1181.68,
    "text": "love. Is the road I want to the left?",
    "lang": "en"
   },
   {
-   "start": 1186.12,
-   "end": 1188.94,
+   "start": 1186.8,
+   "end": 1189.14,
    "text": "Is the road I want to the left?",
-   "lang": "ru"
-  },
-  {
-   "start": 1193.84,
-   "end": 1196.46,
-   "text": "Answer. Нет, это прямо.",
-   "lang": "ru"
-  },
-  {
-   "start": 1196.46,
-   "end": 1196.6,
-   "text": "Yama?",
    "lang": "en"
   },
   {
-   "start": 1200.62,
-   "end": 1202.58,
+   "start": 1194.28,
+   "end": 1194.92,
+   "text": "Answer",
+   "lang": "en"
+  },
+  {
+   "start": 1195.22,
+   "end": 1196.9,
+   "text": "Нет, это прямо.",
+   "lang": "ru"
+  },
+  {
+   "start": 1201.14,
+   "end": 1202.9,
    "text": "No, it's straight ahead.",
-   "lang": "ru"
-  },
-  {
-   "start": 1202.58,
-   "end": 1202.8,
-   "text": "head.",
    "lang": "en"
   },
   {
-   "start": 1206.66,
-   "end": 1208.72,
-   "text": "Say. Не налево.",
+   "start": 1207.16,
+   "end": 1207.76,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1208.04,
+   "end": 1208.8,
+   "text": "Не налево.",
    "lang": "ru"
   },
   {
-   "start": 1211.16,
-   "end": 1212.64,
-   "text": "Not to the left.",
-   "lang": "ru"
-  },
-  {
-   "start": 1215.38,
-   "end": 1216.58,
+   "start": 1211.68,
+   "end": 1212.82,
    "text": "Not to the left.",
    "lang": "en"
   },
   {
-   "start": 1218.94,
-   "end": 1220.14,
+   "start": 1215.68,
+   "end": 1216.82,
+   "text": "Not to the left.",
+   "lang": "en"
+  },
+  {
+   "start": 1219.68,
+   "end": 1220.52,
    "text": "Now say",
-   "lang": "ru"
-  },
-  {
-   "start": 1220.14,
-   "end": 1226.06,
-   "text": "Go to the left",
-   "lang": "ru"
-  },
-  {
-   "start": 1228.86,
-   "end": 1230.3,
-   "text": "Go to the left.",
    "lang": "en"
   },
   {
-   "start": 1233.2,
-   "end": 1235.42,
-   "text": "Это дорога, которую вы хотите найти.",
-   "lang": "ru"
-  },
-  {
-   "start": 1239.24,
-   "end": 1240.68,
-   "text": "That's the road you want.",
-   "lang": "ru"
-  },
-  {
-   "start": 1244.44,
-   "end": 1246.58,
+   "start": 1220.84,
+   "end": 1222.06,
    "text": "Поезжайте налево.",
    "lang": "ru"
   },
   {
-   "start": 1249.14,
-   "end": 1250.62,
+   "start": 1225.2,
+   "end": 1226.3,
    "text": "Go to the left.",
    "lang": "en"
   },
   {
-   "start": 1253.32,
-   "end": 1254.8,
+   "start": 1229.46,
+   "end": 1230.54,
    "text": "Go to the left.",
    "lang": "en"
   },
   {
-   "start": 1257.64,
-   "end": 1259.34,
+   "start": 1233.7,
+   "end": 1235.8,
+   "text": "Это дорога, которую вы хотите найти.",
+   "lang": "ru"
+  },
+  {
+   "start": 1239.54,
+   "end": 1240.98,
+   "text": "That's the road you want.",
+   "lang": "en"
+  },
+  {
+   "start": 1244.58,
+   "end": 1245.16,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1245.46,
+   "end": 1246.68,
+   "text": "Поезжайте налево.",
+   "lang": "ru"
+  },
+  {
+   "start": 1249.68,
+   "end": 1250.86,
+   "text": "Go to the left.",
+   "lang": "en"
+  },
+  {
+   "start": 1253.88,
+   "end": 1255.1,
+   "text": "Go to the left.",
+   "lang": "en"
+  },
+  {
+   "start": 1258.12,
+   "end": 1259.44,
    "text": "Поезжайте направо.",
    "lang": "ru"
   },
   {
-   "start": 1261.94,
-   "end": 1262.98,
+   "start": 1262.3,
+   "end": 1263.34,
    "text": "Go to the right.",
    "lang": "en"
   },
   {
-   "start": 1263.62,
-   "end": 1266.78,
+   "start": 1266.2,
+   "end": 1267.22,
    "text": "А потом прямо.",
    "lang": "ru"
   },
   {
-   "start": 1266.78,
-   "end": 1268.34,
+   "start": 1267.54,
+   "end": 1268.7,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 1268.84,
-   "end": 1270.62,
+   "start": 1269.34,
+   "end": 1270.94,
    "text": "And then straight ahead.",
    "lang": "en"
   },
   {
-   "start": 1274.54,
-   "end": 1275.18,
+   "start": 1274.84,
+   "end": 1275.36,
    "text": "Then.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1276.96,
-   "end": 1277.6,
+   "start": 1277.42,
+   "end": 1278.02,
    "text": "Then.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1279.62,
-   "end": 1280.26,
+   "start": 1280.06,
+   "end": 1280.58,
    "text": "Ask.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1280.44,
-   "end": 1281.18,
+   "start": 1280.86,
+   "end": 1281.58,
    "text": "А потом?",
    "lang": "ru"
   },
   {
-   "start": 1283.14,
-   "end": 1284.08,
+   "start": 1283.7,
+   "end": 1284.4,
    "text": "And then?",
-   "lang": "ru"
-  },
-  {
-   "start": 1286.14,
-   "end": 1286.78,
-   "text": "Answer.",
-   "lang": "ru"
-  },
-  {
-   "start": 1286.9,
-   "end": 1288.1,
-   "text": "А потом прямо.",
-   "lang": "ru"
-  },
-  {
-   "start": 1292.14,
-   "end": 1293.96,
-   "text": "And then straight ahead.",
-   "lang": "ru"
-  },
-  {
-   "start": 1293.96,
-   "end": 1294.16,
-   "text": "head.",
    "lang": "en"
   },
   {
-   "start": 1297.82,
-   "end": 1299.8,
+   "start": 1286.54,
+   "end": 1287.16,
+   "text": "Answer.",
+   "lang": "en"
+  },
+  {
+   "start": 1287.48,
+   "end": 1288.58,
+   "text": "а потом прямо.",
+   "lang": "ru"
+  },
+  {
+   "start": 1292.66,
+   "end": 1294.26,
+   "text": "And then straight ahead.",
+   "lang": "en"
+  },
+  {
+   "start": 1298.34,
+   "end": 1299.94,
    "text": "Это дорога на Лонг-Айленд.",
    "lang": "ru"
   },
   {
-   "start": 1304.28,
-   "end": 1306.08,
+   "start": 1304.52,
+   "end": 1306.36,
    "text": "That's the road to Long Island.",
    "lang": "en"
   },
   {
-   "start": 1310.14,
-   "end": 1313.28,
+   "start": 1310.94,
+   "end": 1313.52,
    "text": "Помните, как спросить, далеко ли это?",
    "lang": "ru"
   },
   {
-   "start": 1316.04,
-   "end": 1317.84,
+   "start": 1316.76,
+   "end": 1317.96,
    "text": "How far is it?",
    "lang": "en"
   },
   {
-   "start": 1320.5,
-   "end": 1322.32,
+   "start": 1321.2,
+   "end": 1322.5,
    "text": "How far is it?",
    "lang": "en"
   },
   {
-   "start": 1325.18,
-   "end": 1327.7,
+   "start": 1325.72,
+   "end": 1327.9,
    "text": "Скажите, шестьдесят семь.",
    "lang": "ru"
   },
   {
-   "start": 1334.82,
-   "end": 1335.82,
+   "start": 1330.9,
+   "end": 1332.0,
+   "text": "67.",
+   "lang": "en"
+  },
+  {
+   "start": 1335.0,
+   "end": 1336.04,
    "text": "Семьдесят пять.",
    "lang": "ru"
   },
   {
-   "start": 1339.0,
-   "end": 1339.88,
-   "text": "Семьдесят пять.",
-   "lang": "ru"
+   "start": 1339.16,
+   "end": 1340.36,
+   "text": "75",
+   "lang": "en"
   },
   {
-   "start": 1343.4,
-   "end": 1346.18,
+   "start": 1343.48,
+   "end": 1346.36,
    "text": "А сейчас скажите, это семьдесят миль.",
    "lang": "ru"
   },
   {
-   "start": 1349.34,
-   "end": 1350.8,
+   "start": 1349.86,
+   "end": 1351.26,
    "text": "It's seventy miles.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1354.22,
-   "end": 1356.28,
+   "start": 1354.76,
+   "end": 1356.7,
    "text": "Say that you need some gas.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1357.4,
-   "end": 1358.78,
+   "start": 1357.36,
+   "end": 1359.3,
    "text": "Say that you need some gas.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1362.64,
-   "end": 1364.02,
-   "text": "I need some gas.",
-   "lang": "ru"
-  },
-  {
-   "start": 1367.68,
-   "end": 1369.3,
+   "start": 1363.1,
+   "end": 1364.52,
    "text": "I need some gas.",
    "lang": "en"
   },
   {
-   "start": 1369.98,
-   "end": 1376.58,
-   "text": "Say. Пожалуйста, дайте мне 10 галлонов.",
+   "start": 1368.32,
+   "end": 1369.84,
+   "text": "I need some gas.",
+   "lang": "en"
+  },
+  {
+   "start": 1373.64,
+   "end": 1374.2,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1374.48,
+   "end": 1376.86,
+   "text": "Пожалуйста, дайте мне 10 галлонов.",
    "lang": "ru"
   },
   {
-   "start": 1380.26,
-   "end": 1382.34,
+   "start": 1380.88,
+   "end": 1382.74,
    "text": "Please give me 10 gallons.",
-   "lang": "ru"
-  },
-  {
-   "start": 1382.34,
-   "end": 1385.08,
-   "text": "Transcription by CastingWords",
    "lang": "en"
   },
   {
-   "start": 1386.62,
-   "end": 1388.52,
+   "start": 1386.74,
+   "end": 1388.86,
    "text": "Спросите, сколько вы мне должны.",
    "lang": "ru"
   },
   {
-   "start": 1388.52,
-   "end": 1393.32,
+   "start": 1392.16,
+   "end": 1393.46,
    "text": "How much do I owe you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1396.26,
-   "end": 1398.14,
+   "start": 1396.76,
+   "end": 1398.28,
    "text": "Один доллар за галлон.",
    "lang": "ru"
   },
   {
-   "start": 1401.12,
-   "end": 1402.94,
+   "start": 1401.7,
+   "end": 1403.18,
    "text": "One dollar per gallon.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1406.58,
-   "end": 1407.12,
+   "end": 1407.42,
    "text": "Per gallon.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1409.7,
-   "end": 1410.52,
+   "start": 1409.72,
+   "end": 1410.92,
    "text": "Это десять долларов.",
    "lang": "ru"
   },
   {
-   "start": 1410.52,
-   "end": 1410.68,
-   "text": "dollars.",
+   "start": 1414.14,
+   "end": 1415.5,
+   "text": "That's ten dollars.",
    "lang": "en"
   },
   {
-   "start": 1413.66,
-   "end": 1415.14,
-   "text": "That's ten dollars.",
-   "lang": "ru"
-  },
-  {
-   "start": 1418.52,
-   "end": 1421.08,
+   "start": 1418.74,
+   "end": 1421.42,
    "text": "Что он скажет, давая вам 10 долларов?",
    "lang": "ru"
   },
   {
-   "start": 1424.0,
-   "end": 1426.44,
-   "text": "Here. Here's 10 dollars.",
-   "lang": "ru"
-  },
-  {
-   "start": 1429.48,
-   "end": 1433.02,
-   "text": "Try to say, мне нужна машина поменьше.",
-   "lang": "ru"
-  },
-  {
-   "start": 1436.6,
-   "end": 1438.78,
-   "text": "I need a smaller car.",
-   "lang": "ru"
-  },
-  {
-   "start": 1442.5,
-   "end": 1444.72,
-   "text": "I need a smaller car.",
-   "lang": "ru"
-  },
-  {
-   "start": 1444.72,
-   "end": 1444.94,
-   "text": "car.",
+   "start": 1423.2,
+   "end": 1423.62,
+   "text": "Here.",
    "lang": "en"
   },
   {
-   "start": 1448.88,
-   "end": 1451.34,
-   "text": "Ask if this is the road to Long Island.",
+   "start": 1425.4,
+   "end": 1426.78,
+   "text": "Here. Here's 10 dollars.",
+   "lang": "en"
+  },
+  {
+   "start": 1430.26,
+   "end": 1431.2,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1431.52,
+   "end": 1433.22,
+   "text": "Мне нужна машина поменьше.",
    "lang": "ru"
   },
   {
-   "start": 1456.0,
-   "end": 1458.2,
+   "start": 1437.44,
+   "end": 1439.12,
+   "text": "I need a smaller car.",
+   "lang": "en"
+  },
+  {
+   "start": 1443.32,
+   "end": 1445.14,
+   "text": "I need a smaller car.",
+   "lang": "en"
+  },
+  {
+   "start": 1449.36,
+   "end": 1451.66,
+   "text": "Ask if this is the road to Long Island.",
+   "lang": "en"
+  },
+  {
+   "start": 1456.58,
+   "end": 1458.44,
    "text": "Is this the road to Long Island?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1463.36,
-   "end": 1465.82,
+   "end": 1465.94,
    "text": "Дорога, которую вы хотите найти...",
    "lang": "ru"
   },
   {
-   "start": 1468.5,
+   "start": 1469.06,
    "end": 1470.08,
    "text": "The road you want...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1473.14,
-   "end": 1476.24,
+   "start": 1473.18,
+   "end": 1476.34,
    "text": "Дорога, которую вы хотите найти направо.",
    "lang": "ru"
   },
   {
-   "start": 1480.62,
-   "end": 1482.82,
+   "start": 1481.1,
+   "end": 1483.1,
    "text": "The road you want is to the right.",
    "lang": "en"
   },
   {
-   "start": 1486.84,
-   "end": 1489.12,
+   "start": 1487.86,
+   "end": 1489.26,
    "text": "Поезжайте направо.",
    "lang": "ru"
   },
   {
-   "start": 1491.84,
-   "end": 1493.04,
+   "start": 1492.3,
+   "end": 1493.3,
    "text": "Go to the right.",
    "lang": "en"
   },
   {
-   "start": 1495.86,
-   "end": 1497.14,
+   "start": 1496.32,
+   "end": 1497.42,
    "text": "Go to the right.",
    "lang": "en"
   },
   {
-   "start": 1498.8,
-   "end": 1501.6,
+   "start": 1500.44,
+   "end": 1501.68,
    "text": "Потом налево.",
    "lang": "ru"
   },
   {
-   "start": 1504.84,
-   "end": 1506.5,
+   "start": 1505.26,
+   "end": 1506.72,
    "text": "Then, to the left.",
    "lang": "en"
   },
   {
-   "start": 1509.7,
-   "end": 1511.58,
+   "start": 1510.32,
+   "end": 1511.78,
    "text": "Then to the left.",
+   "lang": "en"
+  },
+  {
+   "start": 1515.36,
+   "end": 1516.4,
+   "text": "How do you say...",
+   "lang": "en"
+  },
+  {
+   "start": 1516.72,
+   "end": 1518.7,
+   "text": "— Подождите, я не понимаю.",
    "lang": "ru"
   },
   {
-   "start": 1514.68,
-   "end": 1518.3,
-   "text": "How do you say, подождите, я не понимаю?",
-   "lang": "ru"
-  },
-  {
-   "start": 1522.92,
-   "end": 1524.96,
+   "start": 1523.42,
+   "end": 1525.44,
    "text": "Wait, I don't understand.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1529.94,
-   "end": 1532.2,
+   "start": 1529.96,
+   "end": 1532.38,
    "text": "По какой дороге можно проехать на Лонг-Айленд?",
    "lang": "ru"
   },
   {
-   "start": 1536.9,
-   "end": 1539.26,
-   "text": "Which is the road to Long Island?",
-   "lang": "ru"
-  },
-  {
-   "start": 1544.12,
-   "end": 1546.42,
+   "start": 1537.42,
+   "end": 1539.52,
    "text": "Which is the road to Long Island?",
    "lang": "en"
   },
   {
-   "start": 1551.18,
-   "end": 1552.9,
+   "start": 1544.58,
+   "end": 1546.68,
+   "text": "Which is the road to Long Island?",
+   "lang": "en"
+  },
+  {
+   "start": 1551.72,
+   "end": 1553.16,
    "text": "Это дорога на Long Island.",
    "lang": "ru"
   },
   {
-   "start": 1557.56,
-   "end": 1559.9,
+   "start": 1558.12,
+   "end": 1560.14,
    "text": "Is this the road to Long Island?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1564.98,
-   "end": 1567.48,
+   "start": 1565.12,
+   "end": 1567.84,
    "text": "Нет, дорога, которую вы хотите найти.",
    "lang": "ru"
   },
   {
-   "start": 1571.64,
-   "end": 1573.98,
+   "start": 1572.1,
+   "end": 1574.04,
    "text": "No, the road you want...",
    "lang": "en"
   },
   {
-   "start": 1577.74,
-   "end": 1579.92,
+   "start": 1578.32,
+   "end": 1580.24,
    "text": "The road you want is over there.",
    "lang": "en"
   },
   {
-   "start": 1584.4,
-   "end": 1585.98,
+   "start": 1584.8,
+   "end": 1586.2,
    "text": "Ask how far it is.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1588.86,
-   "end": 1590.52,
+   "start": 1589.5,
+   "end": 1590.66,
    "text": "How far is it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1593.22,
-   "end": 1595.1,
+   "start": 1593.98,
+   "end": 1595.24,
    "text": "How far is it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1598.1,
-   "end": 1599.66,
+   "start": 1598.54,
+   "end": 1599.78,
    "text": "Поезжайте направо.",
    "lang": "ru"
   },
   {
-   "start": 1602.0,
-   "end": 1603.66,
+   "start": 1602.72,
+   "end": 1603.84,
    "text": "Go to the right.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1606.26,
-   "end": 1607.46,
+   "start": 1606.8,
+   "end": 1607.72,
    "text": "Одна миля.",
    "lang": "ru"
   },
   {
-   "start": 1609.2,
-   "end": 1610.32,
+   "start": 1609.8,
+   "end": 1610.58,
    "text": "One mile.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1612.3,
-   "end": 1614.44,
+   "start": 1612.64,
+   "end": 1614.56,
    "text": "Потом поезжайте налево.",
    "lang": "ru"
   },
   {
-   "start": 1617.5,
-   "end": 1619.3,
+   "start": 1618.12,
+   "end": 1619.5,
    "text": "Then go to the left.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1622.38,
-   "end": 1624.54,
+   "start": 1623.08,
+   "end": 1625.08,
    "text": "А потом 20 миль прямо.",
    "lang": "ru"
   },
   {
-   "start": 1629.52,
-   "end": 1632.56,
+   "start": 1630.44,
+   "end": 1632.88,
    "text": "And then 20 miles straight ahead.",
    "lang": "en"
   },
   {
-   "start": 1637.74,
-   "end": 1639.42,
+   "start": 1638.26,
+   "end": 1639.62,
    "text": "Лонг-Айленд недалеко.",
    "lang": "ru"
   },
   {
-   "start": 1642.6,
-   "end": 1644.26,
+   "start": 1643.2,
+   "end": 1644.54,
    "text": "Long Island isn't far.",
    "lang": "en"
   },
   {
-   "start": 1647.66,
-   "end": 1648.7,
+   "start": 1648.12,
+   "end": 1648.86,
    "text": "Сколько миль?",
    "lang": "ru"
   },
   {
-   "start": 1651.28,
-   "end": 1652.58,
+   "start": 1651.88,
+   "end": 1652.96,
    "text": "How many miles?",
    "lang": "en"
   },
   {
-   "start": 1655.32,
-   "end": 1657.16,
+   "start": 1655.96,
+   "end": 1657.36,
    "text": "How many miles is it?",
    "lang": "en"
   },
   {
-   "start": 1659.4,
-   "end": 1661.64,
+   "start": 1660.56,
+   "end": 1661.8,
    "text": "Это 25 миль.",
    "lang": "ru"
   },
   {
-   "start": 1664.44,
-   "end": 1666.18,
-   "text": "It's 20...",
+   "start": 1665.66,
+   "end": 1667.3,
+   "text": "It's 25 miles.",
    "lang": "en"
   },
   {
-   "start": 1666.28,
-   "end": 1676.3,
-   "text": "Say, мне нужен бензин. Или дословно, мне нужно немного бензина.",
+   "start": 1671.16,
+   "end": 1671.76,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1672.06,
+   "end": 1676.52,
+   "text": "Мне нужен бензин. Или дословно, мне нужно немного бензина.",
    "lang": "ru"
   },
   {
-   "start": 1679.32,
-   "end": 1680.74,
+   "start": 1679.92,
+   "end": 1681.28,
    "text": "I need some gas.",
    "lang": "en"
   },
   {
-   "start": 1684.08,
-   "end": 1685.22,
+   "start": 1684.68,
+   "end": 1685.76,
    "text": "Some gas.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1688.44,
-   "end": 1689.74,
+   "start": 1688.7,
+   "end": 1689.84,
    "text": "Бензин дорогой?",
    "lang": "ru"
   },
   {
-   "start": 1693.18,
-   "end": 1694.88,
+   "start": 1693.84,
+   "end": 1695.38,
    "text": "Is gas expensive?",
-   "lang": "ru"
-  },
-  {
-   "start": 1694.88,
-   "end": 1695.18,
-   "text": "Expensive.",
    "lang": "en"
   },
   {
-   "start": 1698.9,
-   "end": 1701.06,
+   "start": 1699.38,
+   "end": 1701.28,
    "text": "Нет, один доллар за галлон.",
    "lang": "ru"
   },
   {
-   "start": 1705.72,
-   "end": 1708.36,
+   "start": 1706.34,
+   "end": 1708.62,
    "text": "No, it's one dollar per gallon.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1712.84,
-   "end": 1714.98,
+   "start": 1713.68,
+   "end": 1715.12,
    "text": "И у вас маленькая машина.",
    "lang": "ru"
   },
   {
-   "start": 1719.06,
-   "end": 1720.86,
+   "start": 1719.52,
+   "end": 1721.22,
    "text": "And you have a small car.",
    "lang": "en"
   },
   {
-   "start": 1724.92,
-   "end": 1728.14,
+   "start": 1725.6,
+   "end": 1728.3,
    "text": "Тогда я хотел бы 12 галлонов бензина.",
    "lang": "ru"
   },
   {
-   "start": 1734.16,
-   "end": 1737.2,
+   "start": 1734.76,
+   "end": 1737.68,
    "text": "Then I'd like 12 gallons of gas.",
    "lang": "en"
   },
   {
-   "start": 1743.44,
-   "end": 1747.0,
+   "start": 1744.16,
+   "end": 1747.06,
    "text": "Но по какой дороге можно проехать на Лонг-Айленд?",
    "lang": "ru"
   },
   {
-   "start": 1752.06,
-   "end": 1754.66,
+   "start": 1752.52,
+   "end": 1754.92,
    "text": "But which is the road to Long Island?",
    "lang": "en"
   },
   {
-   "start": 1759.96,
-   "end": 1761.7,
+   "start": 1760.36,
+   "end": 1761.88,
    "text": "Налево или направо?",
    "lang": "ru"
   },
   {
-   "start": 1766.2,
-   "end": 1768.32,
+   "start": 1766.68,
+   "end": 1768.6,
    "text": "To the left or to the right?",
    "lang": "en"
   },
   {
-   "start": 1772.2,
-   "end": 1773.8,
+   "start": 1773.4,
+   "end": 1774.18,
    "text": "Или прямо?",
    "lang": "ru"
   },
   {
-   "start": 1776.4,
-   "end": 1777.96,
+   "start": 1777.18,
+   "end": 1778.3,
    "text": "or straight ahead.",
    "lang": "en"
   },
   {
-   "start": 1779.88,
-   "end": 1782.98,
+   "start": 1781.3,
+   "end": 1781.94,
+   "text": "Answer",
+   "lang": "en"
+  },
+  {
+   "start": 1782.26,
+   "end": 1783.24,
    "text": "Я не знаю.",
    "lang": "ru"
   },
   {
-   "start": 1785.32,
-   "end": 1786.2,
+   "start": 1785.74,
+   "end": 1786.56,
    "text": "I don't know.",
    "lang": "en"
   },
   {
-   "start": 1786.84,
-   "end": 1789.94,
+   "start": 1789.06,
+   "end": 1790.08,
    "text": "До свидания, сэр.",
    "lang": "ru"
   },
   {
-   "start": 1792.08,
-   "end": 1792.88,
+   "start": 1792.34,
+   "end": 1793.14,
    "text": "Goodbye, sir.",
    "lang": "en"
   },
   {
-   "start": 1794.18,
-   "end": 1797.46,
+   "start": 1795.38,
+   "end": 1797.62,
    "text": "Урок 24 окончен.",
    "lang": "ru"
   }

@@ -39,7 +39,7 @@ class PlaybackService : MediaSessionService() {
     private lateinit var mediaButtons: MediaButtonPlayer
     private val handler = Handler(Looper.getMainLooper())
     private val ab = AbLoop()
-    private var currentLesson: Int? = null
+    private var currentLesson: LessonVersion? = null
     private var lastSaveAt = 0L
 
     /** Runs while playing: checks the A-B loop often and saves the position every few seconds. */
@@ -99,7 +99,7 @@ class PlaybackService : MediaSessionService() {
     private fun publishClock(jumped: Boolean = false) {
         val player = session?.player ?: return
         LessonClock.publish(
-            lesson = player.currentMediaItem?.mediaId?.toIntOrNull(),
+            lesson = LessonVersion.of(player.currentMediaItem?.mediaId),
             positionMs = player.currentPosition,
             playing = player.isPlaying,
             speed = player.playbackParameters.speed,
@@ -109,7 +109,7 @@ class PlaybackService : MediaSessionService() {
 
     private fun saveResume() {
         val player = session?.player ?: return
-        val lesson = player.currentMediaItem?.mediaId?.toIntOrNull() ?: return
+        val lesson = LessonVersion.of(player.currentMediaItem?.mediaId) ?: return
         playback.saveResume(lesson, player.currentPosition)
         lastSaveAt = SystemClock.elapsedRealtime()
     }
@@ -191,9 +191,9 @@ class PlaybackService : MediaSessionService() {
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
             // Auto-advance means the previous lesson played to its end.
             if (reason == Player.MEDIA_ITEM_TRANSITION_REASON_AUTO) {
-                currentLesson?.let { library.setCompleted(it, true) }
+                currentLesson?.let { library.setCompleted(it.number, true) }
             }
-            currentLesson = mediaItem?.mediaId?.toIntOrNull()
+            currentLesson = LessonVersion.of(mediaItem?.mediaId)
             publishClock(jumped = true)
             ab.clear()
             publishAb()
@@ -204,7 +204,7 @@ class PlaybackService : MediaSessionService() {
             if (state != Player.STATE_ENDED) return
             // The last lesson in the queue finished. Mark it and resume from its start next time.
             val lesson = currentLesson ?: return
-            library.setCompleted(lesson, true)
+            library.setCompleted(lesson.number, true)
             playback.saveResume(lesson, 0L)
             ab.clear()
             publishAb()

@@ -1,0 +1,819 @@
+{
+ "id": "II_28",
+ "cut_start": 19.14,
+ "unsure": [
+  {
+   "action": "unsure",
+   "start": 1556.11,
+   "end": 1556.7,
+   "lang": "ru",
+   "text": "Сейчас вы смотрите на часы. Скажите, уже полдень?"
+  }
+ ],
+ "lines": [
+  {
+   "start": 21.9,
+   "end": 26.2,
+   "ru": "28-й урок английского языка по методу доктора Пимпслера.",
+   "uz": "Doktor Pimsler usuli boʻyicha ingliz tili, ikkinchi bosqich. Yigirma sakkizinchi dars."
+  },
+  {
+   "start": 63.24,
+   "end": 63.92,
+   "ru": "Извините.",
+   "uz": "Kechirasiz."
+  },
+  {
+   "start": 69.64,
+   "end": 71.52,
+   "ru": "Где я могу обменять деньги?",
+   "uz": "Pulni qayerda almashtira olaman?"
+  },
+  {
+   "start": 80.88,
+   "end": 82.96,
+   "ru": "Вы знаете, где можно обменять деньги?",
+   "uz": "Pulni qayerda almashtira olishimni bilasizmi?"
+  },
+  {
+   "start": 95.96,
+   "end": 97.42,
+   "ru": "чтобы обменять деньги",
+   "uz": "pul almashtirish uchun"
+  },
+  {
+   "start": 109.0,
+   "end": 110.9,
+   "ru": "Вы должны поехать в город.",
+   "uz": "Siz shaharga borishingiz kerak."
+  },
+  {
+   "start": 123.58,
+   "end": 124.58,
+   "ru": "Идите в банк.",
+   "uz": "Bankka boring."
+  },
+  {
+   "start": 134.6,
+   "end": 136.8,
+   "ru": "На 52-й восточной улице.",
+   "uz": "Sharqiy ellik ikkinchi koʻchada."
+  },
+  {
+   "start": 146.84,
+   "end": 150.6,
+   "ru": "Думаю, что это номер 70 на 52-й Восточной улице.",
+   "uz": "Menimcha, bu Sharqiy ellik ikkinchi koʻchadagi yetmishinchi raqam."
+  },
+  {
+   "start": 173.82,
+   "end": 175.66,
+   "ru": "Вы можете обменять деньги там.",
+   "uz": "U yerda pul almashtira olasiz."
+  },
+  {
+   "start": 185.86,
+   "end": 187.92,
+   "ru": "Тогда я поеду в город сегодня утром.",
+   "uz": "Unda men bugun ertalab shaharga boraman."
+  },
+  {
+   "start": 199.62,
+   "end": 200.98,
+   "ru": "Я должен сходить в банк.",
+   "uz": "Men bankka borishim kerak"
+  },
+  {
+   "start": 208.9,
+   "end": 210.76,
+   "ru": "чтобы обменять немного денег.",
+   "uz": "biroz pul almashtirish uchun."
+  },
+  {
+   "start": 221.06,
+   "end": 222.38,
+   "ru": "Вы едете прямо сейчас?",
+   "uz": "Hoziroq borasizmi?"
+  },
+  {
+   "start": 242.82,
+   "end": 245.38,
+   "ru": "Спросите, едет ли он прямо сейчас.",
+   "uz": "Undan hoziroq borasizmi, deb soʻrang."
+  },
+  {
+   "start": 255.06,
+   "end": 256.6,
+   "ru": "Нет, но я поеду скоро.",
+   "uz": "Yoʻq, lekin tez orada boraman."
+  },
+  {
+   "start": 267.02,
+   "end": 269.42,
+   "ru": "Я должен обменять немного денег сегодня.",
+   "uz": "Bugun biroz pul almashtirishim kerak."
+  },
+  {
+   "start": 281.06,
+   "end": 283.32,
+   "ru": "А сейчас уже без четверти двенадцать.",
+   "uz": "Hozir esa soat allaqachon oʻn ikkiga chorak kam."
+  },
+  {
+   "start": 305.48,
+   "end": 308.0,
+   "ru": "Я поеду в полдень.",
+   "uz": "Men tush paytida boraman."
+  },
+  {
+   "start": 321.96,
+   "end": 323.5,
+   "ru": "Я поеду в полдень.",
+   "uz": "Men tush paytida boraman."
+  },
+  {
+   "start": 336.06,
+   "end": 338.48,
+   "ru": "Во сколько будет собрание сегодня утром?",
+   "uz": "Bugun ertalab uchrashuv soat nechada?"
+  },
+  {
+   "start": 350.9,
+   "end": 353.48,
+   "ru": "Собрание начинается.",
+   "uz": "Uchrashuv boshlanadi"
+  },
+  {
+   "start": 361.76,
+   "end": 363.04,
+   "ru": "с минуты на минуту.",
+   "uz": "bir necha daqiqadan keyin."
+  },
+  {
+   "start": 374.64,
+   "end": 377.16,
+   "ru": "Оно начинается без четверти одиннадцать.",
+   "uz": "U soat oʻn birga chorak kamda boshlanadi."
+  },
+  {
+   "start": 387.56,
+   "end": 388.4,
+   "ru": "Нет, погодите.",
+   "uz": "Yoʻq, toʻxtang."
+  },
+  {
+   "start": 395.24,
+   "end": 396.7,
+   "ru": "Оно начинается в полдень.",
+   "uz": "U tush paytida boshlanadi."
+  },
+  {
+   "start": 409.6,
+   "end": 410.74,
+   "ru": "После собрания",
+   "uz": "Uchrashuvdan keyin"
+  },
+  {
+   "start": 417.4,
+   "end": 418.7,
+   "ru": "я поеду в банк.",
+   "uz": "men bankka boraman."
+  },
+  {
+   "start": 428.1,
+   "end": 430.38,
+   "ru": "Тогда почему бы нам не поехать в город вместе?",
+   "uz": "Unda nega shaharga birga bormaymiz?"
+  },
+  {
+   "start": 442.42,
+   "end": 444.22,
+   "ru": "Я тоже должна поехать в банк.",
+   "uz": "Men ham bankka borishim kerak."
+  },
+  {
+   "start": 453.56,
+   "end": 455.58,
+   "ru": "и я хочу отвезти эти письма",
+   "uz": "va men bu xatlarni olib borishni xohlayman"
+  },
+  {
+   "start": 464.22,
+   "end": 465.04,
+   "ru": "на почту",
+   "uz": "pochtaga."
+  },
+  {
+   "start": 471.12,
+   "end": 473.46,
+   "ru": "Потом, если у нас еще останется время...",
+   "uz": "Keyin, agar hali vaqtimiz qolsa..."
+  },
+  {
+   "start": 487.9,
+   "end": 489.9,
+   "ru": "Мне бы хотелось купить одну книгу.",
+   "uz": "Men bitta kitob sotib olishni xohlardim."
+  },
+  {
+   "start": 504.26,
+   "end": 505.9,
+   "ru": "Есть хороший ресторан.",
+   "uz": "Bir yaxshi restoran bor."
+  },
+  {
+   "start": 513.78,
+   "end": 515.2,
+   "ru": "Не слишком далеко отсюда.",
+   "uz": "Bu yerdan unchalik uzoq emas."
+  },
+  {
+   "start": 523.0,
+   "end": 524.6,
+   "ru": "Вам бы хотелось пообедать там?",
+   "uz": "U yerda tushlik qilishni xohlarmidingiz?"
+  },
+  {
+   "start": 532.56,
+   "end": 534.48,
+   "ru": "У них очень хорошая карта ВИН.",
+   "uz": "Ularda juda yaxshi vinolar roʻyxati bor."
+  },
+  {
+   "start": 535.0,
+   "end": 535.9,
+   "ru": "Карта ВИН.",
+   "uz": "Vinolar roʻyxati."
+  },
+  {
+   "start": 549.14,
+   "end": 551.38,
+   "ru": "Очень хорошая карта ВИМ.",
+   "uz": "Juda yaxshi vinolar roʻyxati."
+  },
+  {
+   "start": 562.12,
+   "end": 564.76,
+   "ru": "Сожалею, но сегодня у меня нет времени.",
+   "uz": "Uzr, lekin bugun vaqtim yoʻq."
+  },
+  {
+   "start": 577.94,
+   "end": 579.24,
+   "ru": "У меня другая встреча.",
+   "uz": "Menda boshqa uchrashuv bor."
+  },
+  {
+   "start": 587.3,
+   "end": 588.46,
+   "ru": "Без четверти три.",
+   "uz": "Soat uchga chorak kamda."
+  },
+  {
+   "start": 609.3,
+   "end": 614.2,
+   "ru": "Используя not, попробуйте сказать нет, к сожалению, нет.",
+   "uz": "not soʻzini ishlatib aytib koʻring: yoʻq, afsuski, yoʻq."
+  },
+  {
+   "start": 631.46,
+   "end": 632.62,
+   "ru": "Я еду в Бостон.",
+   "uz": "Men Bostonga ketyapman."
+  },
+  {
+   "start": 639.96,
+   "end": 642.24,
+   "ru": "Чтобы увидеться с несколькими коллегами.",
+   "uz": "Baʼzi hamkasblarimni koʻrish uchun."
+  },
+  {
+   "start": 661.12,
+   "end": 662.02,
+   "ru": "завтра утром.",
+   "uz": "ertaga ertalab."
+  },
+  {
+   "start": 668.64,
+   "end": 671.04,
+   "ru": "Я уезжаю в Бостон завтра утром.",
+   "uz": "Men ertaga ertalab Bostonga ketaman."
+  },
+  {
+   "start": 689.96,
+   "end": 691.6,
+   "ru": "И пробуду там до пятницы.",
+   "uz": "Va jumagacha u yerda qolaman."
+  },
+  {
+   "start": 703.16,
+   "end": 705.2,
+   "ru": "Я бы хотел вернуться скорее.",
+   "uz": "Men tezroq qaytib kelishni afzal koʻraman."
+  },
+  {
+   "start": 723.54,
+   "end": 725.74,
+   "ru": "Но мне многое нужно там сделать.",
+   "uz": "Lekin u yerda qiladigan ishlarim koʻp."
+  },
+  {
+   "start": 735.8,
+   "end": 737.42,
+   "ru": "Вы были когда-нибудь в Бостоне?»",
+   "uz": "Qachondir Bostonda boʻlganmisiz?"
+  },
+  {
+   "start": 746.96,
+   "end": 748.48,
+   "ru": "Кратко ответьте, что да.",
+   "uz": "Qisqa qilib «ha» deb javob bering."
+  },
+  {
+   "start": 770.08,
+   "end": 771.68,
+   "ru": "Они ездят быстрее, чем я.",
+   "uz": "Ular mendan tezroq haydaydi."
+  },
+  {
+   "start": 782.1,
+   "end": 784.74,
+   "ru": "В Бостоне также много хороших ресторанов.",
+   "uz": "Bostonda koʻplab yaxshi restoranlar ham bor."
+  },
+  {
+   "start": 799.64,
+   "end": 800.82,
+   "ru": "В прошлом январе",
+   "uz": "Oʻtgan yanvarda"
+  },
+  {
+   "start": 812.76,
+   "end": 814.94,
+   "ru": "паркер-хаус.",
+   "uz": "Parker Xaus."
+  },
+  {
+   "start": 829.18,
+   "end": 831.3,
+   "ru": "У них очень хорошая карта вин.",
+   "uz": "Ularda juda yaxshi vinolar roʻyxati bor."
+  },
+  {
+   "start": 848.84,
+   "end": 850.94,
+   "ru": "Какая погода в Бостоне сейчас?",
+   "uz": "Hozir Bostonda havo qanday?"
+  },
+  {
+   "start": 863.38,
+   "end": 865.24,
+   "ru": "Прямо сейчас очень хорошее.",
+   "uz": "Ayni paytda havo juda yoqimli."
+  },
+  {
+   "start": 880.42,
+   "end": 882.66,
+   "ru": "Мне многое нужно сделать в Бостоне.",
+   "uz": "Bostonda qiladigan ishlarim koʻp."
+  },
+  {
+   "start": 892.5,
+   "end": 895.72,
+   "ru": "У меня одна встреча в среду. Используйте число.",
+   "uz": "Chorshanba kuni bitta uchrashuvim bor. Sonni ishlating."
+  },
+  {
+   "start": 907.22,
+   "end": 909.1,
+   "ru": "И еще одна в четверг утром.",
+   "uz": "Va yana bittasi payshanba kuni ertalab."
+  },
+  {
+   "start": 919.06,
+   "end": 920.28,
+   "ru": "В четверг вечером.",
+   "uz": "Payshanba kuni kechqurun."
+  },
+  {
+   "start": 920.46,
+   "end": 925.62,
+   "ru": "В течение всего этого урока используйте более конкретную форму для слова «вечер».",
+   "uz": "Butun dars davomida «kechqurun» soʻzi uchun aniqroq shaklni ishlating."
+  },
+  {
+   "start": 937.02,
+   "end": 938.84,
+   "ru": "Я собираюсь навестить друзей.",
+   "uz": "Men doʻstlarimni koʻrgani bormoqchiman."
+  },
+  {
+   "start": 958.84,
+   "end": 960.06,
+   "ru": "Вы поедете на машине?",
+   "uz": "Mashina haydab bormoqchimisiz?"
+  },
+  {
+   "start": 968.08,
+   "end": 969.09,
+   "ru": "Или полетите.",
+   "uz": "Yoki samolyotda."
+  },
+  {
+   "start": 986.02,
+   "end": 988.48,
+   "ru": "Вы поедете на машине или полетите?",
+   "uz": "Mashina haydab bormoqchimisiz yoki samolyotda uchmoqchimisiz?"
+  },
+  {
+   "start": 1007.28,
+   "end": 1008.6,
+   "ru": "Я поеду на поезде.",
+   "uz": "Men poyezdda boraman."
+  },
+  {
+   "start": 1028.96,
+   "end": 1030.84,
+   "ru": "Я поеду в Бостон на поезде.",
+   "uz": "Men Bostonga poyezdda boraman."
+  },
+  {
+   "start": 1046.36,
+   "end": 1048.4,
+   "ru": "Мне нравится путешествовать на поезде.",
+   "uz": "Menga poyezdda sayohat qilish yoqadi."
+  },
+  {
+   "start": 1057.02,
+   "end": 1058.42,
+   "ru": "Я не хочу ехать на машине.",
+   "uz": "Men mashina haydashni xohlamayman."
+  },
+  {
+   "start": 1066.58,
+   "end": 1067.6,
+   "ru": "И не хочу лететь.",
+   "uz": "Va samolyotda uchishni ham xohlamayman."
+  },
+  {
+   "start": 1080.8,
+   "end": 1083.78,
+   "ru": "Вы помните, как сказать «путешествовать дорого»?",
+   "uz": "«Sayohat qilish qimmat» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 1094.38,
+   "end": 1095.86,
+   "ru": "Летать быстрее.",
+   "uz": "Samolyotda uchish tezroq."
+  },
+  {
+   "start": 1108.72,
+   "end": 1110.36,
+   "ru": "Но это не имеет значения.",
+   "uz": "Lekin bu muhim emas."
+  },
+  {
+   "start": 1118.98,
+   "end": 1120.48,
+   "ru": "Если я поеду на поезде...",
+   "uz": "Agar poyezdda borsam..."
+  },
+  {
+   "start": 1133.44,
+   "end": 1135.0,
+   "ru": "я могу почитать книгу",
+   "uz": "kitob oʻqiy olaman"
+  },
+  {
+   "start": 1141.94,
+   "end": 1143.66,
+   "ru": "и могу написать несколько писем.",
+   "uz": "va bir nechta xat yoza olaman."
+  },
+  {
+   "start": 1153.48,
+   "end": 1155.6,
+   "ru": "Вы и вернетесь тоже на поезде?",
+   "uz": "Qaytishda ham poyezdda kelasizmi?"
+  },
+  {
+   "start": 1167.54,
+   "end": 1169.11,
+   "ru": "Нет, обратно я полечу.",
+   "uz": "Yoʻq, qaytishda samolyotda uchaman."
+  },
+  {
+   "start": 1187.52,
+   "end": 1189.36,
+   "ru": "Скажите, что обратно вы полетите.",
+   "uz": "Qaytishda samolyotda uchishingizni ayting."
+  },
+  {
+   "start": 1198.16,
+   "end": 1200.1,
+   "ru": "Я полечу обратно в полдень.",
+   "uz": "Men tush paytida samolyotda qaytaman."
+  },
+  {
+   "start": 1214.02,
+   "end": 1215.94,
+   "ru": "В пятницу я не поеду на поезде.",
+   "uz": "Juma kuni men poyezdda bormayman."
+  },
+  {
+   "start": 1233.6,
+   "end": 1235.22,
+   "ru": "Потому что быстрее долететь.",
+   "uz": "Chunki samolyotda tezroq."
+  },
+  {
+   "start": 1249.2,
+   "end": 1250.38,
+   "ru": "В пятницу вечером.",
+   "uz": "Juma kuni kechqurun."
+  },
+  {
+   "start": 1260.58,
+   "end": 1261.8,
+   "ru": "Я иду на концерт.",
+   "uz": "Men konsertga boraman."
+  },
+  {
+   "start": 1269.58,
+   "end": 1271.64,
+   "ru": "Он начинается без четверти восемь.",
+   "uz": "U soat sakkizga chorak kamda boshlanadi."
+  },
+  {
+   "start": 1282.68,
+   "end": 1283.76,
+   "ru": "Вам нравится летать?",
+   "uz": "Sizga samolyotda uchish yoqadimi?"
+  },
+  {
+   "start": 1296.8,
+   "end": 1299.6,
+   "ru": "Не очень. Дословно, не очень много.",
+   "uz": "Unchalik emas. Soʻzma-soʻz: unchalik koʻp emas."
+  },
+  {
+   "start": 1310.44,
+   "end": 1311.92,
+   "ru": "Но это не имеет значения.",
+   "uz": "Lekin bu muhim emas."
+  },
+  {
+   "start": 1319.46,
+   "end": 1321.2,
+   "ru": "Я полечу обратно в полдень.",
+   "uz": "Men tush paytida samolyotda qaytaman."
+  },
+  {
+   "start": 1330.78,
+   "end": 1332.2,
+   "ru": "Ну, счастливого пути!",
+   "uz": "Xoʻsh, oq yoʻl!"
+  },
+  {
+   "start": 1341.68,
+   "end": 1345.08,
+   "ru": "Сейчас представьте, что вы только что вернулись из путешествия.",
+   "uz": "Endi tasavvur qiling, siz hozirgina sayohatdan qaytdingiz."
+  },
+  {
+   "start": 1345.38,
+   "end": 1347.48,
+   "ru": "Вы обсуждаете подробности с другом.",
+   "uz": "Siz doʻstingiz bilan tafsilotlarni muhokama qilyapsiz."
+  },
+  {
+   "start": 1347.74,
+   "end": 1351.12,
+   "ru": "Скажите, на прошлой неделе я ездила в Бостон.",
+   "uz": "Ayting: oʻtgan hafta men Bostonga bordim."
+  },
+  {
+   "start": 1361.88,
+   "end": 1363.46,
+   "ru": "Я ездила на две встречи.",
+   "uz": "Men ikkita uchrashuvga bordim."
+  },
+  {
+   "start": 1376.16,
+   "end": 1377.34,
+   "ru": "И виделась с друзьями.",
+   "uz": "Va doʻstlarimni koʻrdim."
+  },
+  {
+   "start": 1386.28,
+   "end": 1388.32,
+   "ru": "Их зовут Мэри и Питер Джонсон",
+   "uz": "Ularning ismlari Meri va Piter Jonson."
+  },
+  {
+   "start": 1399.68,
+   "end": 1401.02,
+   "ru": "Не думаю, что вы их знаете",
+   "uz": "Siz ularni taniysiz deb oʻylamayman."
+  },
+  {
+   "start": 1414.34,
+   "end": 1415.34,
+   "ru": "В среду вечером...",
+   "uz": "Chorshanba kuni kechqurun..."
+  },
+  {
+   "start": 1421.8,
+   "end": 1423.58,
+   "ru": "Я ела в Паркер Хаус.",
+   "uz": "Men Parker Xausda ovqatlandim."
+  },
+  {
+   "start": 1436.12,
+   "end": 1438.1,
+   "ru": "У них очень хорошая карта вин.",
+   "uz": "Ularda juda yaxshi vinolar roʻyxati bor."
+  },
+  {
+   "start": 1448.42,
+   "end": 1451.26,
+   "ru": "В четверг вечером я ела в мексиканском ресторане.",
+   "uz": "Payshanba kuni kechqurun men Meksika restoranida ovqatlandim."
+  },
+  {
+   "start": 1466.18,
+   "end": 1467.24,
+   "ru": "С моими друзьями.",
+   "uz": "Doʻstlarim bilan."
+  },
+  {
+   "start": 1473.16,
+   "end": 1475.36,
+   "ru": "Мы говорили по-испански с официантом.",
+   "uz": "Biz ofitsiant bilan ispancha gaplashdik."
+  },
+  {
+   "start": 1508.44,
+   "end": 1510.52,
+   "ru": "— Да, но она говорит лучше, чем он.",
+   "uz": "Ha, lekin u ayol u kishidan yaxshiroq gapiradi."
+  },
+  {
+   "start": 1522.58,
+   "end": 1525.98,
+   "ru": "Спросите вашего знакомого, был ли он когда-нибудь в Бостоне.",
+   "uz": "Tanishingizdan qachondir Bostonda boʻlganmi, deb soʻrang."
+  },
+  {
+   "start": 1536.2,
+   "end": 1537.78,
+   "ru": "— Нет, к сожалению, нет.",
+   "uz": "Yoʻq, afsuski, yoʻq."
+  },
+  {
+   "start": 1552.48,
+   "end": 1556.7,
+   "ru": "Сейчас вы смотрите на часы. Скажите, уже полдень?",
+   "uz": "Endi siz soatga qaraysiz. Ayting: allaqachon tush boʻldi."
+  },
+  {
+   "start": 1568.94,
+   "end": 1570.96,
+   "ru": "Я должна идти прямо сейчас.",
+   "uz": "Men hoziroq ketishim kerak."
+  },
+  {
+   "start": 1586.74,
+   "end": 1588.38,
+   "ru": "Я поеду домой к моей дочери.",
+   "uz": "Men qizimning uyiga boraman."
+  },
+  {
+   "start": 1601.22,
+   "end": 1602.86,
+   "ru": "чтобы отдать ей книгу.",
+   "uz": "unga kitob berish uchun."
+  },
+  {
+   "start": 1613.4,
+   "end": 1615.5,
+   "ru": "Я купила книгу для нее в Бостоне.",
+   "uz": "Men Bostonda u qiz uchun kitob sotib oldim."
+  },
+  {
+   "start": 1625.86,
+   "end": 1626.78,
+   "ru": "Увидимся позже.",
+   "uz": "Keyinroq koʻrishamiz."
+  },
+  {
+   "start": 1632.58,
+   "end": 1634.48,
+   "ru": "Сейчас давайте перейдем к чтению.",
+   "uz": "Endi oʻqishga oʻtaylik."
+  },
+  {
+   "start": 1634.62,
+   "end": 1644.48,
+   "ru": "Если вы хотите заняться этим прямо сейчас, достаньте вашу книгу для чтения и откройте ее на странице с 28 уроком.",
+   "uz": "Agar buni hoziroq qilmoqchi boʻlsangiz, oʻqish kitobingizni oling va uni yigirma sakkizinchi dars sahifasida oching."
+  },
+  {
+   "start": 1644.64,
+   "end": 1645.26,
+   "ru": "Слух.",
+   "uz": "Ovoz chiqarib."
+  },
+  {
+   "start": 1651.94,
+   "end": 1652.34,
+   "ru": "Два.",
+   "uz": "Ikkinchi."
+  },
+  {
+   "start": 1669.62,
+   "end": 1669.9,
+   "ru": "Три.",
+   "uz": "Uchinchi."
+  },
+  {
+   "start": 1678.68,
+   "end": 1682.78,
+   "ru": "Вы можете использовать OUS как окончание.",
+   "uz": "OUS qoʻshimcha sifatida ishlatilishi mumkin."
+  },
+  {
+   "start": 1682.98,
+   "end": 1687.36,
+   "ru": "Буква O, немая. Попробуйте прочитать номер 4.",
+   "uz": "O harfi talaffuz qilinmaydi. Toʻrtinchi raqamni oʻqib koʻring."
+  },
+  {
+   "start": 1700.6,
+   "end": 1701.14,
+   "ru": "В 5.",
+   "uz": "Beshinchi."
+  },
+  {
+   "start": 1714.42,
+   "end": 1720.56,
+   "ru": "Попробуйте прочитать номер 6. В последнем слове вы ставите ударение на второй слог.",
+   "uz": "Oltinchi raqamni oʻqib koʻring. Oxirgi soʻzda urgʻuni ikkinchi boʻgʻinga qoʻyasiz."
+  },
+  {
+   "start": 1748.18,
+   "end": 1755.88,
+   "ru": "Как и сочетание T-U-R-E, S-U-R-E также произносится не так, как читается.",
+   "uz": "T-U-R-E birikmasi kabi, S-U-R-E ham yozilishidan boshqacha talaffuz qilinadi."
+  },
+  {
+   "start": 1756.08,
+   "end": 1758.46,
+   "ru": "Прочитайте номер 8 после диктора.",
+   "uz": "Sakkizinchi raqamni diktor ortidan oʻqing."
+  },
+  {
+   "start": 1766.4,
+   "end": 1768.44,
+   "ru": "Попробуйте прочитать номер 9.",
+   "uz": "Toʻqqizinchi raqamni oʻqib koʻring."
+  },
+  {
+   "start": 1778.2,
+   "end": 1778.82,
+   "ru": "10.",
+   "uz": "Oʻninchi."
+  },
+  {
+   "start": 1787.3,
+   "end": 1790.44,
+   "ru": "Одна буква S произносится как",
+   "uz": "Bitta S harfi shunday talaffuz qilinadi:"
+  },
+  {
+   "start": 1790.78,
+   "end": 1795.7,
+   "ru": "Однако в комбинации S-I-O-N она произносится как",
+   "uz": "Biroq S-I-O-N birikmasida u shunday talaffuz qilinadi:"
+  },
+  {
+   "start": 1796.08,
+   "end": 1799.14,
+   "ru": "Попробуйте прочитать номер 11.",
+   "uz": "Oʻn birinchi raqamni oʻqib koʻring."
+  },
+  {
+   "start": 1812.02,
+   "end": 1812.74,
+   "ru": "Двенадцать.",
+   "uz": "Oʻn ikkinchi."
+  },
+  {
+   "start": 1822.62,
+   "end": 1825.14,
+   "ru": "Это конец двадцать восьмого урока.",
+   "uz": "Yigirma sakkizinchi dars tugadi."
+  }
+ ]
+}

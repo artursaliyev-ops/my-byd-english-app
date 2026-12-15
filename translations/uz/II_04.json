@@ -1,0 +1,847 @@
+{
+ "id": "II_04",
+ "cut_start": 0.0,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 2.34,
+   "end": 6.46,
+   "ru": "Четвертый урок английского языка по методу доктора Пимслера.",
+   "uz": "Doktor Pimsler usuli boʻyicha ingliz tili, ikkinchi bosqich. Toʻrtinchi dars."
+  },
+  {
+   "start": 58.8,
+   "end": 65.94,
+   "ru": "Сейчас вы разговариваете с одной знакомой американкой. Как вы спросите у нее, когда вы приехали в Нью-Йорк?",
+   "uz": "Endi siz tanish amerikalik ayol bilan gaplashyapsiz. Undan Nyu-Yorkka qachon keldingiz, deb qanday soʻraysiz?"
+  },
+  {
+   "start": 93.42,
+   "end": 96.68,
+   "ru": "Вы один здесь? Помните о порядке слов.",
+   "uz": "Bu yerda yolgʻizmisiz? Soʻzlar tartibini unutmang."
+  },
+  {
+   "start": 110.76,
+   "end": 113.06,
+   "ru": "— Нет, со мной мой старший сын.",
+   "uz": "Yoʻq, katta oʻgʻlim men bilan."
+  },
+  {
+   "start": 125.84,
+   "end": 127.42,
+   "ru": "Что вы делали сегодня?",
+   "uz": "Bugun nima qildingiz?"
+  },
+  {
+   "start": 135.78,
+   "end": 138.56,
+   "ru": "Сегодня утром мы виделись с друзьями.",
+   "uz": "Bugun ertalab biz bir necha doʻstlar bilan koʻrishdik."
+  },
+  {
+   "start": 155.02,
+   "end": 156.1,
+   "ru": "Посмотрели город.",
+   "uz": "Shaharni koʻrdik."
+  },
+  {
+   "start": 167.32,
+   "end": 168.86,
+   "ru": "И купили много вещей.",
+   "uz": "Va koʻp narsa sotib oldik."
+  },
+  {
+   "start": 179.76,
+   "end": 181.56,
+   "ru": "слишком много вещей",
+   "uz": "haddan tashqari koʻp narsa"
+  },
+  {
+   "start": 193.34,
+   "end": 195.62,
+   "ru": "Потом мы поели в хорошем ресторане.",
+   "uz": "Keyin biz yaxshi restoranda ovqatlandik."
+  },
+  {
+   "start": 206.78,
+   "end": 208.24,
+   "ru": "Мы говорили по-английски.",
+   "uz": "Biz inglizcha gaplashdik."
+  },
+  {
+   "start": 220.56,
+   "end": 221.46,
+   "ru": "с официантом.",
+   "uz": "ofitsiant bilan."
+  },
+  {
+   "start": 232.92,
+   "end": 234.28,
+   "ru": "Вы знаете Бостон?",
+   "uz": "Bostonni bilasizmi?"
+  },
+  {
+   "start": 242.72,
+   "end": 243.78,
+   "ru": "Вы отвечаете",
+   "uz": "Siz javob berasiz:"
+  },
+  {
+   "start": 244.02,
+   "end": 245.06,
+   "ru": "Еще нет",
+   "uz": "Hali emas"
+  },
+  {
+   "start": 261.92,
+   "end": 262.98,
+   "ru": "Еще нет.",
+   "uz": "Hali emas."
+  },
+  {
+   "start": 271.22,
+   "end": 273.2,
+   "ru": "Я все еще не знаю Бостон.",
+   "uz": "Men Bostonni hali bilmayman."
+  },
+  {
+   "start": 273.36,
+   "end": 276.7,
+   "ru": "Дословно, я не знаю Бостон еще.",
+   "uz": "Soʻzma-soʻz: men bilmayman Bostonni hali."
+  },
+  {
+   "start": 294.18,
+   "end": 298.88,
+   "ru": "В английском языке «все еще» обычно ставится в конец предложения.",
+   "uz": "Ingliz tilida «hali» soʻzi odatda gap oxiriga qoʻyiladi."
+  },
+  {
+   "start": 299.76,
+   "end": 303.66,
+   "ru": "Скажите еще раз «я все еще не знаю Бостон».",
+   "uz": "Yana bir marta ayting: men Bostonni hali bilmayman."
+  },
+  {
+   "start": 315.62,
+   "end": 318.06,
+   "ru": "Мне бы хотелось поехать в Бостон.",
+   "uz": "Men Bostonga borishni xohlardim."
+  },
+  {
+   "start": 328.02,
+   "end": 329.48,
+   "ru": "Это небольшой город.",
+   "uz": "Bu katta shahar emas."
+  },
+  {
+   "start": 343.12,
+   "end": 345.34,
+   "ru": "Наш младший сын живет там.",
+   "uz": "Kichik oʻgʻlimiz u yerda yashaydi."
+  },
+  {
+   "start": 357.62,
+   "end": 358.58,
+   "ru": "Он живет один?",
+   "uz": "U yolgʻiz yashaydimi?"
+  },
+  {
+   "start": 367.28,
+   "end": 369.22,
+   "ru": "Нет, он живет с друзьями.",
+   "uz": "Yoʻq, u bir necha doʻstlari bilan yashaydi."
+  },
+  {
+   "start": 382.68,
+   "end": 383.42,
+   "ru": "А вы?",
+   "uz": "Siz-chi?"
+  },
+  {
+   "start": 389.58,
+   "end": 391.52,
+   "ru": "Вы бывали в Бостоне?",
+   "uz": "Bostonda boʻlganmisiz?"
+  },
+  {
+   "start": 395.66,
+   "end": 400.0,
+   "ru": "Вы помните, как задать вопрос «Как долго вы здесь находитесь?».",
+   "uz": "«Bu yerda qancha vaqtdan beri boʻlyapsiz?» deb qanday soʻralishini eslaysizmi?"
+  },
+  {
+   "start": 400.52,
+   "end": 406.92,
+   "ru": "Для того, чтобы спросить кого-либо о том, бывал ли он в данном месте, нужно использовать",
+   "uz": "Birovdan biror joyda boʻlgan-boʻlmaganini soʻrash uchun ishlatish kerak:"
+  },
+  {
+   "start": 427.62,
+   "end": 430.84,
+   "ru": "Спросите ее, бывала ли она в Бостоне.",
+   "uz": "U ayoldan Bostonda boʻlganmisiz, deb soʻrang."
+  },
+  {
+   "start": 441.88,
+   "end": 442.84,
+   "ru": "Еще нет.",
+   "uz": "Hali emas."
+  },
+  {
+   "start": 452.92,
+   "end": 454.48,
+   "ru": "Я не была в Бостоне.",
+   "uz": "Men Bostonda boʻlmaganman."
+  },
+  {
+   "start": 476.14,
+   "end": 477.68,
+   "ru": "Я не была в Бостоне.",
+   "uz": "Men Bostonda boʻlmaganman."
+  },
+  {
+   "start": 488.52,
+   "end": 491.36,
+   "ru": "Это сокращенная форма от have not.",
+   "uz": "Bu have not soʻzlarining qisqa shakli."
+  },
+  {
+   "start": 492.12,
+   "end": 497.02,
+   "ru": "А сейчас попробуйте сказать, я все еще не была в Бостоне.",
+   "uz": "Endi aytib koʻring: men hali Bostonda boʻlmaganman."
+  },
+  {
+   "start": 497.5,
+   "end": 501.54,
+   "ru": "Не забудьте все еще поставить в конец предложение.",
+   "uz": "«Hali» soʻzini gap oxiriga qoʻyishni unutmang."
+  },
+  {
+   "start": 518.44,
+   "end": 520.86,
+   "ru": "Мне бы хотелось поехать в Бостон.",
+   "uz": "Men Bostonga borishni xohlardim."
+  },
+  {
+   "start": 530.14,
+   "end": 531.94,
+   "ru": "Но я все еще не была там.",
+   "uz": "Lekin men u yerda hali boʻlmaganman."
+  },
+  {
+   "start": 541.26,
+   "end": 543.0,
+   "ru": "У меня много работы.",
+   "uz": "Mening ishim koʻp."
+  },
+  {
+   "start": 552.1,
+   "end": 553.74,
+   "ru": "И недостаточно времени.",
+   "uz": "Va vaqtim yetarli emas."
+  },
+  {
+   "start": 564.56,
+   "end": 566.18,
+   "ru": "Вы были в Вашингтоне?",
+   "uz": "Vashingtonda boʻlganmisiz?"
+  },
+  {
+   "start": 576.78,
+   "end": 578.74,
+   "ru": "Да, мы были в Вашингтоне.",
+   "uz": "Ha, biz Vashingtonda boʻlganmiz."
+  },
+  {
+   "start": 596.82,
+   "end": 598.64,
+   "ru": "Мы ездили в Вашингтон вчера.",
+   "uz": "Biz kecha Vashingtonga bordik."
+  },
+  {
+   "start": 609.6,
+   "end": 611.2,
+   "ru": "Мы видели Белый дом.",
+   "uz": "Biz Oq uyni koʻrdik."
+  },
+  {
+   "start": 620.14,
+   "end": 622.22,
+   "ru": "Мы купили много вещей.",
+   "uz": "Biz koʻp narsa sotib oldik."
+  },
+  {
+   "start": 631.58,
+   "end": 633.5,
+   "ru": "слишком много вещей",
+   "uz": "haddan tashqari koʻp narsa"
+  },
+  {
+   "start": 641.8,
+   "end": 643.9,
+   "ru": "и ели в мексиканском ресторане.",
+   "uz": "va Meksika restoranida ovqatlandik."
+  },
+  {
+   "start": 656.5,
+   "end": 659.16,
+   "ru": "Мы говорили по-испански с официантом.",
+   "uz": "Biz ofitsiant bilan ispancha gaplashdik."
+  },
+  {
+   "start": 669.36,
+   "end": 672.58,
+   "ru": "А сейчас вы разговариваете о Нью-Йорке.",
+   "uz": "Endi siz Nyu-York haqida gaplashyapsiz."
+  },
+  {
+   "start": 673.08,
+   "end": 678.3,
+   "ru": "Как ваша подруга спросит, вам бы хотелось посмотреть сегодня город?",
+   "uz": "Dugonangiz sizdan bugun shaharni koʻrishni xohlarmidingiz, deb qanday soʻraydi?"
+  },
+  {
+   "start": 689.52,
+   "end": 693.24,
+   "ru": "Скажите ей, что сегодня у вас слишком много работы.",
+   "uz": "Unga bugun ishingiz haddan tashqari koʻpligini ayting."
+  },
+  {
+   "start": 704.72,
+   "end": 705.56,
+   "ru": "Тогда завтра?",
+   "uz": "Unda ertagami?"
+  },
+  {
+   "start": 713.2,
+   "end": 715.24,
+   "ru": "Может быть, я еще не знаю.",
+   "uz": "Balki. Hali bilmayman."
+  },
+  {
+   "start": 732.26,
+   "end": 733.5,
+   "ru": "Вы знаете?",
+   "uz": "Bilasizmi?"
+  },
+  {
+   "start": 743.66,
+   "end": 746.42,
+   "ru": "Вы знаете ресторан на Парк-авеню?",
+   "uz": "Park prospektidagi restoranni bilasizmi?"
+  },
+  {
+   "start": 759.28,
+   "end": 760.96,
+   "ru": "Нет, еще нет.",
+   "uz": "Yoʻq, hali emas."
+  },
+  {
+   "start": 775.96,
+   "end": 777.2,
+   "ru": "Я еще не был там.",
+   "uz": "Men u yerda hali boʻlmaganman."
+  },
+  {
+   "start": 792.04,
+   "end": 798.26,
+   "ru": "Сейчас вы обедаете со своей знакомой в ресторане на Парк Авеню, и она видит знакомого.",
+   "uz": "Endi siz tanish ayolingiz bilan Park prospektidagi restoranda tushlik qilyapsiz, u bir tanishini koʻrib qoladi."
+  },
+  {
+   "start": 798.58,
+   "end": 799.74,
+   "ru": "Один мой друг.",
+   "uz": "Bir doʻstim."
+  },
+  {
+   "start": 824.54,
+   "end": 825.98,
+   "ru": "Там один мой знакомый.",
+   "uz": "Ana u yerda bir tanishim."
+  },
+  {
+   "start": 843.16,
+   "end": 846.28,
+   "ru": "Обратите внимание на сокращение there.",
+   "uz": "there's qisqarishiga eʼtibor bering."
+  },
+  {
+   "start": 846.54,
+   "end": 847.84,
+   "ru": "Скажите еще раз.",
+   "uz": "Yana bir marta ayting."
+  },
+  {
+   "start": 848.16,
+   "end": 849.76,
+   "ru": "Там один мой знакомый.",
+   "uz": "Ana u yerda bir tanishim."
+  },
+  {
+   "start": 857.96,
+   "end": 860.1,
+   "ru": "Его зовут Питер Джонсон.",
+   "uz": "U kishining ismi Piter Jonson."
+  },
+  {
+   "start": 860.34,
+   "end": 865.0,
+   "ru": "В языке дословно будет его имя Питер Джонсон.",
+   "uz": "Ingliz tilida soʻzma-soʻz: uning ismi Piter Jonson."
+  },
+  {
+   "start": 865.34,
+   "end": 866.76,
+   "ru": "Сначала имя.",
+   "uz": "Avval «ism»."
+  },
+  {
+   "start": 875.68,
+   "end": 876.88,
+   "ru": "Его имя.",
+   "uz": "U kishining ismi."
+  },
+  {
+   "start": 891.08,
+   "end": 893.18,
+   "ru": "Его имя Питер Джонсон.",
+   "uz": "U kishining ismi Piter Jonson."
+  },
+  {
+   "start": 910.68,
+   "end": 914.12,
+   "ru": "Как его зовут? Дословно, как его имя?",
+   "uz": "U kishining ismi nima?"
+  },
+  {
+   "start": 926.98,
+   "end": 929.58,
+   "ru": "Спросите еще раз, как его зовут?",
+   "uz": "Yana bir marta soʻrang: u kishining ismi nima?"
+  },
+  {
+   "start": 936.58,
+   "end": 938.52,
+   "ru": "Его зовут Питер Джонсон.",
+   "uz": "U kishining ismi Piter Jonson."
+  },
+  {
+   "start": 949.16,
+   "end": 953.56,
+   "ru": "Вы обращаетесь к мистеру Джонсону. Как вы его поприветствуете?",
+   "uz": "Siz mister Jonsonga murojaat qilyapsiz. U bilan qanday salomlashasiz?"
+  },
+  {
+   "start": 963.64,
+   "end": 965.8,
+   "ru": "Меня зовут Карлос Монтеро.",
+   "uz": "Mening ismim Karlos Montero."
+  },
+  {
+   "start": 986.02,
+   "end": 989.1,
+   "ru": "Как ваша подруга скажет ему, Карлос мой друг.",
+   "uz": "Dugonangiz unga «Karlos mening doʻstim» deb qanday aytadi?"
+  },
+  {
+   "start": 989.4,
+   "end": 992.04,
+   "ru": "Дословно. Карлос один из моих друзей.",
+   "uz": "Soʻzma-soʻz: Karlos doʻstlarimdan biri."
+  },
+  {
+   "start": 1005.82,
+   "end": 1007.5,
+   "ru": "А сейчас вы должны идти.",
+   "uz": "Endi siz ketishingiz kerak."
+  },
+  {
+   "start": 1007.88,
+   "end": 1008.94,
+   "ru": "Вам нужно сказать,",
+   "uz": "Siz shunday deyishingiz kerak:"
+  },
+  {
+   "start": 1009.08,
+   "end": 1011.4,
+   "ru": "«Сожалею, сейчас мне пора идти».",
+   "uz": "«Uzr, endi ketishim kerak»."
+  },
+  {
+   "start": 1035.1,
+   "end": 1036.22,
+   "ru": "Я должен уйти.",
+   "uz": "Men ketishim kerak."
+  },
+  {
+   "start": 1044.58,
+   "end": 1047.06,
+   "ru": "Прошу прощения, сейчас я должен уйти.",
+   "uz": "Uzr, endi men ketishim kerak."
+  },
+  {
+   "start": 1058.16,
+   "end": 1059.58,
+   "ru": "У меня много работы.",
+   "uz": "Mening ishim koʻp."
+  },
+  {
+   "start": 1069.32,
+   "end": 1071.2,
+   "ru": "И я должен кое-что купить.",
+   "uz": "Va men nimadir sotib olishim kerak."
+  },
+  {
+   "start": 1080.32,
+   "end": 1082.1,
+   "ru": "Для моей младшей дочери.",
+   "uz": "Kichik qizim uchun."
+  },
+  {
+   "start": 1091.3,
+   "end": 1092.9,
+   "ru": "Она приехала вчера вечером.",
+   "uz": "Qizim haqida: u kecha kechqurun keldi."
+  },
+  {
+   "start": 1103.48,
+   "end": 1105.22,
+   "ru": "И ей нужно много вещей.",
+   "uz": "Va unga koʻp narsa kerak."
+  },
+  {
+   "start": 1122.18,
+   "end": 1123.88,
+   "ru": "Слишком много вещей.",
+   "uz": "Haddan tashqari koʻp narsa."
+  },
+  {
+   "start": 1132.94,
+   "end": 1134.52,
+   "ru": "Вы должны сейчас уйти.",
+   "uz": "Endi ketishingiz kerakmi?"
+  },
+  {
+   "start": 1165.74,
+   "end": 1171.62,
+   "ru": "Ваша знакомая тоже должна уйти. Послушайте и повторите, что она скажет.",
+   "uz": "Tanish ayolingiz ham ketishi kerak. Uning nima deyishini tinglang va takrorlang."
+  },
+  {
+   "start": 1193.34,
+   "end": 1196.88,
+   "ru": "Это один из способов сказать «и я тоже».",
+   "uz": "Bu «men ham» deyishning bir usuli."
+  },
+  {
+   "start": 1197.38,
+   "end": 1203.1,
+   "ru": "Вы также можете использовать это выражение, если на вопрос ответили с помощью глагола",
+   "uz": "Bu iborani savolga feʼl yordamida javob berilganda ham ishlatishingiz mumkin"
+  },
+  {
+   "start": 1210.46,
+   "end": 1213.0,
+   "ru": "Дословно «Так делаю я».",
+   "uz": "Soʻzma-soʻz: «Men ham shunday qilaman»."
+  },
+  {
+   "start": 1213.88,
+   "end": 1215.08,
+   "ru": "Скажите еще раз.",
+   "uz": "Yana bir marta ayting."
+  },
+  {
+   "start": 1225.96,
+   "end": 1229.6,
+   "ru": "Ваша знакомая говорит Питеру Джонсону, увидимся.",
+   "uz": "Tanish ayolingiz Piter Jonsonga «koʻrishguncha» deydi."
+  },
+  {
+   "start": 1240.42,
+   "end": 1244.82,
+   "ru": "Когда вы собираетесь уходить, в ресторан заходит один ваш знакомый.",
+   "uz": "Siz ketmoqchi boʻlganingizda, restoranga bir tanishingiz kiradi."
+  },
+  {
+   "start": 1245.16,
+   "end": 1248.24,
+   "ru": "Скажите вашей подруге, там Лео Мартинес.",
+   "uz": "Dugonangizga ayting: ana, Leo Martines."
+  },
+  {
+   "start": 1258.82,
+   "end": 1259.98,
+   "ru": "Он мой знакомый.",
+   "uz": "U kishi mening tanishim."
+  },
+  {
+   "start": 1268.84,
+   "end": 1270.44,
+   "ru": "Мужчина говорит вашей подруге,",
+   "uz": "Erkak kishi dugonangizga aytadi:"
+  },
+  {
+   "start": 1270.76,
+   "end": 1272.68,
+   "ru": "Меня зовут Лео Мартинес.",
+   "uz": "Mening ismim Leo Martines."
+  },
+  {
+   "start": 1281.82,
+   "end": 1284.7,
+   "ru": "Как она скажет, что рада познакомиться с ним?",
+   "uz": "U ayol u kishi bilan tanishganidan xursand ekanini qanday aytadi?"
+  },
+  {
+   "start": 1301.1,
+   "end": 1303.72,
+   "ru": "Извините, но мы должны сейчас уйти.",
+   "uz": "Uzr, lekin biz endi ketishimiz kerak."
+  },
+  {
+   "start": 1319.9,
+   "end": 1321.08,
+   "ru": "Увидимся завтра.",
+   "uz": "Ertaga koʻrishguncha."
+  },
+  {
+   "start": 1328.4,
+   "end": 1331.34,
+   "ru": "Вы и ваши знакомые выходите на улицу.",
+   "uz": "Siz va tanishlaringiz koʻchaga chiqasiz."
+  },
+  {
+   "start": 1331.66,
+   "end": 1335.04,
+   "ru": "Как вы спросите ее, куда она сейчас идет?",
+   "uz": "Undan hozir qayerga ketyapsiz, deb qanday soʻraysiz?"
+  },
+  {
+   "start": 1347.12,
+   "end": 1349.48,
+   "ru": "Я должна пойти в центр города.",
+   "uz": "Men shahar markaziga borishim kerak."
+  },
+  {
+   "start": 1377.48,
+   "end": 1379.76,
+   "ru": "обычно означает «небольшой городок».",
+   "uz": "odatda «kichik shaharcha» degani."
+  },
+  {
+   "start": 1379.96,
+   "end": 1384.96,
+   "ru": "Но это слово также используется для указания центра города.",
+   "uz": "Lekin bu soʻz shahar markazini bildirish uchun ham ishlatiladi."
+  },
+  {
+   "start": 1385.1,
+   "end": 1386.62,
+   "ru": "Как вы скажете?",
+   "uz": "Qanday aytasiz?"
+  },
+  {
+   "start": 1387.02,
+   "end": 1388.1,
+   "ru": "Идти в центр.",
+   "uz": "Markazga bormoq."
+  },
+  {
+   "start": 1403.58,
+   "end": 1406.2,
+   "ru": "Я должна пойти в центр города.",
+   "uz": "Men shahar markaziga borishim kerak."
+  },
+  {
+   "start": 1416.38,
+   "end": 1418.28,
+   "ru": "Я хочу пойти в центр.",
+   "uz": "Men markazga borishni xohlayman."
+  },
+  {
+   "start": 1429.34,
+   "end": 1433.12,
+   "ru": "Я тоже. Начните фразу со слова «отлично».",
+   "uz": "Men ham. Gapni «ajoyib» soʻzi bilan boshlang."
+  },
+  {
+   "start": 1457.58,
+   "end": 1460.26,
+   "ru": "Как кратко ответить в утвердительной форме?",
+   "uz": "Qisqa qilib tasdiq shaklida qanday javob beriladi?"
+  },
+  {
+   "start": 1467.52,
+   "end": 1469.7,
+   "ru": "Мне бы хотелось пойти в центр с вами.",
+   "uz": "Men siz bilan markazga borishni xohlardim."
+  },
+  {
+   "start": 1481.44,
+   "end": 1485.82,
+   "ru": "А сейчас представьте, что вы приехали в США со своим мужем.",
+   "uz": "Endi tasavvur qiling: siz AQShga eringiz bilan kelgansiz."
+  },
+  {
+   "start": 1486.16,
+   "end": 1489.42,
+   "ru": "Вы пришли в гости к своему другу, американцу.",
+   "uz": "Siz amerikalik doʻstingiznikiga mehmonga keldingiz."
+  },
+  {
+   "start": 1489.8,
+   "end": 1494.12,
+   "ru": "Скажите ему, сегодня утром мы ездили на Лонг-Айленд.",
+   "uz": "Unga ayting: bugun ertalab biz Long-Aylendga bordik."
+  },
+  {
+   "start": 1508.0,
+   "end": 1510.8,
+   "ru": "Мы увиделись с несколькими моими знакомыми.",
+   "uz": "Biz mening bir necha tanishlarim bilan koʻrishdik."
+  },
+  {
+   "start": 1526.62,
+   "end": 1529.04,
+   "ru": "И много говорили на английском.",
+   "uz": "Va koʻp inglizcha gaplashdik."
+  },
+  {
+   "start": 1529.34,
+   "end": 1532.46,
+   "ru": "Дословно, говорили много английского.",
+   "uz": "Soʻzma-soʻz: koʻp ingliz tili gapirdik."
+  },
+  {
+   "start": 1548.36,
+   "end": 1554.46,
+   "ru": "Она говорит, что вчера ездила в Вашингтон.",
+   "uz": "U ayol kecha Vashingtonga borganini aytadi."
+  },
+  {
+   "start": 1567.28,
+   "end": 1569.4,
+   "ru": "Неужели? Что вы там делали?",
+   "uz": "Rostdanmi? U yerda nima qildingiz?"
+  },
+  {
+   "start": 1580.96,
+   "end": 1582.58,
+   "ru": "Я видела Белый дом.",
+   "uz": "Men Oq uyni koʻrdim."
+  },
+  {
+   "start": 1591.52,
+   "end": 1593.9,
+   "ru": "И купила слишком много вещей.",
+   "uz": "Va haddan tashqari koʻp narsa sotib oldim."
+  },
+  {
+   "start": 1605.12,
+   "end": 1607.38,
+   "ru": "Я ела в испанском ресторане.",
+   "uz": "Men ispan restoranida ovqatlandim."
+  },
+  {
+   "start": 1624.12,
+   "end": 1626.68,
+   "ru": "Но говорила с официантом по-английски.",
+   "uz": "Lekin ofitsiant bilan inglizcha gaplashdim."
+  },
+  {
+   "start": 1638.14,
+   "end": 1641.98,
+   "ru": "Сейчас ваш знакомый спрашивает, вы знаете Вашингтон?",
+   "uz": "Endi tanishingiz soʻrayapti: Vashingtonni bilasizmi?"
+  },
+  {
+   "start": 1652.12,
+   "end": 1654.08,
+   "ru": "Нет, я не была в Вашингтоне.",
+   "uz": "Yoʻq, men Vashingtonda boʻlmaganman."
+  },
+  {
+   "start": 1673.54,
+   "end": 1675.12,
+   "ru": "Вы не были в Вашингтоне?",
+   "uz": "Vashingtonda boʻlmaganmisiz?"
+  },
+  {
+   "start": 1685.72,
+   "end": 1686.48,
+   "ru": "Еще нет.",
+   "uz": "Hali emas."
+  },
+  {
+   "start": 1700.24,
+   "end": 1701.58,
+   "ru": "Это небольшой город.",
+   "uz": "Bu katta shahar emas."
+  },
+  {
+   "start": 1709.82,
+   "end": 1711.72,
+   "ru": "Но у меня немного времени.",
+   "uz": "Lekin mening vaqtim koʻp emas."
+  },
+  {
+   "start": 1723.6,
+   "end": 1725.82,
+   "ru": "Извините, я должна сейчас уйти.",
+   "uz": "Kechirasiz, men endi ketishim kerak."
+  },
+  {
+   "start": 1738.0,
+   "end": 1739.8,
+   "ru": "Я должна съездить в центр.",
+   "uz": "Men markazga borishim kerak."
+  },
+  {
+   "start": 1749.6,
+   "end": 1756.28,
+   "ru": "Сейчас вы обедаете в ресторане с одним своим коллегой. Скажите ему, там мой друг.",
+   "uz": "Endi siz bir hamkasbingiz bilan restoranda tushlik qilyapsiz. Unga ayting: ana u yerda bir doʻstim."
+  },
+  {
+   "start": 1766.02,
+   "end": 1768.38,
+   "ru": "Его зовут Маркос Лопес.",
+   "uz": "U kishining ismi Markos Lopes."
+  },
+  {
+   "start": 1779.02,
+   "end": 1780.34,
+   "ru": "Он очень хороший друг.",
+   "uz": "U kishi juda yaxshi doʻst."
+  },
+  {
+   "start": 1790.12,
+   "end": 1798.66,
+   "ru": "После того, как вы несколько минут поговорили со своим знакомым, вы говорите, извините, я должна сейчас уйти.",
+   "uz": "Tanishingiz bilan bir necha daqiqa gaplashgandan keyin siz aytasiz: kechirasiz, men endi ketishim kerak."
+  },
+  {
+   "start": 1811.38,
+   "end": 1813.6,
+   "ru": "Ваш коллега говорит, и я тоже.",
+   "uz": "Hamkasbingiz «men ham» deydi."
+  },
+  {
+   "start": 1821.1,
+   "end": 1822.54,
+   "ru": "Увидимся завтра утром.",
+   "uz": "Ertaga ertalab koʻrishguncha."
+  },
+  {
+   "start": 1831.6,
+   "end": 1833.78,
+   "ru": "Это конец четвертого урока.",
+   "uz": "Toʻrtinchi dars tugadi."
+  }
+ ]
+}

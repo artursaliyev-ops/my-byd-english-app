@@ -1,0 +1,781 @@
+{
+ "id": "III_05",
+ "cut_start": 19.06,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 21.86,
+   "end": 28.14,
+   "ru": "пятый урок третьего уровня американского английского языка по методу доктора Пинслера.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili, uchinchi bosqich. Beshinchi dars."
+  },
+  {
+   "start": 65.94,
+   "end": 69.94,
+   "ru": "Представьте, что вы находитесь на официальной встрече в Нью-Йорке.",
+   "uz": "Tasavvur qiling, siz Nyu-Yorkda rasmiy uchrashuvdasiz."
+  },
+  {
+   "start": 70.44,
+   "end": 74.2,
+   "ru": "Вы разговариваете с женщиной, с которой только что познакомились.",
+   "uz": "Siz hozirgina tanishgan bir ayol bilan gaplashyapsiz."
+  },
+  {
+   "start": 74.34,
+   "end": 78.94,
+   "ru": "Узнаете, где она работает, спрашивая, кто вы по профессии.",
+   "uz": "U ayol qayerda ishlashini bilib oling: kim boʻlib ishlashini soʻrang."
+  },
+  {
+   "start": 89.42,
+   "end": 90.66,
+   "ru": "— Я учительница.",
+   "uz": "Men oʻqituvchiman."
+  },
+  {
+   "start": 97.78,
+   "end": 99.88,
+   "ru": "Я преподаю английский язык.",
+   "uz": "Men ingliz tilidan dars beraman."
+  },
+  {
+   "start": 114.0,
+   "end": 115.8,
+   "ru": "А вы, чем вы занимаетесь?",
+   "uz": "Siz-chi, nima bilan shugʻullanasiz?"
+  },
+  {
+   "start": 124.94,
+   "end": 126.3,
+   "ru": "Я менеджер в банке.",
+   "uz": "Men bank menejeriman."
+  },
+  {
+   "start": 174.5,
+   "end": 176.46,
+   "ru": "Да, но я выросла в Бостоне.",
+   "uz": "Ha, lekin men Bostonda katta boʻlganman."
+  },
+  {
+   "start": 186.68,
+   "end": 189.0,
+   "ru": "Вы не расслышали, что она сказала?",
+   "uz": "U ayolning nima deganini eshitmay qoldingizmi?"
+  },
+  {
+   "start": 201.52,
+   "end": 202.32,
+   "ru": "В Бостоне.",
+   "uz": "Bostonda."
+  },
+  {
+   "start": 213.1,
+   "end": 215.3,
+   "ru": "Моя сестра все еще живет там.",
+   "uz": "Opam hali ham u yerda yashaydi."
+  },
+  {
+   "start": 232.98,
+   "end": 236.64,
+   "ru": "Она живет там уже давно, буквально долгое время.",
+   "uz": "U ayol u yerda ancha vaqtdan beri yashaydi, soʻzma-soʻz: uzoq vaqt davomida."
+  },
+  {
+   "start": 262.5,
+   "end": 264.6,
+   "ru": "В течение долгого времени.",
+   "uz": "Uzoq vaqt davomida."
+  },
+  {
+   "start": 271.58,
+   "end": 273.38,
+   "ru": "Она живёт там уже давно.",
+   "uz": "U ayol u yerda ancha vaqtdan beri yashaydi."
+  },
+  {
+   "start": 297.64,
+   "end": 299.16,
+   "ru": "Почти 30 лет.",
+   "uz": "Deyarli oʻttiz yil."
+  },
+  {
+   "start": 308.04,
+   "end": 310.2,
+   "ru": "в прошлом месяце.",
+   "uz": "oʻtgan oy."
+  },
+  {
+   "start": 331.8,
+   "end": 332.92,
+   "ru": "Там очень холодно.",
+   "uz": "U yerda juda sovuq."
+  },
+  {
+   "start": 340.64,
+   "end": 341.26,
+   "ru": "Зимой",
+   "uz": "Qishda."
+  },
+  {
+   "start": 352.36,
+   "end": 354.58,
+   "ru": "Вы помните, как сказать «брат»?",
+   "uz": "«Aka» soʻzini qanday aytishni eslaysizmi?"
+  },
+  {
+   "start": 363.16,
+   "end": 364.54,
+   "ru": "У вас есть братья?",
+   "uz": "Aka-ukalaringiz bormi?"
+  },
+  {
+   "start": 375.7,
+   "end": 379.4,
+   "ru": "Или сестры? Не говорите any еще раз.",
+   "uz": "Yoki opa-singillaringiz? any soʻzini yana aytmang."
+  },
+  {
+   "start": 390.76,
+   "end": 395.26,
+   "ru": "Используя число, скажите, да, у меня есть одна сестра",
+   "uz": "Sonni ishlatib ayting: ha, mening bitta opam bor"
+  },
+  {
+   "start": 404.5,
+   "end": 405.54,
+   "ru": "и один брат",
+   "uz": "va bitta akam."
+  },
+  {
+   "start": 412.72,
+   "end": 414.9,
+   "ru": "Моя сестра живет в Сан-Франциско.",
+   "uz": "Opam San-Fransiskoda yashaydi."
+  },
+  {
+   "start": 428.08,
+   "end": 429.7,
+   "ru": "Неужели? Как долго?",
+   "uz": "Rostdanmi? Qancha vaqtdan beri?"
+  },
+  {
+   "start": 442.94,
+   "end": 444.54,
+   "ru": "Как давно она живет там?",
+   "uz": "U ayol u yerda qancha vaqtdan beri yashaydi?"
+  },
+  {
+   "start": 454.1,
+   "end": 455.6,
+   "ru": "в течение долгого времени.",
+   "uz": "uzoq vaqt davomida."
+  },
+  {
+   "start": 466.1,
+   "end": 467.56,
+   "ru": "Почти 10 лет.",
+   "uz": "Deyarli oʻn yil."
+  },
+  {
+   "start": 475.24,
+   "end": 477.06,
+   "ru": "Она замужем за американцем.",
+   "uz": "U ayol amerikalik erkakka turmushga chiqqan."
+  },
+  {
+   "start": 498.08,
+   "end": 499.98,
+   "ru": "Она замужем уже пять лет.",
+   "uz": "U ayol turmushga chiqqaniga besh yil boʻldi."
+  },
+  {
+   "start": 544.54,
+   "end": 546.22,
+   "ru": "Чем занимается ваша сестра?",
+   "uz": "Opangiz nima bilan shugʻullanadi?"
+  },
+  {
+   "start": 554.38,
+   "end": 557.16,
+   "ru": "Она преподает испанский язык.",
+   "uz": "U ayol ispan tilidan dars beradi."
+  },
+  {
+   "start": 565.02,
+   "end": 566.32,
+   "ru": "Я менеджер в банке.",
+   "uz": "Men bank menejeriman."
+  },
+  {
+   "start": 574.1,
+   "end": 574.9,
+   "ru": "А ваш брат?",
+   "uz": "Akangiz-chi?"
+  },
+  {
+   "start": 581.8,
+   "end": 582.76,
+   "ru": "Он инженер.",
+   "uz": "U kishi muhandis."
+  },
+  {
+   "start": 613.54,
+   "end": 616.26,
+   "ru": "Он работает на одну американскую компанию.",
+   "uz": "U kishi bir amerika kompaniyasida ishlaydi."
+  },
+  {
+   "start": 616.66,
+   "end": 617.42,
+   "ru": "компания",
+   "uz": "kompaniya"
+  },
+  {
+   "start": 630.18,
+   "end": 631.92,
+   "ru": "Он инженер.",
+   "uz": "U kishi muhandis."
+  },
+  {
+   "start": 642.84,
+   "end": 645.7,
+   "ru": "Он работает на одну американскую компанию.",
+   "uz": "U kishi bir amerika kompaniyasida ishlaydi."
+  },
+  {
+   "start": 667.28,
+   "end": 667.98,
+   "ru": "в Мехико",
+   "uz": "Mexikoda"
+  },
+  {
+   "start": 675.36,
+   "end": 676.2,
+   "ru": "Он женат.",
+   "uz": "U kishi uylangan."
+  },
+  {
+   "start": 685.86,
+   "end": 687.24,
+   "ru": "И у него двое детей.",
+   "uz": "Va u kishining ikkita bolasi bor."
+  },
+  {
+   "start": 697.02,
+   "end": 698.26,
+   "ru": "У вас есть фотографии?",
+   "uz": "Suratlaringiz bormi?"
+  },
+  {
+   "start": 707.62,
+   "end": 709.14,
+   "ru": "Вы можете показать их мне?",
+   "uz": "Ularni menga koʻrsata olasizmi?"
+  },
+  {
+   "start": 720.72,
+   "end": 723.14,
+   "ru": "Да, у меня есть несколько фотографий.",
+   "uz": "Ha, menda bir nechta surat bor."
+  },
+  {
+   "start": 734.3,
+   "end": 735.64,
+   "ru": "Я могу показать их вам.",
+   "uz": "Men ularni sizga koʻrsata olaman."
+  },
+  {
+   "start": 743.42,
+   "end": 744.4,
+   "ru": "Если вы хотите.",
+   "uz": "Agar xohlasangiz."
+  },
+  {
+   "start": 754.26,
+   "end": 758.02,
+   "ru": "Пока вы достаете фотографии из сумки, она спрашивает.",
+   "uz": "Suratlarni sumkangizdan olayotganingizda, u ayol soʻraydi:"
+  },
+  {
+   "start": 758.56,
+   "end": 760.62,
+   "ru": "Ваш брат женат на американке?",
+   "uz": "Akangiz amerikalik ayolga uylanganmi?"
+  },
+  {
+   "start": 773.06,
+   "end": 774.94,
+   "ru": "Мексиканка.",
+   "uz": "Meksikalik."
+  },
+  {
+   "start": 787.22,
+   "end": 789.16,
+   "ru": "Они женаты уже очень давно.",
+   "uz": "Ular juda uzoq vaqtdan beri turmush qurgan."
+  },
+  {
+   "start": 811.88,
+   "end": 813.9,
+   "ru": "Она преподает английский язык.",
+   "uz": "U ayol ingliz tilidan dars beradi."
+  },
+  {
+   "start": 822.22,
+   "end": 823.2,
+   "ru": "Он инженер.",
+   "uz": "U kishi muhandis."
+  },
+  {
+   "start": 834.6,
+   "end": 836.56,
+   "ru": "в одной американской компании.",
+   "uz": "bir amerika kompaniyasida."
+  },
+  {
+   "start": 846.34,
+   "end": 850.62,
+   "ru": "Сейчас она спрашивает вас, где вы учили английский язык.",
+   "uz": "Endi u ayol sizdan ingliz tilini qayerda oʻrganganingizni soʻraydi."
+  },
+  {
+   "start": 850.98,
+   "end": 852.56,
+   "ru": "Где вы учили?",
+   "uz": "Qayerda oʻrgangansiz?"
+  },
+  {
+   "start": 874.58,
+   "end": 876.22,
+   "ru": "Где вы учили английский?",
+   "uz": "Ingliz tilini qayerda oʻrgangansiz?"
+  },
+  {
+   "start": 885.52,
+   "end": 887.06,
+   "ru": "Я учил английский.",
+   "uz": "Men ingliz tilini oʻrganganman."
+  },
+  {
+   "start": 902.14,
+   "end": 903.58,
+   "ru": "в Соединенных Штатах",
+   "uz": "Qoʻshma Shtatlarda"
+  },
+  {
+   "start": 911.56,
+   "end": 915.4,
+   "ru": "Скажите, что вы учили английский язык в Соединенных Штатах?",
+   "uz": "Ingliz tilini Qoʻshma Shtatlarda oʻrganganingizni ayting."
+  },
+  {
+   "start": 929.1,
+   "end": 931.0,
+   "ru": "Ваш английский очень хороший.",
+   "uz": "Ingliz tilingiz juda yaxshi."
+  },
+  {
+   "start": 942.44,
+   "end": 944.24,
+   "ru": "Как вы ответите на комплимент?",
+   "uz": "Maqtovga qanday javob berasiz?"
+  },
+  {
+   "start": 954.82,
+   "end": 957.32,
+   "ru": "Я выучил английский в Соединенных Штатах.",
+   "uz": "Men ingliz tilini Qoʻshma Shtatlarda oʻrganganman."
+  },
+  {
+   "start": 968.94,
+   "end": 970.0,
+   "ru": "Вы здесь выросли?",
+   "uz": "Shu yerda katta boʻlganmisiz?"
+  },
+  {
+   "start": 978.78,
+   "end": 980.74,
+   "ru": "— Нет, но я часто приезжаю сюда.",
+   "uz": "Yoʻq, lekin bu yerga tez-tez kelaman."
+  },
+  {
+   "start": 991.5,
+   "end": 994.28,
+   "ru": "Потому что моя дочь замужем за американцем.",
+   "uz": "Chunki qizim amerikalik erkakka turmushga chiqqan."
+  },
+  {
+   "start": 1007.02,
+   "end": 1009.58,
+   "ru": "Она работает администратором в универмаге.",
+   "uz": "U ayol univermagda administrator boʻlib ishlaydi."
+  },
+  {
+   "start": 1022.62,
+   "end": 1024.74,
+   "ru": "Английский язык не такой уж легкий.",
+   "uz": "Ingliz tili unchalik oson emas."
+  },
+  {
+   "start": 1025.12,
+   "end": 1025.8,
+   "ru": "Легкий.",
+   "uz": "Oson."
+  },
+  {
+   "start": 1041.04,
+   "end": 1041.72,
+   "ru": "Легкий.",
+   "uz": "Oson."
+  },
+  {
+   "start": 1048.5,
+   "end": 1049.42,
+   "ru": "Это нелегко.",
+   "uz": "Bu oson emas."
+  },
+  {
+   "start": 1061.74,
+   "end": 1063.28,
+   "ru": "Я выучил английский.",
+   "uz": "Men ingliz tilini oʻrganganman."
+  },
+  {
+   "start": 1076.18,
+   "end": 1078.36,
+   "ru": "Но английский язык непростой.",
+   "uz": "Lekin ingliz tili oson emas."
+  },
+  {
+   "start": 1092.96,
+   "end": 1094.98,
+   "ru": "Английский язык сложный.",
+   "uz": "Ingliz tili qiyin."
+  },
+  {
+   "start": 1126.98,
+   "end": 1129.4,
+   "ru": "Скажите, что английский сложный.",
+   "uz": "Ingliz tili qiyin ekanini ayting."
+  },
+  {
+   "start": 1139.24,
+   "end": 1142.04,
+   "ru": "Английский язык сложнее, чем испанский.",
+   "uz": "Ingliz tili ispan tilidan qiyinroq."
+  },
+  {
+   "start": 1161.88,
+   "end": 1164.74,
+   "ru": "Вы помните как сказать «Думаю, да»?",
+   "uz": "«Menimcha, ha» deb qanday aytishni eslaysizmi?"
+  },
+  {
+   "start": 1172.56,
+   "end": 1173.98,
+   "ru": "— Вы думаете так?",
+   "uz": "Siz shunday deb oʻylaysiz."
+  },
+  {
+   "start": 1186.0,
+   "end": 1186.98,
+   "ru": "Вы так думаете?",
+   "uz": "Shunday deb oʻylaysizmi?"
+  },
+  {
+   "start": 1200.08,
+   "end": 1202.98,
+   "ru": "Английский язык сложнее, чем испанский.",
+   "uz": "Ingliz tili ispan tilidan qiyinroq."
+  },
+  {
+   "start": 1216.58,
+   "end": 1217.58,
+   "ru": "Вы так думаете?",
+   "uz": "Shunday deb oʻylaysizmi?"
+  },
+  {
+   "start": 1225.3,
+   "end": 1225.94,
+   "ru": "Думаю.",
+   "uz": "Oʻylayman."
+  },
+  {
+   "start": 1233.3,
+   "end": 1236.56,
+   "ru": "Думаю, что испанский такой же сложный, как английский.",
+   "uz": "Menimcha, ispan tili ham ingliz tili kabi qiyin."
+  },
+  {
+   "start": 1243.74,
+   "end": 1245.54,
+   "ru": "Такой же сложный, как...",
+   "uz": "Xuddi … kabi qiyin."
+  },
+  {
+   "start": 1245.88,
+   "end": 1247.62,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 1272.62,
+   "end": 1275.6,
+   "ru": "Испанский такой же сложный, как и английский.",
+   "uz": "Ispan tili ham ingliz tili kabi qiyin."
+  },
+  {
+   "start": 1287.96,
+   "end": 1292.32,
+   "ru": "Вы не согласны, скажите, нет, испанский несложный.",
+   "uz": "Siz qoʻshilmaysiz, ayting: yoʻq, ispan tili qiyin emas."
+  },
+  {
+   "start": 1305.26,
+   "end": 1307.04,
+   "ru": "Испанский нелегкий.",
+   "uz": "Ispan tili oson emas."
+  },
+  {
+   "start": 1322.68,
+   "end": 1324.84,
+   "ru": "Но не такой сложный, как английский.",
+   "uz": "Lekin ingliz tilichalik qiyin emas."
+  },
+  {
+   "start": 1342.28,
+   "end": 1344.38,
+   "ru": "Запомните, что вы можете говорить",
+   "uz": "Esda tuting, shunday aytishingiz mumkin:"
+  },
+  {
+   "start": 1346.96,
+   "end": 1350.32,
+   "ru": "Обе формы правильны, используя not.",
+   "uz": "not bilan ikkala shakl ham toʻgʻri."
+  },
+  {
+   "start": 1350.72,
+   "end": 1352.06,
+   "ru": "Скажите еще раз.",
+   "uz": "Yana bir marta ayting."
+  },
+  {
+   "start": 1352.36,
+   "end": 1354.5,
+   "ru": "Он не такой сложный, как английский.",
+   "uz": "U ingliz tilichalik qiyin emas."
+  },
+  {
+   "start": 1367.12,
+   "end": 1369.22,
+   "ru": "Ваш английский действительно очень хорош.",
+   "uz": "Ingliz tilingiz haqiqatan ham juda yaxshi."
+  },
+  {
+   "start": 1379.74,
+   "end": 1380.98,
+   "ru": "Английский сложный.",
+   "uz": "Ingliz tili qiyin."
+  },
+  {
+   "start": 1389.62,
+   "end": 1390.54,
+   "ru": "Но я думаю,",
+   "uz": "Lekin menimcha,"
+  },
+  {
+   "start": 1396.94,
+   "end": 1399.82,
+   "ru": "что испанский сложнее, чем английский.",
+   "uz": "ispan tili ingliz tilidan qiyinroq."
+  },
+  {
+   "start": 1414.9,
+   "end": 1415.8,
+   "ru": "Вы так думаете?",
+   "uz": "Shunday deb oʻylaysizmi?"
+  },
+  {
+   "start": 1427.12,
+   "end": 1430.1,
+   "ru": "Да, я немного говорю по-испански.",
+   "uz": "Ha, men ozgina ispancha gapiraman."
+  },
+  {
+   "start": 1447.66,
+   "end": 1448.76,
+   "ru": "И это нелегко.",
+   "uz": "Va bu oson emas."
+  },
+  {
+   "start": 1476.92,
+   "end": 1477.86,
+   "ru": "Прошлой зимой.",
+   "uz": "Oʻtgan qishda."
+  },
+  {
+   "start": 1487.84,
+   "end": 1489.3,
+   "ru": "Мой муж инженер.",
+   "uz": "Erim muhandis."
+  },
+  {
+   "start": 1502.68,
+   "end": 1504.8,
+   "ru": "Мы ездили в Мексику прошлой зимой.",
+   "uz": "Biz oʻtgan qishda Meksikaga bordik."
+  },
+  {
+   "start": 1515.74,
+   "end": 1517.76,
+   "ru": "Я там немного учил испанский.",
+   "uz": "Men u yerda ozgina ispan tilini oʻrgandim."
+  },
+  {
+   "start": 1527.74,
+   "end": 1529.16,
+   "ru": "Но это было нелегко.",
+   "uz": "Lekin bu oson boʻlmadi."
+  },
+  {
+   "start": 1542.8,
+   "end": 1543.88,
+   "ru": "Если вы хотите,",
+   "uz": "Agar xohlasangiz,"
+  },
+  {
+   "start": 1550.24,
+   "end": 1552.02,
+   "ru": "мы можем говорить по-испански.",
+   "uz": "ispancha gaplasha olamiz."
+  },
+  {
+   "start": 1552.28,
+   "end": 1555.1,
+   "ru": "Помните, что предлог на опускается.",
+   "uz": "Esda tuting, Spanish oldidan hech qanday old koʻmakchi qoʻyilmaydi."
+  },
+  {
+   "start": 1571.0,
+   "end": 1572.58,
+   "ru": "Мои братья и сестры",
+   "uz": "Aka-ukalarim va opa-singillarim"
+  },
+  {
+   "start": 1587.64,
+   "end": 1588.98,
+   "ru": "Все еще живут там.",
+   "uz": "hali ham u yerda yashaydi."
+  },
+  {
+   "start": 1595.54,
+   "end": 1597.32,
+   "ru": "Мне очень нравится Сиэтл.",
+   "uz": "Menga Sietl juda yoqadi."
+  },
+  {
+   "start": 1607.18,
+   "end": 1608.82,
+   "ru": "Но там часто идут дожди.",
+   "uz": "Lekin u yerda tez-tez yomgʻir yogʻadi."
+  },
+  {
+   "start": 1624.68,
+   "end": 1625.9,
+   "ru": "Да, я знаю.",
+   "uz": "Ha, bilaman."
+  },
+  {
+   "start": 1636.04,
+   "end": 1638.1,
+   "ru": "Иногда бывает слишком много дождей.",
+   "uz": "Baʼzan yomgʻir haddan tashqari koʻp yogʻadi."
+  },
+  {
+   "start": 1657.44,
+   "end": 1658.38,
+   "ru": "— Я учительница.",
+   "uz": "Men oʻqituvchiman."
+  },
+  {
+   "start": 1665.48,
+   "end": 1667.28,
+   "ru": "Я преподаю английский язык.",
+   "uz": "Men ingliz tilidan dars beraman."
+  },
+  {
+   "start": 1674.64,
+   "end": 1675.76,
+   "ru": "Мой муж врач.",
+   "uz": "Erim shifokor."
+  },
+  {
+   "start": 1685.22,
+   "end": 1685.68,
+   "ru": "А вы?",
+   "uz": "Siz-chi?"
+  },
+  {
+   "start": 1690.68,
+   "end": 1692.76,
+   "ru": "Я менеджер в банке.",
+   "uz": "Men bank menejeriman."
+  },
+  {
+   "start": 1701.22,
+   "end": 1702.54,
+   "ru": "А моя жена инженер.",
+   "uz": "Xotinim esa muhandis."
+  },
+  {
+   "start": 1713.2,
+   "end": 1716.36,
+   "ru": "Она работает в одной небольшой фирме, используйте",
+   "uz": "U ayol bir kichik firmada ishlaydi, ishlating"
+  },
+  {
+   "start": 1731.34,
+   "end": 1732.22,
+   "ru": "В Монтерее.",
+   "uz": "Montereyda."
+  },
+  {
+   "start": 1740.28,
+   "end": 1742.02,
+   "ru": "Ваш английский очень хорош.",
+   "uz": "Ingliz tilingiz juda yaxshi."
+  },
+  {
+   "start": 1750.44,
+   "end": 1753.0,
+   "ru": "Вы думаете? Спасибо.",
+   "uz": "Shunday deb oʻylaysizmi? Rahmat."
+  },
+  {
+   "start": 1762.72,
+   "end": 1764.6,
+   "ru": "Английский язык непростой.",
+   "uz": "Ingliz tili oson emas."
+  },
+  {
+   "start": 1778.32,
+   "end": 1780.56,
+   "ru": "Он не такой сложный, как испанский.",
+   "uz": "U ispan tilichalik qiyin emas."
+  },
+  {
+   "start": 1792.46,
+   "end": 1793.2,
+   "ru": "не знаю.",
+   "uz": "bilmayman."
+  },
+  {
+   "start": 1827.14,
+   "end": 1829.2,
+   "ru": "Это конец пятого урока.",
+   "uz": "Beshinchi dars tugadi."
+  }
+ ]
+}

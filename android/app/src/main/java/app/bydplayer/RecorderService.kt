@@ -122,7 +122,7 @@ class RecorderService : Service() {
                 if (after.playing) lastPlayingAt = now
                 if (now - lastPlayingAt > IDLE_STOP_MS || !settings.recordAnswers()) break
 
-                if (lesson?.number != after.lesson) lesson = after.lesson?.let { LessonCut.load(this, it) }
+                if (lesson?.version != after.lesson) lesson = after.lesson?.let { LessonCut.load(this, it) }
                 val cut = lesson ?: continue
                 val audio = if (silenced.get()) ShortArray(n) else pcm.copyOf(n)
                 val chunk = MicChunk(
@@ -176,12 +176,12 @@ class RecorderService : Service() {
     }
 
     /** The current lesson's transcript, turned into a cutter. */
-    private class LessonCut(val number: Int, val id: String, val fingerprint: String, val cutter: AttemptCutter) {
+    private class LessonCut(val version: LessonVersion, val id: String, val fingerprint: String, val cutter: AttemptCutter) {
         companion object {
-            fun load(context: Context, number: Int): LessonCut? {
-                val id = transcriptId(number) ?: return null
-                val segments = loadTranscript(context, number) ?: return null
-                return LessonCut(number, id, transcriptFingerprint(segments), AttemptCutter(speakingPauses(segments)))
+            fun load(context: Context, version: LessonVersion): LessonCut? {
+                val id = version.transcriptId ?: return null
+                val segments = loadTranscript(context, version) ?: return null
+                return LessonCut(version, id, transcriptFingerprint(segments), AttemptCutter(speakingPauses(segments)))
             }
         }
     }

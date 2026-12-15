@@ -4,2458 +4,2663 @@
  "duration": 1816.82,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 170,
+ "repaired": true,
  "segments": [
   {
-   "start": 3.46,
-   "end": 8.96,
+   "start": 3.7,
+   "end": 9.4,
    "text": "Американский английский язык по методу доктора Пимслера. Урок номер 27.",
    "lang": "ru"
   },
   {
-   "start": 8.96,
-   "end": 11.04,
+   "start": 9.88,
+   "end": 11.42,
    "text": "Listen to this conversation.",
    "lang": "en"
   },
   {
-   "start": 25.96,
-   "end": 30.1,
-   "text": "Вы слышали, как женщина сказала?",
-   "lang": "ru"
-  },
-  {
-   "start": 30.8,
-   "end": 34.16,
-   "text": "Что означает «Скажите мне»?",
-   "lang": "ru"
-  },
-  {
-   "start": 34.76,
-   "end": 35.2,
-   "text": "Listen again.",
+   "start": 12.16,
+   "end": 25.34,
+   "text": "Hello, how are you? Fine, thanks. And you? I'm fine, too. Tell me, when are you going to Washington? Tomorrow night. And what are you going to do today? Today I'm going to work. And you?",
    "lang": "en"
   },
   {
-   "start": 36.0,
-   "end": 37.24,
-   "text": "Hello, how are you?",
-   "lang": "en"
-  },
-  {
-   "start": 37.6,
-   "end": 38.86,
-   "text": "Fine, thanks. And you?",
-   "lang": "en"
-  },
-  {
-   "start": 39.22,
-   "end": 40.24,
-   "text": "I'm fine, too.",
-   "lang": "en"
-  },
-  {
-   "start": 40.6,
-   "end": 42.64,
-   "text": "Tell me, when are you going to Washington?",
-   "lang": "en"
-  },
-  {
-   "start": 43.12,
-   "end": 43.9,
-   "text": "Tomorrow night.",
-   "lang": "en"
-  },
-  {
-   "start": 44.28,
-   "end": 46.18,
-   "text": "And what are you going to do today?",
-   "lang": "en"
-  },
-  {
-   "start": 46.82,
-   "end": 48.98,
-   "text": "Today I'm going to work. And you?",
-   "lang": "en"
-  },
-  {
-   "start": 49.34,
-   "end": 51.04,
+   "start": 25.86,
+   "end": 27.4,
    "text": "I'm going to see some friends.",
    "lang": "en"
   },
   {
-   "start": 51.58,
-   "end": 52.96,
+   "start": 28.08,
+   "end": 30.48,
+   "text": "Вы слышали, как женщина сказала?",
+   "lang": "ru"
+  },
+  {
+   "start": 31.22,
+   "end": 31.88,
+   "text": "Tell me.",
+   "lang": "en"
+  },
+  {
+   "start": 32.18,
+   "end": 34.34,
+   "text": "Что означает «скажите мне».",
+   "lang": "ru"
+  },
+  {
+   "start": 34.76,
+   "end": 35.56,
+   "text": "Listen again.",
+   "lang": "en"
+  },
+  {
+   "start": 36.26,
+   "end": 37.52,
+   "text": "Hello, how are you?",
+   "lang": "en"
+  },
+  {
+   "start": 37.9,
+   "end": 39.2,
+   "text": "Fine, thanks. And you?",
+   "lang": "en"
+  },
+  {
+   "start": 39.52,
+   "end": 40.5,
+   "text": "I'm fine, too.",
+   "lang": "en"
+  },
+  {
+   "start": 41.0,
+   "end": 43.0,
+   "text": "Tell me, when are you going to Washington?",
+   "lang": "en"
+  },
+  {
+   "start": 43.38,
+   "end": 44.16,
+   "text": "Tomorrow night.",
+   "lang": "en"
+  },
+  {
+   "start": 44.62,
+   "end": 46.5,
+   "text": "And what are you going to do today?",
+   "lang": "en"
+  },
+  {
+   "start": 47.12,
+   "end": 49.3,
+   "text": "Today I'm going to work. And you?",
+   "lang": "en"
+  },
+  {
+   "start": 49.72,
+   "end": 51.38,
+   "text": "I'm going to see some friends.",
+   "lang": "en"
+  },
+  {
+   "start": 51.96,
+   "end": 53.36,
    "text": "Tell me in English.",
    "lang": "en"
   },
   {
-   "start": 53.48,
-   "end": 54.68,
+   "start": 53.84,
+   "end": 54.88,
    "text": "Доброе утро!",
    "lang": "ru"
   },
   {
-   "start": 56.9,
-   "end": 57.64,
+   "start": 57.3,
+   "end": 57.88,
    "text": "Good morning.",
    "lang": "en"
   },
   {
-   "start": 59.98,
-   "end": 61.3,
+   "start": 60.3,
+   "end": 61.46,
    "text": "Ask me how I am.",
    "lang": "en"
   },
   {
-   "start": 64.16,
-   "end": 64.48,
-   "text": "Как дела?",
-   "lang": "ru"
-  },
-  {
-   "start": 67.22,
-   "end": 69.04,
-   "text": "Ответ, что ты в порядке.",
-   "lang": "ru"
-  },
-  {
-   "start": 71.54,
-   "end": 72.82,
-   "text": "Я в порядке.",
-   "lang": "ru"
-  },
-  {
-   "start": 75.54,
-   "end": 77.58,
-   "text": "Попроси, если магазины открыты.",
-   "lang": "ru"
-  },
-  {
-   "start": 80.66,
-   "end": 82.02,
-   "text": "Они открыты?",
-   "lang": "ru"
-  },
-  {
-   "start": 85.24,
-   "end": 86.6,
-   "text": "Они открыты?",
-   "lang": "ru"
-  },
-  {
-   "start": 89.62,
-   "end": 91.14,
-   "text": "Ответ, что они закрыты.",
-   "lang": "ru"
-  },
-  {
-   "start": 91.14,
-   "end": 91.5,
-   "text": "Closed.",
+   "start": 64.24,
+   "end": 64.86,
+   "text": "How are you?",
    "lang": "en"
   },
   {
-   "start": 94.16,
-   "end": 94.88,
+   "start": 67.64,
+   "end": 69.22,
+   "text": "Answer that you're fine.",
+   "lang": "en"
+  },
+  {
+   "start": 72.2,
+   "end": 73.04,
+   "text": "I'm fine.",
+   "lang": "en"
+  },
+  {
+   "start": 76.02,
+   "end": 77.76,
+   "text": "Ask me if the stores are open.",
+   "lang": "en"
+  },
+  {
+   "start": 81.06,
+   "end": 82.2,
+   "text": "Are the stores open?",
+   "lang": "en"
+  },
+  {
+   "start": 85.48,
+   "end": 86.8,
+   "text": "Are the stores open?",
+   "lang": "en"
+  },
+  {
+   "start": 90.06,
+   "end": 91.56,
+   "text": "Answer that they're closed.",
+   "lang": "en"
+  },
+  {
+   "start": 94.36,
+   "end": 95.22,
    "text": "They're closed.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 97.52,
-   "end": 98.44,
+   "start": 98.0,
+   "end": 98.76,
    "text": "Ask why.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 100.48,
-   "end": 101.08,
+   "start": 100.94,
+   "end": 101.38,
    "text": "Why?",
+   "lang": "en"
+  },
+  {
+   "start": 103.56,
+   "end": 104.06,
+   "text": "Answer.",
+   "lang": "en"
+  },
+  {
+   "start": 104.48,
+   "end": 105.76,
+   "text": "Потому что уже поздно.",
    "lang": "ru"
   },
   {
-   "start": 103.2,
-   "end": 105.64,
-   "text": "Answer. Потому что уже поздно.",
-   "lang": "ru"
-  },
-  {
-   "start": 108.84,
-   "end": 110.06,
+   "start": 109.24,
+   "end": 110.26,
    "text": "Because it's late.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 113.3,
-   "end": 114.14,
+   "start": 113.76,
+   "end": 114.4,
    "text": "It's late.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 116.6,
-   "end": 118.62,
+   "start": 117.06,
+   "end": 118.92,
    "text": "Ask me if I'm going to work.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 121.76,
-   "end": 123.32,
+   "start": 122.34,
+   "end": 123.54,
    "text": "Are you going to work?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 126.62,
-   "end": 128.38,
+   "start": 126.96,
+   "end": 128.64,
    "text": "Say that you don't think so.",
    "lang": "en"
   },
   {
-   "start": 128.74,
-   "end": 130.38,
+   "start": 129.1,
+   "end": 130.68,
    "text": "Say that you don't think so.",
    "lang": "en"
   },
   {
-   "start": 133.54,
-   "end": 134.8,
+   "start": 134.02,
+   "end": 135.06,
    "text": "I don't think so.",
    "lang": "en"
   },
   {
-   "start": 137.9,
-   "end": 139.14,
+   "start": 138.38,
+   "end": 139.42,
    "text": "I don't think so.",
    "lang": "en"
   },
   {
-   "start": 141.8,
-   "end": 144.4,
+   "start": 142.76,
+   "end": 143.28,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 143.74,
+   "end": 144.72,
    "text": "Вы думаете?",
    "lang": "ru"
   },
   {
-   "start": 146.72,
-   "end": 147.86,
+   "start": 147.48,
+   "end": 148.2,
    "text": "You think?",
    "lang": "en"
   },
   {
-   "start": 149.34,
-   "end": 151.72,
+   "start": 150.94,
+   "end": 151.74,
+   "text": "You think?",
+   "lang": "en"
+  },
+  {
+   "start": 154.48,
+   "end": 155.0,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 155.54,
+   "end": 156.74,
    "text": "Вы так не думаете.",
    "lang": "ru"
   },
   {
-   "start": 153.82,
-   "end": 156.44,
-   "text": "Вы так не думаете.",
-   "lang": "ru"
-  },
-  {
-   "start": 159.08,
-   "end": 160.92,
-   "text": "Вы так не думаете.",
-   "lang": "ru"
-  },
-  {
-   "start": 160.92,
-   "end": 165.62,
+   "start": 160.14,
+   "end": 161.24,
    "text": "You don't think so.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 168.68,
-   "end": 170.84,
+   "start": 164.64,
+   "end": 165.8,
+   "text": "You don't think so.",
+   "lang": "en"
+  },
+  {
+   "start": 169.2,
+   "end": 171.12,
    "text": "Say that you are going to New York.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 174.48,
-   "end": 176.14,
+   "start": 175.0,
+   "end": 176.34,
    "text": "I'm going to New York.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 179.6,
-   "end": 188.12,
+   "start": 180.2,
+   "end": 188.28,
    "text": "Не забывайте, что в английском языке слово going может быть использовано для обозначения различных способов передвижения.",
    "lang": "ru"
   },
   {
-   "start": 188.12,
-   "end": 190.62,
-   "text": "Ask. Вы едете в Нью-Йорк?",
+   "start": 188.64,
+   "end": 189.18,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 189.54,
+   "end": 190.76,
+   "text": "«Вы едете в Нью-Йорк?»",
    "lang": "ru"
   },
   {
-   "start": 194.14,
-   "end": 196.0,
+   "start": 194.78,
+   "end": 196.18,
    "text": "Are you going to New York?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 199.74,
-   "end": 201.18,
+   "start": 200.2,
+   "end": 201.58,
    "text": "Are you going to New York?",
    "lang": "en"
   },
   {
-   "start": 201.2,
-   "end": 207.12,
-   "text": "Say. Может быть.",
-   "lang": "ru"
-  },
-  {
-   "start": 209.16,
-   "end": 209.82,
-   "text": "Maybe.",
-   "lang": "ru"
-  },
-  {
-   "start": 209.82,
-   "end": 211.08,
-   "text": "Maybe.",
+   "start": 205.6,
+   "end": 206.16,
+   "text": "Say.",
    "lang": "en"
   },
   {
-   "start": 213.94,
-   "end": 219.98,
-   "text": "Вот как произносится название еще одного американского города, Бостона.",
-   "lang": "ru"
-  },
-  {
-   "start": 220.16,
-   "end": 221.4,
-   "text": "Listen and repeat.",
-   "lang": "ru"
-  },
-  {
-   "start": 222.24,
-   "end": 222.96,
-   "text": "Boston.",
-   "lang": "ru"
-  },
-  {
-   "start": 224.96,
-   "end": 225.68,
-   "text": "Boston.",
-   "lang": "ru"
-  },
-  {
-   "start": 228.26,
-   "end": 228.46,
-   "text": "Boston.",
-   "lang": "ru"
-  },
-  {
-   "start": 230.68,
-   "end": 232.9,
-   "text": "Say that you are going to Boston.",
-   "lang": "ru"
-  },
-  {
-   "start": 236.52,
-   "end": 238.2,
-   "text": "I'm going to Boston.",
-   "lang": "ru"
-  },
-  {
-   "start": 241.38,
-   "end": 244.42,
-   "text": "А как сказать «я так думаю»?",
-   "lang": "ru"
-  },
-  {
-   "start": 246.86,
-   "end": 248.08,
-   "text": "I think so.",
-   "lang": "ru"
-  },
-  {
-   "start": 250.7,
-   "end": 251.86,
-   "text": "I think so.",
-   "lang": "en"
-  },
-  {
-   "start": 254.3,
-   "end": 257.92,
-   "text": "Я думаю, что я еду в Бостон.",
-   "lang": "ru"
-  },
-  {
-   "start": 262.04,
-   "end": 264.08,
-   "text": "I think I'm going to Boston.",
-   "lang": "en"
-  },
-  {
-   "start": 268.26,
-   "end": 270.36,
-   "text": "I think I'm going to Boston.",
-   "lang": "en"
-  },
-  {
-   "start": 274.86,
-   "end": 276.62,
-   "text": "Ask what he's going to do there.",
-   "lang": "ru"
-  },
-  {
-   "start": 276.62,
-   "end": 278.78,
-   "text": "Ask what he's going to do there.",
-   "lang": "en"
-  },
-  {
-   "start": 282.48,
-   "end": 284.4,
-   "text": "What are you going to do there?",
-   "lang": "ru"
-  },
-  {
-   "start": 288.5,
-   "end": 290.9,
-   "text": "Say that you are going to see a few friends.",
-   "lang": "ru"
-  },
-  {
-   "start": 290.9,
-   "end": 291.22,
-   "text": "ends.",
-   "lang": "en"
-  },
-  {
-   "start": 295.98,
-   "end": 297.86,
-   "text": "I'm going to see a few friends.",
-   "lang": "ru"
-  },
-  {
-   "start": 302.88,
-   "end": 305.2,
-   "text": "Say that you have a few friends there.",
-   "lang": "en"
-  },
-  {
-   "start": 308.16,
-   "end": 311.06,
-   "text": "Я вижу своих друзей.",
-   "lang": "ru"
-  },
-  {
-   "start": 315.36,
-   "end": 317.88,
-   "text": "Say that you are going to see your friends.",
-   "lang": "en"
-  },
-  {
-   "start": 322.66,
-   "end": 324.56,
-   "text": "I'm going to see my friends.",
-   "lang": "en"
-  },
-  {
-   "start": 329.28,
-   "end": 330.16,
-   "text": "My friends.",
-   "lang": "en"
-  },
-  {
-   "start": 332.8,
-   "end": 334.8,
-   "text": "Я собираюсь работать.",
-   "lang": "ru"
-  },
-  {
-   "start": 338.56,
-   "end": 340.2,
-   "text": "And I'm going to work.",
-   "lang": "en"
-  },
-  {
-   "start": 342.9,
-   "end": 344.82,
+   "start": 206.56,
+   "end": 207.32,
    "text": "Может быть.",
    "lang": "ru"
   },
   {
-   "start": 346.76,
-   "end": 347.32,
+   "start": 209.5,
+   "end": 210.04,
    "text": "Maybe.",
    "lang": "en"
   },
   {
-   "start": 349.26,
-   "end": 350.92,
+   "start": 212.24,
+   "end": 212.78,
+   "text": "Maybe.",
+   "lang": "en"
+  },
+  {
+   "start": 214.98,
+   "end": 220.22,
+   "text": "Вот как произносится название еще одного американского города, Бостона.",
+   "lang": "ru"
+  },
+  {
+   "start": 220.6,
+   "end": 221.78,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 222.62,
+   "end": 223.2,
+   "text": "Boston.",
+   "lang": "en"
+  },
+  {
+   "start": 225.5,
+   "end": 226.06,
+   "text": "Boston.",
+   "lang": "en"
+  },
+  {
+   "start": 228.38,
+   "end": 228.96,
+   "text": "Boston.",
+   "lang": "en"
+  },
+  {
+   "start": 231.28,
+   "end": 233.28,
+   "text": "Say that you are going to Boston.",
+   "lang": "en"
+  },
+  {
+   "start": 237.1,
+   "end": 238.54,
+   "text": "I'm going to Boston.",
+   "lang": "en"
+  },
+  {
+   "start": 242.36,
+   "end": 244.5,
+   "text": "А как сказать «я так думаю»?",
+   "lang": "ru"
+  },
+  {
+   "start": 247.5,
+   "end": 248.3,
+   "text": "I think so.",
+   "lang": "en"
+  },
+  {
+   "start": 251.3,
+   "end": 252.16,
+   "text": "I think so.",
+   "lang": "en"
+  },
+  {
+   "start": 255.16,
+   "end": 255.7,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 256.14,
+   "end": 258.08,
+   "text": "Я думаю, что я еду в Бостон.",
+   "lang": "ru"
+  },
+  {
+   "start": 262.6,
+   "end": 264.34,
+   "text": "I think I'm going to Boston.",
+   "lang": "en"
+  },
+  {
+   "start": 268.86,
+   "end": 270.66,
+   "text": "I think I'm going to Boston.",
+   "lang": "en"
+  },
+  {
+   "start": 275.18,
+   "end": 276.82,
+   "text": "Ask what he's going to do there.",
+   "lang": "en"
+  },
+  {
+   "start": 277.36,
+   "end": 279.02,
+   "text": "Ask what he's going to do there.",
+   "lang": "en"
+  },
+  {
+   "start": 283.14,
+   "end": 284.6,
+   "text": "What are you going to do there?",
+   "lang": "en"
+  },
+  {
+   "start": 288.74,
+   "end": 291.34,
+   "text": "Say that you are going to see a few friends.",
+   "lang": "en"
+  },
+  {
+   "start": 296.28,
+   "end": 298.34,
+   "text": "I'm going to see a few friends.",
+   "lang": "en"
+  },
+  {
+   "start": 303.28,
+   "end": 305.48,
+   "text": "Say that you have a few friends there.",
+   "lang": "en"
+  },
+  {
+   "start": 309.86,
+   "end": 311.52,
+   "text": "I have a few friends there.",
+   "lang": "en"
+  },
+  {
+   "start": 315.92,
+   "end": 318.26,
+   "text": "Say that you are going to see your friends.",
+   "lang": "en"
+  },
+  {
+   "start": 323.02,
+   "end": 324.9,
+   "text": "I'm going to see my friends.",
+   "lang": "en"
+  },
+  {
+   "start": 329.68,
+   "end": 330.64,
+   "text": "My friends.",
+   "lang": "en"
+  },
+  {
+   "start": 333.78,
+   "end": 335.18,
+   "text": "Я собираюсь работать.",
+   "lang": "ru"
+  },
+  {
+   "start": 339.06,
+   "end": 340.46,
+   "text": "And I'm going to work.",
+   "lang": "en"
+  },
+  {
+   "start": 344.32,
+   "end": 345.04,
+   "text": "Может быть.",
+   "lang": "ru"
+  },
+  {
+   "start": 347.1,
+   "end": 347.56,
+   "text": "Maybe.",
+   "lang": "en"
+  },
+  {
+   "start": 349.62,
+   "end": 351.3,
    "text": "And how does one say",
    "lang": "en"
   },
   {
-   "start": 351.08,
-   "end": 353.46,
+   "start": 351.74,
+   "end": 353.78,
    "text": "Я думаю, что я собираюсь работать.",
    "lang": "ru"
   },
   {
-   "start": 357.86,
-   "end": 359.62,
-   "text": "I think I'm going to work.",
-   "lang": "ru"
-  },
-  {
-   "start": 363.7,
-   "end": 365.82,
+   "start": 358.24,
+   "end": 359.84,
    "text": "I think I'm going to work.",
    "lang": "en"
   },
   {
-   "start": 370.14,
-   "end": 373.18,
+   "start": 364.3,
+   "end": 366.06,
+   "text": "I think I'm going to work.",
+   "lang": "en"
+  },
+  {
+   "start": 370.54,
+   "end": 373.78,
    "text": "Помните, как сказать по-английски число 80?",
    "lang": "ru"
   },
   {
-   "start": 375.42,
-   "end": 376.18,
+   "start": 375.88,
+   "end": 376.32,
    "text": "80",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 377.72,
-   "end": 378.48,
-   "text": "80",
-   "lang": "ru"
+   "start": 378.42,
+   "end": 378.88,
+   "text": "80.",
+   "lang": "en"
   },
   {
    "start": 380.98,
-   "end": 381.74,
+   "end": 382.06,
    "text": "85",
    "lang": "ru"
   },
   {
-   "start": 384.54,
-   "end": 385.3,
+   "start": 385.08,
+   "end": 385.92,
    "text": "85",
+   "lang": "en"
+  },
+  {
+   "start": 388.94,
+   "end": 389.78,
+   "text": "85",
+   "lang": "en"
+  },
+  {
+   "start": 392.8,
+   "end": 393.98,
+   "text": "Now try to say",
+   "lang": "en"
+  },
+  {
+   "start": 394.22,
+   "end": 395.02,
+   "text": "Девяносто.",
    "lang": "ru"
   },
   {
-   "start": 390.36,
-   "end": 394.42,
-   "text": "Now try to say 90.",
-   "lang": "ru"
-  },
-  {
-   "start": 396.48,
-   "end": 397.88,
+   "start": 397.26,
+   "end": 397.74,
    "text": "90",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 397.88,
-   "end": 400.32,
+   "start": 399.98,
+   "end": 400.54,
    "text": "90",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 402.18,
-   "end": 403.58,
+   "start": 402.78,
+   "end": 403.86,
    "text": "95",
    "lang": "ru"
   },
   {
-   "start": 406.0,
-   "end": 406.8,
+   "start": 406.48,
+   "end": 407.36,
    "text": "95",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 409.06,
-   "end": 410.4,
+   "start": 409.98,
+   "end": 410.88,
    "text": "95",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 412.82,
-   "end": 414.22,
+   "start": 413.5,
+   "end": 414.6,
    "text": "92",
    "lang": "ru"
   },
   {
-   "start": 416.68,
+   "start": 417.32,
    "end": 418.08,
    "text": "92",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 420.02,
-   "end": 421.42,
+   "start": 420.82,
+   "end": 421.62,
    "text": "92",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 424.06,
-   "end": 425.46,
+   "start": 424.34,
+   "end": 425.62,
    "text": "99",
    "lang": "ru"
   },
   {
-   "start": 427.7,
-   "end": 429.1,
+   "start": 428.42,
+   "end": 429.22,
    "text": "99",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 430.86,
-   "end": 432.26,
-   "text": "99",
-   "lang": "ru"
-  },
-  {
-   "start": 432.26,
-   "end": 432.58,
+   "start": 432.04,
+   "end": 432.82,
    "text": "89.",
+   "lang": "en"
+  },
+  {
+   "start": 435.34,
+   "end": 436.08,
+   "text": "Now say,",
+   "lang": "en"
+  },
+  {
+   "start": 436.58,
+   "end": 437.84,
+   "text": "89",
    "lang": "ru"
   },
   {
-   "start": 435.3,
-   "end": 436.98,
-   "text": "Now say 89.",
-   "lang": "ru"
-  },
-  {
-   "start": 439.94,
-   "end": 440.7,
+   "start": 440.46,
+   "end": 441.22,
    "text": "89.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 443.66,
-   "end": 445.5,
+   "start": 443.84,
+   "end": 445.8,
    "text": "Спросите, сколько вы мне должны?",
    "lang": "ru"
   },
   {
-   "start": 448.46,
-   "end": 450.42,
-   "text": "How much do I owe you?",
-   "lang": "ru"
-  },
-  {
-   "start": 453.48,
-   "end": 454.24,
-   "text": "Answer.",
-   "lang": "ru"
-  },
-  {
-   "start": 454.74,
-   "end": 456.06,
-   "text": "90 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 458.72,
-   "end": 459.86,
-   "text": "90 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 462.34,
-   "end": 463.86,
-   "text": "Вот сто долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 464.7,
-   "end": 465.6,
-   "text": "Listen and repeat.",
-   "lang": "ru"
-  },
-  {
-   "start": 466.74,
-   "end": 468.06,
-   "text": "Here's one hundred dollars.",
-   "lang": "ru"
-  },
-  {
-   "start": 471.6,
-   "end": 472.48,
-   "text": "Hundred.",
-   "lang": "ru"
-  },
-  {
-   "start": 474.12,
-   "end": 475.0,
-   "text": "Hun.",
-   "lang": "ru"
-  },
-  {
-   "start": 476.64,
-   "end": 477.52,
-   "text": "Hundred.",
-   "lang": "ru"
-  },
-  {
-   "start": 479.96,
-   "end": 480.26,
-   "text": "Hundred.",
-   "lang": "ru"
-  },
-  {
-   "start": 482.88,
-   "end": 483.4,
-   "text": "One hundred.",
-   "lang": "ru"
-  },
-  {
-   "start": 485.7,
-   "end": 488.0,
-   "text": "Say, сто долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 490.44,
-   "end": 491.84,
-   "text": "$100",
-   "lang": "ru"
-  },
-  {
-   "start": 495.4,
-   "end": 498.2,
-   "text": "Say $150",
-   "lang": "ru"
-  },
-  {
-   "start": 502.88,
-   "end": 504.28,
-   "text": "$150",
-   "lang": "ru"
-  },
-  {
-   "start": 508.76,
-   "end": 510.16,
-   "text": "$150",
-   "lang": "ru"
-  },
-  {
-   "start": 510.16,
-   "end": 517.02,
-   "text": "Now say $180",
-   "lang": "ru"
-  },
-  {
-   "start": 520.54,
-   "end": 521.48,
-   "text": "180",
-   "lang": "ru"
-  },
-  {
-   "start": 524.48,
-   "end": 525.42,
-   "text": "190",
-   "lang": "ru"
-  },
-  {
-   "start": 528.76,
-   "end": 529.7,
-   "text": "190",
-   "lang": "ru"
-  },
-  {
-   "start": 532.9,
-   "end": 533.84,
-   "text": "Say",
-   "lang": "ru"
-  },
-  {
-   "start": 533.84,
-   "end": 535.6,
-   "text": "Это слишком много.",
-   "lang": "ru"
-  },
-  {
-   "start": 535.86,
-   "end": 538.04,
-   "text": "Имею в виду конкретную сумму.",
-   "lang": "ru"
-  },
-  {
-   "start": 540.44,
-   "end": 542.0,
-   "text": "That's too much.",
-   "lang": "ru"
-  },
-  {
-   "start": 544.46,
-   "end": 545.94,
-   "text": "That's too much.",
-   "lang": "ru"
-  },
-  {
-   "start": 548.12,
-   "end": 549.52,
-   "text": "170",
-   "lang": "ru"
-  },
-  {
-   "start": 554.22,
-   "end": 555.62,
-   "text": "160",
-   "lang": "ru"
-  },
-  {
-   "start": 557.2,
-   "end": 558.6,
-   "text": "165",
-   "lang": "ru"
-  },
-  {
-   "start": 562.86,
-   "end": 564.26,
-   "text": "165",
-   "lang": "ru"
-  },
-  {
-   "start": 568.38,
-   "end": 569.78,
-   "text": "147",
-   "lang": "ru"
-  },
-  {
-   "start": 573.82,
-   "end": 575.22,
-   "text": "147",
-   "lang": "ru"
-  },
-  {
-   "start": 579.52,
-   "end": 581.66,
-   "text": "Спросите, сколько вы мне должны.",
-   "lang": "ru"
-  },
-  {
-   "start": 585.56,
-   "end": 587.1,
+   "start": 449.14,
+   "end": 450.56,
    "text": "How much do I owe you?",
    "lang": "en"
   },
   {
-   "start": 590.3,
-   "end": 592.58,
+   "start": 454.0,
+   "end": 454.6,
+   "text": "Answer.",
+   "lang": "en"
+  },
+  {
+   "start": 455.06,
+   "end": 456.42,
+   "text": "90 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 459.18,
+   "end": 460.22,
+   "text": "$90.",
+   "lang": "en"
+  },
+  {
+   "start": 463.0,
+   "end": 464.18,
+   "text": "Вот сто долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 464.78,
+   "end": 465.94,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 466.74,
+   "end": 468.34,
+   "text": "Here's one hundred dollars.",
+   "lang": "en"
+  },
+  {
+   "start": 472.26,
+   "end": 472.78,
+   "text": "Hundred.",
+   "lang": "en"
+  },
+  {
+   "start": 474.92,
+   "end": 475.36,
+   "text": "Hun",
+   "lang": "en"
+  },
+  {
+   "start": 477.22,
+   "end": 477.78,
+   "text": "Hundred.",
+   "lang": "en"
+  },
+  {
+   "start": 480.04,
+   "end": 480.6,
+   "text": "Hundred.",
+   "lang": "en"
+  },
+  {
+   "start": 482.86,
+   "end": 483.66,
+   "text": "One hundred.",
+   "lang": "en"
+  },
+  {
+   "start": 486.4,
+   "end": 486.96,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 487.4,
+   "end": 488.28,
+   "text": "100 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 491.76,
+   "end": 493.06,
+   "text": "$100.",
+   "lang": "en"
+  },
+  {
+   "start": 496.54,
+   "end": 497.1,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 497.54,
+   "end": 498.92,
+   "text": "150 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 503.32,
+   "end": 505.0,
+   "text": "$150",
+   "lang": "en"
+  },
+  {
+   "start": 509.4,
+   "end": 511.08,
+   "text": "$150.",
+   "lang": "en"
+  },
+  {
+   "start": 515.48,
+   "end": 516.26,
+   "text": "Now say,",
+   "lang": "en"
+  },
+  {
+   "start": 516.68,
+   "end": 517.68,
+   "text": "180",
+   "lang": "ru"
+  },
+  {
+   "start": 520.82,
+   "end": 521.88,
+   "text": "180",
+   "lang": "en"
+  },
+  {
+   "start": 525.04,
+   "end": 526.02,
+   "text": "190",
+   "lang": "ru"
+  },
+  {
+   "start": 529.34,
+   "end": 530.4,
+   "text": "190",
+   "lang": "en"
+  },
+  {
+   "start": 533.72,
+   "end": 534.3,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 534.68,
+   "end": 535.96,
+   "text": "Это слишком много.",
+   "lang": "ru"
+  },
+  {
+   "start": 536.34,
+   "end": 538.18,
+   "text": "Имею в виду конкретную сумму.",
+   "lang": "ru"
+  },
+  {
+   "start": 541.14,
+   "end": 542.16,
+   "text": "That's too much.",
+   "lang": "en"
+  },
+  {
+   "start": 545.14,
+   "end": 546.14,
+   "text": "That's too much.",
+   "lang": "en"
+  },
+  {
+   "start": 549.1,
+   "end": 550.0,
+   "text": "170",
+   "lang": "ru"
+  },
+  {
+   "start": 553.22,
+   "end": 554.38,
+   "text": "170.",
+   "lang": "en"
+  },
+  {
+   "start": 557.62,
+   "end": 558.88,
+   "text": "165",
+   "lang": "ru"
+  },
+  {
+   "start": 563.1,
+   "end": 564.72,
+   "text": "165",
+   "lang": "en"
+  },
+  {
+   "start": 568.96,
+   "end": 570.04,
+   "text": "147",
+   "lang": "ru"
+  },
+  {
+   "start": 574.12,
+   "end": 575.56,
+   "text": "147",
+   "lang": "en"
+  },
+  {
+   "start": 579.64,
+   "end": 581.92,
+   "text": "Спросите, сколько вы мне должны.",
+   "lang": "ru"
+  },
+  {
+   "start": 585.94,
+   "end": 587.28,
+   "text": "How much do I owe you?",
+   "lang": "en"
+  },
+  {
+   "start": 591.32,
+   "end": 592.86,
    "text": "Вы ничего мне не должны.",
    "lang": "ru"
   },
   {
-   "start": 592.58,
-   "end": 594.1,
+   "start": 593.34,
+   "end": 594.46,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
    "start": 595.24,
-   "end": 596.42,
+   "end": 596.74,
    "text": "You don't owe me anything.",
    "lang": "en"
   },
   {
-   "start": 600.34,
-   "end": 601.08,
+   "start": 600.76,
+   "end": 601.26,
    "text": "Thing.",
    "lang": "en"
   },
   {
-   "start": 602.86,
-   "end": 603.6,
+   "start": 603.42,
+   "end": 604.0,
    "text": "Thing.",
    "lang": "en"
   },
   {
-   "start": 605.52,
-   "end": 606.26,
+   "start": 606.16,
+   "end": 606.54,
    "text": "Any.",
    "lang": "en"
   },
   {
-   "start": 608.0,
-   "end": 608.7,
+   "start": 608.52,
+   "end": 609.22,
    "text": "Anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 610.86,
-   "end": 612.68,
-   "text": "You don't owe me anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 612.68,
-   "end": 612.94,
-   "text": "thing.",
    "lang": "en"
   },
   {
-   "start": 616.4,
-   "end": 619.52,
-   "text": "Say again. Вы ничего мне не должны.",
-   "lang": "ru"
-  },
-  {
-   "start": 623.2,
-   "end": 625.1,
+   "start": 611.56,
+   "end": 613.02,
    "text": "You don't owe me anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 629.02,
-   "end": 631.1,
-   "text": "Say. Сто долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 634.2,
-   "end": 635.64,
-   "text": "One hundred dollars.",
-   "lang": "ru"
-  },
-  {
-   "start": 638.82,
-   "end": 641.36,
-   "text": "Say, 90 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 643.92,
-   "end": 645.18,
-   "text": "90 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 647.74,
-   "end": 650.58,
-   "text": "Say, вы ничего мне не должны.",
-   "lang": "ru"
-  },
-  {
-   "start": 653.7,
-   "end": 655.58,
-   "text": "You don't owe me anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 658.98,
-   "end": 659.82,
-   "text": "Почему?",
-   "lang": "ru"
-  },
-  {
-   "start": 661.48,
-   "end": 662.32,
-   "text": "Why?",
-   "lang": "ru"
-  },
-  {
-   "start": 664.62,
-   "end": 665.38,
-   "text": "Потому что?",
-   "lang": "ru"
-  },
-  {
-   "start": 665.38,
-   "end": 668.18,
-   "text": "Because.",
    "lang": "en"
   },
   {
-   "start": 670.1,
-   "end": 672.34,
+   "start": 616.98,
+   "end": 617.82,
+   "text": "Say again.",
+   "lang": "en"
+  },
+  {
+   "start": 618.28,
+   "end": 619.78,
    "text": "Вы ничего мне не должны.",
    "lang": "ru"
   },
   {
-   "start": 675.74,
-   "end": 677.44,
+   "start": 623.9,
+   "end": 625.44,
    "text": "You don't owe me anything.",
    "lang": "en"
   },
   {
-   "start": 681.22,
-   "end": 682.86,
-   "text": "Ask me what I want.",
-   "lang": "ru"
-  },
-  {
-   "start": 682.86,
-   "end": 684.84,
-   "text": "Ask me what I want.",
+   "start": 629.58,
+   "end": 630.14,
+   "text": "say",
    "lang": "en"
   },
   {
-   "start": 687.58,
-   "end": 688.84,
-   "text": "What do you want?",
+   "start": 630.52,
+   "end": 631.46,
+   "text": "100 долларов.",
    "lang": "ru"
   },
   {
-   "start": 691.46,
-   "end": 694.38,
-   "text": "Try to say Я ничего не хочу.",
-   "lang": "ru"
-  },
-  {
-   "start": 694.38,
-   "end": 694.5,
-   "text": "you",
+   "start": 634.88,
+   "end": 636.02,
+   "text": "One hundred dollars.",
    "lang": "en"
   },
   {
-   "start": 697.84,
-   "end": 699.6,
-   "text": "I don't want anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 702.98,
-   "end": 704.76,
-   "text": "I don't want anything.",
+   "start": 639.46,
+   "end": 640.0,
+   "text": "say",
    "lang": "en"
   },
   {
-   "start": 708.06,
-   "end": 711.5,
-   "text": "Now try to say У меня ничего нет.",
+   "start": 640.48,
+   "end": 641.66,
+   "text": "90 долларов",
    "lang": "ru"
   },
   {
-   "start": 714.98,
-   "end": 716.8,
-   "text": "I don't have anything.",
+   "start": 644.52,
+   "end": 645.52,
+   "text": "$90.",
    "lang": "en"
   },
   {
-   "start": 719.52,
-   "end": 722.02,
-   "text": "У меня ничего нет.",
-   "lang": "ru"
-  },
-  {
-   "start": 722.02,
-   "end": 722.4,
-   "text": "anything.",
+   "start": 648.4,
+   "end": 648.98,
+   "text": "say",
    "lang": "en"
   },
   {
-   "start": 726.5,
-   "end": 727.34,
-   "text": "Что у вас есть?",
+   "start": 649.44,
+   "end": 650.84,
+   "text": "Вы ничего мне не должны.",
    "lang": "ru"
   },
   {
-   "start": 730.16,
-   "end": 731.26,
-   "text": "What do you have?",
+   "start": 654.5,
+   "end": 655.96,
+   "text": "You don't owe me anything.",
    "lang": "en"
   },
   {
-   "start": 733.28,
-   "end": 735.54,
-   "text": "У меня ничего нет.",
-   "lang": "ru"
-  },
-  {
-   "start": 739.06,
-   "end": 740.72,
-   "text": "I don't have anything.",
-   "lang": "en"
-  },
-  {
-   "start": 744.46,
-   "end": 746.16,
-   "text": "И я ничего не хочу.",
-   "lang": "ru"
-  },
-  {
-   "start": 746.16,
-   "end": 751.94,
-   "text": "you. And I don't want anything.",
-   "lang": "en"
-  },
-  {
-   "start": 754.46,
-   "end": 757.6,
-   "text": "Я хочу уехать.",
-   "lang": "ru"
-  },
-  {
-   "start": 757.62,
-   "end": 759.12,
-   "text": "Я хочу уехать.",
-   "lang": "ru"
-  },
-  {
-   "start": 759.44,
-   "end": 761.14,
-   "text": "Я хочу уехать.",
-   "lang": "ru"
-  },
-  {
-   "start": 763.9,
-   "end": 765.1,
-   "text": "Уехать.",
-   "lang": "ru"
-  },
-  {
-   "start": 765.1,
-   "end": 767.94,
-   "text": "to leave",
-   "lang": "en"
-  },
-  {
-   "start": 770.08,
-   "end": 772.38,
-   "text": "Говори, что ты хочешь уехать.",
-   "lang": "ru"
-  },
-  {
-   "start": 775.62,
-   "end": 777.14,
-   "text": "I want to leave.",
-   "lang": "en"
-  },
-  {
-   "start": 780.48,
-   "end": 783.78,
-   "text": "Я не хочу уезжать.",
-   "lang": "ru"
-  },
-  {
-   "start": 787.32,
-   "end": 789.06,
-   "text": "I don't want to leave.",
-   "lang": "ru"
-  },
-  {
-   "start": 792.66,
-   "end": 795.66,
-   "text": "А сейчас скажите просто, что вы не хотите.",
-   "lang": "ru"
-  },
-  {
-   "start": 798.32,
-   "end": 799.84,
-   "text": "I don't want to.",
-   "lang": "ru"
-  },
-  {
-   "start": 802.38,
-   "end": 803.92,
-   "text": "I don't want to.",
-   "lang": "ru"
-  },
-  {
-   "start": 806.42,
-   "end": 809.82,
-   "text": "Say Я собираюсь уехать завтра.",
-   "lang": "ru"
-  },
-  {
-   "start": 813.84,
-   "end": 815.8,
-   "text": "I'm going to leave tomorrow.",
-   "lang": "ru"
-  },
-  {
-   "start": 820.38,
-   "end": 822.04,
-   "text": "I'm going to leave tomorrow.",
-   "lang": "en"
-  },
-  {
-   "start": 825.92,
-   "end": 830.58,
-   "text": "Try to say Я думаю, что я собираюсь уехать завтра.",
-   "lang": "ru"
-  },
-  {
-   "start": 835.14,
-   "end": 837.6,
-   "text": "I think I'm going to leave tomorrow.",
-   "lang": "ru"
-  },
-  {
-   "start": 842.46,
-   "end": 844.82,
-   "text": "I think I'm going to leave tomorrow.",
-   "lang": "en"
-  },
-  {
-   "start": 849.32,
-   "end": 851.48,
-   "text": "Мы собираемся уехать.",
-   "lang": "ru"
-  },
-  {
-   "start": 851.52,
-   "end": 852.8,
-   "text": "Listen and repeat.",
-   "lang": "ru"
-  },
-  {
-   "start": 853.86,
-   "end": 854.76,
-   "text": "We're going to leave.",
-   "lang": "ru"
-  },
-  {
-   "start": 858.18,
-   "end": 858.9,
-   "text": "We're.",
-   "lang": "ru"
-  },
-  {
-   "start": 858.9,
-   "end": 861.62,
-   "text": "we're",
-   "lang": "en"
-  },
-  {
-   "start": 862.84,
-   "end": 865.22,
-   "text": "We're. We're going to leave.",
-   "lang": "ru"
-  },
-  {
-   "start": 868.58,
-   "end": 872.8,
-   "text": "We're – это сокращенная форма от we are.",
-   "lang": "ru"
-  },
-  {
-   "start": 873.82,
-   "end": 876.8,
-   "text": "Now say. Мы собираемся уехать завтра.",
-   "lang": "ru"
-  },
-  {
-   "start": 880.52,
-   "end": 882.48,
-   "text": "We're going to leave tomorrow.",
-   "lang": "ru"
-  },
-  {
-   "start": 888.46,
-   "end": 891.0,
-   "text": "We're going to leave tomorrow.",
-   "lang": "en"
-  },
-  {
-   "start": 894.3,
-   "end": 897.06,
-   "text": "Мы собираемся уехать вместе.",
-   "lang": "ru"
-  },
-  {
-   "start": 897.06,
-   "end": 898.7,
-   "text": "Listen and repeat.",
-   "lang": "en"
-  },
-  {
-   "start": 899.76,
-   "end": 901.02,
-   "text": "We're going to leave together.",
-   "lang": "en"
-  },
-  {
-   "start": 905.08,
-   "end": 906.02,
-   "text": "Together.",
-   "lang": "en"
-  },
-  {
-   "start": 907.62,
-   "end": 908.56,
-   "text": "Gather.",
-   "lang": "en"
-  },
-  {
-   "start": 911.06,
-   "end": 911.3,
-   "text": "Together.",
-   "lang": "en"
-  },
-  {
-   "start": 913.12,
-   "end": 914.06,
-   "text": "Together.",
-   "lang": "en"
-  },
-  {
-   "start": 916.18,
-   "end": 919.42,
-   "text": "Удается ли вам точно копировать произношение диктора?",
-   "lang": "ru"
-  },
-  {
-   "start": 919.72,
-   "end": 921.24,
-   "text": "Listen and repeat again.",
-   "lang": "ru"
-  },
-  {
-   "start": 922.08,
-   "end": 922.86,
-   "text": "Together.",
-   "lang": "ru"
-  },
-  {
-   "start": 922.86,
-   "end": 925.34,
-   "text": "Together.",
-   "lang": "en"
-  },
-  {
-   "start": 926.86,
-   "end": 927.72,
-   "text": "Together.",
-   "lang": "en"
-  },
-  {
-   "start": 929.18,
-   "end": 933.14,
-   "text": "Try to say Мы едем в Бостон вместе.",
-   "lang": "ru"
-  },
-  {
-   "start": 933.14,
-   "end": 933.46,
-   "text": "MESTI.",
-   "lang": "en"
-  },
-  {
-   "start": 937.56,
-   "end": 939.66,
-   "text": "We're going to Boston together.",
-   "lang": "ru"
-  },
-  {
-   "start": 943.54,
-   "end": 946.5,
-   "text": "Мы едем в Бостон вместе.",
-   "lang": "ru"
-  },
-  {
-   "start": 949.98,
-   "end": 951.86,
-   "text": "Моя жена и я",
-   "lang": "ru"
-  },
-  {
-   "start": 954.8,
-   "end": 956.28,
-   "text": "My wife and I.",
-   "lang": "en"
-  },
-  {
-   "start": 958.34,
-   "end": 960.96,
-   "text": "Мы едем в Бостон",
-   "lang": "ru"
-  },
-  {
-   "start": 963.98,
-   "end": 965.26,
-   "text": "We're going to Boston.",
-   "lang": "en"
-  },
-  {
-   "start": 968.46,
-   "end": 969.44,
-   "text": "Вместе",
-   "lang": "ru"
-  },
-  {
-   "start": 969.44,
-   "end": 971.98,
-   "text": "Together.",
-   "lang": "en"
-  },
-  {
-   "start": 973.52,
-   "end": 976.76,
-   "text": "Моя жена хочет увидеть нескольких друзей.",
-   "lang": "ru"
-  },
-  {
-   "start": 981.5,
-   "end": 984.04,
-   "text": "My wife wants to see a few friends.",
-   "lang": "ru"
-  },
-  {
-   "start": 989.04,
-   "end": 991.5,
-   "text": "My wife wants to see a few friends.",
-   "lang": "en"
-  },
-  {
-   "start": 996.18,
-   "end": 998.08,
-   "text": "А я собираюсь работать.",
-   "lang": "ru"
-  },
-  {
-   "start": 998.08,
-   "end": 998.6,
-   "text": "you",
-   "lang": "en"
-  },
-  {
-   "start": 1001.86,
-   "end": 1003.44,
-   "text": "And I'm going to work.",
-   "lang": "ru"
-  },
-  {
-   "start": 1007.12,
-   "end": 1010.0,
-   "text": "Say. Я хочу уехать с вами.",
-   "lang": "ru"
-  },
-  {
-   "start": 1010.0,
-   "end": 1010.62,
-   "text": "you",
-   "lang": "en"
-  },
-  {
-   "start": 1013.02,
-   "end": 1014.94,
-   "text": "I want to leave with you.",
-   "lang": "ru"
-  },
-  {
-   "start": 1018.04,
-   "end": 1018.68,
-   "text": "Leave.",
-   "lang": "ru"
-  },
-  {
-   "start": 1021.0,
-   "end": 1022.22,
-   "text": "Но я не могу.",
-   "lang": "ru"
-  },
-  {
-   "start": 1024.32,
-   "end": 1025.52,
-   "text": "But I can't.",
-   "lang": "ru"
-  },
-  {
-   "start": 1027.5,
-   "end": 1028.7,
-   "text": "I can't.",
-   "lang": "ru"
-  },
-  {
-   "start": 1030.34,
-   "end": 1032.94,
-   "text": "Now say. Я так не думаю.",
-   "lang": "ru"
-  },
-  {
-   "start": 1032.94,
-   "end": 1037.12,
-   "text": "I don't think so.",
-   "lang": "en"
-  },
-  {
-   "start": 1040.32,
-   "end": 1040.78,
-   "text": "I don't.",
-   "lang": "en"
-  },
-  {
-   "start": 1040.82,
-   "end": 1042.22,
+   "start": 659.6,
+   "end": 660.16,
    "text": "Почему?",
    "lang": "ru"
   },
   {
-   "start": 1042.22,
-   "end": 1044.88,
+   "start": 662.2,
+   "end": 662.68,
    "text": "Why?",
    "lang": "en"
   },
   {
-   "start": 1046.34,
-   "end": 1047.74,
-   "text": "Почему?",
-   "lang": "ru"
-  },
-  {
-   "start": 1049.6,
-   "end": 1050.48,
+   "start": 664.7,
+   "end": 665.56,
    "text": "Потому что?",
    "lang": "ru"
   },
   {
-   "start": 1053.4,
-   "end": 1056.74,
-   "text": "У меня нет денег.",
+   "start": 667.98,
+   "end": 668.76,
+   "text": "Because.",
+   "lang": "en"
+  },
+  {
+   "start": 671.18,
+   "end": 672.56,
+   "text": "Вы ничего мне не должны.",
    "lang": "ru"
   },
   {
-   "start": 1059.88,
-   "end": 1061.6,
-   "text": "I don't have any money.",
+   "start": 676.38,
+   "end": 677.86,
+   "text": "You don't owe me anything.",
    "lang": "en"
   },
   {
-   "start": 1064.88,
-   "end": 1065.82,
-   "text": "Any money.",
+   "start": 681.68,
+   "end": 683.16,
+   "text": "Ask me what I want.",
    "lang": "en"
   },
   {
-   "start": 1067.08,
-   "end": 1069.38,
+   "start": 683.64,
+   "end": 685.18,
+   "text": "Ask me what I want.",
+   "lang": "en"
+  },
+  {
+   "start": 688.14,
+   "end": 689.08,
+   "text": "What do you want?",
+   "lang": "en"
+  },
+  {
+   "start": 692.06,
+   "end": 692.92,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 693.36,
+   "end": 694.62,
+   "text": "Я ничего не хочу.",
+   "lang": "ru"
+  },
+  {
+   "start": 698.5,
+   "end": 699.86,
+   "text": "I don't want anything.",
+   "lang": "en"
+  },
+  {
+   "start": 703.74,
+   "end": 705.2,
+   "text": "I don't want anything.",
+   "lang": "en"
+  },
+  {
+   "start": 709.08,
+   "end": 710.16,
+   "text": "Now try to say",
+   "lang": "en"
+  },
+  {
+   "start": 710.62,
+   "end": 711.74,
    "text": "У меня ничего нет.",
    "lang": "ru"
   },
   {
-   "start": 1072.34,
-   "end": 1073.98,
-   "text": "I don't have anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 1077.22,
-   "end": 1078.56,
+   "start": 715.7,
+   "end": 717.24,
    "text": "I don't have anything.",
    "lang": "en"
   },
   {
-   "start": 1079.04,
-   "end": 1084.2,
-   "text": "Say, у меня много денег.",
-   "lang": "ru"
-  },
-  {
-   "start": 1087.52,
-   "end": 1089.38,
-   "text": "I have a lot of money.",
-   "lang": "ru"
-  },
-  {
-   "start": 1092.52,
-   "end": 1094.7,
-   "text": "У меня есть 90 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1097.98,
-   "end": 1100.0,
-   "text": "I have $90.",
-   "lang": "ru"
-  },
-  {
-   "start": 1103.42,
-   "end": 1104.7,
-   "text": "Или $100.",
-   "lang": "ru"
-  },
-  {
-   "start": 1104.7,
-   "end": 1104.98,
-   "text": "dollars.",
+   "start": 721.18,
+   "end": 722.62,
+   "text": "I don't have anything.",
    "lang": "en"
   },
   {
-   "start": 1108.44,
-   "end": 1110.14,
-   "text": "Or $100.",
+   "start": 726.58,
+   "end": 727.54,
+   "text": "Что у вас есть?",
    "lang": "ru"
   },
   {
-   "start": 1114.12,
-   "end": 1116.18,
-   "text": "Вы можете уехать с нами.",
-   "lang": "ru"
-  },
-  {
-   "start": 1119.52,
-   "end": 1121.5,
-   "text": "You can leave with us.",
-   "lang": "ru"
-  },
-  {
-   "start": 1124.94,
-   "end": 1126.78,
-   "text": "You can leave with us.",
-   "lang": "ru"
-  },
-  {
-   "start": 1130.5,
-   "end": 1131.22,
-   "text": "Завтра.",
-   "lang": "ru"
-  },
-  {
-   "start": 1133.02,
-   "end": 1133.74,
-   "text": "Tomorrow.",
-   "lang": "ru"
-  },
-  {
-   "start": 1136.22,
-   "end": 1139.52,
-   "text": "Try to say, моя жена хочет уехать завтра.",
-   "lang": "ru"
-  },
-  {
-   "start": 1144.02,
-   "end": 1146.3,
-   "text": "My wife wants to leave tomorrow.",
-   "lang": "ru"
-  },
-  {
-   "start": 1146.3,
-   "end": 1146.54,
-   "text": "tomorrow.",
+   "start": 730.64,
+   "end": 731.56,
+   "text": "What do you have?",
    "lang": "en"
   },
   {
-   "start": 1150.98,
-   "end": 1152.74,
-   "text": "Мы едем в Бостон.",
+   "start": 734.62,
+   "end": 735.76,
+   "text": "У меня ничего нет.",
    "lang": "ru"
   },
   {
-   "start": 1156.18,
-   "end": 1157.6,
-   "text": "We're going to Boston.",
+   "start": 739.76,
+   "end": 741.12,
+   "text": "I don't have anything.",
    "lang": "en"
   },
   {
-   "start": 1160.84,
-   "end": 1162.24,
-   "text": "Вместе.",
+   "start": 745.14,
+   "end": 746.46,
+   "text": "И я ничего не хочу.",
    "lang": "ru"
   },
   {
-   "start": 1164.78,
-   "end": 1166.18,
-   "text": "Потом.",
-   "lang": "ru"
-  },
-  {
-   "start": 1169.38,
-   "end": 1170.68,
-   "text": "then",
+   "start": 750.66,
+   "end": 752.28,
+   "text": "you. And I don't want anything.",
    "lang": "en"
   },
   {
-   "start": 1173.6,
-   "end": 1177.1,
-   "text": "Мы едем в Вашингтон.",
+   "start": 756.48,
+   "end": 757.66,
+   "text": "Я хочу уехать.",
    "lang": "ru"
   },
   {
-   "start": 1180.9,
-   "end": 1182.56,
-   "text": "We're going to Washington.",
-   "lang": "en"
-  },
-  {
-   "start": 1186.28,
-   "end": 1187.76,
-   "text": "Может быть.",
-   "lang": "ru"
-  },
-  {
-   "start": 1187.76,
-   "end": 1190.42,
-   "text": "Maybe.",
-   "lang": "en"
-  },
-  {
-   "start": 1191.38,
-   "end": 1195.54,
-   "text": "Мы хотели бы увидеть нашу подругу Мэри.",
-   "lang": "ru"
-  },
-  {
-   "start": 1200.24,
-   "end": 1202.26,
-   "text": "We'd like to see our friend Mary.",
-   "lang": "en"
-  },
-  {
-   "start": 1209.74,
-   "end": 1211.8,
-   "text": "We'd like to see our friend Mary.",
-   "lang": "en"
-  },
-  {
-   "start": 1211.8,
-   "end": 1212.02,
-   "text": "Mary.",
-   "lang": "en"
-  },
-  {
-   "start": 1215.96,
-   "end": 1218.04,
-   "text": "Она живет в Вашингтоне.",
-   "lang": "ru"
-  },
-  {
-   "start": 1221.14,
-   "end": 1222.76,
-   "text": "She lives in Washington.",
-   "lang": "en"
-  },
-  {
-   "start": 1225.8,
-   "end": 1231.28,
-   "text": "И она работает там.",
-   "lang": "ru"
-  },
-  {
-   "start": 1234.38,
-   "end": 1235.98,
-   "text": "And she works there.",
-   "lang": "ru"
-  },
-  {
-   "start": 1235.98,
-   "end": 1236.08,
-   "text": "there.",
-   "lang": "en"
-  },
-  {
-   "start": 1239.12,
-   "end": 1240.2,
-   "text": "She works.",
-   "lang": "ru"
-  },
-  {
-   "start": 1243.22,
-   "end": 1244.26,
-   "text": "У нее нет машины.",
-   "lang": "ru"
-  },
-  {
-   "start": 1244.46,
-   "end": 1245.72,
+   "start": 758.18,
+   "end": 759.32,
    "text": "Listen and repeat.",
-   "lang": "ru"
-  },
-  {
-   "start": 1246.22,
-   "end": 1247.88,
-   "text": "She doesn't have a car.",
-   "lang": "ru"
-  },
-  {
-   "start": 1252.1,
-   "end": 1252.74,
-   "text": "Doesn't.",
-   "lang": "ru"
-  },
-  {
-   "start": 1255.18,
-   "end": 1255.82,
-   "text": "Doesn't.",
-   "lang": "ru"
-  },
-  {
-   "start": 1258.02,
-   "end": 1258.92,
-   "text": "Doesn't have.",
-   "lang": "ru"
-  },
-  {
-   "start": 1261.48,
-   "end": 1262.98,
-   "text": "She doesn't have.",
-   "lang": "ru"
-  },
-  {
-   "start": 1265.88,
-   "end": 1267.94,
-   "text": "She doesn't have a car.",
-   "lang": "ru"
-  },
-  {
-   "start": 1272.24,
-   "end": 1277.16,
-   "text": "Doesn't – это сокращенная форма от словосочетания does not.",
-   "lang": "ru"
-  },
-  {
-   "start": 1278.12,
-   "end": 1278.94,
-   "text": "Скажите еще раз.",
-   "lang": "ru"
-  },
-  {
-   "start": 1279.04,
-   "end": 1280.36,
-   "text": "У нее нет машины.",
-   "lang": "ru"
-  },
-  {
-   "start": 1280.36,
-   "end": 1280.84,
-   "text": "you",
    "lang": "en"
   },
   {
-   "start": 1284.66,
-   "end": 1285.92,
-   "text": "She doesn't have a car.",
-   "lang": "ru"
-  },
-  {
-   "start": 1289.86,
-   "end": 1291.68,
-   "text": "She doesn't have a car.",
+   "start": 760.08,
+   "end": 761.22,
+   "text": "I want to leave.",
    "lang": "en"
   },
   {
-   "start": 1295.84,
-   "end": 1298.54,
-   "text": "Она работает в Вашингтоне?",
-   "lang": "ru"
-  },
-  {
-   "start": 1301.84,
-   "end": 1303.78,
-   "text": "Она работает в Вашингтоне.",
-   "lang": "ru"
-  },
-  {
-   "start": 1306.78,
-   "end": 1308.82,
-   "text": "И у нее нет машины?",
-   "lang": "ru"
-  },
-  {
-   "start": 1312.42,
-   "end": 1314.68,
-   "text": "И у нее нет машины?",
-   "lang": "ru"
-  },
-  {
-   "start": 1318.74,
-   "end": 1319.3,
-   "text": "try to",
+   "start": 764.58,
+   "end": 765.18,
+   "text": "Leave.",
    "lang": "en"
   },
   {
-   "start": 1319.56,
-   "end": 1321.58,
-   "text": "Ей не нужна машина.",
-   "lang": "ru"
-  },
-  {
-   "start": 1325.62,
-   "end": 1327.42,
-   "text": "She doesn't need a car.",
+   "start": 767.6,
+   "end": 768.34,
+   "text": "to leave",
    "lang": "en"
   },
   {
-   "start": 1331.62,
-   "end": 1333.46,
-   "text": "She doesn't need a car.",
+   "start": 770.94,
+   "end": 772.64,
+   "text": "Say that you want to leave.",
    "lang": "en"
   },
   {
-   "start": 1337.62,
-   "end": 1342.04,
-   "text": "Слушайте вместе утвердительную и отрицательную формы.",
-   "lang": "ru"
-  },
-  {
-   "start": 1342.04,
-   "end": 1345.02,
-   "text": "She needs. She doesn't need.",
+   "start": 776.22,
+   "end": 777.44,
+   "text": "I want to leave.",
    "lang": "en"
   },
   {
-   "start": 1345.92,
-   "end": 1348.42,
-   "text": "She needs. She doesn't need.",
-   "lang": "ru"
-  },
-  {
-   "start": 1349.06,
-   "end": 1352.2,
-   "text": "Now say again. У нее нет машины.",
-   "lang": "ru"
-  },
-  {
-   "start": 1352.2,
-   "end": 1352.58,
-   "text": "you",
+   "start": 781.04,
+   "end": 782.08,
+   "text": "How do you say...",
    "lang": "en"
   },
   {
-   "start": 1356.1,
-   "end": 1357.96,
-   "text": "She doesn't have a car.",
+   "start": 782.62,
+   "end": 783.94,
+   "text": "Я не хочу уезжать.",
    "lang": "ru"
   },
   {
-   "start": 1361.86,
-   "end": 1365.76,
-   "text": "Try to say. Я не думаю, что ей нужна машина.",
-   "lang": "ru"
-  },
-  {
-   "start": 1370.3,
-   "end": 1372.56,
-   "text": "I don't think she needs a car.",
-   "lang": "ru"
-  },
-  {
-   "start": 1377.4,
-   "end": 1379.46,
-   "text": "I don't think she needs a car.",
+   "start": 787.96,
+   "end": 789.28,
+   "text": "I don't want to leave.",
    "lang": "en"
   },
   {
-   "start": 1384.04,
-   "end": 1386.82,
-   "text": "Спросите его, достаточно ли у него денег.",
+   "start": 793.32,
+   "end": 795.94,
+   "text": "А сейчас скажите просто, что вы не хотите.",
    "lang": "ru"
   },
   {
-   "start": 1390.18,
-   "end": 1392.02,
-   "text": "Do you have enough money?",
+   "start": 798.96,
+   "end": 800.0,
+   "text": "I don't want to.",
    "lang": "en"
   },
   {
-   "start": 1395.98,
-   "end": 1397.98,
-   "text": "Say, да, я так думаю.",
-   "lang": "ru"
-  },
-  {
-   "start": 1401.48,
-   "end": 1403.14,
-   "text": "Yes, I think so.",
+   "start": 803.0,
+   "end": 804.12,
+   "text": "I don't want to.",
    "lang": "en"
   },
   {
-   "start": 1406.54,
-   "end": 1407.9,
-   "text": "I think so.",
-   "lang": "ru"
-  },
-  {
-   "start": 1411.0,
-   "end": 1413.58,
-   "text": "Try to say, нам ничего не нужно.",
-   "lang": "ru"
-  },
-  {
-   "start": 1416.96,
-   "end": 1418.64,
-   "text": "We don't need anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 1418.64,
-   "end": 1418.92,
-   "text": "thing.",
+   "start": 807.14,
+   "end": 807.74,
+   "text": "Say,",
    "lang": "en"
   },
   {
-   "start": 1422.16,
-   "end": 1423.48,
-   "text": "We don't need.",
+   "start": 808.08,
+   "end": 809.96,
+   "text": "Я собираюсь уехать завтра.",
    "lang": "ru"
   },
   {
-   "start": 1426.08,
-   "end": 1427.7,
-   "text": "We don't need anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 1427.7,
-   "end": 1427.94,
-   "text": "anything.",
+   "start": 814.58,
+   "end": 816.18,
+   "text": "I'm going to leave tomorrow.",
    "lang": "en"
   },
   {
-   "start": 1431.22,
-   "end": 1433.92,
-   "text": "И нашей подруге тоже ничего не нужно.",
+   "start": 820.82,
+   "end": 822.48,
+   "text": "I'm going to leave tomorrow.",
+   "lang": "en"
+  },
+  {
+   "start": 826.62,
+   "end": 827.6,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 828.26,
+   "end": 830.78,
+   "text": "Я думаю, что я собираюсь уехать завтра.",
    "lang": "ru"
   },
   {
-   "start": 1438.66,
-   "end": 1441.52,
-   "text": "And our friend doesn't need anything.",
-   "lang": "ru"
+   "start": 835.88,
+   "end": 838.0,
+   "text": "I think I'm going to leave tomorrow.",
+   "lang": "en"
   },
   {
-   "start": 1446.76,
-   "end": 1447.64,
-   "text": "Doesn't.",
-   "lang": "ru"
+   "start": 843.1,
+   "end": 845.24,
+   "text": "I think I'm going to leave tomorrow.",
+   "lang": "en"
   },
   {
-   "start": 1449.14,
-   "end": 1451.84,
-   "text": "Our friend doesn't need anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 1456.38,
-   "end": 1458.68,
+   "start": 850.16,
+   "end": 851.56,
    "text": "Мы собираемся уехать.",
    "lang": "ru"
   },
   {
-   "start": 1461.56,
-   "end": 1463.18,
+   "start": 852.04,
+   "end": 853.16,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 853.82,
+   "end": 855.0,
    "text": "We're going to leave.",
-   "lang": "ru"
-  },
-  {
-   "start": 1466.66,
-   "end": 1468.04,
-   "text": "Завтра ночью.",
-   "lang": "ru"
-  },
-  {
-   "start": 1471.2,
-   "end": 1471.84,
-   "text": "Tomorrow night.",
-   "lang": "ru"
-  },
-  {
-   "start": 1475.3,
-   "end": 1476.82,
-   "text": "Мы хотели бы увидеть Вашингтон.",
-   "lang": "ru"
-  },
-  {
-   "start": 1476.82,
-   "end": 1477.32,
-   "text": "you",
    "lang": "en"
   },
   {
-   "start": 1480.44,
-   "end": 1482.38,
-   "text": "We'd like to see Washington.",
-   "lang": "ru"
-  },
-  {
-   "start": 1486.24,
-   "end": 1487.08,
-   "text": "Say.",
-   "lang": "ru"
-  },
-  {
-   "start": 1488.02,
-   "end": 1489.26,
-   "text": "Наша подруга живет там.",
-   "lang": "ru"
-  },
-  {
-   "start": 1492.52,
-   "end": 1494.48,
-   "text": "Our friend lives there.",
-   "lang": "ru"
-  },
-  {
-   "start": 1497.38,
-   "end": 1498.78,
-   "text": "lives",
+   "start": 858.64,
+   "end": 859.16,
+   "text": "We're.",
    "lang": "en"
   },
   {
-   "start": 1500.46,
-   "end": 1502.66,
-   "text": "Она там работает тоже.",
-   "lang": "ru"
-  },
-  {
-   "start": 1506.02,
-   "end": 1507.68,
-   "text": "She works there, too.",
+   "start": 861.48,
+   "end": 862.08,
+   "text": "We're",
    "lang": "en"
   },
   {
-   "start": 1515.92,
-   "end": 1517.98,
-   "text": "Do you remember how to ask?",
-   "lang": "ru"
-  },
-  {
-   "start": 1518.7,
-   "end": 1519.32,
-   "text": "Куда вы едете?",
-   "lang": "ru"
-  },
-  {
-   "start": 1522.08,
-   "end": 1523.42,
-   "text": "Where are you going?",
-   "lang": "ru"
-  },
-  {
-   "start": 1526.26,
-   "end": 1527.58,
-   "text": "Where are you going?",
-   "lang": "ru"
-  },
-  {
-   "start": 1530.56,
-   "end": 1533.4,
-   "text": "Ask if the department stores are open now.",
-   "lang": "ru"
-  },
-  {
-   "start": 1538.3,
-   "end": 1540.78,
-   "text": "Are the department stores open now?",
-   "lang": "ru"
-  },
-  {
-   "start": 1546.26,
-   "end": 1548.08,
-   "text": "Say, Я так не думаю.",
-   "lang": "ru"
-  },
-  {
-   "start": 1550.68,
-   "end": 1552.08,
-   "text": "I don't think so.",
-   "lang": "ru"
-  },
-  {
-   "start": 1552.08,
-   "end": 1556.16,
-   "text": "I don't think so.",
-   "lang": "ru"
-  },
-  {
-   "start": 1558.9,
-   "end": 1560.78,
-   "text": "Do you remember how to say",
-   "lang": "ru"
-  },
-  {
-   "start": 1560.78,
-   "end": 1562.58,
-   "text": "Моя жена хочет?",
-   "lang": "ru"
-  },
-  {
-   "start": 1566.28,
-   "end": 1567.68,
-   "text": "My wife wants.",
-   "lang": "ru"
-  },
-  {
-   "start": 1571.62,
-   "end": 1572.3,
-   "text": "Ask",
-   "lang": "ru"
-  },
-  {
-   "start": 1572.3,
-   "end": 1574.14,
-   "text": "Что хочет делать ваша жена?",
-   "lang": "ru"
-  },
-  {
-   "start": 1574.14,
-   "end": 1574.72,
-   "text": "you",
+   "start": 864.32,
+   "end": 865.48,
+   "text": "We're. We're going to leave.",
    "lang": "en"
   },
   {
-   "start": 1577.82,
-   "end": 1579.78,
-   "text": "What does your wife want to do?",
-   "lang": "ru"
-  },
-  {
-   "start": 1583.7,
-   "end": 1585.54,
-   "text": "What does your wife want to do?",
+   "start": 869.14,
+   "end": 869.68,
+   "text": "We're",
    "lang": "en"
   },
   {
-   "start": 1589.6,
-   "end": 1591.9,
-   "text": "Нам ничего не нужно.",
+   "start": 870.0,
+   "end": 872.06,
+   "text": "Это сокращенная форма от...",
    "lang": "ru"
   },
   {
-   "start": 1595.3,
-   "end": 1597.3,
-   "text": "We don't need anything.",
+   "start": 872.4,
+   "end": 873.22,
+   "text": "We are.",
    "lang": "en"
   },
   {
-   "start": 1600.78,
-   "end": 1602.82,
-   "text": "We don't need anything.",
+   "start": 873.8,
+   "end": 874.54,
+   "text": "Now say,",
    "lang": "en"
   },
   {
-   "start": 1606.4,
-   "end": 1608.64,
-   "text": "Но мы хотим кое-что купить.",
+   "start": 874.92,
+   "end": 876.94,
+   "text": "Мы собираемся уехать завтра.",
    "lang": "ru"
   },
   {
-   "start": 1612.64,
-   "end": 1614.16,
-   "text": "But we want to buy something.",
-   "lang": "en"
-  },
-  {
-   "start": 1618.02,
-   "end": 1622.12,
-   "text": "В магазине, имея в виду какой-нибудь магазин вообще.",
-   "lang": "ru"
-  },
-  {
-   "start": 1624.56,
-   "end": 1625.6,
-   "text": "In a store.",
-   "lang": "en"
-  },
-  {
-   "start": 1631.28,
-   "end": 1633.62,
-   "text": "Мы хотим кое-что купить.",
-   "lang": "ru"
-  },
-  {
-   "start": 1637.02,
-   "end": 1638.52,
-   "text": "We want to buy something.",
-   "lang": "en"
-  },
-  {
-   "start": 1642.08,
-   "end": 1644.36,
-   "text": "Для нашей подруги Мэри.",
-   "lang": "ru"
-  },
-  {
-   "start": 1647.46,
-   "end": 1649.54,
-   "text": "For our friend Mary.",
-   "lang": "ru"
-  },
-  {
-   "start": 1652.66,
-   "end": 1654.7,
-   "text": "For our friend Mary.",
-   "lang": "ru"
-  },
-  {
-   "start": 1658.32,
-   "end": 1660.0,
-   "text": "Say, простите.",
-   "lang": "ru"
-  },
-  {
-   "start": 1662.08,
-   "end": 1662.64,
-   "text": "I'm sorry.",
-   "lang": "ru"
-  },
-  {
-   "start": 1664.74,
-   "end": 1665.28,
-   "text": "I'm sorry.",
-   "lang": "ru"
-  },
-  {
-   "start": 1667.46,
-   "end": 1669.06,
-   "text": "Вы ничего не сможете купить?",
-   "lang": "ru"
-  },
-  {
-   "start": 1672.12,
-   "end": 1674.26,
-   "text": "You can't buy anything.",
-   "lang": "ru"
-  },
-  {
-   "start": 1677.92,
-   "end": 1679.6,
-   "text": "You can't buy anything.",
-   "lang": "en"
-  },
-  {
-   "start": 1683.06,
-   "end": 1685.08,
-   "text": "Для вашей подруги.",
-   "lang": "ru"
-  },
-  {
-   "start": 1687.08,
-   "end": 1688.8,
-   "text": "For your friend.",
-   "lang": "ru"
-  },
-  {
-   "start": 1691.02,
-   "end": 1692.1,
-   "text": "Ask.",
-   "lang": "ru"
-  },
-  {
-   "start": 1693.76,
-   "end": 1693.96,
-   "text": "Почему?",
-   "lang": "ru"
-  },
-  {
-   "start": 1695.66,
-   "end": 1696.04,
-   "text": "Why?",
-   "lang": "ru"
-  },
-  {
-   "start": 1697.52,
-   "end": 1697.7,
-   "text": "Why?",
-   "lang": "ru"
-  },
-  {
-   "start": 1699.34,
-   "end": 1700.02,
-   "text": "Try to say.",
-   "lang": "ru"
-  },
-  {
-   "start": 1700.02,
-   "end": 1702.24,
-   "text": "Сейчас слишком поздно.",
-   "lang": "ru"
-  },
-  {
-   "start": 1704.0,
-   "end": 1705.2,
-   "text": "It's too late.",
-   "lang": "en"
-  },
-  {
-   "start": 1712.9,
-   "end": 1716.26,
-   "text": "Скажите, что универмаги сейчас закрыты.",
-   "lang": "ru"
-  },
-  {
-   "start": 1720.64,
-   "end": 1723.18,
-   "text": "The department stores are closed now.",
-   "lang": "en"
-  },
-  {
-   "start": 1727.6,
-   "end": 1730.14,
-   "text": "The department stores are closed now.",
-   "lang": "en"
-  },
-  {
-   "start": 1734.4,
-   "end": 1737.56,
-   "text": "Скажите, что завтра они будут открыты.",
-   "lang": "ru"
-  },
-  {
-   "start": 1740.68,
-   "end": 1741.46,
-   "text": "They're open.",
-   "lang": "en"
-  },
-  {
-   "start": 1741.66,
-   "end": 1748.58,
-   "text": "Say, мы собираемся уехать завтра.",
-   "lang": "ru"
-  },
-  {
-   "start": 1752.7,
-   "end": 1754.42,
+   "start": 881.18,
+   "end": 882.9,
    "text": "We're going to leave tomorrow.",
    "lang": "en"
   },
   {
-   "start": 1754.88,
-   "end": 1756.1,
+   "start": 887.14,
+   "end": 887.6,
+   "text": "We're",
+   "lang": "en"
+  },
+  {
+   "start": 889.7,
+   "end": 891.44,
+   "text": "We're going to leave tomorrow.",
+   "lang": "en"
+  },
+  {
+   "start": 895.72,
+   "end": 897.52,
+   "text": "Мы собираемся уехать вместе.",
+   "lang": "ru"
+  },
+  {
+   "start": 897.92,
+   "end": 899.08,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 899.78,
+   "end": 901.36,
+   "text": "We're going to leave together.",
+   "lang": "en"
+  },
+  {
+   "start": 905.68,
+   "end": 906.26,
+   "text": "Together.",
+   "lang": "en"
+  },
+  {
+   "start": 908.4,
+   "end": 908.9,
+   "text": "Gather.",
+   "lang": "en"
+  },
+  {
+   "start": 911.08,
+   "end": 911.7,
+   "text": "Together.",
+   "lang": "en"
+  },
+  {
+   "start": 913.9,
+   "end": 914.5,
+   "text": "Together.",
+   "lang": "en"
+  },
+  {
+   "start": 916.64,
+   "end": 919.64,
+   "text": "Удается ли вам точно копировать произношение диктора?",
+   "lang": "ru"
+  },
+  {
+   "start": 920.18,
+   "end": 921.68,
+   "text": "Listen and repeat again.",
+   "lang": "en"
+  },
+  {
+   "start": 922.42,
+   "end": 923.0,
+   "text": "Together.",
+   "lang": "en"
+  },
+  {
+   "start": 925.26,
+   "end": 925.7,
+   "text": "together",
+   "lang": "en"
+  },
+  {
+   "start": 927.58,
+   "end": 928.16,
+   "text": "together",
+   "lang": "en"
+  },
+  {
+   "start": 930.44,
+   "end": 931.32,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 931.9,
+   "end": 933.66,
+   "text": "Мы едем в Бостон вместе.",
+   "lang": "ru"
+  },
+  {
+   "start": 938.16,
+   "end": 940.0,
+   "text": "We're going to Boston together.",
+   "lang": "en"
+  },
+  {
+   "start": 944.48,
+   "end": 946.3,
+   "text": "We're going to Boston together.",
+   "lang": "en"
+  },
+  {
+   "start": 950.8,
+   "end": 952.08,
+   "text": "Моя жена и я",
+   "lang": "ru"
+  },
+  {
+   "start": 955.32,
+   "end": 956.54,
+   "text": "My wife and I.",
+   "lang": "en"
+  },
+  {
+   "start": 959.8,
+   "end": 961.08,
+   "text": "Мы едем в Бостон",
+   "lang": "ru"
+  },
+  {
+   "start": 964.36,
+   "end": 965.62,
+   "text": "We're going to Boston.",
+   "lang": "en"
+  },
+  {
+   "start": 968.9,
+   "end": 969.6,
+   "text": "Вместе",
+   "lang": "ru"
+  },
+  {
+   "start": 971.7,
+   "end": 972.24,
+   "text": "Together.",
+   "lang": "en"
+  },
+  {
+   "start": 974.34,
+   "end": 976.8,
+   "text": "Моя жена хочет увидеть нескольких друзей.",
+   "lang": "ru"
+  },
+  {
+   "start": 982.08,
+   "end": 984.38,
+   "text": "My wife wants to see a few friends.",
+   "lang": "en"
+  },
+  {
+   "start": 989.66,
+   "end": 991.94,
+   "text": "My wife wants to see a few friends.",
+   "lang": "en"
+  },
+  {
+   "start": 997.18,
+   "end": 998.48,
+   "text": "А я собираюсь работать.",
+   "lang": "ru"
+  },
+  {
+   "start": 1002.34,
+   "end": 1003.7,
+   "text": "And I'm going to work.",
+   "lang": "en"
+  },
+  {
+   "start": 1007.56,
+   "end": 1008.14,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1008.7,
+   "end": 1010.3,
+   "text": "Я хочу уехать с вами.",
+   "lang": "ru"
+  },
+  {
+   "start": 1013.68,
+   "end": 1015.08,
+   "text": "I want to leave with you.",
+   "lang": "en"
+  },
+  {
+   "start": 1018.46,
+   "end": 1019.08,
+   "text": "Leave.",
+   "lang": "en"
+  },
+  {
+   "start": 1021.54,
+   "end": 1022.48,
+   "text": "Но я не могу.",
+   "lang": "ru"
+  },
+  {
+   "start": 1024.9,
+   "end": 1025.66,
+   "text": "But I can't.",
+   "lang": "en"
+  },
+  {
+   "start": 1028.08,
+   "end": 1028.74,
+   "text": "I can't.",
+   "lang": "en"
+  },
+  {
+   "start": 1030.84,
+   "end": 1031.62,
+   "text": "Now say,",
+   "lang": "en"
+  },
+  {
+   "start": 1032.12,
+   "end": 1033.22,
+   "text": "Я так не думаю.",
+   "lang": "ru"
+  },
+  {
+   "start": 1036.28,
+   "end": 1037.36,
+   "text": "I don't think so.",
+   "lang": "en"
+  },
+  {
+   "start": 1040.42,
+   "end": 1041.58,
+   "text": "I don't think so.",
+   "lang": "en"
+  },
+  {
+   "start": 1044.76,
+   "end": 1045.28,
+   "text": "Почему?",
+   "lang": "ru"
+  },
+  {
+   "start": 1047.4,
+   "end": 1047.84,
+   "text": "Why?",
+   "lang": "en"
+  },
+  {
+   "start": 1049.94,
+   "end": 1050.72,
+   "text": "Потому что?",
+   "lang": "ru"
+  },
+  {
+   "start": 1053.04,
+   "end": 1053.72,
+   "text": "Because",
+   "lang": "en"
+  },
+  {
+   "start": 1056.04,
+   "end": 1056.94,
+   "text": "У меня нет денег.",
+   "lang": "ru"
+  },
+  {
+   "start": 1060.5,
+   "end": 1061.82,
+   "text": "I don't have any money.",
+   "lang": "en"
+  },
+  {
+   "start": 1065.36,
+   "end": 1066.12,
+   "text": "Any money.",
+   "lang": "en"
+  },
+  {
+   "start": 1068.48,
+   "end": 1069.6,
+   "text": "У меня ничего нет.",
+   "lang": "ru"
+  },
+  {
+   "start": 1073.04,
+   "end": 1074.32,
+   "text": "I don't have anything.",
+   "lang": "en"
+  },
+  {
+   "start": 1077.76,
+   "end": 1079.04,
+   "text": "I don't have anything.",
+   "lang": "en"
+  },
+  {
+   "start": 1082.46,
+   "end": 1083.02,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1083.34,
+   "end": 1084.48,
+   "text": "У меня много денег.",
+   "lang": "ru"
+  },
+  {
+   "start": 1088.16,
+   "end": 1089.54,
+   "text": "I have a lot of money.",
+   "lang": "en"
+  },
+  {
+   "start": 1093.22,
+   "end": 1094.96,
+   "text": "У меня есть 90 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 1098.84,
+   "end": 1100.32,
+   "text": "I have $90.",
+   "lang": "en"
+  },
+  {
+   "start": 1104.2,
+   "end": 1105.16,
+   "text": "Или $100.",
+   "lang": "ru"
+  },
+  {
+   "start": 1109.24,
+   "end": 1110.8,
+   "text": "Or $100.",
+   "lang": "en"
+  },
+  {
+   "start": 1114.9,
+   "end": 1116.46,
+   "text": "Вы можете уехать с нами.",
+   "lang": "ru"
+  },
+  {
+   "start": 1120.32,
+   "end": 1121.74,
+   "text": "You can leave with us.",
+   "lang": "en"
+  },
+  {
+   "start": 1125.62,
+   "end": 1126.98,
+   "text": "You can leave with us.",
+   "lang": "en"
+  },
+  {
+   "start": 1130.86,
+   "end": 1131.44,
+   "text": "Завтра.",
+   "lang": "ru"
+  },
+  {
+   "start": 1133.6,
+   "end": 1134.16,
+   "text": "Tomorrow.",
+   "lang": "en"
+  },
+  {
+   "start": 1136.3,
+   "end": 1137.2,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1137.68,
+   "end": 1139.7,
+   "text": "Моя жена хочет уехать завтра.",
+   "lang": "ru"
+  },
+  {
+   "start": 1144.64,
+   "end": 1146.74,
+   "text": "My wife wants to leave tomorrow.",
+   "lang": "en"
+  },
+  {
+   "start": 1151.66,
+   "end": 1152.9,
+   "text": "Мы едем в Бостон.",
+   "lang": "ru"
+  },
+  {
+   "start": 1156.66,
+   "end": 1157.96,
+   "text": "We're going to Boston.",
+   "lang": "en"
+  },
+  {
+   "start": 1161.74,
+   "end": 1162.42,
    "text": "Вместе.",
    "lang": "ru"
   },
   {
-   "start": 1758.34,
-   "end": 1759.74,
-   "text": "Vmesti.",
+   "start": 1164.88,
+   "end": 1165.42,
+   "text": "together",
    "lang": "en"
   },
   {
-   "start": 1761.28,
-   "end": 1769.54,
-   "text": "say, Бостон дорогой, имея в виду дорогой город.",
+   "start": 1167.9,
+   "end": 1168.4,
+   "text": "Потом...",
    "lang": "ru"
   },
   {
-   "start": 1773.04,
-   "end": 1774.72,
+   "start": 1170.56,
+   "end": 1171.08,
+   "text": "Then,",
+   "lang": "en"
+  },
+  {
+   "start": 1173.24,
+   "end": 1173.78,
+   "text": "Then,",
+   "lang": "en"
+  },
+  {
+   "start": 1175.84,
+   "end": 1177.22,
+   "text": "Мы едем в Вашингтон.",
+   "lang": "ru"
+  },
+  {
+   "start": 1181.46,
+   "end": 1182.94,
+   "text": "We're going to Washington.",
+   "lang": "en"
+  },
+  {
+   "start": 1187.16,
+   "end": 1187.86,
+   "text": "Может быть.",
+   "lang": "ru"
+  },
+  {
+   "start": 1190.22,
+   "end": 1190.72,
+   "text": "Maybe.",
+   "lang": "en"
+  },
+  {
+   "start": 1193.08,
+   "end": 1195.04,
+   "text": "Мы хотели бы увидеть нашу подругу",
+   "lang": "ru"
+  },
+  {
+   "start": 1195.28,
+   "end": 1195.84,
+   "text": "Мэри.",
+   "lang": "ru"
+  },
+  {
+   "start": 1200.66,
+   "end": 1202.6,
+   "text": "We'd like to see our friend Mary.",
+   "lang": "en"
+  },
+  {
+   "start": 1207.42,
+   "end": 1207.94,
+   "text": "Mary",
+   "lang": "en"
+  },
+  {
+   "start": 1210.16,
+   "end": 1212.14,
+   "text": "We'd like to see our friend Mary.",
+   "lang": "en"
+  },
+  {
+   "start": 1216.76,
+   "end": 1218.26,
+   "text": "Она живет в Вашингтоне.",
+   "lang": "ru"
+  },
+  {
+   "start": 1221.76,
+   "end": 1223.14,
+   "text": "She lives in Washington.",
+   "lang": "en"
+  },
+  {
+   "start": 1226.62,
+   "end": 1227.54,
+   "text": "She lives.",
+   "lang": "en"
+  },
+  {
+   "start": 1230.24,
+   "end": 1231.46,
+   "text": "И она работает там.",
+   "lang": "ru"
+  },
+  {
+   "start": 1234.98,
+   "end": 1236.2,
+   "text": "And she works there.",
+   "lang": "en"
+  },
+  {
+   "start": 1239.72,
+   "end": 1240.58,
+   "text": "She works.",
+   "lang": "en"
+  },
+  {
+   "start": 1243.3,
+   "end": 1244.44,
+   "text": "У нее нет машины.",
+   "lang": "ru"
+  },
+  {
+   "start": 1244.96,
+   "end": 1246.08,
+   "text": "Listen and repeat.",
+   "lang": "en"
+  },
+  {
+   "start": 1246.72,
+   "end": 1248.12,
+   "text": "She doesn't have a car.",
+   "lang": "en"
+  },
+  {
+   "start": 1252.12,
+   "end": 1252.82,
+   "text": "Doesn't.",
+   "lang": "en"
+  },
+  {
+   "start": 1255.22,
+   "end": 1255.92,
+   "text": "Doesn't.",
+   "lang": "en"
+  },
+  {
+   "start": 1258.36,
+   "end": 1259.2,
+   "text": "Doesn't have.",
+   "lang": "en"
+  },
+  {
+   "start": 1262.18,
+   "end": 1263.34,
+   "text": "She doesn't have.",
+   "lang": "en"
+  },
+  {
+   "start": 1266.64,
+   "end": 1268.2,
+   "text": "She doesn't have a car.",
+   "lang": "en"
+  },
+  {
+   "start": 1272.56,
+   "end": 1277.62,
+   "text": "Doesn't – это сокращенная форма от словосочетания does not.",
+   "lang": "ru"
+  },
+  {
+   "start": 1278.0,
+   "end": 1279.1,
+   "text": "Скажите еще раз.",
+   "lang": "ru"
+  },
+  {
+   "start": 1279.48,
+   "end": 1280.5,
+   "text": "У нее нет машины.",
+   "lang": "ru"
+  },
+  {
+   "start": 1284.62,
+   "end": 1286.18,
+   "text": "She doesn't have a car.",
+   "lang": "en"
+  },
+  {
+   "start": 1290.3,
+   "end": 1291.96,
+   "text": "She doesn't have a car.",
+   "lang": "en"
+  },
+  {
+   "start": 1296.08,
+   "end": 1296.66,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1297.02,
+   "end": 1298.84,
+   "text": "Она работает в Вашингтоне?",
+   "lang": "ru"
+  },
+  {
+   "start": 1302.48,
+   "end": 1303.94,
+   "text": "She works in Washington.",
+   "lang": "en"
+  },
+  {
+   "start": 1307.56,
+   "end": 1308.96,
+   "text": "И у нее нет машины?",
+   "lang": "ru"
+  },
+  {
+   "start": 1313.2,
+   "end": 1314.8,
+   "text": "And she doesn't have a car?",
+   "lang": "en"
+  },
+  {
+   "start": 1319.04,
+   "end": 1319.96,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1320.34,
+   "end": 1321.68,
+   "text": "Ей не нужна машина.",
+   "lang": "ru"
+  },
+  {
+   "start": 1326.16,
+   "end": 1327.68,
+   "text": "She doesn't need a car.",
+   "lang": "en"
+  },
+  {
+   "start": 1332.16,
+   "end": 1333.76,
+   "text": "She doesn't need a car.",
+   "lang": "en"
+  },
+  {
+   "start": 1338.2,
+   "end": 1342.1,
+   "text": "Слушайте вместе утвердительную и отрицательную формы.",
+   "lang": "ru"
+  },
+  {
+   "start": 1342.76,
+   "end": 1345.34,
+   "text": "She needs. She doesn't need.",
+   "lang": "en"
+  },
+  {
+   "start": 1346.2,
+   "end": 1348.74,
+   "text": "She needs. She doesn't need.",
+   "lang": "en"
+  },
+  {
+   "start": 1349.6,
+   "end": 1350.76,
+   "text": "Now say again.",
+   "lang": "en"
+  },
+  {
+   "start": 1351.24,
+   "end": 1352.38,
+   "text": "У нее нет машины.",
+   "lang": "ru"
+  },
+  {
+   "start": 1356.62,
+   "end": 1358.2,
+   "text": "She doesn't have a car.",
+   "lang": "en"
+  },
+  {
+   "start": 1362.46,
+   "end": 1363.36,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1363.86,
+   "end": 1365.9,
+   "text": "Я не думаю, что ей нужна машина.",
+   "lang": "ru"
+  },
+  {
+   "start": 1370.94,
+   "end": 1372.84,
+   "text": "I don't think she needs a car.",
+   "lang": "en"
+  },
+  {
+   "start": 1377.88,
+   "end": 1379.72,
+   "text": "I don't think she needs a car.",
+   "lang": "en"
+  },
+  {
+   "start": 1384.16,
+   "end": 1387.06,
+   "text": "Спросите его, достаточно ли у него денег.",
+   "lang": "ru"
+  },
+  {
+   "start": 1390.82,
+   "end": 1392.24,
+   "text": "Do you have enough money?",
+   "lang": "en"
+  },
+  {
+   "start": 1396.0,
+   "end": 1396.56,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1397.02,
+   "end": 1398.26,
+   "text": "Да, я так думаю.",
+   "lang": "ru"
+  },
+  {
+   "start": 1402.06,
+   "end": 1403.46,
+   "text": "Yes, I think so.",
+   "lang": "en"
+  },
+  {
+   "start": 1407.26,
+   "end": 1408.18,
+   "text": "I think so.",
+   "lang": "en"
+  },
+  {
+   "start": 1411.1,
+   "end": 1412.06,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1412.52,
+   "end": 1413.8,
+   "text": "Нам ничего не нужно.",
+   "lang": "ru"
+  },
+  {
+   "start": 1417.62,
+   "end": 1419.0,
+   "text": "We don't need anything.",
+   "lang": "en"
+  },
+  {
+   "start": 1422.8,
+   "end": 1423.78,
+   "text": "We don't need.",
+   "lang": "en"
+  },
+  {
+   "start": 1426.74,
+   "end": 1428.12,
+   "text": "We don't need anything.",
+   "lang": "en"
+  },
+  {
+   "start": 1431.96,
+   "end": 1434.12,
+   "text": "И нашей подруге тоже ничего не нужно.",
+   "lang": "ru"
+  },
+  {
+   "start": 1439.5,
+   "end": 1441.78,
+   "text": "And our friend doesn't need anything.",
+   "lang": "en"
+  },
+  {
+   "start": 1447.16,
+   "end": 1447.74,
+   "text": "Doesn't.",
+   "lang": "en"
+  },
+  {
+   "start": 1449.98,
+   "end": 1452.08,
+   "text": "Our friend doesn't need anything.",
+   "lang": "en"
+  },
+  {
+   "start": 1457.2,
+   "end": 1458.8,
+   "text": "Мы собираемся уехать.",
+   "lang": "ru"
+  },
+  {
+   "start": 1462.28,
+   "end": 1463.52,
+   "text": "We're going to leave.",
+   "lang": "en"
+  },
+  {
+   "start": 1467.04,
+   "end": 1468.08,
+   "text": "Завтра ночью.",
+   "lang": "ru"
+  },
+  {
+   "start": 1471.22,
+   "end": 1472.14,
+   "text": "Tomorrow night.",
+   "lang": "en"
+  },
+  {
+   "start": 1475.28,
+   "end": 1476.98,
+   "text": "Мы хотели бы увидеть Вашингтон.",
+   "lang": "ru"
+  },
+  {
+   "start": 1481.14,
+   "end": 1482.76,
+   "text": "We'd like to see Washington.",
+   "lang": "en"
+  },
+  {
+   "start": 1486.9,
+   "end": 1487.5,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1488.0,
+   "end": 1489.42,
+   "text": "Наша подруга живет там.",
+   "lang": "ru"
+  },
+  {
+   "start": 1493.26,
+   "end": 1494.72,
+   "text": "Our friend lives there.",
+   "lang": "en"
+  },
+  {
+   "start": 1498.56,
+   "end": 1499.18,
+   "text": "lives",
+   "lang": "en"
+  },
+  {
+   "start": 1501.46,
+   "end": 1502.9,
+   "text": "Она там работает тоже.",
+   "lang": "ru"
+  },
+  {
+   "start": 1506.6,
+   "end": 1507.94,
+   "text": "She works there, too.",
+   "lang": "en"
+  },
+  {
+   "start": 1511.64,
+   "end": 1512.98,
+   "text": "She works there, too.",
+   "lang": "en"
+  },
+  {
+   "start": 1516.62,
+   "end": 1518.14,
+   "text": "Do you remember how to ask?",
+   "lang": "en"
+  },
+  {
+   "start": 1518.68,
+   "end": 1519.54,
+   "text": "Куда вы едете?",
+   "lang": "ru"
+  },
+  {
+   "start": 1522.68,
+   "end": 1523.68,
+   "text": "Where are you going?",
+   "lang": "en"
+  },
+  {
+   "start": 1526.82,
+   "end": 1527.84,
+   "text": "Where are you going?",
+   "lang": "en"
+  },
+  {
+   "start": 1530.98,
+   "end": 1533.62,
+   "text": "Ask if the department stores are open now.",
+   "lang": "en"
+  },
+  {
+   "start": 1538.88,
+   "end": 1541.04,
+   "text": "Are the department stores open now?",
+   "lang": "en"
+  },
+  {
+   "start": 1546.32,
+   "end": 1546.88,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1547.34,
+   "end": 1548.36,
+   "text": "Я так не думаю.",
+   "lang": "ru"
+  },
+  {
+   "start": 1551.26,
+   "end": 1552.32,
+   "text": "I don't think so.",
+   "lang": "en"
+  },
+  {
+   "start": 1555.24,
+   "end": 1556.42,
+   "text": "I don't think so.",
+   "lang": "en"
+  },
+  {
+   "start": 1559.6,
+   "end": 1561.14,
+   "text": "Do you remember how to say",
+   "lang": "en"
+  },
+  {
+   "start": 1561.56,
+   "end": 1563.08,
+   "text": "Моя жена хочет?",
+   "lang": "ru"
+  },
+  {
+   "start": 1566.78,
+   "end": 1568.24,
+   "text": "My wife wants.",
+   "lang": "en"
+  },
+  {
+   "start": 1571.96,
+   "end": 1572.48,
+   "text": "Ask",
+   "lang": "en"
+  },
+  {
+   "start": 1572.8,
+   "end": 1574.38,
+   "text": "Что хочет делать ваша жена?",
+   "lang": "ru"
+  },
+  {
+   "start": 1578.44,
+   "end": 1580.06,
+   "text": "What does your wife want to do?",
+   "lang": "en"
+  },
+  {
+   "start": 1584.1,
+   "end": 1585.8,
+   "text": "What does your wife want to do?",
+   "lang": "en"
+  },
+  {
+   "start": 1589.86,
+   "end": 1590.44,
+   "text": "Say.",
+   "lang": "en"
+  },
+  {
+   "start": 1590.82,
+   "end": 1592.18,
+   "text": "Нам ничего не нужно.",
+   "lang": "ru"
+  },
+  {
+   "start": 1596.1,
+   "end": 1597.6,
+   "text": "We don't need anything.",
+   "lang": "en"
+  },
+  {
+   "start": 1601.54,
+   "end": 1603.18,
+   "text": "We don't need anything.",
+   "lang": "en"
+  },
+  {
+   "start": 1607.12,
+   "end": 1608.76,
+   "text": "Но мы хотим кое-что купить.",
+   "lang": "ru"
+  },
+  {
+   "start": 1613.0,
+   "end": 1614.58,
+   "text": "But we want to buy something.",
+   "lang": "en"
+  },
+  {
+   "start": 1618.82,
+   "end": 1622.52,
+   "text": "В магазине, имея в виду какой-нибудь магазин вообще.",
+   "lang": "ru"
+  },
+  {
+   "start": 1625.1,
+   "end": 1625.92,
+   "text": "In a store.",
+   "lang": "en"
+  },
+  {
+   "start": 1628.52,
+   "end": 1629.46,
+   "text": "in a store.",
+   "lang": "en"
+  },
+  {
+   "start": 1632.26,
+   "end": 1633.7,
+   "text": "Мы хотим кое-что купить.",
+   "lang": "ru"
+  },
+  {
+   "start": 1637.46,
+   "end": 1638.88,
+   "text": "We want to buy something.",
+   "lang": "en"
+  },
+  {
+   "start": 1642.56,
+   "end": 1643.8,
+   "text": "Для нашей подруги",
+   "lang": "ru"
+  },
+  {
+   "start": 1644.14,
+   "end": 1644.62,
+   "text": "Mary",
+   "lang": "en"
+  },
+  {
+   "start": 1648.22,
+   "end": 1649.82,
+   "text": "For our friend Mary.",
+   "lang": "en"
+  },
+  {
+   "start": 1653.42,
+   "end": 1655.0,
+   "text": "For our friend Mary.",
+   "lang": "en"
+  },
+  {
+   "start": 1658.6,
+   "end": 1659.16,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1659.54,
+   "end": 1660.32,
+   "text": "простите.",
+   "lang": "ru"
+  },
+  {
+   "start": 1662.18,
+   "end": 1662.94,
+   "text": "I'm sorry.",
+   "lang": "en"
+  },
+  {
+   "start": 1664.82,
+   "end": 1665.6,
+   "text": "I'm sorry.",
+   "lang": "en"
+  },
+  {
+   "start": 1667.48,
+   "end": 1669.14,
+   "text": "Вы ничего не сможете купить?",
+   "lang": "ru"
+  },
+  {
+   "start": 1673.18,
+   "end": 1674.54,
+   "text": "You can't buy anything.",
+   "lang": "en"
+  },
+  {
+   "start": 1678.56,
+   "end": 1679.98,
+   "text": "You can't buy anything.",
+   "lang": "en"
+  },
+  {
+   "start": 1684.0,
+   "end": 1685.12,
+   "text": "Для вашей подруги.",
+   "lang": "ru"
+  },
+  {
+   "start": 1688.06,
+   "end": 1688.96,
+   "text": "For your friend.",
+   "lang": "en"
+  },
+  {
+   "start": 1691.86,
+   "end": 1692.4,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1693.78,
+   "end": 1694.36,
+   "text": "Почему?",
+   "lang": "ru"
+  },
+  {
+   "start": 1695.74,
+   "end": 1696.2,
+   "text": "Why?",
+   "lang": "en"
+  },
+  {
+   "start": 1697.6,
+   "end": 1698.04,
+   "text": "Why?",
+   "lang": "en"
+  },
+  {
+   "start": 1699.44,
+   "end": 1700.34,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 1700.74,
+   "end": 1702.3,
+   "text": "Сейчас слишком поздно.",
+   "lang": "ru"
+  },
+  {
+   "start": 1704.46,
+   "end": 1705.34,
+   "text": "It's too late.",
+   "lang": "en"
+  },
+  {
+   "start": 1707.48,
+   "end": 1708.12,
+   "text": "Too late.",
+   "lang": "en"
+  },
+  {
+   "start": 1710.12,
+   "end": 1711.02,
+   "text": "It's too late.",
+   "lang": "en"
+  },
+  {
+   "start": 1713.74,
+   "end": 1716.46,
+   "text": "Скажите, что универмаги сейчас закрыты.",
+   "lang": "ru"
+  },
+  {
+   "start": 1721.32,
+   "end": 1723.42,
+   "text": "The department stores are closed now.",
+   "lang": "en"
+  },
+  {
+   "start": 1728.28,
+   "end": 1730.4,
+   "text": "The department stores are closed now.",
+   "lang": "en"
+  },
+  {
+   "start": 1735.08,
+   "end": 1737.68,
+   "text": "Скажите, что завтра они будут открыты.",
+   "lang": "ru"
+  },
+  {
+   "start": 1741.04,
+   "end": 1742.28,
+   "text": "They're open tomorrow.",
+   "lang": "en"
+  },
+  {
+   "start": 1745.64,
+   "end": 1746.2,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1746.74,
+   "end": 1748.74,
+   "text": "Мы собираемся уехать завтра.",
+   "lang": "ru"
+  },
+  {
+   "start": 1753.16,
+   "end": 1754.88,
+   "text": "We're going to leave tomorrow.",
+   "lang": "en"
+  },
+  {
+   "start": 1759.3,
+   "end": 1759.96,
+   "text": "Вместе.",
+   "lang": "ru"
+  },
+  {
+   "start": 1762.12,
+   "end": 1762.64,
+   "text": "Together.",
+   "lang": "en"
+  },
+  {
+   "start": 1764.8,
+   "end": 1765.38,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1765.82,
+   "end": 1769.74,
+   "text": "Бостон дорогой, имея в виду дорогой город.",
+   "lang": "ru"
+  },
+  {
+   "start": 1773.64,
+   "end": 1775.14,
    "text": "Boston is expensive.",
    "lang": "en"
   },
   {
-   "start": 1778.28,
-   "end": 1780.12,
+   "start": 1779.04,
+   "end": 1780.58,
    "text": "Boston is expensive.",
    "lang": "en"
   },
   {
-   "start": 1783.66,
-   "end": 1786.12,
+   "start": 1784.46,
+   "end": 1786.2,
    "text": "И Вашингтон тоже дорогой.",
    "lang": "ru"
   },
   {
-   "start": 1790.16,
-   "end": 1792.64,
-   "text": "И Вашингтон тоже дорогой.",
-   "lang": "ru"
+   "start": 1791.18,
+   "end": 1793.34,
+   "text": "And Washington is expensive too.",
+   "lang": "en"
   },
   {
-   "start": 1797.76,
-   "end": 1800.26,
+   "start": 1798.34,
+   "end": 1800.36,
    "text": "Урок номер 27 окончен.",
    "lang": "ru"
   },
   {
-   "start": 1802.46,
-   "end": 1805.34,
+   "start": 1803.18,
+   "end": 1805.42,
    "text": "На этом сегодняшний урок окончен.",
    "lang": "ru"
   },
   {
-   "start": 1805.88,
-   "end": 1811.5,
+   "start": 1806.12,
+   "end": 1811.7,
    "text": "Приступая завтра к работе над следующим уроком, начните, пожалуйста, со второй дорожки.",
    "lang": "ru"
   }

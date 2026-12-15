@@ -4,2158 +4,2273 @@
  "duration": 1797.56,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 144,
+ "repaired": true,
  "segments": [
   {
-   "start": 2.16,
-   "end": 7.5,
+   "start": 2.38,
+   "end": 7.92,
    "text": "Американский английский язык по методу доктора Пимпслера. Урок номер 13.",
    "lang": "ru"
   },
   {
-   "start": 7.5,
-   "end": 9.88,
+   "start": 8.24,
+   "end": 10.48,
    "text": "Listen to a telephone conversation.",
    "lang": "en"
   },
   {
-   "start": 10.56,
-   "end": 12.46,
+   "start": 10.84,
+   "end": 13.1,
    "text": "Listen to a telephone conversation.",
    "lang": "en"
   },
   {
-   "start": 13.24,
-   "end": 14.86,
+   "start": 13.56,
+   "end": 15.18,
    "text": "Hello, Mary. It's Jack.",
    "lang": "en"
   },
   {
-   "start": 15.22,
-   "end": 16.76,
+   "start": 15.48,
+   "end": 16.92,
    "text": "Hello, Jack. How are you?",
    "lang": "en"
   },
   {
-   "start": 16.9,
-   "end": 19.56,
+   "start": 17.12,
+   "end": 19.86,
    "text": "Fine, thanks. What are you going to do tonight, Mary?",
    "lang": "en"
   },
   {
-   "start": 19.94,
-   "end": 21.62,
+   "start": 20.18,
+   "end": 21.88,
    "text": "Tonight? Oh, I don't know.",
    "lang": "en"
   },
   {
-   "start": 21.84,
-   "end": 24.64,
+   "start": 22.18,
+   "end": 24.84,
    "text": "Would you like to have dinner with me at 6 o'clock?",
    "lang": "en"
   },
   {
-   "start": 24.88,
-   "end": 27.96,
+   "start": 25.1,
+   "end": 28.24,
    "text": "No, thank you. I'm going to have dinner with Nancy tonight.",
    "lang": "en"
   },
   {
-   "start": 28.18,
-   "end": 31.24,
+   "start": 28.58,
+   "end": 31.54,
    "text": "But would you like to have something to drink at the hotel later?",
    "lang": "en"
   },
   {
-   "start": 31.6,
-   "end": 33.42,
+   "start": 31.86,
+   "end": 33.6,
    "text": "Yes, I would. At what time?",
    "lang": "en"
   },
   {
-   "start": 33.6,
-   "end": 36.6,
+   "start": 33.84,
+   "end": 37.54,
    "text": "At 9 o'clock or later at 10 o'clock.",
    "lang": "en"
   },
   {
-   "start": 37.5,
-   "end": 39.12,
+   "start": 37.74,
+   "end": 39.52,
    "text": "at 10 o'clock at the hotel.",
    "lang": "en"
   },
   {
-   "start": 39.46,
-   "end": 40.24,
+   "start": 39.78,
+   "end": 40.6,
    "text": "Goodbye, Mary.",
    "lang": "en"
   },
   {
-   "start": 40.46,
-   "end": 41.54,
+   "start": 40.82,
+   "end": 41.88,
    "text": "See you tonight, Jack.",
    "lang": "en"
   },
   {
-   "start": 41.86,
-   "end": 43.96,
+   "start": 42.4,
+   "end": 44.36,
    "text": "Женщина только что сказала.",
    "lang": "ru"
   },
   {
-   "start": 45.56,
-   "end": 47.94,
+   "start": 44.66,
+   "end": 45.64,
+   "text": "See you tonight.",
+   "lang": "en"
+  },
+  {
+   "start": 45.96,
+   "end": 47.96,
    "text": "Это означает «до вечера».",
    "lang": "ru"
   },
   {
-   "start": 47.94,
-   "end": 49.9,
+   "start": 48.3,
+   "end": 50.3,
    "text": "Listen again. Listen again.",
    "lang": "en"
   },
   {
-   "start": 50.52,
-   "end": 52.14,
+   "start": 50.88,
+   "end": 52.46,
    "text": "Hello, Mary. It's Jack.",
    "lang": "en"
   },
   {
-   "start": 52.44,
-   "end": 53.98,
+   "start": 52.74,
+   "end": 54.14,
    "text": "Hello, Jack. How are you?",
    "lang": "en"
   },
   {
-   "start": 54.14,
-   "end": 56.88,
+   "start": 54.4,
+   "end": 57.2,
    "text": "Fine, thanks. What are you going to do tonight, Mary?",
    "lang": "en"
   },
   {
-   "start": 57.2,
-   "end": 59.0,
+   "start": 57.48,
+   "end": 59.26,
    "text": "Tonight? Oh, I don't know.",
    "lang": "en"
   },
   {
-   "start": 59.2,
-   "end": 62.1,
+   "start": 59.6,
+   "end": 62.32,
    "text": "Would you like to have dinner with me at 6 o'clock?",
    "lang": "en"
   },
   {
-   "start": 62.32,
-   "end": 65.4,
+   "start": 62.58,
+   "end": 65.68,
    "text": "No, thank you. I'm going to have dinner with Nancy tonight.",
    "lang": "en"
   },
   {
-   "start": 65.52,
-   "end": 68.6,
+   "start": 65.94,
+   "end": 68.88,
    "text": "But would you like to have something to drink at the hotel later?",
    "lang": "en"
   },
   {
-   "start": 68.9,
-   "end": 70.72,
+   "start": 69.12,
+   "end": 70.94,
    "text": "Yes, I would. At what time?",
    "lang": "en"
   },
   {
-   "start": 70.94,
-   "end": 73.68,
+   "start": 71.18,
+   "end": 73.88,
    "text": "At 9 o'clock or later at 10 o'clock.",
    "lang": "en"
   },
   {
-   "start": 73.92,
-   "end": 76.28,
+   "start": 74.2,
+   "end": 77.7,
    "text": "Okay. At 10 o'clock at the hotel.",
    "lang": "en"
   },
   {
    "start": 77.94,
-   "end": 78.7,
+   "end": 79.02,
    "text": "See you tonight, Jack.",
    "lang": "en"
   },
   {
-   "start": 79.26,
-   "end": 81.16,
+   "start": 79.44,
+   "end": 81.46,
    "text": "Спросите у меня, который час?",
    "lang": "ru"
   },
   {
-   "start": 83.8,
-   "end": 85.0,
+   "start": 84.34,
+   "end": 85.14,
    "text": "What time is it?",
    "lang": "en"
   },
   {
-   "start": 86.18,
-   "end": 91.0,
+   "start": 88.0,
+   "end": 91.34,
    "text": "А сейчас спросите, вы знаете, который час?",
    "lang": "ru"
   },
   {
-   "start": 91.0,
-   "end": 91.22,
-   "text": "Yes.",
-   "lang": "en"
-  },
-  {
-   "start": 94.84,
-   "end": 96.46,
+   "start": 95.24,
+   "end": 96.66,
    "text": "Do you know what time it is?",
    "lang": "en"
   },
   {
-   "start": 100.1,
-   "end": 103.04,
+   "start": 100.58,
+   "end": 103.46,
    "text": "Скажите, сейчас одиннадцать часов.",
    "lang": "ru"
   },
   {
-   "start": 106.58,
-   "end": 107.92,
+   "start": 107.02,
+   "end": 108.18,
    "text": "It's 11 o'clock.",
    "lang": "en"
   },
   {
-   "start": 111.26,
-   "end": 111.86,
-   "text": "Eleven.",
+   "start": 111.74,
+   "end": 112.34,
+   "text": "11.",
    "lang": "en"
   },
   {
-   "start": 114.12,
-   "end": 116.68,
+   "start": 114.24,
+   "end": 117.06,
    "text": "Скажите нет, сейчас восемь часов.",
    "lang": "ru"
   },
   {
-   "start": 120.46,
-   "end": 122.3,
+   "start": 120.94,
+   "end": 122.6,
    "text": "No, it's eight o'clock.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 125.98,
-   "end": 126.58,
-   "text": "Eight.",
-   "lang": "ru"
+   "start": 126.48,
+   "end": 126.92,
+   "text": "8.",
+   "lang": "en"
   },
   {
-   "start": 128.78,
-   "end": 130.92,
+   "start": 128.66,
+   "end": 131.22,
    "text": "Спросите, сколько вы должны мне.",
    "lang": "ru"
   },
   {
-   "start": 134.26,
-   "end": 135.88,
+   "start": 134.78,
+   "end": 135.98,
    "text": "How much do I owe you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 138.2,
-   "end": 139.6,
+   "start": 139.54,
+   "end": 139.9,
    "text": "Oh.",
    "lang": "en"
   },
   {
-   "start": 140.24,
-   "end": 141.96,
+   "start": 141.42,
+   "end": 142.16,
    "text": "Oh, I owe you.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 144.34,
-   "end": 145.7,
+   "start": 144.7,
+   "end": 145.84,
    "text": "How much do I owe you?",
    "lang": "en"
   },
   {
-   "start": 148.84,
-   "end": 151.12,
+   "start": 149.4,
+   "end": 151.4,
    "text": "Скажите, один доллар?",
    "lang": "ru"
   },
   {
-   "start": 159.14,
-   "end": 162.62,
+   "start": 153.86,
+   "end": 154.66,
+   "text": "$1.",
+   "lang": "en"
+  },
+  {
+   "start": 157.12,
+   "end": 157.94,
+   "text": "$1.",
+   "lang": "en"
+  },
+  {
+   "start": 160.38,
+   "end": 163.06,
    "text": "Сейчас скажите, тринадцать долларов?",
    "lang": "ru"
   },
   {
-   "start": 170.78,
-   "end": 172.18,
+   "start": 166.64,
+   "end": 168.14,
+   "text": "$13.",
+   "lang": "en"
+  },
+  {
+   "start": 171.7,
+   "end": 172.4,
    "text": "Dollars",
    "lang": "en"
   },
   {
-   "start": 174.04,
-   "end": 176.32,
+   "start": 174.8,
+   "end": 177.0,
    "text": "Скажите «нет» 12.",
    "lang": "ru"
   },
   {
-   "start": 179.28,
-   "end": 180.76,
+   "start": 180.1,
+   "end": 181.22,
    "text": "No, twelve.",
    "lang": "en"
   },
   {
-   "start": 183.62,
-   "end": 184.48,
-   "text": "Twelve.",
+   "start": 184.32,
+   "end": 185.0,
+   "text": "12.",
    "lang": "en"
   },
   {
-   "start": 186.5,
-   "end": 190.18,
+   "start": 187.22,
+   "end": 190.2,
    "text": "Спросите «12 или 13?»",
    "lang": "ru"
   },
   {
-   "start": 193.42,
-   "end": 195.36,
+   "start": 194.28,
+   "end": 195.92,
    "text": "12 or 13.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 199.34,
-   "end": 203.16,
+   "start": 200.08,
+   "end": 202.92,
    "text": "Помните, как сказать «Я вас понимаю».",
    "lang": "ru"
   },
   {
-   "start": 205.54,
-   "end": 207.22,
+   "start": 206.3,
+   "end": 207.44,
    "text": "I understand you.",
    "lang": "en"
   },
   {
-   "start": 210.08,
-   "end": 210.92,
+   "start": 210.82,
+   "end": 211.3,
    "text": "You.",
    "lang": "en"
   },
   {
-   "start": 212.38,
-   "end": 215.9,
+   "start": 213.04,
+   "end": 215.74,
    "text": "Попробуйте сказать «Я вас не понимаю».",
    "lang": "ru"
   },
   {
-   "start": 218.58,
-   "end": 220.7,
+   "start": 219.44,
+   "end": 220.86,
    "text": "I don't understand you.",
    "lang": "en"
   },
   {
-   "start": 223.64,
-   "end": 225.92,
+   "start": 224.56,
+   "end": 226.12,
    "text": "I don't understand you.",
    "lang": "en"
   },
   {
-   "start": 229.56,
-   "end": 232.7,
+   "start": 229.82,
+   "end": 233.02,
    "text": "Скажите, простите, я вас не понимаю.",
    "lang": "ru"
   },
   {
-   "start": 237.94,
-   "end": 240.9,
+   "start": 238.56,
+   "end": 241.08,
    "text": "I'm sorry, I don't understand you.",
    "lang": "en"
   },
   {
-   "start": 244.72,
-   "end": 247.12,
+   "start": 245.0,
+   "end": 247.46,
    "text": "Скажите, пожалуйста, слушайте.",
    "lang": "ru"
   },
   {
-   "start": 248.94,
-   "end": 250.8,
+   "start": 250.1,
+   "end": 251.06,
    "text": "Please listen.",
    "lang": "en"
   },
   {
-   "start": 252.6,
-   "end": 253.84,
+   "start": 253.7,
+   "end": 254.22,
    "text": "Listen.",
    "lang": "en"
   },
   {
-   "start": 254.92,
-   "end": 258.52,
+   "start": 255.96,
+   "end": 258.68,
    "text": "Сейчас скажите. Пожалуйста, повторите.",
    "lang": "ru"
   },
   {
-   "start": 260.52,
-   "end": 261.84,
+   "start": 261.34,
+   "end": 262.2,
    "text": "Please repeat.",
    "lang": "en"
   },
   {
-   "start": 264.16,
-   "end": 265.04,
+   "start": 264.86,
+   "end": 265.42,
    "text": "Repeat.",
    "lang": "en"
   },
   {
-   "start": 266.24,
-   "end": 270.28,
+   "start": 267.46,
+   "end": 270.4,
    "text": "Как спросить, вы хотели бы что-нибудь выпить?",
    "lang": "ru"
   },
   {
-   "start": 274.02,
-   "end": 275.86,
+   "start": 274.5,
+   "end": 276.06,
    "text": "Would you like to have something to drink?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 280.26,
-   "end": 283.04,
+   "start": 280.14,
+   "end": 283.24,
    "text": "Сейчас спросите. Вы хотели бы выпить вина?",
    "lang": "ru"
   },
   {
-   "start": 286.6,
-   "end": 288.26,
+   "start": 287.0,
+   "end": 288.5,
    "text": "Would you like to have some wine?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 291.88,
-   "end": 293.92,
+   "start": 292.26,
+   "end": 294.16,
    "text": "Вы хотели бы поужинать со мной?",
    "lang": "ru"
   },
   {
-   "start": 297.88,
-   "end": 299.7,
+   "start": 298.34,
+   "end": 299.86,
    "text": "Would you like to have dinner with me?",
-   "lang": "ru"
-  },
-  {
-   "start": 299.7,
-   "end": 299.78,
-   "text": "Okay.",
    "lang": "en"
   },
   {
-   "start": 303.34,
-   "end": 306.16,
+   "start": 304.04,
+   "end": 306.6,
    "text": "Спросите, когда? Сегодня?",
    "lang": "ru"
   },
   {
-   "start": 309.0,
-   "end": 310.42,
+   "start": 309.76,
+   "end": 310.8,
    "text": "When? Today?",
    "lang": "en"
   },
   {
-   "start": 313.24,
-   "end": 314.04,
+   "start": 313.94,
+   "end": 314.48,
    "text": "Today?",
    "lang": "en"
   },
   {
-   "start": 315.72,
-   "end": 318.0,
+   "start": 316.44,
+   "end": 318.24,
    "text": "Спросите, или завтра?",
    "lang": "ru"
   },
   {
-   "start": 320.0,
-   "end": 321.44,
+   "start": 320.94,
+   "end": 321.8,
    "text": "For tomorrow?",
    "lang": "en"
   },
   {
-   "start": 323.72,
-   "end": 324.68,
+   "start": 324.5,
+   "end": 325.16,
    "text": "Tomorrow.",
    "lang": "en"
   },
   {
-   "start": 326.66,
-   "end": 329.44,
+   "start": 327.42,
+   "end": 329.62,
    "text": "Скажите, сегодня вечером?",
    "lang": "ru"
   },
   {
-   "start": 329.44,
-   "end": 331.64,
+   "start": 331.44,
+   "end": 331.94,
    "text": "Tonight.",
    "lang": "en"
   },
   {
-   "start": 332.5,
-   "end": 333.9,
+   "start": 333.76,
+   "end": 334.26,
    "text": "Tonight.",
    "lang": "en"
   },
   {
-   "start": 334.96,
-   "end": 338.48,
+   "start": 336.08,
+   "end": 338.62,
    "text": "Сейчас скажите. Завтра вечером.",
    "lang": "ru"
   },
   {
-   "start": 340.76,
-   "end": 342.04,
+   "start": 341.36,
+   "end": 342.36,
    "text": "Tomorrow night.",
    "lang": "en"
   },
   {
-   "start": 344.36,
-   "end": 345.72,
+   "start": 345.1,
+   "end": 346.1,
    "text": "Tomorrow night.",
    "lang": "en"
   },
   {
-   "start": 348.34,
-   "end": 350.74,
+   "start": 348.84,
+   "end": 350.82,
    "text": "Спросите. В котором часу?",
    "lang": "ru"
   },
   {
-   "start": 352.92,
-   "end": 354.26,
+   "start": 353.48,
+   "end": 354.36,
    "text": "At what time?",
    "lang": "en"
   },
   {
-   "start": 356.48,
-   "end": 357.76,
+   "start": 357.02,
+   "end": 357.94,
    "text": "At what time?",
    "lang": "en"
   },
   {
-   "start": 360.3,
-   "end": 363.42,
+   "start": 360.62,
+   "end": 363.68,
    "text": "Скажите, в 6 часов или в 7 часов?",
    "lang": "ru"
   },
   {
-   "start": 368.8,
-   "end": 371.62,
+   "start": 369.34,
+   "end": 371.84,
    "text": "at 6 o'clock or at 7 o'clock.",
    "lang": "en"
   },
   {
-   "start": 377.26,
-   "end": 378.82,
+   "start": 377.52,
+   "end": 379.24,
    "text": "Спросите, сегодня?",
    "lang": "ru"
   },
   {
-   "start": 378.82,
-   "end": 380.82,
+   "start": 381.32,
+   "end": 381.82,
    "text": "Today?",
    "lang": "en"
   },
   {
-   "start": 383.58,
-   "end": 386.02,
+   "start": 383.9,
+   "end": 386.16,
    "text": "Скажите, не завтра вечером?",
    "lang": "ru"
   },
   {
-   "start": 388.8,
-   "end": 390.6,
+   "start": 389.56,
+   "end": 390.8,
    "text": "Not tomorrow night.",
    "lang": "en"
   },
   {
-   "start": 394.18,
-   "end": 396.3,
+   "start": 394.22,
+   "end": 396.66,
    "text": "Скажите, я не собираюсь есть.",
    "lang": "ru"
   },
   {
-   "start": 399.92,
-   "end": 401.32,
+   "start": 400.28,
+   "end": 401.56,
    "text": "I'm not going to eat.",
    "lang": "en"
   },
   {
-   "start": 404.26,
-   "end": 406.86,
+   "start": 405.2,
+   "end": 407.16,
    "text": "Я не собираюсь есть с вами.",
    "lang": "ru"
   },
   {
-   "start": 411.02,
-   "end": 412.58,
+   "start": 411.28,
+   "end": 412.78,
    "text": "I'm not going to eat with you.",
    "lang": "en"
   },
   {
-   "start": 416.26,
-   "end": 419.56,
+   "start": 416.9,
+   "end": 419.74,
    "text": "Я не собираюсь есть с вами завтра вечером.",
    "lang": "ru"
   },
   {
-   "start": 424.62,
-   "end": 426.9,
+   "start": 425.0,
+   "end": 427.12,
    "text": "I'm not going to eat with you tomorrow night.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 432.04,
-   "end": 434.38,
+   "start": 432.38,
+   "end": 434.62,
    "text": "I'm not going to eat with you tomorrow night.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 439.34,
-   "end": 442.5,
+   "start": 439.88,
+   "end": 442.66,
    "text": "А сейчас она добавляет, подчеркивая,",
    "lang": "ru"
   },
   {
-   "start": 442.5,
-   "end": 446.02,
+   "start": 442.98,
+   "end": 446.2,
    "text": "но я хотела бы поужинать с вами сегодня вечером.",
    "lang": "ru"
   },
   {
-   "start": 446.02,
-   "end": 451.22,
+   "start": 446.58,
+   "end": 451.46,
    "text": "Для усиления интонации используйте полную форму вместо сокращенной.",
    "lang": "ru"
   },
   {
-   "start": 456.36,
-   "end": 458.58,
+   "start": 456.78,
+   "end": 458.98,
    "text": "But I would like to have dinner with you tonight.",
    "lang": "en"
   },
   {
-   "start": 463.88,
-   "end": 466.18,
+   "start": 464.3,
+   "end": 466.56,
    "text": "But I would like to have dinner with you tonight.",
    "lang": "en"
   },
   {
-   "start": 469.7,
-   "end": 474.42,
+   "start": 471.86,
+   "end": 474.76,
    "text": "Вот как спросить, сколько у вас долларов.",
    "lang": "ru"
   },
   {
-   "start": 476.02,
-   "end": 477.94,
+   "start": 475.06,
+   "end": 477.82,
    "text": "Как спросить «Сколько долларов?»",
    "lang": "ru"
   },
   {
-   "start": 477.94,
-   "end": 478.78,
+   "start": 478.14,
+   "end": 479.02,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 479.08,
-   "end": 480.24,
+   "start": 479.44,
+   "end": 480.6,
    "text": "How many dollars?",
    "lang": "en"
   },
   {
-   "start": 482.94,
-   "end": 483.7,
+   "start": 483.5,
+   "end": 483.94,
    "text": "Many.",
    "lang": "en"
   },
   {
-   "start": 485.04,
-   "end": 485.8,
+   "start": 485.7,
+   "end": 486.1,
    "text": "Many.",
    "lang": "en"
   },
   {
-   "start": 487.16,
-   "end": 488.2,
+   "start": 487.86,
+   "end": 488.46,
    "text": "How many?",
    "lang": "en"
   },
   {
-   "start": 489.82,
-   "end": 490.86,
+   "start": 490.48,
+   "end": 491.14,
    "text": "How many?",
    "lang": "en"
   },
   {
-   "start": 492.5,
-   "end": 493.54,
+   "start": 493.16,
+   "end": 494.34,
    "text": "How many?",
    "lang": "en"
   },
   {
-   "start": 493.68,
-   "end": 493.76,
+   "start": 497.24,
+   "end": 499.0,
+   "text": "Как спросить сколько?",
+   "lang": "ru"
+  },
+  {
+   "start": 501.06,
+   "end": 501.74,
+   "text": "How many?",
+   "lang": "en"
+  },
+  {
+   "start": 503.84,
+   "end": 506.36,
+   "text": "Спросите еще раз, сколько долларов?",
+   "lang": "ru"
+  },
+  {
+   "start": 509.46,
+   "end": 510.54,
    "text": "How many dollars?",
    "lang": "en"
   },
   {
-   "start": 500.42,
-   "end": 501.44,
-   "text": "How many?",
-   "lang": "en"
-  },
-  {
-   "start": 508.78,
-   "end": 510.2,
+   "start": 513.64,
+   "end": 514.74,
    "text": "How many dollars?",
    "lang": "en"
   },
   {
-   "start": 517.42,
-   "end": 519.14,
+   "start": 517.82,
+   "end": 519.54,
    "text": "Сколько у вас есть долларов?",
    "lang": "ru"
   },
   {
-   "start": 519.52,
-   "end": 522.58,
+   "start": 519.9,
+   "end": 522.8,
    "text": "How many dollars do you have?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 526.26,
-   "end": 527.02,
+   "start": 526.6,
+   "end": 527.12,
    "text": "Have",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 528.22,
-   "end": 528.98,
+   "start": 528.84,
+   "end": 529.4,
    "text": "Have",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 530.38,
-   "end": 531.6,
+   "start": 531.12,
+   "end": 531.98,
    "text": "You have",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 533.74,
-   "end": 535.12,
+   "start": 534.5,
+   "end": 535.44,
    "text": "Do you have",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 537.32,
-   "end": 538.64,
+   "start": 538.0,
+   "end": 538.98,
    "text": "Do you have?",
    "lang": "en"
   },
   {
-   "start": 540.14,
-   "end": 544.4,
+   "start": 541.54,
+   "end": 544.44,
    "text": "Как сказать по-английски «У вас есть»?",
    "lang": "ru"
   },
   {
-   "start": 546.32,
-   "end": 547.34,
+   "start": 546.88,
+   "end": 547.7,
    "text": "You have.",
    "lang": "en"
   },
   {
-   "start": 549.96,
-   "end": 552.2,
+   "start": 550.14,
+   "end": 552.56,
    "text": "Спросите, сколько у меня долларов.",
    "lang": "ru"
   },
   {
-   "start": 555.82,
-   "end": 558.08,
+   "start": 556.66,
+   "end": 558.38,
    "text": "How many dollars do you have?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 561.64,
-   "end": 564.48,
+   "start": 562.46,
+   "end": 564.74,
    "text": "У меня есть 14 долларов.",
    "lang": "ru"
   },
   {
-   "start": 564.7,
-   "end": 565.64,
+   "start": 565.0,
+   "end": 565.96,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 566.02,
-   "end": 568.16,
+   "start": 566.66,
+   "end": 568.5,
    "text": "I have fourteen dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 573.02,
-   "end": 573.52,
+   "start": 573.08,
+   "end": 573.86,
    "text": "Fourteen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 576.3,
-   "end": 576.8,
+   "start": 576.38,
+   "end": 577.2,
    "text": "Fourteen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 578.6,
-   "end": 580.2,
+   "start": 579.7,
+   "end": 580.52,
    "text": "I have.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 581.74,
-   "end": 584.56,
+   "start": 582.88,
+   "end": 584.98,
    "text": "I have fourteen dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 588.38,
-   "end": 592.3,
+   "start": 589.54,
+   "end": 592.42,
    "text": "Как сказать по-английски четырнадцать?",
    "lang": "ru"
   },
   {
-   "start": 594.42,
-   "end": 595.58,
+   "start": 595.02,
+   "end": 595.92,
    "text": "Fourteen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 597.54,
-   "end": 600.72,
+   "start": 598.5,
+   "end": 600.8,
    "text": "А как сказать «У меня есть»?",
    "lang": "ru"
   },
   {
-   "start": 603.12,
-   "end": 604.16,
+   "start": 603.74,
+   "end": 604.56,
    "text": "I have.",
    "lang": "en"
   },
   {
-   "start": 611.0,
-   "end": 613.4,
+   "start": 607.5,
+   "end": 608.4,
+   "text": "I have.",
+   "lang": "en"
+  },
+  {
+   "start": 611.34,
+   "end": 613.8,
    "text": "Спросите, сколько у меня долларов?",
    "lang": "ru"
   },
   {
-   "start": 617.64,
-   "end": 619.54,
+   "start": 618.16,
+   "end": 619.84,
    "text": "How many dollars do you have?",
    "lang": "en"
   },
   {
-   "start": 623.94,
-   "end": 624.76,
+   "start": 624.2,
+   "end": 625.0,
    "text": "Отвечайте.",
    "lang": "ru"
   },
   {
-   "start": 624.9,
-   "end": 627.26,
+   "start": 625.3,
+   "end": 627.6,
    "text": "У меня есть 14 долларов.",
    "lang": "ru"
   },
   {
-   "start": 630.56,
-   "end": 633.26,
+   "start": 631.94,
+   "end": 633.8,
    "text": "I have $14.",
    "lang": "en"
   },
   {
-   "start": 636.68,
-   "end": 640.0,
+   "start": 638.12,
+   "end": 640.4,
    "text": "У меня есть 15 долларов.",
    "lang": "ru"
   },
   {
-   "start": 640.0,
-   "end": 643.14,
+   "start": 640.66,
+   "end": 643.72,
    "text": "Listen and repeat. I have $15.",
    "lang": "en"
   },
   {
-   "start": 654.24,
-   "end": 655.66,
+   "start": 647.98,
+   "end": 648.84,
+   "text": "15.",
+   "lang": "en"
+  },
+  {
+   "start": 651.28,
+   "end": 652.12,
+   "text": "15.",
+   "lang": "en"
+  },
+  {
+   "start": 654.56,
+   "end": 656.86,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 655.66,
-   "end": 656.7,
-   "text": "Fifteen.",
+   "start": 659.08,
+   "end": 660.0,
+   "text": "15.",
    "lang": "en"
   },
   {
-   "start": 662.02,
-   "end": 664.36,
+   "start": 662.22,
+   "end": 664.8,
    "text": "Спросите, сколько у меня долларов?",
    "lang": "ru"
   },
   {
-   "start": 668.38,
-   "end": 670.24,
+   "start": 668.9,
+   "end": 670.54,
    "text": "How many dollars do you have?",
    "lang": "en"
   },
   {
-   "start": 673.62,
-   "end": 676.48,
+   "start": 674.68,
+   "end": 676.8,
    "text": "У меня есть 15 долларов.",
    "lang": "ru"
   },
   {
-   "start": 679.2,
-   "end": 683.14,
+   "start": 681.72,
+   "end": 683.74,
    "text": "I have $15.",
    "lang": "en"
   },
   {
-   "start": 687.48,
-   "end": 692.08,
+   "start": 688.66,
+   "end": 692.4,
    "text": "Сейчас скажите, у меня есть 14 долларов.",
    "lang": "ru"
   },
   {
-   "start": 695.9,
-   "end": 698.52,
+   "start": 697.32,
+   "end": 699.24,
    "text": "I have $14.",
    "lang": "en"
   },
   {
-   "start": 703.4,
-   "end": 709.4,
+   "start": 704.14,
+   "end": 709.5,
    "text": "Как и в русском языке, английское слово четырнадцать состоит из двух частей.",
    "lang": "ru"
   },
   {
-   "start": 709.42,
-   "end": 713.74,
+   "start": 709.78,
+   "end": 714.12,
    "text": "Самого слова четыре – four, и окончание – teen.",
    "lang": "ru"
   },
   {
-   "start": 713.98,
-   "end": 720.38,
+   "start": 714.46,
+   "end": 720.54,
    "text": "Такое окончание имеют все английские числа от тринадцати до девятнадцати.",
    "lang": "ru"
   },
   {
-   "start": 720.96,
-   "end": 723.14,
+   "start": 720.92,
+   "end": 723.22,
    "text": "Скажите еще раз – четырнадцать.",
    "lang": "ru"
   },
   {
-   "start": 729.18,
-   "end": 732.42,
+   "start": 726.0,
+   "end": 726.82,
+   "text": "14.",
+   "lang": "en"
+  },
+  {
+   "start": 729.6,
+   "end": 732.46,
    "text": "Сейчас попробуйте сказать шестнадцать.",
    "lang": "ru"
   },
   {
-   "start": 734.98,
-   "end": 735.74,
+   "start": 735.12,
+   "end": 735.86,
    "text": "Sixteen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 738.64,
-   "end": 739.4,
+   "start": 738.52,
+   "end": 739.58,
    "text": "Sixteen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 742.38,
-   "end": 743.14,
+   "start": 742.48,
+   "end": 743.26,
    "text": "Sixteen.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 745.84,
-   "end": 748.72,
+   "start": 745.92,
+   "end": 749.12,
    "text": "Спросите, есть ли у меня шестнадцать долларов?",
    "lang": "ru"
   },
   {
-   "start": 752.8,
-   "end": 755.04,
+   "start": 753.56,
+   "end": 755.36,
    "text": "Do you have sixteen dollars?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 759.62,
-   "end": 762.88,
+   "start": 759.8,
+   "end": 763.26,
    "text": "Скажите, нет, у меня тринадцать долларов.",
    "lang": "ru"
   },
   {
-   "start": 767.32,
-   "end": 770.44,
+   "start": 768.7,
+   "end": 771.08,
    "text": "No, I have $13.",
    "lang": "en"
   },
   {
-   "start": 778.64,
-   "end": 781.0,
+   "start": 776.52,
+   "end": 777.26,
+   "text": "13.",
+   "lang": "en"
+  },
+  {
+   "start": 779.46,
+   "end": 781.72,
    "text": "Сейчас скажите 15",
    "lang": "ru"
   },
   {
-   "start": 781.0,
-   "end": 781.6,
-   "text": "Fifteen.",
+   "start": 784.22,
+   "end": 784.96,
+   "text": "15.",
    "lang": "en"
   },
   {
-   "start": 787.12,
-   "end": 790.04,
+   "start": 787.48,
+   "end": 790.38,
    "text": "Скажите, что у вас 15 долларов",
    "lang": "ru"
   },
   {
-   "start": 793.54,
-   "end": 796.36,
+   "start": 794.94,
+   "end": 796.86,
    "text": "I have $15.",
    "lang": "en"
   },
   {
-   "start": 799.5,
-   "end": 804.42,
+   "start": 801.42,
+   "end": 804.48,
    "text": "Как сказать «У меня есть один доллар»?",
    "lang": "ru"
   },
   {
-   "start": 807.28,
-   "end": 809.1,
+   "start": 808.02,
+   "end": 809.28,
    "text": "I have one dollar.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 811.52,
-   "end": 813.86,
+   "start": 812.84,
+   "end": 814.22,
    "text": "I have $1.",
    "lang": "en"
   },
   {
-   "start": 816.48,
-   "end": 820.46,
+   "start": 817.78,
+   "end": 820.84,
    "text": "А вот как звучит по-английски слово деньги.",
    "lang": "ru"
   },
   {
-   "start": 820.76,
-   "end": 821.76,
+   "start": 821.1,
+   "end": 822.06,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 822.14,
-   "end": 822.74,
+   "start": 822.52,
+   "end": 823.0,
    "text": "Money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 824.32,
-   "end": 825.08,
+   "start": 824.7,
+   "end": 825.12,
    "text": "Knee.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 826.28,
-   "end": 827.04,
+   "start": 826.64,
+   "end": 827.06,
    "text": "Knee.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 828.04,
-   "end": 828.8,
+   "start": 828.56,
+   "end": 829.04,
    "text": "Money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 830.74,
-   "end": 830.9,
+   "end": 831.2,
    "text": "Money.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 832.48,
-   "end": 833.88,
+   "start": 832.9,
+   "end": 834.12,
    "text": "Сколько у вас денег?",
    "lang": "ru"
   },
   {
-   "start": 833.88,
-   "end": 835.14,
+   "start": 834.5,
+   "end": 835.42,
    "text": "Listen and repeat.",
    "lang": "en"
   },
   {
-   "start": 839.12,
-   "end": 841.04,
+   "start": 839.64,
+   "end": 841.22,
    "text": "How much money do you have?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 845.04,
-   "end": 846.2,
+   "start": 845.44,
+   "end": 846.42,
    "text": "How much money?",
    "lang": "en"
   },
   {
-   "start": 848.92,
-   "end": 850.74,
+   "start": 849.4,
+   "end": 850.94,
    "text": "How much money do you have?",
    "lang": "en"
   },
   {
-   "start": 855.08,
-   "end": 857.66,
+   "start": 855.16,
+   "end": 857.94,
    "text": "Спросите еще раз. Сколько у вас денег?",
    "lang": "ru"
   },
   {
-   "start": 861.64,
-   "end": 863.44,
+   "start": 862.16,
+   "end": 863.7,
    "text": "How much money do you have?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 867.14,
-   "end": 870.56,
+   "start": 867.92,
+   "end": 870.96,
    "text": "Сейчас спросите, сколько у меня долларов.",
    "lang": "ru"
   },
   {
-   "start": 874.34,
-   "end": 876.28,
+   "start": 874.84,
+   "end": 876.56,
    "text": "How many dollars do you have?",
    "lang": "en"
   },
   {
-   "start": 879.9,
-   "end": 883.64,
+   "start": 880.44,
+   "end": 884.16,
    "text": "Слушайте и повторяйте эти два вопроса вместе.",
    "lang": "ru"
   },
   {
-   "start": 883.64,
-   "end": 886.44,
+   "start": 884.6,
+   "end": 886.9,
    "text": "How much money? How many dollars?",
    "lang": "en"
   },
   {
-   "start": 891.54,
-   "end": 893.62,
+   "start": 892.14,
+   "end": 893.9,
    "text": "How much? How many?",
    "lang": "en"
   },
   {
-   "start": 897.7,
-   "end": 904.26,
+   "start": 898.14,
+   "end": 904.42,
    "text": "Слово much используется для того, чтобы спросить об общем количестве чего-то.",
    "lang": "ru"
   },
   {
-   "start": 904.3,
-   "end": 910.82,
+   "start": 904.8,
+   "end": 910.44,
    "text": "Но спрашивая о конкретной сумме, в долларах, например, нужно использовать слово many.",
    "lang": "ru"
   },
   {
-   "start": 910.98,
-   "end": 913.98,
+   "start": 910.66,
+   "end": 914.34,
    "text": "Сейчас спросите, сколько у меня денег?",
    "lang": "ru"
   },
   {
-   "start": 917.2,
-   "end": 919.06,
-   "text": "Как много денег у вас?",
-   "lang": "ru"
-  },
-  {
-   "start": 919.06,
-   "end": 919.4,
-   "text": "have.",
+   "start": 918.0,
+   "end": 919.5,
+   "text": "How much money do you have?",
    "lang": "en"
   },
   {
-   "start": 923.86,
-   "end": 926.16,
+   "start": 923.16,
+   "end": 926.46,
    "text": "Продавщица. Сколько вы ей должны?",
    "lang": "ru"
   },
   {
-   "start": 928.66,
-   "end": 930.52,
+   "start": 929.46,
+   "end": 930.68,
    "text": "How much do I owe you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 933.6,
-   "end": 936.1,
+   "start": 933.68,
+   "end": 936.26,
    "text": "Она отвечает. 15 долларов, сэр.",
    "lang": "ru"
   },
   {
-   "start": 938.98,
-   "end": 941.0,
-   "text": "15 долларов, сэр.",
-   "lang": "ru"
+   "start": 939.6,
+   "end": 941.06,
+   "text": "$15, sir.",
+   "lang": "en"
   },
   {
-   "start": 944.18,
-   "end": 946.98,
+   "start": 944.42,
+   "end": 947.4,
    "text": "Скажите. 14 долларов, пожалуйста.",
    "lang": "ru"
   },
   {
-   "start": 950.24,
-   "end": 952.0,
-   "text": "14 долларов, пожалуйста.",
-   "lang": "ru"
+   "start": 950.74,
+   "end": 952.32,
+   "text": "$14, please.",
+   "lang": "en"
   },
   {
-   "start": 955.4,
-   "end": 958.4,
+   "start": 955.68,
+   "end": 958.76,
    "text": "Скажите, у меня есть 10 долларов.",
    "lang": "ru"
   },
   {
-   "start": 960.78,
-   "end": 963.96,
+   "start": 962.84,
+   "end": 964.38,
    "text": "I have $10.",
    "lang": "en"
   },
   {
-   "start": 968.28,
-   "end": 970.92,
+   "start": 968.46,
+   "end": 971.24,
    "text": "Спросите, у вас есть 5 долларов?",
    "lang": "ru"
   },
   {
-   "start": 974.34,
-   "end": 976.26,
+   "start": 974.96,
+   "end": 976.54,
    "text": "Do you have $5?",
    "lang": "en"
   },
   {
-   "start": 983.86,
-   "end": 986.22,
+   "start": 980.28,
+   "end": 981.34,
+   "text": "$5.",
+   "lang": "en"
+  },
+  {
+   "start": 984.04,
+   "end": 986.48,
    "text": "Спросите, сколько вы должны мне?",
    "lang": "ru"
   },
   {
-   "start": 989.52,
-   "end": 991.18,
+   "start": 990.04,
+   "end": 991.36,
    "text": "How much do I owe you?",
    "lang": "en"
   },
   {
-   "start": 994.32,
-   "end": 996.66,
+   "start": 994.94,
+   "end": 997.14,
    "text": "Спросите, сколько долларов?",
    "lang": "ru"
   },
   {
-   "start": 999.58,
-   "end": 1000.82,
+   "start": 1000.18,
+   "end": 1001.32,
    "text": "How many dollars?",
    "lang": "en"
   },
   {
-   "start": 1002.16,
-   "end": 1006.36,
+   "start": 1004.36,
+   "end": 1006.68,
    "text": "А как спросить, сколько денег?",
    "lang": "ru"
   },
   {
-   "start": 1008.44,
-   "end": 1009.96,
+   "start": 1009.38,
+   "end": 1010.24,
    "text": "How much money?",
    "lang": "en"
   },
   {
-   "start": 1012.38,
-   "end": 1013.54,
+   "start": 1012.94,
+   "end": 1013.88,
    "text": "How much money?",
    "lang": "en"
   },
   {
-   "start": 1016.2,
-   "end": 1017.54,
+   "start": 1016.58,
+   "end": 1017.8,
    "text": "Сколько у вас денег?",
    "lang": "ru"
   },
   {
-   "start": 1021.3,
-   "end": 1022.98,
+   "start": 1021.78,
+   "end": 1023.32,
    "text": "How much money do you have?",
    "lang": "en"
   },
   {
-   "start": 1027.06,
-   "end": 1030.3,
+   "start": 1027.28,
+   "end": 1030.62,
    "text": "Спросите у продавщицы, сколько вы ей должны.",
    "lang": "ru"
   },
   {
-   "start": 1033.64,
-   "end": 1035.1,
+   "start": 1034.06,
+   "end": 1035.3,
    "text": "How much do I owe you?",
    "lang": "en"
   },
   {
-   "start": 1038.12,
-   "end": 1041.16,
+   "start": 1038.72,
+   "end": 1041.32,
    "text": "Она отвечает, 15 долларов, сэр.",
    "lang": "ru"
   },
   {
-   "start": 1045.2,
-   "end": 1046.22,
+   "start": 1045.02,
+   "end": 1046.48,
    "text": "$15, sir.",
    "lang": "en"
   },
   {
-   "start": 1050.22,
-   "end": 1051.34,
+   "start": 1050.18,
+   "end": 1051.58,
    "text": "$15, sir.",
    "lang": "en"
   },
   {
-   "start": 1054.3,
-   "end": 1057.68,
+   "start": 1055.28,
+   "end": 1057.88,
    "text": "Вот как еще можно сказать об этом.",
    "lang": "ru"
   },
   {
-   "start": 1057.68,
-   "end": 1058.98,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 1058.2,
+   "end": 1059.18,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 1058.98,
-   "end": 1061.16,
+   "start": 1059.64,
+   "end": 1061.38,
    "text": "It's $15, sir.",
    "lang": "en"
   },
   {
-   "start": 1065.98,
-   "end": 1068.3,
+   "start": 1065.4,
+   "end": 1065.88,
+   "text": "It's",
+   "lang": "en"
+  },
+  {
+   "start": 1067.5,
+   "end": 1068.98,
    "text": "It's $15.",
    "lang": "en"
   },
   {
-   "start": 1087.68,
-   "end": 1089.26,
-   "text": "It's fifteen dollars.",
+   "start": 1072.28,
+   "end": 1084.26,
+   "text": "Дословно вы произносите «это 15 долларов». Слово «эт» подразумевает сумму, которую вы должны. Скажите еще раз «это 15 долларов».",
    "lang": "ru"
   },
   {
-   "start": 1092.68,
-   "end": 1094.64,
+   "start": 1088.06,
+   "end": 1089.72,
    "text": "It's fifteen dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1097.84,
-   "end": 1102.22,
+   "start": 1093.44,
+   "end": 1094.98,
+   "text": "It's fifteen dollars.",
+   "lang": "en"
+  },
+  {
+   "start": 1098.76,
+   "end": 1102.76,
    "text": "А сейчас скажите просто. Четырнадцать долларов, пожалуйста.",
    "lang": "ru"
   },
   {
-   "start": 1106.26,
-   "end": 1108.08,
+   "start": 1106.76,
+   "end": 1108.4,
    "text": "Fourteen dollars, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1111.86,
-   "end": 1114.96,
+   "start": 1112.4,
+   "end": 1115.12,
    "text": "Помните, как сказать «Я не понимаю»?",
    "lang": "ru"
   },
   {
-   "start": 1117.68,
-   "end": 1119.22,
+   "start": 1118.36,
+   "end": 1119.66,
    "text": "I don't understand.",
-   "lang": "ru"
-  },
-  {
-   "start": 1119.22,
-   "end": 1119.56,
-   "text": "Stand.",
    "lang": "en"
   },
   {
-   "start": 1122.44,
-   "end": 1123.28,
+   "start": 1122.88,
+   "end": 1123.36,
    "text": "Don't.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1125.06,
-   "end": 1127.72,
+   "start": 1125.0,
+   "end": 1127.92,
    "text": "Сейчас попробуйте сказать, у меня нет.",
    "lang": "ru"
   },
   {
-   "start": 1130.12,
-   "end": 1131.44,
+   "start": 1130.86,
+   "end": 1131.78,
    "text": "I don't have.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1134.04,
-   "end": 1135.18,
+   "start": 1134.72,
+   "end": 1135.54,
    "text": "Don't have.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1137.6,
-   "end": 1138.26,
+   "start": 1137.7,
+   "end": 1138.68,
    "text": "I don't have.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1141.58,
-   "end": 1145.9,
+   "start": 1141.62,
+   "end": 1146.24,
    "text": "Не меняя порядка слов, спросите, у вас нет 16 долларов?",
    "lang": "ru"
   },
   {
-   "start": 1149.5,
-   "end": 1151.58,
+   "start": 1150.12,
+   "end": 1151.9,
    "text": "You don't have $16?",
    "lang": "en"
   },
   {
-   "start": 1155.62,
-   "end": 1158.26,
+   "start": 1155.78,
+   "end": 1158.54,
    "text": "Скажите, у меня есть один доллар.",
    "lang": "ru"
   },
   {
-   "start": 1160.4,
-   "end": 1162.9,
+   "start": 1161.78,
+   "end": 1163.12,
    "text": "I have $1.",
    "lang": "en"
   },
   {
-   "start": 1164.9,
-   "end": 1167.58,
+   "start": 1166.38,
+   "end": 1167.92,
    "text": "I have $1.",
    "lang": "en"
   },
   {
-   "start": 1171.0,
-   "end": 1174.34,
+   "start": 1171.18,
+   "end": 1174.66,
    "text": "Спросите у продавщицы, сколько вы ей должны.",
    "lang": "ru"
   },
   {
-   "start": 1177.68,
-   "end": 1179.08,
+   "start": 1178.0,
+   "end": 1179.26,
    "text": "How much do I owe you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1182.06,
-   "end": 1184.08,
+   "start": 1182.6,
+   "end": 1184.2,
    "text": "How much do I owe you, ma'am?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1187.94,
-   "end": 1189.06,
+   "start": 1188.18,
+   "end": 1189.16,
    "text": "Она отвечает.",
    "lang": "ru"
   },
   {
-   "start": 1189.14,
-   "end": 1190.8,
+   "start": 1189.52,
+   "end": 1190.96,
    "text": "15 долларов, сэр.",
    "lang": "ru"
   },
   {
-   "start": 1194.08,
-   "end": 1195.76,
-   "text": "15 долларов, сэр.",
-   "lang": "ru"
-  },
-  {
-   "start": 1199.22,
-   "end": 1201.82,
-   "text": "Скажите, у меня есть 10 долларов.",
-   "lang": "ru"
-  },
-  {
-   "start": 1205.36,
-   "end": 1207.0,
-   "text": "I have 10 dollars.",
-   "lang": "ru"
-  },
-  {
-   "start": 1210.92,
-   "end": 1213.4,
-   "text": "Спросите, у вас есть пять долларов?",
-   "lang": "ru"
-  },
-  {
-   "start": 1216.64,
-   "end": 1218.56,
-   "text": "Do you have $5?",
-   "lang": "en"
-  },
-  {
-   "start": 1228.98,
-   "end": 1232.34,
-   "text": "Спросите у нее еще раз, сколько вы ей должны?",
-   "lang": "ru"
-  },
-  {
-   "start": 1235.34,
-   "end": 1236.88,
-   "text": "How much do I owe you?",
-   "lang": "en"
-  },
-  {
-   "start": 1239.74,
-   "end": 1242.6,
-   "text": "Скажите, 15 долларов, сэр?",
-   "lang": "ru"
-  },
-  {
-   "start": 1246.26,
-   "end": 1247.22,
+   "start": 1194.38,
+   "end": 1195.82,
    "text": "$15, sir.",
    "lang": "en"
   },
   {
-   "start": 1249.76,
-   "end": 1258.66,
+   "start": 1199.24,
+   "end": 1202.16,
+   "text": "Скажите, у меня есть 10 долларов.",
+   "lang": "ru"
+  },
+  {
+   "start": 1205.84,
+   "end": 1207.4,
+   "text": "I have 10 dollars.",
+   "lang": "en"
+  },
+  {
+   "start": 1211.08,
+   "end": 1213.78,
+   "text": "Спросите, у вас есть пять долларов?",
+   "lang": "ru"
+  },
+  {
+   "start": 1217.24,
+   "end": 1218.86,
+   "text": "Do you have $5?",
+   "lang": "en"
+  },
+  {
+   "start": 1222.32,
+   "end": 1223.3,
+   "text": "Five dollars?",
+   "lang": "en"
+  },
+  {
+   "start": 1225.76,
+   "end": 1226.8,
+   "text": "Five dollars?",
+   "lang": "en"
+  },
+  {
+   "start": 1229.26,
+   "end": 1232.64,
+   "text": "Спросите у нее еще раз, сколько вы ей должны?",
+   "lang": "ru"
+  },
+  {
+   "start": 1235.84,
+   "end": 1237.08,
+   "text": "How much do I owe you?",
+   "lang": "en"
+  },
+  {
+   "start": 1240.28,
+   "end": 1242.68,
+   "text": "Скажите, 15 долларов, сэр?",
+   "lang": "ru"
+  },
+  {
+   "start": 1246.04,
+   "end": 1247.46,
+   "text": "$15, sir.",
+   "lang": "en"
+  },
+  {
+   "start": 1250.82,
+   "end": 1252.52,
+   "text": "It's $15, sir.",
+   "lang": "en"
+  },
+  {
+   "start": 1255.88,
+   "end": 1259.04,
    "text": "Как сказать, у меня нет 16 долларов?",
    "lang": "ru"
   },
   {
-   "start": 1263.32,
-   "end": 1265.66,
+   "start": 1264.04,
+   "end": 1266.1,
    "text": "I don't have $16.",
    "lang": "en"
   },
   {
-   "start": 1270.12,
-   "end": 1275.8,
-   "text": "I don't have $16.",
-   "lang": "ru"
+   "start": 1271.1,
+   "end": 1272.12,
+   "text": "I don't have.",
+   "lang": "en"
   },
   {
-   "start": 1281.4,
-   "end": 1284.8,
+   "start": 1274.82,
+   "end": 1276.86,
+   "text": "I don't have $16.",
+   "lang": "en"
+  },
+  {
+   "start": 1281.84,
+   "end": 1285.14,
    "text": "Скажите, у меня есть 14 долларов.",
    "lang": "ru"
   },
   {
-   "start": 1288.4,
-   "end": 1290.76,
+   "start": 1289.38,
+   "end": 1291.28,
    "text": "I have $14.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1294.5,
-   "end": 1296.9,
+   "start": 1295.54,
+   "end": 1297.42,
    "text": "I have $14.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1301.32,
-   "end": 1303.3,
+   "start": 1301.68,
+   "end": 1303.84,
    "text": "Скажите, но не 15.",
    "lang": "ru"
   },
   {
-   "start": 1306.32,
-   "end": 1307.98,
+   "start": 1307.12,
+   "end": 1308.42,
    "text": "But not 15.",
    "lang": "en"
   },
   {
-   "start": 1310.92,
-   "end": 1312.5,
+   "start": 1311.7,
+   "end": 1313.04,
    "text": "But not 15.",
    "lang": "en"
   },
   {
-   "start": 1315.86,
-   "end": 1319.46,
+   "start": 1316.32,
+   "end": 1319.76,
    "text": "Скажите, хорошо, тогда 14 долларов.",
    "lang": "ru"
   },
   {
-   "start": 1324.54,
-   "end": 1326.58,
+   "start": 1324.98,
+   "end": 1327.2,
    "text": "Okay, then, $14.",
    "lang": "en"
   },
   {
-   "start": 1331.74,
-   "end": 1332.5,
-   "text": "Then.",
-   "lang": "ru"
+   "start": 1332.4,
+   "end": 1332.96,
+   "text": "Then,",
+   "lang": "en"
   },
   {
-   "start": 1334.18,
-   "end": 1334.94,
+   "start": 1334.72,
+   "end": 1335.32,
    "text": "Then.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1336.54,
-   "end": 1339.36,
+   "start": 1337.08,
+   "end": 1339.56,
    "text": "Okay, then. It's $14, sir.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1344.48,
-   "end": 1346.68,
+   "start": 1344.76,
+   "end": 1347.06,
    "text": "Спасибо, мадам. До свидания.",
    "lang": "ru"
   },
   {
-   "start": 1350.32,
-   "end": 1352.18,
+   "start": 1350.98,
+   "end": 1351.76,
    "text": "Thank you, ma'am. Goodbye.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1352.18,
-   "end": 1352.38,
+   "start": 1352.04,
+   "end": 1352.64,
    "text": "Goodbye.",
    "lang": "en"
   },
   {
-   "start": 1355.5,
-   "end": 1359.68,
+   "start": 1356.54,
+   "end": 1359.72,
    "text": "Сейчас вы собираетесь поговорить с продавщицей.",
    "lang": "ru"
   },
   {
-   "start": 1359.68,
-   "end": 1362.12,
+   "start": 1360.14,
+   "end": 1362.32,
    "text": "You are going to speak with the saleswoman.",
    "lang": "en"
   },
   {
-   "start": 1362.8,
-   "end": 1365.28,
+   "start": 1362.64,
+   "end": 1364.02,
+   "text": "with the saleswoman.",
+   "lang": "en"
+  },
+  {
+   "start": 1364.36,
+   "end": 1365.44,
    "text": "С продавщицей.",
    "lang": "ru"
   },
   {
-   "start": 1365.28,
-   "end": 1367.82,
+   "start": 1365.76,
+   "end": 1368.06,
    "text": "You are going to speak with the saleswoman.",
    "lang": "en"
   },
   {
-   "start": 1368.4,
-   "end": 1370.7,
+   "start": 1368.48,
+   "end": 1371.02,
    "text": "Спросите, сколько вы ей должны.",
    "lang": "ru"
   },
   {
-   "start": 1372.96,
-   "end": 1379.4,
+   "start": 1374.12,
+   "end": 1375.28,
+   "text": "How much do I owe you?",
+   "lang": "en"
+  },
+  {
+   "start": 1378.38,
+   "end": 1379.6,
    "text": "Как она ответит вам?",
    "lang": "ru"
   },
   {
-   "start": 1379.5,
-   "end": 1380.72,
+   "start": 1379.92,
+   "end": 1381.26,
    "text": "Одиннадцать долларов.",
    "lang": "ru"
   },
   {
-   "start": 1387.32,
-   "end": 1389.04,
-   "text": "It's eleven dollars.",
-   "lang": "ru"
+   "start": 1383.62,
+   "end": 1384.66,
+   "text": "Eleven dollars.",
+   "lang": "en"
   },
   {
-   "start": 1392.5,
-   "end": 1395.56,
+   "start": 1387.92,
+   "end": 1389.34,
+   "text": "It's eleven dollars.",
+   "lang": "en"
+  },
+  {
+   "start": 1392.84,
+   "end": 1395.88,
    "text": "Спросите еще раз, сколько вы ей должны?",
    "lang": "ru"
   },
   {
-   "start": 1398.72,
-   "end": 1400.9,
+   "start": 1399.62,
+   "end": 1401.06,
    "text": "How much do I owe you?",
    "lang": "en"
   },
   {
-   "start": 1404.42,
-   "end": 1407.88,
+   "start": 1404.82,
+   "end": 1407.7,
    "text": "Попробуйте сказать, вы должны мне...",
    "lang": "ru"
   },
   {
-   "start": 1409.3,
-   "end": 1411.04,
+   "start": 1410.18,
+   "end": 1411.06,
    "text": "You owe me...",
-   "lang": "ru"
-  },
-  {
-   "start": 1411.04,
-   "end": 1413.6,
-   "text": "Me",
    "lang": "en"
   },
   {
-   "start": 1414.1,
-   "end": 1416.32,
-   "text": "You owe me...",
-   "lang": "ru"
+   "start": 1413.54,
+   "end": 1414.04,
+   "text": "Me.",
+   "lang": "en"
   },
   {
-   "start": 1418.28,
-   "end": 1419.4,
+   "start": 1415.8,
+   "end": 1416.42,
+   "text": "You owe me...",
+   "lang": "en"
+  },
+  {
+   "start": 1418.78,
+   "end": 1419.68,
    "text": "You owe me",
    "lang": "en"
   },
   {
-   "start": 1420.58,
-   "end": 1423.56,
+   "start": 1422.16,
+   "end": 1423.84,
    "text": "You owe me eleven dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1427.64,
-   "end": 1430.9,
+   "start": 1428.0,
+   "end": 1431.28,
    "text": "Скажите, вы должны мне одиннадцать долларов.",
    "lang": "ru"
   },
   {
-   "start": 1434.58,
-   "end": 1436.9,
+   "start": 1435.42,
+   "end": 1437.24,
    "text": "You owe me eleven dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1441.0,
-   "end": 1446.3,
+   "start": 1441.4,
+   "end": 1446.52,
    "text": "Сейчас она раз за разом будет добавлять к цене по доллару или по два.",
    "lang": "ru"
   },
   {
-   "start": 1446.54,
-   "end": 1453.86,
+   "start": 1446.86,
+   "end": 1453.98,
    "text": "Каждый раз, когда она будет говорить вам об этом, складывайте числа в уме и называйте общую сумму.",
    "lang": "ru"
   },
   {
-   "start": 1453.86,
-   "end": 1456.98,
+   "start": 1454.38,
+   "end": 1457.38,
    "text": "You owe me $11 and $1.",
    "lang": "en"
   },
   {
-   "start": 1462.84,
-   "end": 1465.16,
+   "start": 1460.02,
+   "end": 1461.18,
+   "text": "$12.",
+   "lang": "en"
+  },
+  {
+   "start": 1463.82,
+   "end": 1465.72,
    "text": "I owe you $12.",
    "lang": "en"
   },
   {
-   "start": 1468.56,
-   "end": 1472.12,
+   "start": 1469.78,
+   "end": 1472.58,
    "text": "Yes, $12 and $2.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1474.76,
-   "end": 1476.12,
+   "start": 1475.5,
+   "end": 1476.64,
    "text": "$14.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1478.18,
-   "end": 1480.86,
+   "start": 1479.52,
+   "end": 1481.34,
    "text": "I owe you $14.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1484.38,
-   "end": 1487.22,
+   "start": 1485.56,
+   "end": 1487.5,
    "text": "Yes, and $1, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1490.16,
-   "end": 1491.52,
+   "start": 1491.02,
+   "end": 1492.16,
    "text": "$15.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1494.84,
-   "end": 1497.04,
+   "start": 1495.66,
+   "end": 1497.54,
    "text": "I owe you $15.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1501.8,
-   "end": 1504.08,
+   "start": 1501.92,
+   "end": 1504.44,
    "text": "Yes, $15 and 1.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1507.4,
-   "end": 1508.0,
+   "start": 1507.3,
+   "end": 1508.54,
    "text": "$16.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1510.28,
-   "end": 1510.88,
-   "text": "$16.",
-   "lang": "ru"
-  },
-  {
-   "start": 1510.88,
-   "end": 1513.8,
+   "start": 1511.4,
+   "end": 1514.04,
    "text": "Now I owe you $16, ma'am.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1519.52,
-   "end": 1523.38,
+   "start": 1519.88,
+   "end": 1524.06,
    "text": "Yes, you owe me $16. Do you have $16?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1524.6,
-   "end": 1527.56,
+   "start": 1524.58,
+   "end": 1527.84,
    "text": "Скажите, что у вас нет 16 долларов.",
    "lang": "ru"
   },
   {
-   "start": 1531.9,
-   "end": 1534.14,
+   "start": 1532.4,
+   "end": 1534.5,
    "text": "I don't have $16.",
    "lang": "en"
   },
   {
-   "start": 1538.42,
-   "end": 1540.8,
+   "start": 1539.04,
+   "end": 1541.16,
    "text": "I don't have $16.",
    "lang": "en"
   },
   {
-   "start": 1545.2,
-   "end": 1546.98,
+   "start": 1545.7,
+   "end": 1547.24,
    "text": "How much money do you have?",
    "lang": "en"
   },
   {
-   "start": 1547.8,
-   "end": 1550.94,
+   "start": 1547.86,
+   "end": 1551.3,
    "text": "Скажите, что у вас есть 15 долларов.",
    "lang": "ru"
   },
   {
-   "start": 1553.42,
-   "end": 1557.14,
+   "start": 1555.9,
+   "end": 1557.92,
    "text": "I have $15.",
    "lang": "en"
   },
   {
-   "start": 1561.94,
-   "end": 1565.26,
+   "start": 1562.52,
+   "end": 1565.58,
    "text": "Спросите еще раз, сколько вы ей должны?",
    "lang": "ru"
   },
   {
-   "start": 1565.26,
-   "end": 1569.66,
+   "start": 1568.64,
+   "end": 1569.82,
    "text": "me. How much do I owe you?",
    "lang": "en"
   },
   {
-   "start": 1571.2,
-   "end": 1578.5,
+   "start": 1572.88,
+   "end": 1573.68,
+   "text": "How much?",
+   "lang": "en"
+  },
+  {
+   "start": 1575.52,
+   "end": 1578.82,
    "text": "А сейчас спросите, сколько долларов вы хотите?",
    "lang": "ru"
   },
   {
-   "start": 1581.86,
-   "end": 1584.02,
+   "start": 1582.76,
+   "end": 1584.28,
    "text": "How many dollars do you want?",
    "lang": "en"
   },
   {
-   "start": 1587.72,
-   "end": 1588.54,
+   "start": 1588.2,
+   "end": 1588.82,
    "text": "How many?",
    "lang": "en"
   },
   {
-   "start": 1590.3,
-   "end": 1592.26,
+   "start": 1590.86,
+   "end": 1592.52,
    "text": "How many dollars do you want?",
    "lang": "en"
   },
   {
-   "start": 1592.72,
-   "end": 1599.52,
+   "start": 1596.46,
+   "end": 1599.88,
    "text": "Как ей сказать, вы должны мне 10 долларов?",
    "lang": "ru"
   },
   {
-   "start": 1603.28,
-   "end": 1605.06,
+   "start": 1603.8,
+   "end": 1605.46,
    "text": "You owe me $10.",
    "lang": "en"
   },
   {
-   "start": 1608.8,
-   "end": 1610.62,
+   "start": 1609.38,
+   "end": 1611.02,
    "text": "You owe me $10.",
    "lang": "en"
   },
   {
-   "start": 1614.6,
-   "end": 1615.84,
+   "start": 1614.94,
+   "end": 1616.26,
    "text": "Слушайте ответ.",
    "lang": "ru"
   },
   {
-   "start": 1617.88,
-   "end": 1628.54,
+   "start": 1616.76,
+   "end": 1618.34,
+   "text": "Here's $10, ma'am.",
+   "lang": "en"
+  },
+  {
+   "start": 1618.84,
+   "end": 1628.64,
    "text": "Он сказал, вот 10 долларов. Сейчас представьте, что вы в американском ресторане. Вы собираетесь поговорить с барменом.",
    "lang": "ru"
   },
   {
-   "start": 1629.14,
-   "end": 1631.84,
+   "start": 1629.2,
+   "end": 1632.14,
    "text": "Now imagine that you're in an American restaurant.",
    "lang": "en"
   },
   {
-   "start": 1632.18,
-   "end": 1634.48,
+   "start": 1632.7,
+   "end": 1634.66,
    "text": "You're going to speak with the bartender.",
    "lang": "en"
   },
   {
-   "start": 1634.72,
-   "end": 1641.86,
+   "start": 1635.28,
+   "end": 1642.18,
    "text": "Вежливо скажите, что вы не понимаете, и попросите повторить то, что я вам сейчас сказал.",
    "lang": "ru"
   },
   {
-   "start": 1649.92,
-   "end": 1653.68,
+   "start": 1650.34,
+   "end": 1654.06,
    "text": "I'm sorry, I don't understand you, sir. Repeat, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1661.76,
-   "end": 1670.06,
+   "start": 1662.2,
+   "end": 1670.36,
    "text": "Now imagine you're in an American restaurant. You're going to speak with the bartender. Listen. Hello, what would you like to drink?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1670.8,
-   "end": 1674.62,
+   "start": 1670.84,
+   "end": 1674.72,
    "text": "Вежливо скажите, что вы хотели бы выпить немного пива.",
    "lang": "ru"
   },
   {
-   "start": 1678.64,
-   "end": 1680.58,
+   "start": 1679.08,
+   "end": 1680.84,
    "text": "I'd like to have some beer, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1684.82,
-   "end": 1685.66,
+   "start": 1685.2,
+   "end": 1685.96,
    "text": "Some beer.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1688.0,
-   "end": 1689.86,
+   "start": 1688.44,
+   "end": 1690.12,
    "text": "I'd like to have some beer, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1694.0,
-   "end": 1695.54,
+   "start": 1694.48,
+   "end": 1695.8,
    "text": "Would you like one or two?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1695.9,
-   "end": 1696.96,
+   "start": 1696.3,
+   "end": 1697.26,
    "text": "One or two?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1697.38,
-   "end": 1699.52,
+   "start": 1697.74,
+   "end": 1699.74,
    "text": "One. One beer, please.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1699.92,
-   "end": 1701.6,
+   "start": 1700.24,
+   "end": 1701.84,
    "text": "Okay, here's a beer.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1702.24,
-   "end": 1705.06,
+   "start": 1702.26,
+   "end": 1705.4,
    "text": "Спросите у бармена, сколько вы ему должны.",
    "lang": "ru"
   },
   {
-   "start": 1707.88,
-   "end": 1709.34,
+   "start": 1708.32,
+   "end": 1709.48,
    "text": "How much do I owe you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1711.86,
-   "end": 1713.02,
+   "start": 1712.4,
+   "end": 1713.14,
    "text": "How much is it?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1715.08,
-   "end": 1716.28,
+   "start": 1715.48,
+   "end": 1716.64,
    "text": "It's two dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1717.08,
-   "end": 1719.76,
+   "start": 1717.06,
+   "end": 1720.16,
    "text": "Скажите, что у вас нет десяти долларов.",
    "lang": "ru"
   },
   {
-   "start": 1723.38,
-   "end": 1725.18,
+   "start": 1723.92,
+   "end": 1725.46,
    "text": "I don't have ten dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1728.7,
-   "end": 1729.78,
+   "start": 1729.22,
+   "end": 1730.14,
    "text": "Ten dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1731.96,
-   "end": 1733.72,
+   "start": 1732.52,
+   "end": 1734.0,
    "text": "I don't have ten dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1736.54,
-   "end": 1738.88,
+   "start": 1737.76,
+   "end": 1738.6,
    "text": "Not 10.2",
    "lang": "en"
   },
   {
-   "start": 1738.88,
-   "end": 1740.98,
+   "start": 1738.82,
+   "end": 1741.36,
    "text": "Not 10.2",
    "lang": "en"
   },
   {
-   "start": 1741.54,
-   "end": 1745.1,
+   "start": 1741.92,
+   "end": 1745.3,
    "text": "Скажите ему, что сейчас вы понимаете.",
    "lang": "ru"
   },
   {
-   "start": 1747.58,
-   "end": 1749.28,
+   "start": 1748.38,
+   "end": 1749.56,
    "text": "I understand now.",
    "lang": "en"
   },
   {
-   "start": 1751.86,
-   "end": 1753.9,
+   "start": 1752.62,
+   "end": 1754.28,
    "text": "Oh, now I understand.",
    "lang": "en"
   },
   {
-   "start": 1757.74,
-   "end": 1761.38,
+   "start": 1758.16,
+   "end": 1761.74,
    "text": "Скажите бармену, что у вас есть 7 долларов.",
    "lang": "ru"
   },
   {
-   "start": 1764.28,
-   "end": 1766.04,
+   "start": 1764.98,
+   "end": 1766.34,
    "text": "I have seven dollars.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1768.68,
-   "end": 1770.52,
+   "start": 1769.6,
+   "end": 1771.0,
    "text": "I have $7.",
    "lang": "en"
   },
   {
-   "start": 1773.86,
-   "end": 1777.76,
+   "start": 1774.24,
+   "end": 1777.84,
    "text": "Сейчас скажите ему, что вы хотели бы три пива.",
    "lang": "ru"
   },
   {
-   "start": 1780.64,
-   "end": 1782.26,
+   "start": 1781.22,
+   "end": 1782.52,
    "text": "I'd like three beers.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1785.26,
-   "end": 1786.94,
+   "start": 1785.9,
+   "end": 1787.2,
    "text": "I'd like three beers.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1790.38,
-   "end": 1792.74,
+   "start": 1790.58,
+   "end": 1793.1,
    "text": "Okay, here's three beers.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1793.04,
-   "end": 1795.64,
+   "start": 1793.5,
+   "end": 1795.82,
    "text": "Урок номер 13 окончен.",
    "lang": "ru"
   }

@@ -1,0 +1,907 @@
+{
+ "id": "I_03",
+ "cut_start": 0.0,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 0.14,
+   "end": 17.69,
+   "ru": "Американский английский язык по методу доктора Пимслера. Урок номер три. Слушайте этот разговор.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili. Uchinchi dars. Ushbu suhbatni tinglang."
+  },
+  {
+   "start": 19.66,
+   "end": 28.18,
+   "ru": "В конце разговора вы слышали слово but, которое означает но.",
+   "uz": "Suhbat oxirida siz but soʻzini eshitdingiz, u «lekin» degani."
+  },
+  {
+   "start": 28.48,
+   "end": 30.0,
+   "ru": "Слушайте еще раз.",
+   "uz": "Yana bir marta tinglang."
+  },
+  {
+   "start": 41.64,
+   "end": 44.62,
+   "ru": "Вы помните, как сказать по-английски?",
+   "uz": "«Inglizcha» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 52.56,
+   "end": 55.34,
+   "ru": "Скажите, я понимаю по-английски.",
+   "uz": "Ayting: men inglizchani tushunaman."
+  },
+  {
+   "start": 70.26,
+   "end": 72.62,
+   "ru": "Удаётся ли вам произносить слово",
+   "uz": "Bu soʻzni"
+  },
+  {
+   "start": 72.9,
+   "end": 75.96,
+   "ru": "так, как это делает диктор?",
+   "uz": "diktor kabi talaffuz qila olyapsizmi?"
+  },
+  {
+   "start": 76.42,
+   "end": 78.16,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 96.92,
+   "end": 98.62,
+   "ru": "Скажите немного.",
+   "uz": "«Ozgina» deb ayting."
+  },
+  {
+   "start": 106.9,
+   "end": 112.22,
+   "ru": "Сейчас скажите, я немного понимаю. Не забывайте о порядке слов.",
+   "uz": "Endi ayting: men ozgina tushunaman. Soʻzlar tartibini unutmang."
+  },
+  {
+   "start": 121.34,
+   "end": 124.66,
+   "ru": "Скажите, я немного понимаю по-английски.",
+   "uz": "Ayting: men inglizchani ozgina tushunaman."
+  },
+  {
+   "start": 142.18,
+   "end": 143.26,
+   "ru": "Не очень хорошо.",
+   "uz": "Unchalik yaxshi emas."
+  },
+  {
+   "start": 153.22,
+   "end": 155.26,
+   "ru": "Вы обратили внимание на звук?",
+   "uz": "Tovushga eʼtibor berdingizmi?"
+  },
+  {
+   "start": 155.48,
+   "end": 157.2,
+   "ru": "Скажите еще раз.",
+   "uz": "Yana bir marta ayting."
+  },
+  {
+   "start": 157.58,
+   "end": 158.66,
+   "ru": "Не очень хорошо.",
+   "uz": "Unchalik yaxshi emas."
+  },
+  {
+   "start": 159.02,
+   "end": 161.4,
+   "ru": "Следите за правильностью произношения.",
+   "uz": "Toʻgʻri talaffuzga eʼtibor bering."
+  },
+  {
+   "start": 169.86,
+   "end": 172.82,
+   "ru": "Сейчас скажите ей, что вы не понимаете.",
+   "uz": "Endi unga tushunmasligingizni ayting."
+  },
+  {
+   "start": 186.04,
+   "end": 188.06,
+   "ru": "Можно добавить «извините».",
+   "uz": "«Kechirasiz» deb qoʻshish mumkin."
+  },
+  {
+   "start": 195.0,
+   "end": 198.66,
+   "ru": "Помните, как сказать по-английски «здравствуйте»?",
+   "uz": "Inglizcha «salom» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 207.24,
+   "end": 209.44,
+   "ru": "Спросите, как я поживаю.",
+   "uz": "Mendan qalaysiz, deb soʻrang."
+  },
+  {
+   "start": 219.48,
+   "end": 221.16,
+   "ru": "Прекрасно, спасибо.",
+   "uz": "Ajoyib, rahmat."
+  },
+  {
+   "start": 232.16,
+   "end": 237.14,
+   "ru": "Вот еще один, чуть более официальный способ поблагодарить кого-то.",
+   "uz": "Mana, kimgadir rahmat aytishning yana bir, biroz rasmiyroq usuli."
+  },
+  {
+   "start": 237.54,
+   "end": 239.22,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 254.72,
+   "end": 259.88,
+   "ru": "Вы заметили, как окончание первого слова сливается с началом второго?",
+   "uz": "Birinchi soʻz oxiri ikkinchi soʻz boshiga qanday qoʻshilib ketishini payqadingizmi?"
+  },
+  {
+   "start": 260.22,
+   "end": 261.98,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 273.6,
+   "end": 279.2,
+   "ru": "Дословно это означает «Спасибо вам». Скажите это еще раз.",
+   "uz": "Soʻzma-soʻz bu «sizga rahmat» degani. Buni yana bir marta ayting."
+  },
+  {
+   "start": 289.08,
+   "end": 291.64,
+   "ru": "Скажите еще раз «Здравствуйте».",
+   "uz": "Yana bir marta «salom» deb ayting."
+  },
+  {
+   "start": 299.56,
+   "end": 300.68,
+   "ru": "Здравствуйте, мадам.",
+   "uz": "Salom, xonim."
+  },
+  {
+   "start": 310.98,
+   "end": 313.16,
+   "ru": "А как сказать «до свидания»?",
+   "uz": "«Xayr» qanday aytiladi?"
+  },
+  {
+   "start": 321.54,
+   "end": 322.8,
+   "ru": "До свидания, мадам.",
+   "uz": "Xayr, xonim."
+  },
+  {
+   "start": 333.7,
+   "end": 336.12,
+   "ru": "Сейчас скажите спасибо вам.",
+   "uz": "Endi «sizga rahmat» deb ayting."
+  },
+  {
+   "start": 341.76,
+   "end": 344.64,
+   "ru": "Спросите меня еще раз, как я поживаю.",
+   "uz": "Mendan yana bir marta qalaysiz, deb soʻrang."
+  },
+  {
+   "start": 354.32,
+   "end": 356.94,
+   "ru": "Попробуйте ответить. Не очень хорошо.",
+   "uz": "Javob berib koʻring. Unchalik yaxshi emas."
+  },
+  {
+   "start": 367.76,
+   "end": 371.1,
+   "ru": "Как мне сказать вам, что я не понимаю по-английски?",
+   "uz": "Men sizga inglizchani tushunmasligimni qanday aytaman?"
+  },
+  {
+   "start": 381.62,
+   "end": 383.32,
+   "ru": "Вы понимаете по-английски?",
+   "uz": "Inglizchani tushunasizmi?"
+  },
+  {
+   "start": 398.82,
+   "end": 400.92,
+   "ru": "Я немного понимаю по-английски.",
+   "uz": "Men inglizchani ozgina tushunaman."
+  },
+  {
+   "start": 414.86,
+   "end": 416.68,
+   "ru": "Как вы поблагодарите женщину?",
+   "uz": "Ayolga qanday rahmat aytasiz?"
+  },
+  {
+   "start": 429.5,
+   "end": 431.76,
+   "ru": "А сейчас спросите, русский ли я?",
+   "uz": "Endi mendan rusmisiz, deb soʻrang."
+  },
+  {
+   "start": 444.5,
+   "end": 447.04,
+   "ru": "Как ответить «Да, я русский»?",
+   "uz": "«Ha, men rusman» deb qanday javob beriladi?"
+  },
+  {
+   "start": 463.84,
+   "end": 467.54,
+   "ru": "Сейчас попробуйте спросить у женщины, русская ли она.",
+   "uz": "Endi ayoldan rusmisiz, deb soʻrab koʻring."
+  },
+  {
+   "start": 480.02,
+   "end": 483.04,
+   "ru": "Спросите ее еще раз, русская ли она?",
+   "uz": "U ayoldan yana bir marta rusmisiz, deb soʻrang."
+  },
+  {
+   "start": 492.06,
+   "end": 495.0,
+   "ru": "Она отвечает, нет, я американка.",
+   "uz": "U ayol «Yoʻq, men amerikalikman» deb javob beradi."
+  },
+  {
+   "start": 495.26,
+   "end": 496.0,
+   "ru": "Слушайте.",
+   "uz": "Tinglang."
+  },
+  {
+   "start": 498.02,
+   "end": 501.26,
+   "ru": "Слушайте и повторяйте слово «американка».",
+   "uz": "«Amerikalik» soʻzini tinglang va takrorlang."
+  },
+  {
+   "start": 524.78,
+   "end": 526.58,
+   "ru": "Скажите «американка».",
+   "uz": "«Amerikalik» deb ayting."
+  },
+  {
+   "start": 533.06,
+   "end": 535.12,
+   "ru": "Скажите, что вы американка.",
+   "uz": "Amerikalik ekaningizni ayting."
+  },
+  {
+   "start": 542.5,
+   "end": 545.38,
+   "ru": "Спросите ее, понимает ли она по-русски.",
+   "uz": "U ayoldan ruschani tushunasizmi, deb soʻrang."
+  },
+  {
+   "start": 560.34,
+   "end": 562.64,
+   "ru": "Помните, как сказать «немного»?",
+   "uz": "«Ozgina» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 567.58,
+   "end": 570.16,
+   "ru": "Сейчас скажите «не очень хорошо».",
+   "uz": "Endi «unchalik yaxshi emas» deb ayting."
+  },
+  {
+   "start": 582.84,
+   "end": 585.88,
+   "ru": "Вот как сказать «я не американец».",
+   "uz": "«Men amerikalik emasman» mana bunday aytiladi."
+  },
+  {
+   "start": 589.32,
+   "end": 591.14,
+   "ru": "Повторяйте вслед за диктором.",
+   "uz": "Diktor ortidan takrorlang."
+  },
+  {
+   "start": 591.46,
+   "end": 592.86,
+   "ru": "Я не американец.",
+   "uz": "Men amerikalik emasman."
+  },
+  {
+   "start": 620.1,
+   "end": 623.62,
+   "ru": "Отрицательным это предложение делает слово not.",
+   "uz": "Bu gapni inkorga aylantiradigan soʻz — not soʻzi."
+  },
+  {
+   "start": 623.84,
+   "end": 627.58,
+   "ru": "Скажите еще раз. Я не американец.",
+   "uz": "Yana bir marta ayting. Men amerikalik emasman."
+  },
+  {
+   "start": 642.52,
+   "end": 647.74,
+   "ru": "Предположим, вы хотите спросить, а вы слушайте и повторяйте.",
+   "uz": "Aytaylik, siz «Siz-chi?» deb soʻramoqchisiz. Tinglang va takrorlang."
+  },
+  {
+   "start": 659.6,
+   "end": 662.9,
+   "ru": "Какое английское слово означает «а»?",
+   "uz": "Qaysi inglizcha soʻz «va» degani?"
+  },
+  {
+   "start": 670.9,
+   "end": 674.96,
+   "ru": "Вы обратили внимание на звук «д» в конце этого слова?",
+   "uz": "Bu soʻz oxiridagi «d» tovushiga eʼtibor berdingizmi?"
+  },
+  {
+   "start": 675.24,
+   "end": 679.82,
+   "ru": "Спросите еще раз, а вы следите за правильностью произношения.",
+   "uz": "Yana bir marta soʻrang: siz-chi? Toʻgʻri talaffuzga eʼtibor bering."
+  },
+  {
+   "start": 688.06,
+   "end": 695.36,
+   "ru": "Вы заметили, как звук в конце первого слова соединяется с «я» в начале второго?",
+   "uz": "Birinchi soʻz oxiridagi tovush ikkinchi soʻz boshidagi «y» bilan qanday qoʻshilishini payqadingizmi?"
+  },
+  {
+   "start": 695.7,
+   "end": 698.26,
+   "ru": "Так часто бывает при быстром темпе речи.",
+   "uz": "Tez gapirganda koʻpincha shunday boʻladi."
+  },
+  {
+   "start": 698.48,
+   "end": 700.24,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 711.28,
+   "end": 714.06,
+   "ru": "Сейчас скажите. Я русский, а вы?",
+   "uz": "Endi ayting. Men rusman, siz-chi?"
+  },
+  {
+   "start": 723.56,
+   "end": 725.9,
+   "ru": "Скажите мужчине, вы русский?",
+   "uz": "Erkak kishiga ayting: siz russiz."
+  },
+  {
+   "start": 733.16,
+   "end": 736.3,
+   "ru": "Сейчас попробуйте сказать «Вы не русская».",
+   "uz": "Endi «Siz rus emassiz» deb aytib koʻring."
+  },
+  {
+   "start": 751.34,
+   "end": 752.84,
+   "ru": "Спросите «А вы?»",
+   "uz": "«Siz-chi?» deb soʻrang."
+  },
+  {
+   "start": 758.68,
+   "end": 760.96,
+   "ru": "Скажите, я не американец.",
+   "uz": "Ayting: men amerikalik emasman."
+  },
+  {
+   "start": 773.16,
+   "end": 777.0,
+   "ru": "Сейчас вы хотите добавить, но я понимаю по-английски.",
+   "uz": "Endi siz «lekin men inglizchani tushunaman» deb qoʻshmoqchisiz."
+  },
+  {
+   "start": 777.3,
+   "end": 781.52,
+   "ru": "Слушайте и повторяйте слово, которое означает «но».",
+   "uz": "«Lekin» degan soʻzni tinglang va takrorlang."
+  },
+  {
+   "start": 789.7,
+   "end": 791.94,
+   "ru": "А сейчас сами скажите «но».",
+   "uz": "Endi oʻzingiz «lekin» deb ayting."
+  },
+  {
+   "start": 797.16,
+   "end": 799.68,
+   "ru": "Попробуйте сказать «но я понимаю».",
+   "uz": "«Lekin men tushunaman» deb aytib koʻring."
+  },
+  {
+   "start": 815.78,
+   "end": 818.72,
+   "ru": "Скажите, но я понимаю по-английски.",
+   "uz": "Ayting: lekin men inglizchani tushunaman."
+  },
+  {
+   "start": 829.58,
+   "end": 837.18,
+   "ru": "Последний звук в словах but, don't, not часто сливается с первым звуком в следующем слове.",
+   "uz": "but, don't, not soʻzlaridagi oxirgi tovush koʻpincha keyingi soʻzning birinchi tovushiga qoʻshilib ketadi."
+  },
+  {
+   "start": 837.54,
+   "end": 840.76,
+   "ru": "Скажите еще раз, но я понимаю по-английски.",
+   "uz": "Yana bir marta ayting: lekin men inglizchani tushunaman."
+  },
+  {
+   "start": 865.24,
+   "end": 867.5,
+   "ru": "Я немного понимаю по-английски.",
+   "uz": "Men inglizchani ozgina tushunaman."
+  },
+  {
+   "start": 885.3,
+   "end": 886.62,
+   "ru": "Спросите, а вы?",
+   "uz": "Soʻrang: siz-chi?"
+  },
+  {
+   "start": 897.52,
+   "end": 900.32,
+   "ru": "Спросите у женщины, американка ли она?",
+   "uz": "Ayoldan amerikalikmisiz, deb soʻrang."
+  },
+  {
+   "start": 912.84,
+   "end": 914.5,
+   "ru": "Спросите, вы русский?",
+   "uz": "Soʻrang: siz rusmisiz?"
+  },
+  {
+   "start": 921.74,
+   "end": 924.48,
+   "ru": "Спросите ее, вы понимаете по-русски?",
+   "uz": "Undan soʻrang: ruschani tushunasizmi?"
+  },
+  {
+   "start": 934.86,
+   "end": 936.5,
+   "ru": "Слушайте ее ответ.",
+   "uz": "Uning javobini tinglang."
+  },
+  {
+   "start": 940.22,
+   "end": 946.42,
+   "ru": "Чтобы смягчить звучание «нет», в английском языке часто добавляется «простите».",
+   "uz": "«Yoʻq»ni yumshatish uchun ingliz tilida koʻpincha «uzr» qoʻshiladi."
+  },
+  {
+   "start": 950.04,
+   "end": 952.32,
+   "ru": "Вот как сказать «простите».",
+   "uz": "«Uzr» mana bunday aytiladi."
+  },
+  {
+   "start": 952.86,
+   "end": 954.62,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 954.92,
+   "end": 955.62,
+   "ru": "Простите.",
+   "uz": "Uzr."
+  },
+  {
+   "start": 981.08,
+   "end": 984.26,
+   "ru": "Вы обратили внимание на английский звук R?",
+   "uz": "Inglizcha R tovushiga eʼtibor berdingizmi?"
+  },
+  {
+   "start": 984.42,
+   "end": 985.18,
+   "ru": "Скажите.",
+   "uz": "Ayting."
+  },
+  {
+   "start": 985.5,
+   "end": 986.72,
+   "ru": "Нет, простите.",
+   "uz": "Yoʻq, uzr."
+  },
+  {
+   "start": 1000.24,
+   "end": 1002.72,
+   "ru": "Скажите, я не понимаю по-русски.",
+   "uz": "Ayting: men ruschani tushunmayman."
+  },
+  {
+   "start": 1012.52,
+   "end": 1016.58,
+   "ru": "А как сказать «Нет, простите, я не понимаю по-русски»?",
+   "uz": "«Yoʻq, uzr, men ruschani tushunmayman» qanday aytiladi?"
+  },
+  {
+   "start": 1041.76,
+   "end": 1043.54,
+   "ru": "Как сказать спасибо?",
+   "uz": "«Rahmat» qanday aytiladi?"
+  },
+  {
+   "start": 1051.24,
+   "end": 1054.3,
+   "ru": "А как можно сказать это менее официально?",
+   "uz": "Buni kamroq rasmiy qilib qanday aytish mumkin?"
+  },
+  {
+   "start": 1061.96,
+   "end": 1065.6,
+   "ru": "Сейчас мы попробуем попросить о чем-нибудь по-английски.",
+   "uz": "Endi inglizcha biror narsa soʻrab koʻramiz."
+  },
+  {
+   "start": 1065.88,
+   "end": 1068.96,
+   "ru": "Пожалуйста. Слушайте.",
+   "uz": "Iltimos. Tinglang."
+  },
+  {
+   "start": 1071.2,
+   "end": 1073.1,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 1090.54,
+   "end": 1092.42,
+   "ru": "Как сказать Пожалуйста?",
+   "uz": "«Iltimos» qanday aytiladi?"
+  },
+  {
+   "start": 1097.5,
+   "end": 1099.12,
+   "ru": "Скажите, извините.",
+   "uz": "Ayting: kechirasiz."
+  },
+  {
+   "start": 1108.84,
+   "end": 1111.16,
+   "ru": "Скажите, вы американка?",
+   "uz": "Ayting: siz amerikaliksiz."
+  },
+  {
+   "start": 1120.84,
+   "end": 1122.72,
+   "ru": "Скажите, я русский.",
+   "uz": "Ayting: men rusman."
+  },
+  {
+   "start": 1129.0,
+   "end": 1131.78,
+   "ru": "Скажите, но я понимаю по-английски.",
+   "uz": "Ayting: lekin men inglizchani tushunaman."
+  },
+  {
+   "start": 1147.3,
+   "end": 1149.5,
+   "ru": "Сейчас скажите, нет, мадам.",
+   "uz": "Endi ayting: yoʻq, xonim."
+  },
+  {
+   "start": 1155.4,
+   "end": 1158.26,
+   "ru": "Скажите, я не понимаю по-английски.",
+   "uz": "Ayting: men inglizchani tushunmayman."
+  },
+  {
+   "start": 1167.9,
+   "end": 1168.5,
+   "ru": "Простите.",
+   "uz": "Uzr."
+  },
+  {
+   "start": 1174.06,
+   "end": 1176.64,
+   "ru": "Простите, я не понимаю по-английски.",
+   "uz": "Uzr, men inglizchani tushunmayman."
+  },
+  {
+   "start": 1195.2,
+   "end": 1197.3,
+   "ru": "Скажите, я не русская.",
+   "uz": "Ayting: men rus emasman."
+  },
+  {
+   "start": 1204.94,
+   "end": 1207.56,
+   "ru": "Скажите, вы не понимаете по-русски.",
+   "uz": "Ayting: siz ruschani tushunmaysiz."
+  },
+  {
+   "start": 1222.28,
+   "end": 1225.02,
+   "ru": "Скажите девушке, что она не русская.",
+   "uz": "Qizga u rus emasligini ayting."
+  },
+  {
+   "start": 1238.68,
+   "end": 1241.76,
+   "ru": "Скажите мужчине, что он не американец.",
+   "uz": "Erkak kishiga u amerikalik emasligini ayting."
+  },
+  {
+   "start": 1251.28,
+   "end": 1254.18,
+   "ru": "Сейчас скажите. Я русский, а вы?",
+   "uz": "Endi ayting. Men rusman, siz-chi?"
+  },
+  {
+   "start": 1268.7,
+   "end": 1270.7,
+   "ru": "Спросите, вы американка?",
+   "uz": "Soʻrang: siz amerikalikmisiz?"
+  },
+  {
+   "start": 1278.16,
+   "end": 1281.06,
+   "ru": "Скажите, простите, я не понимаю.",
+   "uz": "Ayting: uzr, men tushunmayman."
+  },
+  {
+   "start": 1299.54,
+   "end": 1302.5,
+   "ru": "Помните, как спросить, как вы поживаете?",
+   "uz": "«Qalaysiz?» deb qanday soʻralishini eslaysizmi?"
+  },
+  {
+   "start": 1313.52,
+   "end": 1316.16,
+   "ru": "Отвечайте. Прекрасно. Спасибо.",
+   "uz": "Javob bering. Ajoyib, rahmat."
+  },
+  {
+   "start": 1328.26,
+   "end": 1332.44,
+   "ru": "Вы хорошо запомнили первый звук английского слова «спасибо»?",
+   "uz": "Inglizcha «rahmat» soʻzining birinchi tovushini yaxshi eslab qoldingizmi?"
+  },
+  {
+   "start": 1332.72,
+   "end": 1334.24,
+   "ru": "Слушайте еще раз.",
+   "uz": "Yana bir marta tinglang."
+  },
+  {
+   "start": 1337.02,
+   "end": 1340.04,
+   "ru": "Скажите еще раз. Прекрасно. Спасибо.",
+   "uz": "Yana bir marta ayting. Ajoyib, rahmat."
+  },
+  {
+   "start": 1352.12,
+   "end": 1354.46,
+   "ru": "Попробуйте сказать это вежливее.",
+   "uz": "Buni xushmuomalaroq aytib koʻring."
+  },
+  {
+   "start": 1369.62,
+   "end": 1372.22,
+   "ru": "Помните, как сказать «извините»?",
+   "uz": "«Kechirasiz» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 1382.38,
+   "end": 1384.58,
+   "ru": "Сейчас скажите спасибо.",
+   "uz": "Endi «rahmat» deb ayting."
+  },
+  {
+   "start": 1389.48,
+   "end": 1391.66,
+   "ru": "Удается ли вам произносить звук ц?",
+   "uz": "th tovushini talaffuz qila olyapsizmi?"
+  },
+  {
+   "start": 1391.84,
+   "end": 1394.28,
+   "ru": "Так же, как это делает диктор.",
+   "uz": "Xuddi diktordek."
+  },
+  {
+   "start": 1394.58,
+   "end": 1399.24,
+   "ru": "Сейчас скажите спасибо, используя оба знакомые вам варианта.",
+   "uz": "Endi oʻzingizga tanish ikkala variantni ishlatib, «rahmat» deb ayting."
+  },
+  {
+   "start": 1414.14,
+   "end": 1416.64,
+   "ru": "А сейчас скажите «Извините, сэр».",
+   "uz": "Endi «Kechirasiz, janob» deb ayting."
+  },
+  {
+   "start": 1429.44,
+   "end": 1430.16,
+   "ru": "Вы русский?",
+   "uz": "Siz rusmisiz?"
+  },
+  {
+   "start": 1441.06,
+   "end": 1442.48,
+   "ru": "Скажите «да».",
+   "uz": "«Ha» deb ayting."
+  },
+  {
+   "start": 1450.32,
+   "end": 1452.82,
+   "ru": "Скажите «я не понимаю по-русски».",
+   "uz": "«Men ruschani tushunmayman» deb ayting."
+  },
+  {
+   "start": 1463.32,
+   "end": 1466.48,
+   "ru": "А как сказать «Я немного понимаю по-русски»?",
+   "uz": "«Men ruschani ozgina tushunaman» qanday aytiladi?"
+  },
+  {
+   "start": 1483.04,
+   "end": 1484.92,
+   "ru": "Скажите «Пожалуйста, сэр».",
+   "uz": "«Iltimos, janob» deb ayting."
+  },
+  {
+   "start": 1494.36,
+   "end": 1497.5,
+   "ru": "А как сказать спасибо более вежливо?",
+   "uz": "Xushmuomalaroq qilib qanday rahmat aytiladi?"
+  },
+  {
+   "start": 1505.64,
+   "end": 1507.56,
+   "ru": "Скажите «до свидания».",
+   "uz": "«Xayr» deb ayting."
+  },
+  {
+   "start": 1512.64,
+   "end": 1520.64,
+   "ru": "Сейчас представьте, что, идя по улице, вы увидели девушку, которая работает в магазине недалеко от вашей гостиницы.",
+   "uz": "Endi tasavvur qiling: koʻchada ketayotib, mehmonxonangiz yaqinidagi doʻkonda ishlaydigan qizni koʻrdingiz."
+  },
+  {
+   "start": 1520.84,
+   "end": 1526.06,
+   "ru": "Она идет впереди вас, поэтому вы хотите окликнуть ее. Как бы вы это сделали?",
+   "uz": "U sizdan oldinda ketyapti, shuning uchun uni chaqirmoqchisiz. Buni qanday qilasiz?"
+  },
+  {
+   "start": 1533.62,
+   "end": 1534.86,
+   "ru": "Поздоровайтесь с ней.",
+   "uz": "U bilan salomlashing."
+  },
+  {
+   "start": 1542.06,
+   "end": 1544.34,
+   "ru": "Спросите, как она поживает?",
+   "uz": "Undan qalaysiz, deb soʻrang."
+  },
+  {
+   "start": 1557.1,
+   "end": 1559.66,
+   "ru": "Спросите, понимает ли она по-русски?",
+   "uz": "Undan ruschani tushunasizmi, deb soʻrang."
+  },
+  {
+   "start": 1568.98,
+   "end": 1571.54,
+   "ru": "Как она скажет, что не понимает по-русски?",
+   "uz": "U ruschani tushunmasligini qanday aytadi?"
+  },
+  {
+   "start": 1587.12,
+   "end": 1591.66,
+   "ru": "А сейчас она собирается задать вам вопрос. Отвечайте ей.",
+   "uz": "Endi u sizga savol bermoqchi. Unga javob bering."
+  },
+  {
+   "start": 1607.46,
+   "end": 1610.22,
+   "ru": "Добавьте, но я понимаю по-английски.",
+   "uz": "Qoʻshing: lekin men inglizchani tushunaman."
+  },
+  {
+   "start": 1626.46,
+   "end": 1629.14,
+   "ru": "Вам было бы лучше сказать «немного».",
+   "uz": "«Ozgina» deyishingiz yaxshiroq boʻlardi."
+  },
+  {
+   "start": 1634.08,
+   "end": 1637.18,
+   "ru": "Скажите, я немного понимаю по-английски.",
+   "uz": "Ayting: men inglizchani ozgina tushunaman."
+  },
+  {
+   "start": 1653.78,
+   "end": 1657.42,
+   "ru": "Может быть, было бы лучше сказать «не очень хорошо».",
+   "uz": "Balki «unchalik yaxshi emas» degan yaxshiroqdir."
+  },
+  {
+   "start": 1667.96,
+   "end": 1672.38,
+   "ru": "Вы слушаете ее ответ и, отвечая, поблагодарите ее.",
+   "uz": "Uning javobini tinglang va javob berib, unga rahmat ayting."
+  },
+  {
+   "start": 1688.14,
+   "end": 1691.06,
+   "ru": "Сейчас она собирается что-то вам сказать.",
+   "uz": "Endi u sizga nimadir aytmoqchi."
+  },
+  {
+   "start": 1691.32,
+   "end": 1694.22,
+   "ru": "Если не понимаете, скажите ей об этом.",
+   "uz": "Agar tushunmasangiz, buni unga ayting."
+  },
+  {
+   "start": 1711.34,
+   "end": 1712.52,
+   "ru": "Она сказала вам.",
+   "uz": "U sizga dedi:"
+  },
+  {
+   "start": 1712.84,
+   "end": 1714.66,
+   "ru": "Вы очень хорошо говорите.",
+   "uz": "Siz juda yaxshi gapirasiz."
+  },
+  {
+   "start": 1715.02,
+   "end": 1717.4,
+   "ru": "Сейчас скажите «пожалуйста, мисс».",
+   "uz": "Endi «iltimos, miss» deb ayting."
+  },
+  {
+   "start": 1727.82,
+   "end": 1730.86,
+   "ru": "Но в это время она замечает своего знакомого,",
+   "uz": "Lekin shu payt u tanishini koʻrib qoladi,"
+  },
+  {
+   "start": 1731.2,
+   "end": 1732.92,
+   "ru": "который тоже идет по улице.",
+   "uz": "u ham koʻchada ketayotgan ekan."
+  },
+  {
+   "start": 1733.28,
+   "end": 1736.56,
+   "ru": "Торопясь к нему, она говорит вам «до свидания».",
+   "uz": "Uning oldiga shoshilib, u sizga «xayr» deydi."
+  },
+  {
+   "start": 1736.84,
+   "end": 1737.74,
+   "ru": "Отвечайте ей.",
+   "uz": "Unga javob bering."
+  },
+  {
+   "start": 1748.34,
+   "end": 1750.12,
+   "ru": "Урок номер три окончен.",
+   "uz": "Uchinchi dars tugadi."
+  }
+ ]
+}

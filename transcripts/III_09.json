@@ -4,2194 +4,2393 @@
  "duration": 1842.31,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 138,
+ "repaired": true,
  "segments": [
   {
-   "start": 0.0,
-   "end": 9.48,
-   "text": "I'd be the world rover for many years. I'd spend all my young with C&D.",
-   "lang": "ru"
-  },
-  {
-   "start": 11.14,
-   "end": 19.06,
-   "text": "Школа разведчика spyenglish.ru и я, Игорь Серов, приветствуем вас и представляем",
-   "lang": "ru"
-  },
-  {
-   "start": 21.66,
-   "end": 28.26,
+   "start": 22.14,
+   "end": 28.36,
    "text": "девятый урок третьего уровня американского английского языка по методу доктора Пимстлера.",
    "lang": "ru"
   },
   {
-   "start": 28.26,
-   "end": 29.84,
+   "start": 28.82,
+   "end": 30.18,
    "text": "Listen to this conversation.",
    "lang": "en"
   },
   {
-   "start": 57.5,
-   "end": 58.9,
-   "text": "Резервация",
-   "lang": "ru"
+   "start": 31.54,
+   "end": 38.9,
+   "text": "Susan, have you made our hotel reservations yet? No, I haven't. Not yet. Why not? I'd like to discuss our trip again.",
+   "lang": "en"
   },
   {
-   "start": 60.0,
-   "end": 60.84,
-   "text": "Слушайте снова.",
-   "lang": "ru"
+   "start": 39.66,
+   "end": 57.34,
+   "text": "Do you really want to go to Philadelphia? Because I think I'd rather go to Washington, D.C. Why? My sister lives there. It's a beautiful city, too, and there's a lot to do there. Well, I'd still like to go to Philadelphia. But maybe we can go to Washington now and then to Philadelphia in the summer. Great.",
+   "lang": "en"
   },
   {
-   "start": 62.1,
-   "end": 64.9,
+   "start": 57.74,
+   "end": 59.24,
+   "text": "Now I can make the reservations.",
+   "lang": "en"
+  },
+  {
+   "start": 60.44,
+   "end": 61.14,
+   "text": "Listen again.",
+   "lang": "en"
+  },
+  {
+   "start": 62.44,
+   "end": 65.08,
    "text": "Susan, have you made our hotel reservations yet?",
    "lang": "en"
   },
   {
-   "start": 65.12,
-   "end": 66.68,
+   "start": 65.4,
+   "end": 66.8,
    "text": "No, I haven't. Not yet.",
    "lang": "en"
   },
   {
-   "start": 66.9,
-   "end": 67.4,
+   "start": 67.12,
+   "end": 67.62,
    "text": "Why not?",
    "lang": "en"
   },
   {
-   "start": 67.7,
-   "end": 69.56,
+   "start": 68.04,
+   "end": 69.8,
    "text": "I'd like to discuss our trip again.",
    "lang": "en"
   },
   {
-   "start": 70.12,
-   "end": 72.04,
+   "start": 70.56,
+   "end": 72.46,
    "text": "Do you really want to go to Philadelphia?",
    "lang": "en"
   },
   {
-   "start": 72.46,
-   "end": 75.12,
+   "start": 72.86,
+   "end": 75.32,
    "text": "Because I think I'd rather go to Washington, D.C.",
    "lang": "en"
   },
   {
-   "start": 75.42,
-   "end": 75.86,
+   "start": 75.76,
+   "end": 76.16,
    "text": "Why?",
    "lang": "en"
   },
   {
-   "start": 76.22,
-   "end": 77.52,
+   "start": 76.58,
+   "end": 77.72,
    "text": "My sister lives there.",
    "lang": "en"
   },
   {
-   "start": 77.76,
-   "end": 80.68,
+   "start": 78.12,
+   "end": 80.84,
    "text": "It's a beautiful city, too, and there's a lot to do there.",
    "lang": "en"
   },
   {
-   "start": 81.02,
-   "end": 82.92,
+   "start": 81.4,
+   "end": 83.3,
    "text": "Well, I'd still like to go to Philadelphia.",
    "lang": "en"
   },
   {
-   "start": 83.28,
-   "end": 87.22,
+   "start": 83.7,
+   "end": 87.4,
    "text": "But maybe we can go to Washington now and then to Philadelphia in the summer.",
    "lang": "en"
   },
   {
-   "start": 87.58,
-   "end": 89.64,
+   "start": 87.78,
+   "end": 90.14,
    "text": "Great. Now I can make the reservations.",
    "lang": "en"
   },
   {
    "start": 91.26,
-   "end": 99.34,
+   "end": 99.66,
    "text": "Представьте, что вы находитесь в ресторане. Как бы вы сказали, мне бы хотелось полбутылки белого вина, пожалуйста.",
    "lang": "ru"
   },
   {
-   "start": 104.36,
-   "end": 106.7,
+   "start": 104.7,
+   "end": 106.98,
    "text": "I'd like a half bottle of white wine please.",
    "lang": "en"
   },
   {
-   "start": 110.84,
-   "end": 114.82,
+   "start": 111.88,
+   "end": 115.0,
    "text": "После того, как вы поели, как попросить счет?",
    "lang": "ru"
   },
   {
-   "start": 117.76,
-   "end": 118.92,
+   "start": 118.34,
+   "end": 119.2,
    "text": "The check please.",
    "lang": "en"
   },
   {
-   "start": 121.58,
-   "end": 123.4,
+   "start": 122.1,
+   "end": 123.84,
    "text": "Now you're speaking with a colleague.",
    "lang": "en"
   },
   {
-   "start": 123.7,
-   "end": 126.68,
+   "start": 124.18,
+   "end": 124.6,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 124.9,
+   "end": 126.72,
    "text": "Мне бы хотелось обсудить.",
    "lang": "ru"
   },
   {
-   "start": 129.46,
-   "end": 130.78,
+   "start": 129.9,
+   "end": 131.1,
    "text": "I'd like to discuss",
    "lang": "en"
   },
   {
-   "start": 133.8,
-   "end": 135.04,
+   "start": 134.26,
+   "end": 135.44,
    "text": "I'd like to discuss",
    "lang": "en"
   },
   {
-   "start": 137.6,
-   "end": 140.98,
+   "start": 138.62,
+   "end": 141.04,
    "text": "Мне бы хотелось обсудить нашу поездку.",
    "lang": "ru"
   },
   {
-   "start": 143.98,
-   "end": 145.76,
+   "start": 144.44,
+   "end": 145.84,
    "text": "I'd like to discuss our trip.",
    "lang": "en"
   },
   {
-   "start": 153.7,
-   "end": 157.4,
+   "start": 149.28,
+   "end": 150.64,
+   "text": "I'd like to discuss our trip.",
+   "lang": "en"
+  },
+  {
+   "start": 154.14,
+   "end": 157.7,
    "text": "Do you remember how to say, do you remember how to say,",
    "lang": "en"
   },
   {
-   "start": 157.56,
-   "end": 159.6,
+   "start": 158.04,
+   "end": 159.62,
    "text": "Бронирование отеля.",
    "lang": "ru"
   },
   {
-   "start": 161.46,
-   "end": 163.92,
+   "start": 162.68,
+   "end": 164.16,
    "text": "Hotel Reservations",
    "lang": "en"
   },
   {
-   "start": 165.88,
-   "end": 168.38,
+   "start": 167.28,
+   "end": 168.64,
    "text": "Hotel Reservations",
    "lang": "en"
   },
   {
-   "start": 170.9,
-   "end": 175.54,
-   "text": "Вы уже забронировали нам номер в отеле?",
+   "start": 171.86,
+   "end": 172.66,
+   "text": "Try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 173.1,
+   "end": 175.74,
+   "text": "— Вы уже забронировали нам номер в отеле?",
    "lang": "ru"
   },
   {
-   "start": 178.7,
-   "end": 182.08,
+   "start": 180.1,
+   "end": 182.18,
    "text": "Have you made our hotel reservations yet?",
    "lang": "en"
   },
   {
-   "start": 186.46,
-   "end": 187.28,
+   "start": 187.16,
+   "end": 187.52,
    "text": "Yet.",
    "lang": "en"
   },
   {
-   "start": 189.16,
-   "end": 194.76,
+   "start": 189.84,
+   "end": 190.48,
+   "text": "Have you made?",
+   "lang": "en"
+  },
+  {
+   "start": 192.8,
+   "end": 194.94,
    "text": "Have you made our hotel reservations yet?",
+   "lang": "en"
+  },
+  {
+   "start": 199.84,
+   "end": 200.26,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 200.6,
+   "end": 202.52,
+   "text": "Мы должны сделать это поскорее.",
    "lang": "ru"
   },
   {
-   "start": 199.34,
-   "end": 202.46,
-   "text": "Say, мы должны сделать это поскорее.",
-   "lang": "ru"
-  },
-  {
-   "start": 205.48,
-   "end": 207.16,
+   "start": 206.14,
+   "end": 207.38,
    "text": "We have to make them soon.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 210.08,
-   "end": 216.08,
+   "start": 210.7,
+   "end": 216.4,
    "text": "Вы хотите убедиться в том, что ваш коллега был в Сан-Франциско некоторое время назад.",
    "lang": "ru"
   },
   {
-   "start": 217.68,
+   "start": 216.82,
+   "end": 217.58,
+   "text": "Вы говорите.",
+   "lang": "ru"
+  },
+  {
+   "start": 218.24,
    "end": 219.14,
    "text": "Вы были...",
    "lang": "ru"
   },
   {
-   "start": 219.14,
-   "end": 220.6,
+   "start": 219.88,
+   "end": 220.78,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 221.76,
    "end": 222.32,
    "text": "You were...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 224.1,
-   "end": 224.84,
+   "start": 224.54,
+   "end": 224.88,
    "text": "Were...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 227.0,
-   "end": 227.82,
+   "start": 227.12,
+   "end": 227.66,
    "text": "You were...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 229.24,
-   "end": 230.66,
+   "start": 229.88,
+   "end": 230.62,
    "text": "Try to say...",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 230.66,
-   "end": 232.6,
+   "start": 230.94,
+   "end": 232.7,
    "text": "Вы были в Сан-Франциско.",
    "lang": "ru"
   },
   {
-   "start": 235.54,
-   "end": 237.46,
+   "start": 236.18,
+   "end": 237.76,
    "text": "You were in San Francisco.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 241.08,
-   "end": 244.02,
+   "start": 241.7,
+   "end": 244.2,
    "text": "Вы были в Сан-Франциско, не так ли?",
    "lang": "ru"
   },
   {
-   "start": 244.24,
-   "end": 245.52,
+   "start": 244.82,
+   "end": 245.72,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 245.52,
-   "end": 248.7,
+   "start": 246.8,
+   "end": 248.78,
    "text": "You were in San Francisco, weren't you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 252.4,
-   "end": 253.32,
+   "start": 252.98,
+   "end": 253.46,
    "text": "weren't you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 255.64,
-   "end": 256.08,
+   "start": 255.78,
+   "end": 256.24,
    "text": "Weren't you?",
    "lang": "en"
   },
   {
-   "start": 257.22,
-   "end": 260.42,
+   "start": 258.56,
+   "end": 260.54,
    "text": "You were in San Francisco, weren't you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 264.58,
-   "end": 266.48,
+   "start": 264.7,
+   "end": 266.72,
    "text": "несколько лет назад",
    "lang": "ru"
   },
   {
-   "start": 269.06,
-   "end": 271.08,
-   "text": "несколько лет назад",
-   "lang": "ru"
+   "start": 270.06,
+   "end": 271.12,
+   "text": "A few years ago,",
+   "lang": "en"
   },
   {
-   "start": 273.28,
-   "end": 274.24,
+   "start": 274.16,
+   "end": 274.6,
    "text": "ago",
    "lang": "en"
   },
   {
-   "start": 274.24,
-   "end": 277.68,
-   "text": "a few years ago",
+   "start": 276.84,
+   "end": 277.9,
+   "text": "A few years ago,",
    "lang": "en"
   },
   {
-   "start": 279.56,
-   "end": 283.64,
+   "start": 280.94,
+   "end": 283.96,
    "text": "Вы были в Сан-Франциско несколько лет назад.",
    "lang": "ru"
   },
   {
-   "start": 288.66,
-   "end": 291.42,
+   "start": 289.28,
+   "end": 291.6,
    "text": "You were in San Francisco a few years ago.",
    "lang": "en"
   },
   {
-   "start": 296.1,
-   "end": 298.8,
+   "start": 296.68,
+   "end": 299.0,
    "text": "You were in San Francisco a few years ago.",
    "lang": "en"
   },
   {
-   "start": 303.5,
-   "end": 304.06,
-   "text": "Now",
+   "start": 303.94,
+   "end": 304.64,
+   "text": "Now ask,",
    "lang": "en"
   },
   {
-   "start": 304.08,
-   "end": 308.22,
+   "start": 305.04,
+   "end": 308.42,
    "text": "Вы были в Сан-Франциско несколько лет назад, не так ли?",
    "lang": "ru"
   },
   {
-   "start": 317.0,
-   "end": 320.28,
+   "start": 317.46,
+   "end": 320.38,
    "text": "You were in San Francisco a few years ago, weren't you?",
    "lang": "en"
   },
   {
-   "start": 326.4,
-   "end": 327.0,
+   "start": 326.7,
+   "end": 327.14,
    "text": "Weren't you?",
    "lang": "en"
   },
   {
-   "start": 329.24,
-   "end": 332.44,
+   "start": 329.66,
+   "end": 332.52,
    "text": "You were in San Francisco a few years ago, weren't you?",
    "lang": "en"
   },
   {
-   "start": 339.02,
-   "end": 342.62,
+   "start": 338.98,
+   "end": 342.4,
    "text": "Попробуйте угадать, как он кратко ответит «да».",
    "lang": "ru"
   },
   {
-   "start": 345.1,
-   "end": 346.26,
+   "start": 345.5,
+   "end": 346.54,
    "text": "Yes, I was.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 348.92,
-   "end": 350.12,
+   "start": 349.38,
+   "end": 350.44,
    "text": "Yes, I was.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 352.66,
-   "end": 355.34,
+   "start": 353.2,
+   "end": 355.56,
    "text": "Я был в Сан-Франциско несколько лет назад.",
    "lang": "ru"
   },
   {
-   "start": 360.32,
-   "end": 363.2,
+   "start": 360.9,
+   "end": 363.44,
    "text": "I was in San Francisco a few years ago.",
-   "lang": "ru"
-  },
-  {
-   "start": 363.2,
-   "end": 363.34,
-   "text": "Go.",
    "lang": "en"
   },
   {
-   "start": 367.64,
-   "end": 369.84,
+   "start": 368.58,
+   "end": 370.14,
    "text": "Вы помните?",
    "lang": "ru"
   },
   {
-   "start": 372.14,
-   "end": 373.44,
+   "start": 372.8,
+   "end": 373.74,
    "text": "Do you remember?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 376.1,
-   "end": 377.4,
+   "start": 376.76,
+   "end": 377.7,
    "text": "Do you remember?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 380.2,
-   "end": 382.58,
+   "start": 380.72,
+   "end": 382.9,
    "text": "Ask him if he remembers where he stayed.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 387.52,
-   "end": 389.56,
-   "text": "Do you remember where you stayed?",
-   "lang": "ru"
-  },
-  {
-   "start": 394.1,
-   "end": 394.74,
-   "text": "Stayed.",
-   "lang": "ru"
-  },
-  {
-   "start": 396.88,
-   "end": 398.02,
-   "text": "Where you stayed.",
-   "lang": "ru"
-  },
-  {
-   "start": 400.28,
-   "end": 402.26,
+   "start": 388.16,
+   "end": 389.82,
    "text": "Do you remember where you stayed?",
    "lang": "en"
   },
   {
-   "start": 404.9,
-   "end": 407.62,
-   "text": "He says, да, я помню.",
+   "start": 394.28,
+   "end": 394.92,
+   "text": "Stayed.",
+   "lang": "en"
+  },
+  {
+   "start": 397.46,
+   "end": 398.3,
+   "text": "Where you stayed.",
+   "lang": "en"
+  },
+  {
+   "start": 400.86,
+   "end": 402.52,
+   "text": "Do you remember where you stayed?",
+   "lang": "en"
+  },
+  {
+   "start": 406.04,
+   "end": 406.66,
+   "text": "He says,",
+   "lang": "en"
+  },
+  {
+   "start": 406.9,
+   "end": 407.72,
+   "text": "— Да, я помню.",
    "lang": "ru"
   },
   {
-   "start": 410.48,
-   "end": 411.84,
+   "start": 411.0,
+   "end": 412.14,
    "text": "Yes, I remember.",
    "lang": "en"
   },
   {
-   "start": 414.88,
-   "end": 415.7,
+   "start": 415.38,
+   "end": 416.06,
    "text": "I remember.",
    "lang": "en"
   },
   {
-   "start": 418.54,
-   "end": 419.26,
+   "start": 418.92,
+   "end": 419.38,
    "text": "Отель.",
    "lang": "ru"
   },
   {
-   "start": 420.88,
-   "end": 422.58,
+   "start": 422.24,
+   "end": 422.96,
    "text": "The Hotel",
    "lang": "en"
   },
   {
-   "start": 425.42,
-   "end": 428.96,
+   "start": 425.94,
+   "end": 428.98,
    "text": "Был рядом с хорошим мексиканским рестораном.",
    "lang": "ru"
   },
   {
-   "start": 433.1,
-   "end": 435.52,
+   "start": 433.72,
+   "end": 435.88,
    "text": "was next to a good Mexican restaurant.",
    "lang": "en"
   },
   {
-   "start": 438.72,
-   "end": 443.46,
+   "start": 440.32,
+   "end": 443.52,
    "text": "Он был недалеко от хорошего мексиканского ресторана.",
    "lang": "ru"
   },
   {
-   "start": 443.48,
-   "end": 444.78,
+   "start": 443.76,
+   "end": 445.06,
    "text": "Недалеко от.",
    "lang": "ru"
   },
   {
-   "start": 445.06,
-   "end": 446.36,
+   "start": 445.64,
+   "end": 446.54,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 447.54,
-   "end": 447.82,
+   "start": 447.48,
+   "end": 447.96,
    "text": "Near.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 449.74,
-   "end": 450.66,
+   "start": 450.44,
+   "end": 450.92,
    "text": "Near.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 452.56,
-   "end": 454.22,
+   "start": 453.4,
+   "end": 454.5,
    "text": "Near a restaurant.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 456.84,
-   "end": 458.16,
+   "start": 457.68,
+   "end": 458.46,
    "text": "Try to say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 459.84,
-   "end": 461.8,
+   "start": 458.78,
+   "end": 461.84,
    "text": "от хорошего мексиканского ресторана.",
    "lang": "ru"
   },
   {
-   "start": 466.4,
-   "end": 468.8,
+   "start": 467.0,
+   "end": 469.08,
    "text": "It was near a good Mexican restaurant.",
    "lang": "en"
   },
   {
-   "start": 480.34,
-   "end": 482.36,
+   "start": 474.2,
+   "end": 476.28,
+   "text": "It was near a good Mexican restaurant.",
+   "lang": "en"
+  },
+  {
+   "start": 481.4,
+   "end": 482.86,
    "text": "Do you remember how to say,",
    "lang": "en"
   },
   {
-   "start": 482.38,
-   "end": 483.68,
+   "start": 483.2,
+   "end": 483.9,
    "text": "Название",
    "lang": "ru"
   },
   {
-   "start": 485.7,
-   "end": 486.78,
-   "text": "Нейм",
-   "lang": "ru"
-  },
-  {
-   "start": 489.4,
-   "end": 489.68,
+   "start": 486.4,
+   "end": 486.98,
    "text": "Name",
    "lang": "en"
   },
   {
-   "start": 491.66,
-   "end": 493.52,
+   "start": 489.42,
+   "end": 489.98,
+   "text": "Name",
+   "lang": "en"
+  },
+  {
+   "start": 492.48,
+   "end": 493.08,
    "text": "He says, a",
    "lang": "en"
   },
   {
-   "start": 493.68,
-   "end": 497.0,
+   "start": 493.56,
+   "end": 496.8,
    "text": "Отель был рядом с хорошим мексиканским рестораном.",
    "lang": "ru"
   },
   {
-   "start": 502.1,
-   "end": 505.04,
+   "start": 502.7,
+   "end": 505.32,
    "text": "The hotel was near a good Mexican restaurant.",
    "lang": "en"
   },
   {
-   "start": 509.1,
-   "end": 511.9,
+   "start": 511.24,
+   "end": 512.24,
    "text": "Но, к сожалению,",
    "lang": "ru"
   },
   {
-   "start": 513.98,
-   "end": 516.3,
+   "start": 515.4,
+   "end": 516.52,
    "text": "But unfortunately...",
    "lang": "en"
   },
   {
-   "start": 517.5,
-   "end": 520.92,
+   "start": 519.72,
+   "end": 521.0,
    "text": "я не помню название.",
    "lang": "ru"
   },
   {
-   "start": 524.04,
-   "end": 525.64,
+   "start": 524.54,
+   "end": 525.88,
    "text": "I don't remember the name.",
    "lang": "en"
   },
   {
-   "start": 529.1,
-   "end": 531.56,
+   "start": 529.32,
+   "end": 531.74,
    "text": "Unfortunately, I don't remember the name.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 536.86,
-   "end": 539.86,
+   "start": 536.96,
+   "end": 540.02,
    "text": "Спросите с удивлением, вы не помните название?",
    "lang": "ru"
   },
   {
-   "start": 543.1,
-   "end": 544.84,
+   "start": 543.7,
+   "end": 545.02,
    "text": "You don't remember the name?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 547.92,
-   "end": 548.52,
+   "start": 548.14,
+   "end": 548.92,
    "text": "Отеля.",
    "lang": "ru"
   },
   {
-   "start": 551.0,
-   "end": 552.08,
+   "start": 551.54,
+   "end": 552.38,
    "text": "Of the hotel?",
-   "lang": "ru"
-  },
-  {
-   "start": 554.6,
-   "end": 556.1,
-   "text": "The name of the hotel?",
-   "lang": "ru"
-  },
-  {
-   "start": 558.9,
-   "end": 561.36,
-   "text": "You don't remember the name of the hotel?",
-   "lang": "ru"
-  },
-  {
-   "start": 561.36,
-   "end": 561.62,
-   "text": "Tell?",
    "lang": "en"
   },
   {
-   "start": 565.02,
-   "end": 566.5,
-   "text": "Now he says...",
-   "lang": "ru"
+   "start": 555.22,
+   "end": 556.42,
+   "text": "The name of the hotel?",
+   "lang": "en"
   },
   {
-   "start": 566.5,
-   "end": 569.92,
+   "start": 559.82,
+   "end": 561.66,
+   "text": "You don't remember the name of the hotel?",
+   "lang": "en"
+  },
+  {
+   "start": 565.56,
+   "end": 566.48,
+   "text": "Now he says...",
+   "lang": "en"
+  },
+  {
+   "start": 566.94,
+   "end": 570.12,
    "text": "Погодите минутку. Это был Серано.",
    "lang": "ru"
   },
   {
-   "start": 569.92,
-   "end": 570.06,
-   "text": "No.",
+   "start": 574.88,
+   "end": 576.96,
+   "text": "Wait a minute. It was the Serano.",
    "lang": "en"
   },
   {
-   "start": 574.38,
-   "end": 576.72,
-   "text": "Wait a minute. It was the Serano.",
-   "lang": "ru"
-  },
-  {
-   "start": 581.16,
-   "end": 582.56,
+   "start": 581.7,
+   "end": 582.84,
    "text": "Он был рядом.",
    "lang": "ru"
   },
   {
-   "start": 582.56,
-   "end": 586.22,
+   "start": 585.7,
+   "end": 586.54,
    "text": "It was near",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 588.88,
-   "end": 589.82,
+   "start": 589.4,
+   "end": 590.2,
    "text": "It was near.",
    "lang": "en"
   },
   {
-   "start": 590.94,
-   "end": 595.66,
+   "start": 592.84,
+   "end": 595.58,
    "text": "с очень хорошим мексиканским рестораном.",
    "lang": "ru"
   },
   {
-   "start": 598.54,
-   "end": 601.4,
+   "start": 599.76,
+   "end": 601.58,
    "text": "a very good Mexican restaurant",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 605.56,
-   "end": 607.94,
+   "start": 606.04,
+   "end": 608.2,
    "text": "Мне бы хотелось остановиться там снова.",
    "lang": "ru"
   },
   {
-   "start": 611.42,
-   "end": 612.86,
+   "start": 611.76,
+   "end": 613.18,
    "text": "I'd like to stay there again.",
    "lang": "en"
   },
   {
-   "start": 616.18,
-   "end": 620.5,
-   "text": "В таком случае, можете вы зарезервировать номер?",
+   "start": 616.94,
+   "end": 617.4,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 617.74,
+   "end": 620.62,
+   "text": "В таком случае можете вы зарезервировать номер?",
    "lang": "ru"
   },
   {
-   "start": 624.2,
-   "end": 625.82,
+   "start": 624.64,
+   "end": 626.38,
    "text": "Then can you make the reservations?",
    "lang": "en"
   },
   {
-   "start": 629.12,
-   "end": 633.76,
+   "start": 629.96,
+   "end": 630.8,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 631.3,
+   "end": 633.88,
    "text": "Да, я могу это сделать сегодня после полудня.",
    "lang": "ru"
   },
   {
-   "start": 637.94,
-   "end": 640.04,
+   "start": 638.26,
+   "end": 640.4,
    "text": "Yes, I can make them this afternoon.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 644.6,
-   "end": 645.16,
+   "end": 645.48,
    "text": "This afternoon.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 647.7,
-   "end": 650.56,
+   "start": 648.18,
+   "end": 650.84,
    "text": "Сейчас представьте, что вы Пабло Торрес.",
    "lang": "ru"
   },
   {
-   "start": 650.7,
-   "end": 652.78,
+   "start": 651.12,
+   "end": 652.9,
    "text": "Вы работаете в своем офисе.",
    "lang": "ru"
   },
   {
-   "start": 653.2,
-   "end": 657.18,
+   "start": 653.4,
+   "end": 657.26,
    "text": "Спросите свою ассистентку, не видела ли она вашу ручку.",
    "lang": "ru"
   },
   {
-   "start": 660.0,
-   "end": 661.52,
+   "start": 660.6,
+   "end": 661.8,
    "text": "Have you seen my pen?",
-   "lang": "ru"
-  },
-  {
-   "start": 661.52,
-   "end": 661.68,
-   "text": "Amen.",
    "lang": "en"
   },
   {
-   "start": 664.6,
-   "end": 665.28,
+   "start": 665.14,
+   "end": 665.58,
    "text": "Say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 665.54,
-   "end": 666.98,
+   "start": 666.02,
+   "end": 667.08,
    "text": "Она была на столе.",
    "lang": "ru"
   },
   {
-   "start": 670.14,
-   "end": 671.36,
+   "start": 670.52,
+   "end": 671.6,
    "text": "It was on the table.",
    "lang": "en"
   },
   {
-   "start": 674.78,
-   "end": 675.9,
+   "start": 675.0,
+   "end": 676.04,
    "text": "Рядом с телефоном.",
    "lang": "ru"
   },
   {
-   "start": 678.82,
-   "end": 680.06,
+   "start": 679.22,
+   "end": 680.4,
    "text": "Next to the telephone.",
    "lang": "en"
   },
   {
-   "start": 683.1,
-   "end": 684.22,
+   "start": 683.56,
+   "end": 684.56,
    "text": "Next to the phone.",
    "lang": "en"
   },
   {
-   "start": 687.14,
-   "end": 690.3,
-   "text": "She says, Я видела ее минуту назад.",
+   "start": 687.72,
+   "end": 688.42,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 688.86,
+   "end": 690.64,
+   "text": "Я видела ее минуту назад.",
    "lang": "ru"
   },
   {
-   "start": 693.66,
-   "end": 695.22,
-   "text": "I saw it a minute ago.",
-   "lang": "ru"
-  },
-  {
-   "start": 698.36,
-   "end": 700.04,
+   "start": 694.14,
+   "end": 695.48,
    "text": "I saw it a minute ago.",
    "lang": "en"
   },
   {
-   "start": 703.0,
-   "end": 704.0,
+   "start": 698.86,
+   "end": 700.28,
+   "text": "I saw it a minute ago.",
+   "lang": "en"
+  },
+  {
+   "start": 703.6,
+   "end": 704.22,
    "text": "Вот она.",
    "lang": "ru"
   },
   {
-   "start": 704.2,
-   "end": 705.28,
+   "start": 704.56,
+   "end": 705.46,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 706.38,
-   "end": 706.94,
+   "end": 707.0,
    "text": "Here it is.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 709.7,
-   "end": 710.1,
+   "start": 709.8,
+   "end": 710.24,
    "text": "It is.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 712.3,
-   "end": 712.94,
+   "start": 712.78,
+   "end": 713.14,
    "text": "Here.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 715.26,
-   "end": 716.28,
+   "start": 715.86,
+   "end": 716.44,
    "text": "Here it is.",
+   "lang": "en"
+  },
+  {
+   "start": 719.22,
+   "end": 719.66,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 719.82,
+   "end": 720.6,
+   "text": "вот она.",
    "lang": "ru"
   },
   {
-   "start": 718.74,
-   "end": 720.32,
-   "text": "Say, вот она.",
-   "lang": "ru"
-  },
-  {
-   "start": 722.6,
-   "end": 723.62,
+   "start": 723.16,
+   "end": 723.78,
    "text": "Here it is.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 725.56,
-   "end": 728.16,
+   "start": 726.42,
+   "end": 728.26,
    "text": "Она была под вашей газетой.",
    "lang": "ru"
   },
   {
-   "start": 730.9,
-   "end": 732.58,
+   "start": 731.5,
+   "end": 732.96,
    "text": "It was under your newspaper.",
    "lang": "en"
   },
   {
-   "start": 735.04,
-   "end": 736.96,
-   "text": "А киста?",
-   "lang": "ru"
+   "start": 736.58,
+   "end": 737.24,
+   "text": "Aquí está.",
+   "lang": "en"
   },
   {
-   "start": 739.96,
-   "end": 746.3,
+   "start": 740.08,
+   "end": 740.64,
+   "text": "Here it is.",
+   "lang": "en"
+  },
+  {
+   "start": 743.44,
+   "end": 746.36,
    "text": "Спасибо, а вы видели мои записи?",
    "lang": "ru"
   },
   {
-   "start": 750.76,
-   "end": 752.72,
+   "start": 750.98,
+   "end": 753.02,
    "text": "Thanks, and have you seen my notes?",
    "lang": "en"
   },
   {
-   "start": 757.18,
-   "end": 759.28,
+   "start": 757.78,
+   "end": 759.58,
    "text": "Они были рядом с моей ручкой.",
    "lang": "ru"
   },
   {
-   "start": 762.16,
-   "end": 764.32,
-   "text": "Они были близ моей бумаги.",
-   "lang": "ru"
+   "start": 763.18,
+   "end": 764.36,
+   "text": "They were near my pen.",
+   "lang": "en"
   },
   {
-   "start": 767.52,
-   "end": 768.56,
+   "start": 768.0,
+   "end": 768.86,
    "text": "Near my pen",
    "lang": "en"
   },
   {
-   "start": 770.96,
-   "end": 775.84,
+   "start": 772.32,
+   "end": 776.02,
    "text": "Она поднимает бумаги. Как она скажет, вот они.",
    "lang": "ru"
   },
   {
-   "start": 778.78,
-   "end": 779.16,
-   "text": "Вот они.",
-   "lang": "ru"
-  },
-  {
-   "start": 782.12,
-   "end": 782.96,
+   "start": 778.92,
+   "end": 779.58,
    "text": "Here they are.",
    "lang": "en"
   },
   {
-   "start": 784.94,
-   "end": 789.44,
+   "start": 782.44,
+   "end": 783.12,
+   "text": "Here they are.",
+   "lang": "en"
+  },
+  {
+   "start": 785.96,
+   "end": 789.5,
    "text": "Чтобы удостовериться, она спрашивает, это ваши записи?",
    "lang": "ru"
   },
   {
-   "start": 792.36,
-   "end": 793.78,
+   "start": 792.92,
+   "end": 794.0,
    "text": "Are these your notes?",
    "lang": "en"
   },
   {
-   "start": 796.46,
-   "end": 802.76,
+   "start": 797.34,
+   "end": 798.44,
+   "text": "Are these your notes?",
+   "lang": "en"
+  },
+  {
+   "start": 801.78,
+   "end": 802.98,
    "text": "Да, где они были?",
    "lang": "ru"
   },
   {
-   "start": 806.0,
-   "end": 807.6,
+   "start": 806.5,
+   "end": 807.8,
    "text": "Yes, where were they?",
    "lang": "en"
   },
   {
-   "start": 810.18,
-   "end": 813.64,
+   "start": 811.42,
+   "end": 812.22,
+   "text": "She answers.",
+   "lang": "en"
+  },
+  {
+   "start": 812.48,
+   "end": 813.6,
    "text": "Они были на столе.",
    "lang": "ru"
   },
   {
-   "start": 816.66,
-   "end": 817.94,
+   "start": 817.04,
+   "end": 818.16,
    "text": "They were on the table.",
    "lang": "en"
   },
   {
-   "start": 819.12,
-   "end": 822.44,
+   "start": 821.6,
+   "end": 822.54,
    "text": "Под этой книгой.",
    "lang": "ru"
   },
   {
-   "start": 825.2,
-   "end": 826.42,
+   "start": 825.7,
+   "end": 826.62,
    "text": "Under this book",
    "lang": "en"
   },
   {
-   "start": 828.76,
-   "end": 837.36,
+   "start": 829.82,
+   "end": 837.52,
    "text": "Вы планируете в скором времени совершить деловую поездку. Спросите. Вы уже забронировали мне номер в отеле?",
    "lang": "ru"
   },
   {
-   "start": 841.74,
-   "end": 844.26,
+   "start": 842.3,
+   "end": 844.4,
    "text": "Have you made my hotel reservations yet?",
    "lang": "en"
   },
   {
-   "start": 855.74,
-   "end": 858.76,
+   "start": 849.26,
+   "end": 851.36,
+   "text": "Have you made my hotel reservations yet?",
+   "lang": "en"
+  },
+  {
+   "start": 856.2,
+   "end": 856.98,
+   "text": "She answers.",
+   "lang": "en"
+  },
+  {
+   "start": 857.32,
+   "end": 859.0,
    "text": "Да, вы разве не помните?",
    "lang": "ru"
   },
   {
-   "start": 862.12,
-   "end": 863.84,
+   "start": 862.74,
+   "end": 864.12,
    "text": "Yes, don't you remember?",
    "lang": "en"
   },
   {
-   "start": 870.04,
-   "end": 873.86,
+   "start": 867.9,
+   "end": 868.74,
+   "text": "Don't you remember?",
+   "lang": "en"
+  },
+  {
+   "start": 872.2,
+   "end": 873.88,
    "text": "Я это сделала сегодня утром.",
    "lang": "ru"
   },
   {
-   "start": 876.54,
-   "end": 878.12,
+   "start": 877.16,
+   "end": 878.32,
    "text": "I made them this morning.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 881.26,
-   "end": 881.84,
+   "start": 881.64,
+   "end": 882.06,
    "text": "Made.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 884.14,
-   "end": 885.04,
+   "start": 884.64,
+   "end": 885.24,
    "text": "I made.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 887.48,
-   "end": 889.02,
+   "start": 888.02,
+   "end": 889.18,
    "text": "I made them this morning.",
-   "lang": "ru"
-  },
-  {
-   "start": 891.28,
-   "end": 892.68,
-   "text": "Thank you.",
    "lang": "en"
   },
   {
-   "start": 892.7,
-   "end": 894.62,
-   "text": "Say, благодарю. А сейчас?",
+   "start": 892.54,
+   "end": 892.98,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 893.3,
+   "end": 895.08,
+   "text": "Благодарю. А сейчас...",
    "lang": "ru"
   },
   {
-   "start": 899.38,
-   "end": 900.96,
+   "start": 899.88,
+   "end": 901.28,
    "text": "Thank you. And now?",
-   "lang": "ru"
-  },
-  {
-   "start": 900.96,
-   "end": 901.18,
-   "text": "Wow.",
    "lang": "en"
   },
   {
-   "start": 904.78,
-   "end": 908.42,
+   "start": 905.8,
+   "end": 908.34,
    "text": "Мне бы хотелось обсудить сегодняшнюю встречу.",
    "lang": "ru"
   },
   {
-   "start": 912.24,
-   "end": 914.16,
+   "start": 912.62,
+   "end": 914.42,
    "text": "I'd like to discuss today's meeting.",
    "lang": "en"
   },
   {
-   "start": 917.74,
-   "end": 922.82,
+   "start": 918.46,
+   "end": 922.9,
    "text": "Сейчас вы со своей знакомой планируете совместное путешествие.",
    "lang": "ru"
   },
   {
    "start": 923.28,
-   "end": 927.02,
+   "end": 924.3,
+   "text": "Your friend says.",
+   "lang": "en"
+  },
+  {
+   "start": 924.9,
+   "end": 927.12,
    "text": "Мне бы хотелось поехать в Сан-Франциско.",
    "lang": "ru"
   },
   {
-   "start": 931.18,
-   "end": 932.8,
+   "start": 931.42,
+   "end": 933.1,
    "text": "I'd like to go to San Francisco.",
    "lang": "en"
   },
   {
-   "start": 937.12,
-   "end": 938.3,
-   "text": "Ask. Правда?",
+   "start": 937.42,
+   "end": 938.42,
+   "text": "Спросите: правда?",
    "lang": "ru"
   },
   {
-   "start": 940.5,
-   "end": 941.04,
+   "start": 940.8,
+   "end": 941.22,
    "text": "Really?",
+   "lang": "en"
+  },
+  {
+   "start": 943.58,
+   "end": 944.5,
+   "text": "You want to say?",
+   "lang": "en"
+  },
+  {
+   "start": 944.8,
+   "end": 946.94,
+   "text": "Я думал, что вы хотите поехать в Бостон.",
    "lang": "ru"
   },
   {
-   "start": 943.06,
-   "end": 946.84,
-   "text": "You want to say. Я думал, что вы хотите поехать в Бостон.",
-   "lang": "ru"
-  },
-  {
-   "start": 947.22,
-   "end": 950.32,
+   "start": 947.6,
+   "end": 950.52,
    "text": "Listen. I thought you wanted to go to Boston.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 950.32,
-   "end": 952.74,
+   "start": 951.08,
+   "end": 952.98,
    "text": "I thought you wanted to go to Boston.",
    "lang": "en"
   },
   {
-   "start": 953.4,
-   "end": 955.24,
+   "start": 953.42,
+   "end": 955.36,
    "text": "Сначала я думал.",
    "lang": "ru"
   },
   {
-   "start": 955.3,
-   "end": 956.38,
+   "start": 955.7,
+   "end": 956.58,
    "text": "Listen and repeat.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 957.12,
-   "end": 958.04,
+   "start": 957.54,
+   "end": 958.22,
    "text": "I thought.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 960.52,
-   "end": 961.06,
-   "text": "Thought.",
-   "lang": "ru"
-  },
-  {
-   "start": 961.06,
-   "end": 962.4,
+   "start": 960.86,
+   "end": 961.38,
    "text": "Thought",
    "lang": "en"
   },
   {
-   "start": 963.06,
-   "end": 964.08,
+   "start": 963.8,
+   "end": 964.34,
    "text": "Thought",
    "lang": "en"
   },
   {
-   "start": 965.06,
-   "end": 967.0,
+   "start": 966.64,
+   "end": 967.32,
    "text": "I thought",
    "lang": "en"
   },
   {
-   "start": 967.34,
-   "end": 969.42,
+   "start": 969.96,
+   "end": 970.4,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 970.66,
+   "end": 971.5,
    "text": "Я думал.",
    "lang": "ru"
   },
   {
-   "start": 973.36,
-   "end": 974.38,
+   "start": 973.96,
+   "end": 974.66,
    "text": "I thought.",
    "lang": "en"
   },
   {
-   "start": 976.18,
-   "end": 980.1,
+   "start": 977.2,
+   "end": 980.34,
    "text": "Сейчас слушайте и повторяйте, что будет дальше.",
    "lang": "ru"
   },
   {
-   "start": 980.62,
-   "end": 981.48,
+   "start": 980.84,
+   "end": 981.7,
    "text": "You wanted.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 984.38,
-   "end": 985.42,
+   "start": 984.66,
+   "end": 985.52,
    "text": "Wanted.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 987.98,
-   "end": 989.5,
+   "start": 989.0,
+   "end": 989.74,
    "text": "You wanted.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 991.6,
-   "end": 998.84,
+   "start": 992.24,
+   "end": 999.02,
    "text": "Теперь соединяем все вместе, чтобы сказать «Я думал, что вы хотели...» Что опускается?",
    "lang": "ru"
   },
   {
-   "start": 1001.26,
-   "end": 1002.94,
+   "start": 1001.88,
+   "end": 1003.18,
    "text": "I thought you wanted.",
+   "lang": "en"
+  },
+  {
+   "start": 1006.6,
+   "end": 1007.38,
+   "text": "You wanted.",
+   "lang": "en"
+  },
+  {
+   "start": 1010.14,
+   "end": 1010.84,
+   "text": "I thought.",
+   "lang": "en"
+  },
+  {
+   "start": 1013.74,
+   "end": 1014.98,
+   "text": "I thought you wanted.",
+   "lang": "en"
+  },
+  {
+   "start": 1018.36,
+   "end": 1019.36,
+   "text": "Now try to say,",
+   "lang": "en"
+  },
+  {
+   "start": 1019.74,
+   "end": 1021.98,
+   "text": "Я думал, что вы хотите поехать в Бостон.",
    "lang": "ru"
   },
   {
-   "start": 1006.0,
-   "end": 1014.74,
-   "text": "You wanted. I thought. I thought you wanted.",
-   "lang": "ru"
-  },
-  {
-   "start": 1017.84,
-   "end": 1021.9,
-   "text": "Now try to say Я думал, что вы хотите поехать в Бостон.",
-   "lang": "ru"
-  },
-  {
-   "start": 1026.02,
-   "end": 1028.38,
+   "start": 1026.6,
+   "end": 1028.6,
    "text": "I thought you wanted to go to Boston.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1032.94,
-   "end": 1034.88,
+   "start": 1033.12,
+   "end": 1035.14,
    "text": "I thought you wanted to go to Boston.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1039.22,
-   "end": 1040.18,
-   "text": "She says,",
-   "lang": "ru"
-  },
-  {
-   "start": 1040.36,
-   "end": 1043.1,
+   "start": 1039.72,
+   "end": 1043.2,
    "text": "Нет, я предпочитаю поехать в Сан-Франциско.",
    "lang": "ru"
   },
   {
-   "start": 1043.1,
-   "end": 1043.18,
-   "text": "Good.",
+   "start": 1049.14,
+   "end": 1051.62,
+   "text": "No, I'd rather go to San Francisco.",
    "lang": "en"
   },
   {
-   "start": 1048.8,
-   "end": 1051.3,
-   "text": "No, I'd rather go to San Francisco.",
-   "lang": "ru"
-  },
-  {
-   "start": 1056.9,
-   "end": 1059.96,
+   "start": 1057.38,
+   "end": 1060.22,
    "text": "Tell her that you'd like to go to San Francisco too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1065.9,
-   "end": 1068.44,
+   "start": 1066.52,
+   "end": 1068.66,
    "text": "I'd like to go to San Francisco too.",
+   "lang": "en"
+  },
+  {
+   "start": 1073.92,
+   "end": 1074.62,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1074.86,
+   "end": 1076.64,
+   "text": "Неужели? Я думала...",
    "lang": "ru"
   },
   {
-   "start": 1073.86,
-   "end": 1076.52,
-   "text": "She says, Неужели? Я думала.",
-   "lang": "ru"
-  },
-  {
-   "start": 1080.78,
-   "end": 1082.56,
+   "start": 1081.4,
+   "end": 1082.76,
    "text": "Really? I thought.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1086.64,
-   "end": 1087.7,
+   "start": 1087.32,
+   "end": 1087.9,
    "text": "I thought.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1090.14,
-   "end": 1093.06,
+   "start": 1090.64,
+   "end": 1093.1,
    "text": "Я думала, что вы хотите поехать в Вашингтон.",
    "lang": "ru"
   },
   {
-   "start": 1097.16,
-   "end": 1099.24,
+   "start": 1097.62,
+   "end": 1099.6,
    "text": "I thought you wanted to go to Washington.",
    "lang": "en"
   },
   {
-   "start": 1103.38,
-   "end": 1105.4,
+   "start": 1103.86,
+   "end": 1105.76,
    "text": "I thought you wanted to go to Washington.",
    "lang": "en"
   },
   {
-   "start": 1109.38,
-   "end": 1111.6,
+   "start": 1110.12,
+   "end": 1111.72,
    "text": "Вы были в Сан-Франциско.",
    "lang": "ru"
   },
   {
-   "start": 1114.88,
-   "end": 1116.7,
+   "start": 1115.36,
+   "end": 1117.06,
    "text": "You were in San Francisco?",
    "lang": "en"
   },
   {
-   "start": 1120.42,
-   "end": 1127.88,
+   "start": 1121.06,
+   "end": 1121.6,
+   "text": "You were?",
+   "lang": "en"
+  },
+  {
+   "start": 1124.52,
+   "end": 1127.98,
    "text": "Вы были в Сан-Франциско несколько месяцев назад, не так ли?",
    "lang": "ru"
   },
   {
-   "start": 1134.12,
-   "end": 1137.66,
+   "start": 1134.68,
+   "end": 1137.76,
    "text": "You were in San Francisco a few months ago, weren't you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1144.48,
-   "end": 1144.9,
+   "start": 1144.6,
+   "end": 1145.04,
    "text": "Weren't you?",
    "lang": "en"
   },
   {
-   "start": 1147.4,
-   "end": 1148.72,
+   "start": 1147.5,
+   "end": 1149.0,
    "text": "Ответьте кратко, что да.",
    "lang": "ru"
   },
   {
-   "start": 1152.06,
-   "end": 1153.14,
+   "start": 1152.42,
+   "end": 1153.44,
    "text": "Yes, I was.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1156.36,
-   "end": 1157.54,
+   "start": 1156.8,
+   "end": 1157.88,
    "text": "Yes, I was.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1160.78,
-   "end": 1164.18,
+   "start": 1161.28,
+   "end": 1161.72,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1162.02,
+   "end": 1164.36,
    "text": "Но мне бы хотелось поехать туда еще раз.",
    "lang": "ru"
   },
   {
-   "start": 1167.7,
-   "end": 1169.34,
+   "start": 1168.16,
+   "end": 1169.64,
    "text": "But I'd like to go there again.",
    "lang": "en"
   },
   {
-   "start": 1173.3,
-   "end": 1177.34,
+   "start": 1173.26,
+   "end": 1173.94,
+   "text": "She says.",
+   "lang": "en"
+  },
+  {
+   "start": 1174.42,
+   "end": 1177.4,
    "text": "Тогда давайте обсудим нашу поездку в Сан-Франциско.",
    "lang": "ru"
   },
   {
-   "start": 1182.1,
-   "end": 1184.76,
+   "start": 1182.66,
+   "end": 1185.12,
    "text": "Then let's discuss our trip to San Francisco",
    "lang": "en"
   },
   {
-   "start": 1190.14,
-   "end": 1191.6,
+   "start": 1190.54,
+   "end": 1191.68,
    "text": "Let's discuss our trip",
    "lang": "en"
   },
   {
-   "start": 1193.94,
-   "end": 1197.68,
+   "start": 1195.18,
+   "end": 1198.0,
    "text": "Мы должны купить билеты на самолет как можно скорее.",
    "lang": "ru"
   },
   {
-   "start": 1197.92,
-   "end": 1199.64,
+   "start": 1198.28,
+   "end": 1199.84,
    "text": "Сначала билеты.",
    "lang": "ru"
   },
   {
-   "start": 1200.02,
-   "end": 1201.36,
-   "text": "Слушайте и повторите.",
-   "lang": "ru"
+   "start": 1200.54,
+   "end": 1201.5,
+   "text": "Listen and repeat.",
+   "lang": "en"
   },
   {
-   "start": 1202.18,
-   "end": 1202.34,
-   "text": "Тickets.",
-   "lang": "ru"
+   "start": 1202.2,
+   "end": 1202.74,
+   "text": "Tickets",
+   "lang": "en"
   },
   {
-   "start": 1205.06,
-   "end": 1205.72,
-   "text": "Тик-китс.",
-   "lang": "ru"
+   "start": 1205.08,
+   "end": 1205.88,
+   "text": "Tickets",
+   "lang": "en"
   },
   {
-   "start": 1208.58,
-   "end": 1209.52,
-   "text": "Тик-китс.",
-   "lang": "ru"
+   "start": 1209.16,
+   "end": 1209.68,
+   "text": "Tickets",
+   "lang": "en"
   },
   {
-   "start": 1211.5,
-   "end": 1214.0,
+   "start": 1211.88,
+   "end": 1214.28,
    "text": "Теперь билеты на самолет.",
    "lang": "ru"
   },
   {
-   "start": 1214.28,
-   "end": 1215.72,
-   "text": "Слушайте и повторите снова.",
-   "lang": "ru"
+   "start": 1214.7,
+   "end": 1216.0,
+   "text": "Listen and repeat again.",
+   "lang": "en"
   },
   {
    "start": 1216.82,
-   "end": 1216.96,
-   "text": "Планы.",
-   "lang": "ru"
-  },
-  {
-   "start": 1216.96,
-   "end": 1217.44,
+   "end": 1217.76,
    "text": "train tickets",
    "lang": "en"
   },
   {
-   "start": 1221.14,
-   "end": 1227.02,
-   "text": "plane plane plane tickets",
-   "lang": "ru"
+   "start": 1220.8,
+   "end": 1221.26,
+   "text": "plain",
+   "lang": "en"
   },
   {
-   "start": 1229.14,
-   "end": 1240.2,
+   "start": 1223.62,
+   "end": 1224.08,
+   "text": "plain",
+   "lang": "en"
+  },
+  {
+   "start": 1226.48,
+   "end": 1227.4,
+   "text": "plane tickets",
+   "lang": "en"
+  },
+  {
+   "start": 1230.42,
+   "end": 1240.0,
    "text": "plane – это один из способов сказать airplane, что означает «самолет». Скажите еще раз «билеты на самолет».",
    "lang": "ru"
   },
   {
-   "start": 1242.42,
-   "end": 1243.82,
-   "text": "Тикеты",
-   "lang": "ru"
+   "start": 1243.12,
+   "end": 1244.12,
+   "text": "plane tickets",
+   "lang": "en"
   },
   {
-   "start": 1246.72,
-   "end": 1247.62,
-   "text": "Тикет",
-   "lang": "ru"
+   "start": 1247.4,
+   "end": 1247.96,
+   "text": "Tickets",
+   "lang": "en"
   },
   {
-   "start": 1250.06,
-   "end": 1250.96,
-   "text": "Планы",
-   "lang": "ru"
+   "start": 1250.68,
+   "end": 1251.16,
+   "text": "Plane",
+   "lang": "en"
   },
   {
-   "start": 1252.7,
-   "end": 1254.24,
+   "start": 1253.8,
+   "end": 1254.8,
    "text": "Plane tickets",
    "lang": "en"
   },
   {
-   "start": 1256.5,
-   "end": 1262.08,
+   "start": 1258.06,
+   "end": 1258.86,
+   "text": "Try to say",
+   "lang": "en"
+  },
+  {
+   "start": 1259.22,
+   "end": 1262.3,
    "text": "Мы должны купить билеты на самолет как можно скорее.",
    "lang": "ru"
   },
   {
-   "start": 1265.88,
-   "end": 1268.42,
-   "text": "Мы должны купить самолет скоро.",
-   "lang": "ru"
-  },
-  {
-   "start": 1272.7,
-   "end": 1275.22,
+   "start": 1266.9,
+   "end": 1268.86,
    "text": "We have to buy the plane tickets soon.",
    "lang": "en"
   },
   {
-   "start": 1279.1,
-   "end": 1284.82,
+   "start": 1273.5,
+   "end": 1275.48,
+   "text": "We have to buy the plane tickets soon.",
+   "lang": "en"
+  },
+  {
+   "start": 1280.16,
+   "end": 1285.04,
    "text": "Вы встретились на следующий день, чтобы пообедать и обсудить поездку еще раз.",
    "lang": "ru"
   },
   {
-   "start": 1285.6,
-   "end": 1288.68,
+   "start": 1285.62,
+   "end": 1288.9,
    "text": "Однако вы немного опоздали. Как вы извинитесь?",
    "lang": "ru"
   },
   {
-   "start": 1292.7,
-   "end": 1294.22,
-   "text": "I'm sorry I'm late.",
-   "lang": "ru"
-  },
-  {
-   "start": 1297.58,
-   "end": 1298.86,
+   "start": 1293.18,
+   "end": 1294.32,
    "text": "I'm sorry I'm late.",
    "lang": "en"
   },
   {
-   "start": 1301.62,
-   "end": 1304.32,
-   "text": "Try to ask, где вы были?",
+   "start": 1297.94,
+   "end": 1299.04,
+   "text": "I'm sorry I'm late.",
+   "lang": "en"
+  },
+  {
+   "start": 1302.62,
+   "end": 1303.48,
+   "text": "Try to ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1303.74,
+   "end": 1304.66,
+   "text": "Где вы были?",
    "lang": "ru"
   },
   {
-   "start": 1306.82,
-   "end": 1308.12,
-   "text": "Where were you?",
-   "lang": "ru"
-  },
-  {
-   "start": 1310.74,
-   "end": 1311.7,
+   "start": 1307.5,
+   "end": 1308.24,
    "text": "Where were you?",
    "lang": "en"
   },
   {
-   "start": 1312.24,
-   "end": 1316.52,
-   "text": "Ask. Разве вы не помните?",
+   "start": 1311.18,
+   "end": 1311.9,
+   "text": "Where were you?",
+   "lang": "en"
+  },
+  {
+   "start": 1314.82,
+   "end": 1315.28,
+   "text": "Ask.",
+   "lang": "en"
+  },
+  {
+   "start": 1315.56,
+   "end": 1316.74,
+   "text": "Разве вы не помните?",
    "lang": "ru"
   },
   {
-   "start": 1319.64,
-   "end": 1320.78,
+   "start": 1320.16,
+   "end": 1320.98,
    "text": "Don't you remember?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1323.74,
-   "end": 1325.74,
+   "start": 1324.3,
+   "end": 1326.0,
    "text": "Say that you went into town.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1328.96,
-   "end": 1330.64,
+   "start": 1329.6,
+   "end": 1330.96,
    "text": "I went into town.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1334.32,
-   "end": 1336.68,
+   "start": 1334.52,
+   "end": 1336.88,
    "text": "Вы купили билеты на самолет?",
    "lang": "ru"
   },
   {
-   "start": 1341.58,
-   "end": 1343.4,
+   "start": 1342.12,
+   "end": 1343.76,
    "text": "Did you buy the plane tickets?",
    "lang": "en"
   },
   {
-   "start": 1353.62,
-   "end": 1355.34,
+   "start": 1348.06,
+   "end": 1349.68,
+   "text": "Did you buy the plane tickets?",
+   "lang": "en"
+  },
+  {
+   "start": 1353.9,
+   "end": 1355.68,
    "text": "Ответьте кратко, что нет.",
    "lang": "ru"
   },
   {
-   "start": 1358.28,
-   "end": 1359.54,
-   "text": "Нет, я не купил.",
-   "lang": "ru"
+   "start": 1358.82,
+   "end": 1359.68,
+   "text": "No, I didn't.",
+   "lang": "en"
   },
   {
-   "start": 1362.06,
-   "end": 1363.46,
+   "start": 1362.78,
+   "end": 1363.7,
    "text": "You want to say",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1363.46,
-   "end": 1366.6,
+   "start": 1364.12,
+   "end": 1366.8,
    "text": "У меня не было с собой моих кредитных карт.",
    "lang": "ru"
   },
   {
-   "start": 1367.12,
-   "end": 1368.54,
+   "start": 1367.32,
+   "end": 1368.66,
    "text": "Кредитные карты",
    "lang": "ru"
   },
   {
-   "start": 1368.54,
-   "end": 1370.12,
+   "start": 1369.42,
+   "end": 1370.38,
    "text": "Listen and repeat",
-   "lang": "ru"
-  },
-  {
-   "start": 1370.12,
-   "end": 1371.62,
-   "text": "Credit cards",
-   "lang": "ru"
-  },
-  {
-   "start": 1371.62,
-   "end": 1371.9,
-   "text": "Cards.",
    "lang": "en"
   },
   {
-   "start": 1375.02,
-   "end": 1375.74,
+   "start": 1371.06,
+   "end": 1372.04,
+   "text": "Credit cards",
+   "lang": "en"
+  },
+  {
+   "start": 1375.24,
+   "end": 1375.9,
    "text": "Cards",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1378.26,
-   "end": 1378.98,
+   "start": 1378.74,
+   "end": 1379.42,
    "text": "Cards",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1381.8,
-   "end": 1382.52,
+   "start": 1382.34,
+   "end": 1382.78,
    "text": "Credit",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1385.08,
-   "end": 1385.8,
+   "start": 1385.7,
+   "end": 1386.66,
    "text": "Credit",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1389.54,
-   "end": 1390.66,
+   "start": 1389.9,
+   "end": 1390.78,
    "text": "Credit cards.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1394.04,
-   "end": 1394.66,
+   "start": 1394.02,
+   "end": 1394.9,
    "text": "Credit cards.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1398.14,
-   "end": 1399.84,
-   "text": "Say, кредитные карты.",
+   "end": 1398.56,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1398.84,
+   "end": 1399.92,
+   "text": "Кредитные карты.",
    "lang": "ru"
   },
   {
-   "start": 1402.48,
-   "end": 1403.72,
+   "start": 1403.1,
+   "end": 1404.02,
    "text": "Credit cards.",
+   "lang": "en"
+  },
+  {
+   "start": 1407.12,
+   "end": 1407.56,
+   "text": "Say,",
+   "lang": "en"
+  },
+  {
+   "start": 1407.74,
+   "end": 1408.84,
+   "text": "У меня не было.",
    "lang": "ru"
   },
   {
-   "start": 1406.48,
-   "end": 1408.62,
-   "text": "Say, у меня не было.",
-   "lang": "ru"
-  },
-  {
-   "start": 1411.42,
-   "end": 1412.88,
+   "start": 1412.18,
+   "end": 1413.18,
    "text": "I didn't have.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1415.76,
-   "end": 1417.2,
+   "start": 1416.56,
+   "end": 1417.46,
    "text": "I didn't have.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1420.32,
+   "start": 1420.94,
    "end": 1423.7,
    "text": "У меня не было с собой моих кредитных карточек.",
    "lang": "ru"
   },
   {
-   "start": 1428.4,
-   "end": 1431.16,
+   "start": 1429.08,
+   "end": 1431.26,
    "text": "I didn't have my credit cards with me.",
    "lang": "en"
   },
   {
-   "start": 1438.36,
-   "end": 1438.62,
-   "text": "me.",
+   "start": 1436.58,
+   "end": 1438.66,
+   "text": "I didn't have my credit cards with me.",
    "lang": "en"
   },
   {
-   "start": 1443.5,
-   "end": 1444.34,
+   "start": 1443.98,
+   "end": 1444.68,
    "text": "She said.",
    "lang": "en"
   },
   {
-   "start": 1444.42,
-   "end": 1445.62,
+   "start": 1445.06,
+   "end": 1445.8,
    "text": "Я думала,",
    "lang": "ru"
   },
   {
-   "start": 1447.28,
-   "end": 1449.32,
+   "start": 1448.62,
+   "end": 1449.34,
    "text": "I thought...",
    "lang": "en"
   },
   {
-   "start": 1451.32,
-   "end": 1457.64,
+   "start": 1452.06,
+   "end": 1452.74,
+   "text": "I thought.",
+   "lang": "en"
+  },
+  {
+   "start": 1455.3,
+   "end": 1458.0,
    "text": "Я думала, что вы хотели купить билеты сегодня.",
    "lang": "ru"
   },
   {
-   "start": 1462.12,
-   "end": 1464.82,
+   "start": 1462.76,
+   "end": 1465.18,
    "text": "I thought you wanted to buy the tickets today.",
    "lang": "en"
   },
   {
-   "start": 1478.08,
-   "end": 1478.48,
+   "start": 1469.76,
+   "end": 1472.18,
+   "text": "I thought you wanted to buy the tickets today.",
+   "lang": "en"
+  },
+  {
+   "start": 1477.06,
+   "end": 1477.48,
+   "text": "Listen.",
+   "lang": "en"
+  },
+  {
+   "start": 1478.18,
+   "end": 1478.72,
    "text": "I did.",
    "lang": "en"
   },
   {
-   "start": 1479.34,
-   "end": 1479.72,
+   "start": 1479.44,
+   "end": 1479.98,
    "text": "I did.",
    "lang": "en"
   },
   {
-   "start": 1480.58,
-   "end": 1484.38,
+   "start": 1480.74,
+   "end": 1481.54,
+   "text": "Try to say.",
+   "lang": "en"
+  },
+  {
+   "start": 1482.02,
+   "end": 1484.6,
    "text": "Но мои кредитные карточки остались дома.",
    "lang": "ru"
   },
   {
-   "start": 1488.94,
-   "end": 1491.36,
+   "start": 1489.56,
+   "end": 1491.58,
    "text": "But my credit cards were at home.",
    "lang": "en"
   },
   {
-   "start": 1501.28,
-   "end": 1503.62,
+   "start": 1496.16,
+   "end": 1497.84,
+   "text": "My credit cards were at home.",
+   "lang": "en"
+  },
+  {
+   "start": 1502.06,
+   "end": 1503.7,
    "text": "Я могу купить билеты завтра.",
    "lang": "ru"
   },
   {
-   "start": 1506.98,
-   "end": 1509.02,
+   "start": 1507.66,
+   "end": 1509.4,
    "text": "I can buy the tickets tomorrow.",
-   "lang": "ru"
-  },
-  {
-   "start": 1509.02,
-   "end": 1509.24,
-   "text": "tomorrow.",
    "lang": "en"
   },
   {
-   "start": 1513.0,
-   "end": 1514.3,
+   "start": 1513.32,
+   "end": 1514.46,
    "text": "Билеты на самолет.",
    "lang": "ru"
   },
   {
-   "start": 1516.98,
-   "end": 1518.26,
+   "start": 1517.6,
+   "end": 1518.6,
    "text": "The plane tickets.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1521.66,
-   "end": 1523.02,
+   "start": 1521.98,
+   "end": 1523.0,
    "text": "Сегодня утром.",
    "lang": "ru"
   },
   {
-   "start": 1525.34,
-   "end": 1526.44,
+   "start": 1525.9,
+   "end": 1526.64,
    "text": "This morning.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1528.28,
-   "end": 1531.16,
+   "start": 1528.98,
+   "end": 1531.4,
    "text": "У меня не было с собой моих кредитных карт.",
    "lang": "ru"
   },
   {
-   "start": 1535.4,
-   "end": 1537.94,
+   "start": 1535.96,
+   "end": 1538.06,
    "text": "I didn't have my credit cards with me.",
    "lang": "en"
   },
   {
-   "start": 1541.2,
+   "start": 1542.3,
    "end": 1545.46,
    "text": "Сейчас вы закончили есть. Попросите счет.",
    "lang": "ru"
   },
   {
-   "start": 1548.16,
-   "end": 1549.16,
+   "start": 1548.62,
+   "end": 1549.52,
    "text": "The check please.",
    "lang": "en"
   },
   {
-   "start": 1550.7,
-   "end": 1557.96,
+   "start": 1552.44,
+   "end": 1558.16,
    "text": "Теперь вы готовы уходить. Забирайте свои вещи. Спросите, где моя газета?",
    "lang": "ru"
   },
   {
-   "start": 1561.38,
-   "end": 1562.74,
+   "start": 1562.0,
+   "end": 1563.12,
    "text": "Where's my newspaper?",
    "lang": "en"
   },
   {
-   "start": 1565.62,
-   "end": 1568.94,
+   "start": 1566.56,
+   "end": 1569.12,
    "text": "Что она скажет, давая ее вам?",
    "lang": "ru"
   },
   {
-   "start": 1571.86,
-   "end": 1572.74,
+   "start": 1572.28,
+   "end": 1572.88,
    "text": "Here it is.",
    "lang": "en"
   },
   {
-   "start": 1575.26,
-   "end": 1576.06,
+   "start": 1575.66,
+   "end": 1576.28,
    "text": "Here it is.",
    "lang": "en"
   },
   {
-   "start": 1578.26,
-   "end": 1586.34,
+   "start": 1578.96,
+   "end": 1586.36,
    "text": "Несколько дней спустя вы опять встречаетесь в ресторане. Скажите, давайте обсудим нашу поездку.",
    "lang": "ru"
   },
   {
-   "start": 1589.2,
-   "end": 1590.86,
+   "start": 1589.66,
+   "end": 1591.06,
    "text": "Let's discuss our trip.",
    "lang": "en"
   },
   {
-   "start": 1593.62,
-   "end": 1598.2,
+   "start": 1594.64,
+   "end": 1595.68,
+   "text": "Your friend asks,",
+   "lang": "en"
+  },
+  {
+   "start": 1596.0,
+   "end": 1598.42,
    "text": "Вы уже забронировали нам номера в отеле?",
    "lang": "ru"
   },
   {
-   "start": 1598.2,
-   "end": 1604.82,
-   "text": "Have you made our hotel reservations yet?",
-   "lang": "ru"
-  },
-  {
-   "start": 1608.96,
-   "end": 1611.38,
+   "start": 1602.88,
+   "end": 1604.92,
    "text": "Have you made our hotel reservations yet?",
    "lang": "en"
   },
   {
-   "start": 1615.2,
-   "end": 1617.96,
+   "start": 1609.46,
+   "end": 1611.5,
+   "text": "Have you made our hotel reservations yet?",
+   "lang": "en"
+  },
+  {
+   "start": 1616.04,
+   "end": 1618.3,
    "text": "Say that yes, you made them yesterday.",
-   "lang": "ru"
-  },
-  {
-   "start": 1622.64,
-   "end": 1624.48,
-   "text": "Yes, I made them yesterday.",
-   "lang": "ru"
-  },
-  {
-   "start": 1624.48,
-   "end": 1624.66,
-   "text": "today.",
    "lang": "en"
   },
   {
-   "start": 1628.76,
-   "end": 1632.7,
-   "text": "Вы хотите сказать мы.",
+   "start": 1623.12,
+   "end": 1624.8,
+   "text": "Yes, I made them yesterday.",
+   "lang": "en"
+  },
+  {
+   "start": 1628.8,
+   "end": 1630.7,
+   "text": "Say that you're staying at the Serrano.",
+   "lang": "en"
+  },
+  {
+   "start": 1631.18,
+   "end": 1633.0,
+   "text": "Вы хотите сказать «мы»?",
    "lang": "ru"
   },
   {
-   "start": 1635.72,
-   "end": 1638.08,
+   "start": 1636.84,
+   "end": 1638.32,
    "text": "We're staying at the Serrano.",
    "lang": "en"
   },
   {
-   "start": 1641.58,
-   "end": 1642.98,
+   "start": 1642.16,
+   "end": 1643.24,
    "text": "At the Serrano.",
    "lang": "en"
   },
   {
-   "start": 1645.74,
-   "end": 1647.58,
+   "start": 1646.36,
+   "end": 1647.84,
    "text": "We're staying at the Serrano.",
    "lang": "en"
   },
   {
-   "start": 1650.86,
-   "end": 1652.9,
+   "start": 1651.56,
+   "end": 1652.94,
    "text": "Я забронировал номер.",
    "lang": "ru"
   },
   {
-   "start": 1655.44,
-   "end": 1656.92,
+   "start": 1656.26,
+   "end": 1657.54,
    "text": "I made reservations.",
    "lang": "en"
   },
   {
-   "start": 1659.92,
-   "end": 1661.38,
+   "start": 1660.72,
+   "end": 1662.02,
    "text": "I made reservations.",
    "lang": "en"
   },
   {
-   "start": 1663.66,
-   "end": 1666.22,
+   "start": 1664.9,
+   "end": 1666.3,
    "text": "в Серано.",
    "lang": "ru"
   },
   {
-   "start": 1668.62,
-   "end": 1669.94,
+   "start": 1669.34,
+   "end": 1670.18,
    "text": "At the Serrano",
    "lang": "en"
   },
   {
-   "start": 1669.94,
-   "end": 1674.74,
+   "start": 1672.92,
+   "end": 1674.98,
    "text": "I made reservations at the Serrano",
    "lang": "en"
   },
   {
-   "start": 1678.96,
-   "end": 1683.82,
+   "start": 1679.88,
+   "end": 1683.84,
    "text": "Он находится рядом с очень хорошим мексиканским рестораном.",
    "lang": "ru"
   },
   {
-   "start": 1688.34,
-   "end": 1690.9,
+   "start": 1688.8,
+   "end": 1691.16,
    "text": "It's near a very good Mexican restaurant.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1695.42,
-   "end": 1697.76,
+   "start": 1696.02,
+   "end": 1697.92,
    "text": "Я также купил билеты на самолет.",
    "lang": "ru"
   },
   {
-   "start": 1701.28,
-   "end": 1703.4,
+   "start": 1701.9,
+   "end": 1703.58,
    "text": "I bought the plane tickets too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1706.98,
-   "end": 1709.04,
+   "start": 1707.56,
+   "end": 1709.26,
    "text": "I bought the plane tickets too.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1713.34,
-   "end": 1716.14,
+   "start": 1713.78,
+   "end": 1716.32,
    "text": "Вы показываете их, говоря, вот они.",
    "lang": "ru"
   },
   {
-   "start": 1716.14,
-   "end": 1719.8,
+   "start": 1719.36,
+   "end": 1720.02,
    "text": "you. Here they are.",
    "lang": "en"
   },
   {
-   "start": 1720.6,
-   "end": 1726.58,
+   "start": 1722.94,
+   "end": 1726.68,
    "text": "А теперь давайте закажем вино, буквально, немного вина.",
    "lang": "ru"
   },
   {
-   "start": 1730.58,
-   "end": 1732.46,
+   "start": 1731.06,
+   "end": 1732.74,
    "text": "And now let's order some wine.",
    "lang": "en"
   },
   {
-   "start": 1735.66,
-   "end": 1738.58,
+   "start": 1736.64,
+   "end": 1738.7,
    "text": "Вам хотелось бы красного вина?",
    "lang": "ru"
   },
   {
-   "start": 1741.78,
-   "end": 1743.4,
+   "start": 1742.5,
+   "end": 1743.66,
    "text": "Would you like red wine?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1746.7,
-   "end": 1747.84,
+   "start": 1747.4,
+   "end": 1748.18,
    "text": "She answers",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1747.84,
-   "end": 1751.1,
+   "start": 1748.64,
+   "end": 1751.18,
    "text": "Нет, я предпочитаю выпить белого вина",
    "lang": "ru"
   },
   {
-   "start": 1755.08,
-   "end": 1757.58,
+   "start": 1755.7,
+   "end": 1757.68,
    "text": "No, I'd rather have white wine",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1761.66,
-   "end": 1762.38,
+   "start": 1762.26,
+   "end": 1762.7,
    "text": "Have",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1764.44,
-   "end": 1765.74,
+   "start": 1765.02,
+   "end": 1765.94,
    "text": "I'd rather have",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1768.58,
-   "end": 1770.02,
+   "start": 1768.88,
+   "end": 1770.22,
    "text": "I'd rather have white wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1773.52,
-   "end": 1774.14,
+   "start": 1773.62,
+   "end": 1774.38,
    "text": "Try to say.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1774.34,
-   "end": 1777.18,
+   "start": 1774.84,
+   "end": 1777.28,
    "text": "Я думал, что вы предпочитаете красное вино.",
    "lang": "ru"
   },
   {
-   "start": 1781.14,
-   "end": 1783.5,
+   "start": 1781.78,
+   "end": 1783.66,
    "text": "I thought you preferred red wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1787.74,
-   "end": 1788.46,
+   "start": 1787.9,
+   "end": 1788.76,
    "text": "Preferred.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1790.56,
-   "end": 1792.12,
+   "start": 1791.22,
+   "end": 1792.5,
    "text": "I thought you preferred.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1795.5,
-   "end": 1797.68,
+   "start": 1796.2,
+   "end": 1797.94,
    "text": "I thought you preferred red wine.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1801.36,
-   "end": 1805.18,
+   "start": 1802.3,
+   "end": 1803.02,
+   "text": "She asks.",
+   "lang": "en"
+  },
+  {
+   "start": 1803.42,
+   "end": 1805.36,
    "text": "Вы хотите заказать полбутылки?",
    "lang": "ru"
   },
   {
-   "start": 1809.3,
-   "end": 1811.08,
+   "start": 1809.72,
+   "end": 1811.32,
    "text": "Do you want to order a half bottle?",
    "lang": "en"
   },
   {
-   "start": 1815.54,
-   "end": 1819.0,
-   "text": "Нет, у меня есть с собой кредитные карточки.",
+   "start": 1815.7,
+   "end": 1816.18,
+   "text": "say",
+   "lang": "en"
+  },
+  {
+   "start": 1816.68,
+   "end": 1819.02,
+   "text": "— Нет, у меня есть с собой кредитные карточки.",
    "lang": "ru"
   },
   {
-   "start": 1824.42,
-   "end": 1826.64,
+   "start": 1824.68,
+   "end": 1826.74,
    "text": "No, I have my credit cards with me.",
    "lang": "en"
   },
   {
-   "start": 1832.18,
-   "end": 1833.0,
-   "text": "Let's order a",
+   "start": 1832.4,
+   "end": 1833.7,
+   "text": "Let's order a whole bottle.",
    "lang": "en"
   },
   {
-   "start": 1833.04,
-   "end": 1837.66,
-   "text": "Это означает «давайте закажем целую бутылку».",
+   "start": 1834.36,
+   "end": 1837.52,
+   "text": "Это означает, давайте закажем целую бутылку.",
    "lang": "ru"
   },
   {
-   "start": 1838.3,
-   "end": 1840.38,
+   "start": 1838.4,
+   "end": 1840.52,
    "text": "Это конец девятого урока.",
    "lang": "ru"
   }

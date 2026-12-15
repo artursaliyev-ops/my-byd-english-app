@@ -1,0 +1,765 @@
+{
+ "id": "I_13",
+ "cut_start": 0.0,
+ "unsure": [
+  {
+   "action": "unsure",
+   "start": 824.7,
+   "end": 825.12,
+   "lang": "en",
+   "text": "Knee."
+  }
+ ],
+ "lines": [
+  {
+   "start": 2.38,
+   "end": 7.92,
+   "ru": "Американский английский язык по методу доктора Пимпслера. Урок номер 13.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili. Oʻn uchinchi dars."
+  },
+  {
+   "start": 42.4,
+   "end": 44.36,
+   "ru": "Женщина только что сказала.",
+   "uz": "Ayol hozirgina shunday dedi."
+  },
+  {
+   "start": 45.96,
+   "end": 47.96,
+   "ru": "Это означает «до вечера».",
+   "uz": "Bu «kechqurun koʻrishguncha» degani."
+  },
+  {
+   "start": 79.44,
+   "end": 81.46,
+   "ru": "Спросите у меня, который час?",
+   "uz": "Mendan soat necha boʻlganini soʻrang."
+  },
+  {
+   "start": 88.0,
+   "end": 91.34,
+   "ru": "А сейчас спросите, вы знаете, который час?",
+   "uz": "Endi soʻrang: soat necha boʻlganini bilasizmi?"
+  },
+  {
+   "start": 100.58,
+   "end": 103.46,
+   "ru": "Скажите, сейчас одиннадцать часов.",
+   "uz": "Ayting: hozir soat oʻn bir."
+  },
+  {
+   "start": 114.24,
+   "end": 117.06,
+   "ru": "Скажите нет, сейчас восемь часов.",
+   "uz": "Ayting: yoʻq, hozir soat sakkiz."
+  },
+  {
+   "start": 128.66,
+   "end": 131.22,
+   "ru": "Спросите, сколько вы должны мне.",
+   "uz": "Menga qancha toʻlashingiz kerakligini soʻrang."
+  },
+  {
+   "start": 149.4,
+   "end": 151.4,
+   "ru": "Скажите, один доллар?",
+   "uz": "Ayting: bir dollarmi?"
+  },
+  {
+   "start": 160.38,
+   "end": 163.06,
+   "ru": "Сейчас скажите, тринадцать долларов?",
+   "uz": "Endi ayting: oʻn uch dollarmi?"
+  },
+  {
+   "start": 174.8,
+   "end": 177.0,
+   "ru": "Скажите «нет» 12.",
+   "uz": "Ayting: yoʻq, oʻn ikki."
+  },
+  {
+   "start": 187.22,
+   "end": 190.2,
+   "ru": "Спросите «12 или 13?»",
+   "uz": "Soʻrang: oʻn ikkimi yoki oʻn uchmi?"
+  },
+  {
+   "start": 200.08,
+   "end": 202.92,
+   "ru": "Помните, как сказать «Я вас понимаю».",
+   "uz": "«Men sizni tushunaman» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 213.04,
+   "end": 215.74,
+   "ru": "Попробуйте сказать «Я вас не понимаю».",
+   "uz": "Aytib koʻring: men sizni tushunmayman."
+  },
+  {
+   "start": 229.82,
+   "end": 233.02,
+   "ru": "Скажите, простите, я вас не понимаю.",
+   "uz": "Ayting: kechirasiz, men sizni tushunmayman."
+  },
+  {
+   "start": 245.0,
+   "end": 247.46,
+   "ru": "Скажите, пожалуйста, слушайте.",
+   "uz": "Ayting: iltimos, tinglang."
+  },
+  {
+   "start": 255.96,
+   "end": 258.68,
+   "ru": "Сейчас скажите. Пожалуйста, повторите.",
+   "uz": "Endi ayting: iltimos, takrorlang."
+  },
+  {
+   "start": 267.46,
+   "end": 270.4,
+   "ru": "Как спросить, вы хотели бы что-нибудь выпить?",
+   "uz": "«Biror narsa ichishni xohlarmidingiz?» deb qanday soʻraladi?"
+  },
+  {
+   "start": 280.14,
+   "end": 283.24,
+   "ru": "Сейчас спросите. Вы хотели бы выпить вина?",
+   "uz": "Endi soʻrang: vino ichishni xohlarmidingiz?"
+  },
+  {
+   "start": 292.26,
+   "end": 294.16,
+   "ru": "Вы хотели бы поужинать со мной?",
+   "uz": "Men bilan kechki ovqat yeyishni xohlarmidingiz?"
+  },
+  {
+   "start": 304.04,
+   "end": 306.6,
+   "ru": "Спросите, когда? Сегодня?",
+   "uz": "Soʻrang: qachon? Bugunmi?"
+  },
+  {
+   "start": 316.44,
+   "end": 318.24,
+   "ru": "Спросите, или завтра?",
+   "uz": "Soʻrang: yoki ertagami?"
+  },
+  {
+   "start": 327.42,
+   "end": 329.62,
+   "ru": "Скажите, сегодня вечером?",
+   "uz": "Ayting: bugun kechqurunmi?"
+  },
+  {
+   "start": 336.08,
+   "end": 338.62,
+   "ru": "Сейчас скажите. Завтра вечером.",
+   "uz": "Endi ayting: ertaga kechqurun."
+  },
+  {
+   "start": 348.84,
+   "end": 350.82,
+   "ru": "Спросите. В котором часу?",
+   "uz": "Soʻrang: soat nechada?"
+  },
+  {
+   "start": 360.62,
+   "end": 363.68,
+   "ru": "Скажите, в 6 часов или в 7 часов?",
+   "uz": "Ayting: soat oltidami yoki soat yettidami?"
+  },
+  {
+   "start": 377.52,
+   "end": 379.24,
+   "ru": "Спросите, сегодня?",
+   "uz": "Soʻrang: bugunmi?"
+  },
+  {
+   "start": 383.9,
+   "end": 386.16,
+   "ru": "Скажите, не завтра вечером?",
+   "uz": "Ayting: ertaga kechqurun emas."
+  },
+  {
+   "start": 394.22,
+   "end": 396.66,
+   "ru": "Скажите, я не собираюсь есть.",
+   "uz": "Ayting: men ovqat yemoqchi emasman."
+  },
+  {
+   "start": 405.2,
+   "end": 407.16,
+   "ru": "Я не собираюсь есть с вами.",
+   "uz": "Men siz bilan ovqat yemoqchi emasman."
+  },
+  {
+   "start": 416.9,
+   "end": 419.74,
+   "ru": "Я не собираюсь есть с вами завтра вечером.",
+   "uz": "Men ertaga kechqurun siz bilan ovqat yemoqchi emasman."
+  },
+  {
+   "start": 439.88,
+   "end": 442.66,
+   "ru": "А сейчас она добавляет, подчеркивая,",
+   "uz": "Endi esa u ayol taʼkidlab qoʻshimcha qiladi:"
+  },
+  {
+   "start": 442.98,
+   "end": 446.2,
+   "ru": "но я хотела бы поужинать с вами сегодня вечером.",
+   "uz": "lekin men bugun kechqurun siz bilan kechki ovqat yeyishni xohlardim."
+  },
+  {
+   "start": 446.58,
+   "end": 451.46,
+   "ru": "Для усиления интонации используйте полную форму вместо сокращенной.",
+   "uz": "Ohangni kuchaytirish uchun qisqartirilgan shakl oʻrniga toʻliq shaklni ishlating."
+  },
+  {
+   "start": 471.86,
+   "end": 474.76,
+   "ru": "Вот как спросить, сколько у вас долларов.",
+   "uz": "«Sizda necha dollar bor?» deb mana bunday soʻraladi."
+  },
+  {
+   "start": 475.06,
+   "end": 477.82,
+   "ru": "Как спросить «Сколько долларов?»",
+   "uz": "«Necha dollar?» deb qanday soʻraladi?"
+  },
+  {
+   "start": 497.24,
+   "end": 499.0,
+   "ru": "Как спросить сколько?",
+   "uz": "«Necha?» deb qanday soʻraladi?"
+  },
+  {
+   "start": 503.84,
+   "end": 506.36,
+   "ru": "Спросите еще раз, сколько долларов?",
+   "uz": "Yana bir marta soʻrang: necha dollar?"
+  },
+  {
+   "start": 517.82,
+   "end": 519.54,
+   "ru": "Сколько у вас есть долларов?",
+   "uz": "Sizda necha dollar bor?"
+  },
+  {
+   "start": 541.54,
+   "end": 544.44,
+   "ru": "Как сказать по-английски «У вас есть»?",
+   "uz": "Inglizcha «sizda bor» qanday aytiladi?"
+  },
+  {
+   "start": 550.14,
+   "end": 552.56,
+   "ru": "Спросите, сколько у меня долларов.",
+   "uz": "Menda necha dollar borligini soʻrang."
+  },
+  {
+   "start": 562.46,
+   "end": 564.74,
+   "ru": "У меня есть 14 долларов.",
+   "uz": "Menda oʻn toʻrt dollar bor."
+  },
+  {
+   "start": 589.54,
+   "end": 592.42,
+   "ru": "Как сказать по-английски четырнадцать?",
+   "uz": "Inglizcha «oʻn toʻrt» qanday aytiladi?"
+  },
+  {
+   "start": 598.5,
+   "end": 600.8,
+   "ru": "А как сказать «У меня есть»?",
+   "uz": "«Menda bor» qanday aytiladi?"
+  },
+  {
+   "start": 611.34,
+   "end": 613.8,
+   "ru": "Спросите, сколько у меня долларов?",
+   "uz": "Menda necha dollar borligini soʻrang."
+  },
+  {
+   "start": 624.2,
+   "end": 625.0,
+   "ru": "Отвечайте.",
+   "uz": "Javob bering."
+  },
+  {
+   "start": 625.3,
+   "end": 627.6,
+   "ru": "У меня есть 14 долларов.",
+   "uz": "Menda oʻn toʻrt dollar bor."
+  },
+  {
+   "start": 638.12,
+   "end": 640.4,
+   "ru": "У меня есть 15 долларов.",
+   "uz": "Menda oʻn besh dollar bor."
+  },
+  {
+   "start": 654.56,
+   "end": 656.86,
+   "ru": "Скажите еще раз.",
+   "uz": "Yana bir marta ayting."
+  },
+  {
+   "start": 662.22,
+   "end": 664.8,
+   "ru": "Спросите, сколько у меня долларов?",
+   "uz": "Menda necha dollar borligini soʻrang."
+  },
+  {
+   "start": 674.68,
+   "end": 676.8,
+   "ru": "У меня есть 15 долларов.",
+   "uz": "Menda oʻn besh dollar bor."
+  },
+  {
+   "start": 688.66,
+   "end": 692.4,
+   "ru": "Сейчас скажите, у меня есть 14 долларов.",
+   "uz": "Endi ayting: menda oʻn toʻrt dollar bor."
+  },
+  {
+   "start": 704.14,
+   "end": 709.5,
+   "ru": "Как и в русском языке, английское слово четырнадцать состоит из двух частей.",
+   "uz": "Oʻzbek tilidagi kabi, inglizcha «oʻn toʻrt» soʻzi ham ikki qismdan iborat."
+  },
+  {
+   "start": 709.78,
+   "end": 714.12,
+   "ru": "Самого слова четыре – four, и окончание – teen.",
+   "uz": "«Toʻrt» degan soʻzning oʻzi, four, va teen qoʻshimchasi."
+  },
+  {
+   "start": 714.46,
+   "end": 720.54,
+   "ru": "Такое окончание имеют все английские числа от тринадцати до девятнадцати.",
+   "uz": "Oʻn uchdan oʻn toʻqqizgacha boʻlgan barcha inglizcha sonlar shunday qoʻshimcha bilan tugaydi."
+  },
+  {
+   "start": 720.92,
+   "end": 723.22,
+   "ru": "Скажите еще раз – четырнадцать.",
+   "uz": "Yana bir marta ayting: oʻn toʻrt."
+  },
+  {
+   "start": 729.6,
+   "end": 732.46,
+   "ru": "Сейчас попробуйте сказать шестнадцать.",
+   "uz": "Endi aytib koʻring: oʻn olti."
+  },
+  {
+   "start": 745.92,
+   "end": 749.12,
+   "ru": "Спросите, есть ли у меня шестнадцать долларов?",
+   "uz": "Menda oʻn olti dollar bor-yoʻqligini soʻrang."
+  },
+  {
+   "start": 759.8,
+   "end": 763.26,
+   "ru": "Скажите, нет, у меня тринадцать долларов.",
+   "uz": "Ayting: yoʻq, menda oʻn uch dollar bor."
+  },
+  {
+   "start": 779.46,
+   "end": 781.72,
+   "ru": "Сейчас скажите 15",
+   "uz": "Endi ayting: oʻn besh."
+  },
+  {
+   "start": 787.48,
+   "end": 790.38,
+   "ru": "Скажите, что у вас 15 долларов",
+   "uz": "Sizda oʻn besh dollar borligini ayting."
+  },
+  {
+   "start": 801.42,
+   "end": 804.48,
+   "ru": "Как сказать «У меня есть один доллар»?",
+   "uz": "«Menda bir dollar bor» qanday aytiladi?"
+  },
+  {
+   "start": 817.78,
+   "end": 820.84,
+   "ru": "А вот как звучит по-английски слово деньги.",
+   "uz": "«Pul» soʻzi inglizcha mana bunday aytiladi."
+  },
+  {
+   "start": 832.9,
+   "end": 834.12,
+   "ru": "Сколько у вас денег?",
+   "uz": "Sizda qancha pul bor?"
+  },
+  {
+   "start": 855.16,
+   "end": 857.94,
+   "ru": "Спросите еще раз. Сколько у вас денег?",
+   "uz": "Yana bir marta soʻrang: sizda qancha pul bor?"
+  },
+  {
+   "start": 867.92,
+   "end": 870.96,
+   "ru": "Сейчас спросите, сколько у меня долларов.",
+   "uz": "Endi menda necha dollar borligini soʻrang."
+  },
+  {
+   "start": 880.44,
+   "end": 884.16,
+   "ru": "Слушайте и повторяйте эти два вопроса вместе.",
+   "uz": "Bu ikki savolni birga tinglang va takrorlang."
+  },
+  {
+   "start": 898.14,
+   "end": 904.42,
+   "ru": "Слово much используется для того, чтобы спросить об общем количестве чего-то.",
+   "uz": "much soʻzi biror narsaning umumiy miqdori haqida soʻrash uchun ishlatiladi."
+  },
+  {
+   "start": 904.8,
+   "end": 910.44,
+   "ru": "Но спрашивая о конкретной сумме, в долларах, например, нужно использовать слово many.",
+   "uz": "Lekin aniq summa haqida, masalan, dollarda soʻraganda, many soʻzini ishlatish kerak."
+  },
+  {
+   "start": 910.66,
+   "end": 914.34,
+   "ru": "Сейчас спросите, сколько у меня денег?",
+   "uz": "Endi menda qancha pul borligini soʻrang."
+  },
+  {
+   "start": 923.16,
+   "end": 926.46,
+   "ru": "Продавщица. Сколько вы ей должны?",
+   "uz": "Sotuvchi ayol. Unga qancha toʻlashingiz kerak?"
+  },
+  {
+   "start": 933.68,
+   "end": 936.26,
+   "ru": "Она отвечает. 15 долларов, сэр.",
+   "uz": "U javob beradi: oʻn besh dollar, janob."
+  },
+  {
+   "start": 944.42,
+   "end": 947.4,
+   "ru": "Скажите. 14 долларов, пожалуйста.",
+   "uz": "Ayting: oʻn toʻrt dollar, iltimos."
+  },
+  {
+   "start": 955.68,
+   "end": 958.76,
+   "ru": "Скажите, у меня есть 10 долларов.",
+   "uz": "Ayting: menda oʻn dollar bor."
+  },
+  {
+   "start": 968.46,
+   "end": 971.24,
+   "ru": "Спросите, у вас есть 5 долларов?",
+   "uz": "Soʻrang: sizda besh dollar bormi?"
+  },
+  {
+   "start": 984.04,
+   "end": 986.48,
+   "ru": "Спросите, сколько вы должны мне?",
+   "uz": "Menga qancha toʻlashingiz kerakligini soʻrang."
+  },
+  {
+   "start": 994.94,
+   "end": 997.14,
+   "ru": "Спросите, сколько долларов?",
+   "uz": "Soʻrang: necha dollar?"
+  },
+  {
+   "start": 1004.36,
+   "end": 1006.68,
+   "ru": "А как спросить, сколько денег?",
+   "uz": "«Qancha pul?» deb qanday soʻraladi?"
+  },
+  {
+   "start": 1016.58,
+   "end": 1017.8,
+   "ru": "Сколько у вас денег?",
+   "uz": "Sizda qancha pul bor?"
+  },
+  {
+   "start": 1027.28,
+   "end": 1030.62,
+   "ru": "Спросите у продавщицы, сколько вы ей должны.",
+   "uz": "Sotuvchi ayoldan unga qancha toʻlashingiz kerakligini soʻrang."
+  },
+  {
+   "start": 1038.72,
+   "end": 1041.32,
+   "ru": "Она отвечает, 15 долларов, сэр.",
+   "uz": "U javob beradi: oʻn besh dollar, janob."
+  },
+  {
+   "start": 1055.28,
+   "end": 1057.88,
+   "ru": "Вот как еще можно сказать об этом.",
+   "uz": "Buni yana mana bunday aytish ham mumkin."
+  },
+  {
+   "start": 1072.28,
+   "end": 1084.26,
+   "ru": "Дословно вы произносите «это 15 долларов». Слово «эт» подразумевает сумму, которую вы должны. Скажите еще раз «это 15 долларов».",
+   "uz": "Soʻzma-soʻz siz «bu oʻn besh dollar» deysiz. it soʻzi siz toʻlashingiz kerak boʻlgan summani bildiradi. Yana bir marta ayting: bu oʻn besh dollar."
+  },
+  {
+   "start": 1098.76,
+   "end": 1102.76,
+   "ru": "А сейчас скажите просто. Четырнадцать долларов, пожалуйста.",
+   "uz": "Endi shunchaki ayting: oʻn toʻrt dollar, iltimos."
+  },
+  {
+   "start": 1112.4,
+   "end": 1115.12,
+   "ru": "Помните, как сказать «Я не понимаю»?",
+   "uz": "«Men tushunmayman» qanday aytilishini eslaysizmi?"
+  },
+  {
+   "start": 1125.0,
+   "end": 1127.92,
+   "ru": "Сейчас попробуйте сказать, у меня нет.",
+   "uz": "Endi aytib koʻring: menda yoʻq."
+  },
+  {
+   "start": 1141.62,
+   "end": 1146.24,
+   "ru": "Не меняя порядка слов, спросите, у вас нет 16 долларов?",
+   "uz": "Soʻz tartibini oʻzgartirmay soʻrang: sizda oʻn olti dollar yoʻqmi?"
+  },
+  {
+   "start": 1155.78,
+   "end": 1158.54,
+   "ru": "Скажите, у меня есть один доллар.",
+   "uz": "Ayting: menda bir dollar bor."
+  },
+  {
+   "start": 1171.18,
+   "end": 1174.66,
+   "ru": "Спросите у продавщицы, сколько вы ей должны.",
+   "uz": "Sotuvchi ayoldan unga qancha toʻlashingiz kerakligini soʻrang."
+  },
+  {
+   "start": 1188.18,
+   "end": 1189.16,
+   "ru": "Она отвечает.",
+   "uz": "U javob beradi."
+  },
+  {
+   "start": 1189.52,
+   "end": 1190.96,
+   "ru": "15 долларов, сэр.",
+   "uz": "Oʻn besh dollar, janob."
+  },
+  {
+   "start": 1199.24,
+   "end": 1202.16,
+   "ru": "Скажите, у меня есть 10 долларов.",
+   "uz": "Ayting: menda oʻn dollar bor."
+  },
+  {
+   "start": 1211.08,
+   "end": 1213.78,
+   "ru": "Спросите, у вас есть пять долларов?",
+   "uz": "Soʻrang: sizda besh dollar bormi?"
+  },
+  {
+   "start": 1229.26,
+   "end": 1232.64,
+   "ru": "Спросите у нее еще раз, сколько вы ей должны?",
+   "uz": "Undan yana bir marta soʻrang: unga qancha toʻlashingiz kerak?"
+  },
+  {
+   "start": 1240.28,
+   "end": 1242.68,
+   "ru": "Скажите, 15 долларов, сэр?",
+   "uz": "Ayting: oʻn besh dollar, janob?"
+  },
+  {
+   "start": 1255.88,
+   "end": 1259.04,
+   "ru": "Как сказать, у меня нет 16 долларов?",
+   "uz": "«Menda oʻn olti dollar yoʻq» qanday aytiladi?"
+  },
+  {
+   "start": 1281.84,
+   "end": 1285.14,
+   "ru": "Скажите, у меня есть 14 долларов.",
+   "uz": "Ayting: menda oʻn toʻrt dollar bor."
+  },
+  {
+   "start": 1301.68,
+   "end": 1303.84,
+   "ru": "Скажите, но не 15.",
+   "uz": "Ayting: lekin oʻn besh emas."
+  },
+  {
+   "start": 1316.32,
+   "end": 1319.76,
+   "ru": "Скажите, хорошо, тогда 14 долларов.",
+   "uz": "Ayting: mayli, unda oʻn toʻrt dollar."
+  },
+  {
+   "start": 1344.76,
+   "end": 1347.06,
+   "ru": "Спасибо, мадам. До свидания.",
+   "uz": "Rahmat, xonim. Xayr."
+  },
+  {
+   "start": 1356.54,
+   "end": 1359.72,
+   "ru": "Сейчас вы собираетесь поговорить с продавщицей.",
+   "uz": "Endi siz sotuvchi ayol bilan gaplashasiz."
+  },
+  {
+   "start": 1364.36,
+   "end": 1365.44,
+   "ru": "С продавщицей.",
+   "uz": "Sotuvchi ayol bilan."
+  },
+  {
+   "start": 1368.48,
+   "end": 1371.02,
+   "ru": "Спросите, сколько вы ей должны.",
+   "uz": "Unga qancha toʻlashingiz kerakligini soʻrang."
+  },
+  {
+   "start": 1378.38,
+   "end": 1379.6,
+   "ru": "Как она ответит вам?",
+   "uz": "U sizga qanday javob beradi?"
+  },
+  {
+   "start": 1379.92,
+   "end": 1381.26,
+   "ru": "Одиннадцать долларов.",
+   "uz": "Oʻn bir dollar."
+  },
+  {
+   "start": 1392.84,
+   "end": 1395.88,
+   "ru": "Спросите еще раз, сколько вы ей должны?",
+   "uz": "Yana bir marta soʻrang: unga qancha toʻlashingiz kerak?"
+  },
+  {
+   "start": 1404.82,
+   "end": 1407.7,
+   "ru": "Попробуйте сказать, вы должны мне...",
+   "uz": "Aytib koʻring: siz menga toʻlashingiz kerak."
+  },
+  {
+   "start": 1428.0,
+   "end": 1431.28,
+   "ru": "Скажите, вы должны мне одиннадцать долларов.",
+   "uz": "Ayting: siz menga oʻn bir dollar toʻlashingiz kerak."
+  },
+  {
+   "start": 1441.4,
+   "end": 1446.52,
+   "ru": "Сейчас она раз за разом будет добавлять к цене по доллару или по два.",
+   "uz": "Endi u narxga qayta-qayta bir yoki ikki dollardan qoʻshib boradi."
+  },
+  {
+   "start": 1446.86,
+   "end": 1453.98,
+   "ru": "Каждый раз, когда она будет говорить вам об этом, складывайте числа в уме и называйте общую сумму.",
+   "uz": "U har safar buni aytganida, sonlarni xayolingizda qoʻshing va umumiy summani ayting."
+  },
+  {
+   "start": 1524.58,
+   "end": 1527.84,
+   "ru": "Скажите, что у вас нет 16 долларов.",
+   "uz": "Sizda oʻn olti dollar yoʻqligini ayting."
+  },
+  {
+   "start": 1547.86,
+   "end": 1551.3,
+   "ru": "Скажите, что у вас есть 15 долларов.",
+   "uz": "Sizda oʻn besh dollar borligini ayting."
+  },
+  {
+   "start": 1562.52,
+   "end": 1565.58,
+   "ru": "Спросите еще раз, сколько вы ей должны?",
+   "uz": "Yana bir marta soʻrang: unga qancha toʻlashingiz kerak?"
+  },
+  {
+   "start": 1575.52,
+   "end": 1578.82,
+   "ru": "А сейчас спросите, сколько долларов вы хотите?",
+   "uz": "Endi soʻrang: necha dollar xohlaysiz?"
+  },
+  {
+   "start": 1596.46,
+   "end": 1599.88,
+   "ru": "Как ей сказать, вы должны мне 10 долларов?",
+   "uz": "Unga «Siz menga oʻn dollar toʻlashingiz kerak» deb qanday aytasiz?"
+  },
+  {
+   "start": 1614.94,
+   "end": 1616.26,
+   "ru": "Слушайте ответ.",
+   "uz": "Javobni tinglang."
+  },
+  {
+   "start": 1618.84,
+   "end": 1628.64,
+   "ru": "Он сказал, вот 10 долларов. Сейчас представьте, что вы в американском ресторане. Вы собираетесь поговорить с барменом.",
+   "uz": "U «Mana oʻn dollar» dedi. Endi Amerika restoranida ekaningizni tasavvur qiling. Siz barmen bilan gaplashmoqchisiz."
+  },
+  {
+   "start": 1635.28,
+   "end": 1642.18,
+   "ru": "Вежливо скажите, что вы не понимаете, и попросите повторить то, что я вам сейчас сказал.",
+   "uz": "Tushunmayotganingizni xushmuomalalik bilan ayting va men hozir aytgan gapni takrorlashni soʻrang."
+  },
+  {
+   "start": 1670.84,
+   "end": 1674.72,
+   "ru": "Вежливо скажите, что вы хотели бы выпить немного пива.",
+   "uz": "Ozgina pivo ichishni xohlashingizni xushmuomalalik bilan ayting."
+  },
+  {
+   "start": 1702.26,
+   "end": 1705.4,
+   "ru": "Спросите у бармена, сколько вы ему должны.",
+   "uz": "Barmendan unga qancha toʻlashingiz kerakligini soʻrang."
+  },
+  {
+   "start": 1717.06,
+   "end": 1720.16,
+   "ru": "Скажите, что у вас нет десяти долларов.",
+   "uz": "Sizda oʻn dollar yoʻqligini ayting."
+  },
+  {
+   "start": 1741.92,
+   "end": 1745.3,
+   "ru": "Скажите ему, что сейчас вы понимаете.",
+   "uz": "Unga endi tushunayotganingizni ayting."
+  },
+  {
+   "start": 1758.16,
+   "end": 1761.74,
+   "ru": "Скажите бармену, что у вас есть 7 долларов.",
+   "uz": "Barmenga sizda yetti dollar borligini ayting."
+  },
+  {
+   "start": 1774.24,
+   "end": 1777.84,
+   "ru": "Сейчас скажите ему, что вы хотели бы три пива.",
+   "uz": "Endi unga uchta pivo xohlashingizni ayting."
+  },
+  {
+   "start": 1793.5,
+   "end": 1795.82,
+   "ru": "Урок номер 13 окончен.",
+   "uz": "Oʻn uchinchi dars tugadi."
+  }
+ ]
+}

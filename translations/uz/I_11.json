@@ -1,0 +1,829 @@
+{
+ "id": "I_11",
+ "cut_start": 0.0,
+ "unsure": [],
+ "lines": [
+  {
+   "start": 2.14,
+   "end": 8.22,
+   "ru": "Американский английский язык по методу доктора Пимпслера. Урок номер 11.",
+   "uz": "Doktor Pimsler usuli boʻyicha Amerika ingliz tili. Oʻn birinchi dars."
+  },
+  {
+   "start": 11.34,
+   "end": 14.32,
+   "ru": "Слушайте этот разговор на английском языке.",
+   "uz": "Ingliz tilidagi ushbu suhbatni tinglang."
+  },
+  {
+   "start": 47.82,
+   "end": 50.3,
+   "ru": "В какой-то момент мужчина сказал.",
+   "uz": "Bir payt erkak kishi shunday dedi."
+  },
+  {
+   "start": 50.78,
+   "end": 54.52,
+   "ru": "что означает слишком поздно.",
+   "uz": "bu «juda kech» degani."
+  },
+  {
+   "start": 56.62,
+   "end": 58.2,
+   "ru": "Слушайте еще раз.",
+   "uz": "Yana bir marta tinglang."
+  },
+  {
+   "start": 89.64,
+   "end": 92.2,
+   "ru": "Помните, как спросить, который час?",
+   "uz": "Soat necha boʻlganini qanday soʻrashni eslaysizmi?"
+  },
+  {
+   "start": 101.98,
+   "end": 104.14,
+   "ru": "Ответьте, что вы не знаете.",
+   "uz": "Bilmasligingizni aytib javob bering."
+  },
+  {
+   "start": 110.2,
+   "end": 111.7,
+   "ru": "А, да, я знаю.",
+   "uz": "A, ha, men bilaman."
+  },
+  {
+   "start": 119.72,
+   "end": 122.3,
+   "ru": "Скажите ему, что сейчас 3 часа.",
+   "uz": "Unga hozir soat uch ekanini ayting."
+  },
+  {
+   "start": 129.08,
+   "end": 131.3,
+   "ru": "Скажите ему, что сейчас 5 часов.",
+   "uz": "Unga hozir soat besh ekanini ayting."
+  },
+  {
+   "start": 141.74,
+   "end": 143.88,
+   "ru": "Спросите, вы знаете?",
+   "uz": "Soʻrang: bilasizmi?"
+  },
+  {
+   "start": 150.38,
+   "end": 151.96,
+   "ru": "Вы знаете, который час?",
+   "uz": "Soat necha boʻlganini bilasizmi?"
+  },
+  {
+   "start": 152.48,
+   "end": 154.34,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 175.02,
+   "end": 176.28,
+   "ru": "Спросите еще раз.",
+   "uz": "Yana bir marta soʻrang."
+  },
+  {
+   "start": 176.78,
+   "end": 178.52,
+   "ru": "Вы знаете, который час?",
+   "uz": "Soat necha boʻlganini bilasizmi?"
+  },
+  {
+   "start": 179.08,
+   "end": 182.8,
+   "ru": "Обратите внимание на порядок слов в конце этого вопроса.",
+   "uz": "Bu savol oxiridagi soʻzlar tartibiga eʼtibor bering."
+  },
+  {
+   "start": 193.54,
+   "end": 195.18,
+   "ru": "Сейчас четыре часа.",
+   "uz": "Hozir soat toʻrt."
+  },
+  {
+   "start": 205.56,
+   "end": 208.14,
+   "ru": "Скажите, сейчас один час.",
+   "uz": "Ayting: hozir soat bir."
+  },
+  {
+   "start": 218.54,
+   "end": 221.78,
+   "ru": "Спросите, собирается ли он сейчас пообедать?",
+   "uz": "Undan hozir tushlik qilmoqchimisiz, deb soʻrang."
+  },
+  {
+   "start": 236.8,
+   "end": 241.12,
+   "ru": "Как ему ответить «Нет, я собираюсь поесть позже»?",
+   "uz": "Unga «Yoʻq, men keyinroq ovqat yemoqchiman» deb qanday javob beriladi?"
+  },
+  {
+   "start": 258.24,
+   "end": 260.52,
+   "ru": "Он добавляет «Восемь часов».",
+   "uz": "U «soat sakkizda» deb qoʻshimcha qiladi."
+  },
+  {
+   "start": 267.0,
+   "end": 269.86,
+   "ru": "Позже я собираюсь выпить немного вина.",
+   "uz": "Keyinroq men biroz vino ichmoqchiman."
+  },
+  {
+   "start": 270.5,
+   "end": 272.3,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 293.46,
+   "end": 297.5,
+   "ru": "Скажите, что позже вы собираетесь выпить немного вина.",
+   "uz": "Keyinroq biroz vino ichmoqchi ekaningizni ayting."
+  },
+  {
+   "start": 309.08,
+   "end": 312.38,
+   "ru": "А как сказать «Я собираюсь что-нибудь поесть»?",
+   "uz": "«Men biror narsa yemoqchiman» qanday aytiladi?"
+  },
+  {
+   "start": 323.22,
+   "end": 332.78,
+   "ru": "В английском языке слово «иметь» часто может употребляться в значении «есть» или «пить», применительно к конкретным еде и напиткам.",
+   "uz": "Ingliz tilida have soʻzi, yaʼni «ega boʻlmoq», muayyan taom va ichimliklar haqida gapirganda koʻpincha «yemoq» yoki «ichmoq» maʼnosida ishlatiladi."
+  },
+  {
+   "start": 333.28,
+   "end": 336.64,
+   "ru": "Скажите еще раз, что вы хотели бы выпить вина.",
+   "uz": "Yana bir marta ayting: men biroz vino ichishni xohlardim."
+  },
+  {
+   "start": 346.88,
+   "end": 352.12,
+   "ru": "Используя эту модель, попробуйте сказать, что вы собираетесь выпить пиво.",
+   "uz": "Shu namunadan foydalanib, biroz pivo ichmoqchi ekaningizni aytib koʻring."
+  },
+  {
+   "start": 362.34,
+   "end": 364.34,
+   "ru": "Скажите, в девять часов?",
+   "uz": "Ayting: soat toʻqqizda."
+  },
+  {
+   "start": 374.86,
+   "end": 377.02,
+   "ru": "Спросите, в котором часу?",
+   "uz": "Soʻrang: soat nechada?"
+  },
+  {
+   "start": 388.12,
+   "end": 390.08,
+   "ru": "Спросите, который час.",
+   "uz": "Soat necha boʻlganini soʻrang."
+  },
+  {
+   "start": 390.64,
+   "end": 396.62,
+   "ru": "Давая понять, что вам нужно узнать точное время, добавьте в конце слово сейчас.",
+   "uz": "Aniq vaqtni bilishingiz kerakligini bildirish uchun oxiriga «hozir» soʻzini qoʻshing."
+  },
+  {
+   "start": 410.9,
+   "end": 413.76,
+   "ru": "А как спросить, вы знаете, который час?",
+   "uz": "«Soat necha boʻlganini bilasizmi?» deb qanday soʻraladi?"
+  },
+  {
+   "start": 434.14,
+   "end": 436.02,
+   "ru": "Скажите, пять часов.",
+   "uz": "Ayting: soat besh."
+  },
+  {
+   "start": 445.04,
+   "end": 445.78,
+   "ru": "Три часа.",
+   "uz": "Soat uch."
+  },
+  {
+   "start": 454.44,
+   "end": 456.12,
+   "ru": "Сейчас четыре часа.",
+   "uz": "Hozir soat toʻrt."
+  },
+  {
+   "start": 464.38,
+   "end": 465.06,
+   "ru": "Ответьте.",
+   "uz": "Javob bering."
+  },
+  {
+   "start": 465.58,
+   "end": 467.28,
+   "ru": "Сейчас один час.",
+   "uz": "Hozir soat bir."
+  },
+  {
+   "start": 467.9,
+   "end": 470.54,
+   "ru": "Добавьте в конце фразы слово сейчас.",
+   "uz": "Gap oxiriga «hozir» soʻzini qoʻshing."
+  },
+  {
+   "start": 484.4,
+   "end": 485.06,
+   "ru": "Скажите.",
+   "uz": "Ayting."
+  },
+  {
+   "start": 485.52,
+   "end": 487.88,
+   "ru": "Я собираюсь пообедать в 2 часа.",
+   "uz": "Men soat ikkida tushlik qilmoqchiman."
+  },
+  {
+   "start": 500.52,
+   "end": 504.18,
+   "ru": "Как сказать в ресторане на Парковом проспекте?",
+   "uz": "«Park prospektidagi restoranda» qanday aytiladi?"
+  },
+  {
+   "start": 519.46,
+   "end": 523.1,
+   "ru": "Спросите, хотела ли бы она что-нибудь выпить с вами?",
+   "uz": "U ayoldan soʻrang: men bilan birga biror narsa ichishni xohlarmidingiz?"
+  },
+  {
+   "start": 536.5,
+   "end": 540.46,
+   "ru": "А сейчас спросите, хотела ли бы она выпить немного вина?",
+   "uz": "Endi u ayoldan soʻrang: biroz vino ichishni xohlarmidingiz?"
+  },
+  {
+   "start": 555.54,
+   "end": 556.7,
+   "ru": "Как ей спросить когда?",
+   "uz": "U ayol «qachon?» deb qanday soʻraydi?"
+  },
+  {
+   "start": 557.06,
+   "end": 557.56,
+   "ru": "Когда?",
+   "uz": "Qachon?"
+  },
+  {
+   "start": 562.4,
+   "end": 564.4,
+   "ru": "Как ей спросить где?",
+   "uz": "U ayol «qayerda?» deb qanday soʻraydi?"
+  },
+  {
+   "start": 569.56,
+   "end": 572.22,
+   "ru": "Спросите, когда? Сейчас?",
+   "uz": "Soʻrang: qachon? Hozirmi?"
+  },
+  {
+   "start": 579.8,
+   "end": 583.52,
+   "ru": "Ответьте. Не сейчас. Позже, пожалуйста.",
+   "uz": "Javob bering. Hozir emas. Keyinroq, iltimos."
+  },
+  {
+   "start": 595.44,
+   "end": 597.92,
+   "ru": "Вот как сказать в шесть часов.",
+   "uz": "«Soat oltida» mana bunday aytiladi."
+  },
+  {
+   "start": 600.06,
+   "end": 602.08,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 628.18,
+   "end": 630.6,
+   "ru": "Скажите, в шесть часов, мисс?",
+   "uz": "Ayting: soat oltida, miss."
+  },
+  {
+   "start": 639.78,
+   "end": 641.0,
+   "ru": "Или в 7 часов.",
+   "uz": "Yoki soat yettida."
+  },
+  {
+   "start": 642.76,
+   "end": 644.7,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 666.32,
+   "end": 668.26,
+   "ru": "Скажите, в 7 часов?",
+   "uz": "Ayting: soat yettida."
+  },
+  {
+   "start": 676.46,
+   "end": 679.14,
+   "ru": "Скажите, в 6 часов или в 7 часов?",
+   "uz": "Ayting: soat oltidami yoki soat yettidami?"
+  },
+  {
+   "start": 703.64,
+   "end": 705.98,
+   "ru": "Скажите, не в шесть часов?",
+   "uz": "Ayting: soat oltida emas."
+  },
+  {
+   "start": 719.84,
+   "end": 720.44,
+   "ru": "Позже.",
+   "uz": "Keyinroq."
+  },
+  {
+   "start": 727.28,
+   "end": 728.94,
+   "ru": "Спросите, хорошо?",
+   "uz": "Soʻrang: xoʻpmi?"
+  },
+  {
+   "start": 736.82,
+   "end": 738.0,
+   "ru": "Тогда в семь часов.",
+   "uz": "Unda soat yettida."
+  },
+  {
+   "start": 739.78,
+   "end": 741.76,
+   "ru": "Слушайте и повторяйте.",
+   "uz": "Tinglang va takrorlang."
+  },
+  {
+   "start": 752.92,
+   "end": 755.38,
+   "ru": "Как сказать по-английски «тогда»?",
+   "uz": "Inglizcha «unda» qanday aytiladi?"
+  },
+  {
+   "start": 763.66,
+   "end": 766.18,
+   "ru": "Скажите, тогда в восемь часов.",
+   "uz": "Ayting: unda soat sakkizda."
+  },
+  {
+   "start": 780.0,
+   "end": 782.76,
+   "ru": "Вот как сказать сегодня вечером.",
+   "uz": "«Bugun kechqurun» mana bunday aytiladi."
+  },
+  {
+   "start": 798.98,
+   "end": 801.06,
+   "ru": "Скажите, сегодня вечером.",
+   "uz": "Ayting: bugun kechqurun."
+  },
+  {
+   "start": 806.24,
+   "end": 808.58,
+   "ru": "А вот как сказать поужинать.",
+   "uz": "«Kechki ovqat yemoq» esa mana bunday aytiladi."
+  },
+  {
+   "start": 823.86,
+   "end": 825.58,
+   "ru": "Скажите, поужинать.",
+   "uz": "Ayting: kechki ovqat yemoq."
+  },
+  {
+   "start": 836.8,
+   "end": 840.42,
+   "ru": "Скажите, я собираюсь поужинать сегодня вечером.",
+   "uz": "Ayting: men bugun kechqurun kechki ovqat yemoqchiman."
+  },
+  {
+   "start": 850.0,
+   "end": 854.14,
+   "ru": "А сейчас скажите, я хотел бы поужинать сегодня вечером.",
+   "uz": "Endi ayting: men bugun kechqurun kechki ovqat yeyishni xohlardim."
+  },
+  {
+   "start": 864.98,
+   "end": 868.42,
+   "ru": "Слушайте и повторяйте эти выражения вместе.",
+   "uz": "Bu iboralarni birga tinglang va takrorlang."
+  },
+  {
+   "start": 898.96,
+   "end": 901.34,
+   "ru": "Скажите, тогда в 7 часов.",
+   "uz": "Ayting: unda soat yettida."
+  },
+  {
+   "start": 909.64,
+   "end": 912.16,
+   "ru": "Женщина говорит, в 10 часов.",
+   "uz": "Ayol «soat oʻnda» deydi."
+  },
+  {
+   "start": 938.58,
+   "end": 940.68,
+   "ru": "Скажите, в 10 часов?",
+   "uz": "Ayting: soat oʻnda."
+  },
+  {
+   "start": 947.46,
+   "end": 949.7,
+   "ru": "Скажите, сегодня вечером?",
+   "uz": "Ayting: bugun kechqurun."
+  },
+  {
+   "start": 957.56,
+   "end": 963.02,
+   "ru": "Попробуйте сказать «Сегодня вечером я собираюсь поужинать в 10 часов».",
+   "uz": "«Bugun kechqurun men soat oʻnda kechki ovqat yemoqchiman» deb aytib koʻring."
+  },
+  {
+   "start": 986.3,
+   "end": 992.36,
+   "ru": "Чтобы выделить время или место события, американцы часто ставят его в начале фразы.",
+   "uz": "Voqea vaqti yoki joyini ajratib koʻrsatish uchun amerikaliklar uni koʻpincha gap boshiga qoʻyadi."
+  },
+  {
+   "start": 992.86,
+   "end": 994.04,
+   "ru": "Скажите еще раз.",
+   "uz": "Yana bir marta ayting."
+  },
+  {
+   "start": 994.52,
+   "end": 998.4,
+   "ru": "Сегодня вечером я собираюсь поужинать в 10 часов.",
+   "uz": "Bugun kechqurun men soat oʻnda kechki ovqat yemoqchiman."
+  },
+  {
+   "start": 1012.82,
+   "end": 1015.08,
+   "ru": "Вот как сказать завтра.",
+   "uz": "«Ertaga» mana bunday aytiladi."
+  },
+  {
+   "start": 1031.52,
+   "end": 1033.28,
+   "ru": "Спросите, а завтра?",
+   "uz": "Soʻrang: ertagachi?"
+  },
+  {
+   "start": 1045.14,
+   "end": 1045.98,
+   "ru": "Отвечайте.",
+   "uz": "Javob bering."
+  },
+  {
+   "start": 1046.48,
+   "end": 1049.1,
+   "ru": "Завтра я собираюсь поужинать с вами.",
+   "uz": "Ertaga men siz bilan kechki ovqat yemoqchiman."
+  },
+  {
+   "start": 1063.3,
+   "end": 1065.12,
+   "ru": "Скажите, в три часа.",
+   "uz": "Ayting: soat uchda."
+  },
+  {
+   "start": 1076.28,
+   "end": 1077.96,
+   "ru": "Скажите, в 4 часа?",
+   "uz": "Ayting: soat toʻrtda."
+  },
+  {
+   "start": 1085.92,
+   "end": 1090.2,
+   "ru": "Скажите, нет, в 6 часов или в 7 часов?",
+   "uz": "Ayting: yoʻq, soat oltida yoki soat yettida."
+  },
+  {
+   "start": 1107.04,
+   "end": 1108.24,
+   "ru": "Не в девять часов.",
+   "uz": "Soat toʻqqizda emas."
+  },
+  {
+   "start": 1121.08,
+   "end": 1124.32,
+   "ru": "Она говорит, тогда в десять часов, хорошо?",
+   "uz": "U ayol deydi: unda soat oʻnda, xoʻpmi?"
+  },
+  {
+   "start": 1141.64,
+   "end": 1143.42,
+   "ru": "Как сказать завтра?",
+   "uz": "«Ertaga» qanday aytiladi?"
+  },
+  {
+   "start": 1149.12,
+   "end": 1151.44,
+   "ru": "А как сказать сегодня вечером?",
+   "uz": "«Bugun kechqurun» qanday aytiladi?"
+  },
+  {
+   "start": 1156.48,
+   "end": 1159.68,
+   "ru": "Сейчас попробуйте сказать завтра вечером.",
+   "uz": "Endi aytib koʻring: ertaga kechqurun."
+  },
+  {
+   "start": 1170.6,
+   "end": 1174.04,
+   "ru": "Скажите, завтра вечером в 7 часов?",
+   "uz": "Ayting: ertaga kechqurun soat yettida."
+  },
+  {
+   "start": 1185.9,
+   "end": 1188.72,
+   "ru": "Скажите, нет, в 10 часов?",
+   "uz": "Ayting: yoʻq, soat oʻnda."
+  },
+  {
+   "start": 1203.68,
+   "end": 1206.56,
+   "ru": "Как сказать по-английски «слушайте»?",
+   "uz": "Inglizcha «tinglang» qanday aytiladi?"
+  },
+  {
+   "start": 1214.94,
+   "end": 1217.18,
+   "ru": "А как сказать «повторяйте»?",
+   "uz": "«Takrorlang» qanday aytiladi?"
+  },
+  {
+   "start": 1229.62,
+   "end": 1236.04,
+   "ru": "В следующих уроках все больше и больше указаний вы будете получать по-английски.",
+   "uz": "Keyingi darslarda koʻrsatmalarni tobora koʻproq inglizcha olasiz."
+  },
+  {
+   "start": 1236.66,
+   "end": 1238.7,
+   "ru": "Вот как сказать сегодня.",
+   "uz": "«Bugun» mana bunday aytiladi."
+  },
+  {
+   "start": 1256.6,
+   "end": 1258.42,
+   "ru": "Скажите сегодня.",
+   "uz": "«Bugun» deb ayting."
+  },
+  {
+   "start": 1263.22,
+   "end": 1264.78,
+   "ru": "Скажите завтра.",
+   "uz": "«Ertaga» deb ayting."
+  },
+  {
+   "start": 1270.18,
+   "end": 1272.36,
+   "ru": "Скажите завтра вечером.",
+   "uz": "«Ertaga kechqurun» deb ayting."
+  },
+  {
+   "start": 1282.14,
+   "end": 1284.0,
+   "ru": "Скажите сегодня вечером.",
+   "uz": "«Bugun kechqurun» deb ayting."
+  },
+  {
+   "start": 1292.48,
+   "end": 1294.68,
+   "ru": "А как сказать сегодня?",
+   "uz": "«Bugun» qanday aytiladi?"
+  },
+  {
+   "start": 1302.42,
+   "end": 1306.5,
+   "ru": "Спросите женщину, хотела ли бы она поужинать с вами сегодня?",
+   "uz": "Ayoldan soʻrang: bugun men bilan kechki ovqat yeyishni xohlarmidingiz?"
+  },
+  {
+   "start": 1317.42,
+   "end": 1320.98,
+   "ru": "А как вы спросите, вы хотели бы выпить немного вина?",
+   "uz": "«Biroz vino ichishni xohlarmidingiz?» deb qanday soʻraysiz?"
+  },
+  {
+   "start": 1335.36,
+   "end": 1339.22,
+   "ru": "Спросите ее, хотела ли бы она выпить немного пива?",
+   "uz": "U ayoldan soʻrang: biroz pivo ichishni xohlarmidingiz?"
+  },
+  {
+   "start": 1348.16,
+   "end": 1349.02,
+   "ru": "Отвечайте.",
+   "uz": "Javob bering."
+  },
+  {
+   "start": 1349.42,
+   "end": 1351.46,
+   "ru": "Не сегодня, завтра.",
+   "uz": "Bugun emas, ertaga."
+  },
+  {
+   "start": 1366.5,
+   "end": 1367.24,
+   "ru": "Спросите.",
+   "uz": "Soʻrang."
+  },
+  {
+   "start": 1367.66,
+   "end": 1368.66,
+   "ru": "В котором часу?",
+   "uz": "Soat nechada?"
+  },
+  {
+   "start": 1375.32,
+   "end": 1376.08,
+   "ru": "Отвечайте.",
+   "uz": "Javob bering."
+  },
+  {
+   "start": 1376.48,
+   "end": 1378.76,
+   "ru": "В шесть часов или в семь часов?",
+   "uz": "Soat oltida yoki soat yettida."
+  },
+  {
+   "start": 1392.54,
+   "end": 1398.2,
+   "ru": "Скажите, я сейчас собираюсь поужинать. Не забудьте о порядке слов.",
+   "uz": "Ayting: men hozir kechki ovqat yemoqchiman. Soʻzlar tartibini unutmang."
+  },
+  {
+   "start": 1413.5,
+   "end": 1418.7,
+   "ru": "Вы помните, как спросить, который час? Желаю узнать точное время.",
+   "uz": "Soat necha boʻlganini qanday soʻrashni eslaysizmi? Aniq vaqtni bilmoqchisiz."
+  },
+  {
+   "start": 1432.4,
+   "end": 1435.68,
+   "ru": "Скажите просто, сейчас 10 часов, мисс.",
+   "uz": "Shunchaki ayting: hozir soat oʻn, miss."
+  },
+  {
+   "start": 1445.14,
+   "end": 1449.1,
+   "ru": "Скажите, я хотела бы поужинать с вами сегодня вечером.",
+   "uz": "Ayting: men bugun kechqurun siz bilan kechki ovqat yeyishni xohlardim."
+  },
+  {
+   "start": 1460.96,
+   "end": 1463.52,
+   "ru": "Не сегодня вечером, завтра вечером.",
+   "uz": "Bugun kechqurun emas, ertaga kechqurun."
+  },
+  {
+   "start": 1480.32,
+   "end": 1485.44,
+   "ru": "Скажите, тогда в восемь часов в ресторане Парковый проспект.",
+   "uz": "Ayting: unda soat sakkizda, Park prospekti restoranida."
+  },
+  {
+   "start": 1502.42,
+   "end": 1502.98,
+   "ru": "Хорошо.",
+   "uz": "Xoʻp."
+  },
+  {
+   "start": 1510.98,
+   "end": 1513.98,
+   "ru": "Сейчас вы будете разговаривать с мужчиной.",
+   "uz": "Endi siz erkak kishi bilan gaplashasiz."
+  },
+  {
+   "start": 1514.6,
+   "end": 1518.74,
+   "ru": "Я подскажу вам, что говорить ему, а он будет вам отвечать.",
+   "uz": "Men sizga unga nima deyishni aytib turaman, u esa sizga javob beradi."
+  },
+  {
+   "start": 1519.26,
+   "end": 1522.16,
+   "ru": "Прежде всего, спросите, как он поживает.",
+   "uz": "Avvalo, undan qalaysiz, deb soʻrang."
+  },
+  {
+   "start": 1533.2,
+   "end": 1535.48,
+   "ru": "Спросите, что он хочет делать.",
+   "uz": "Undan nima qilishni xohlaysiz, deb soʻrang."
+  },
+  {
+   "start": 1549.16,
+   "end": 1550.8,
+   "ru": "Спросите, который час.",
+   "uz": "Soat necha boʻlganini soʻrang."
+  },
+  {
+   "start": 1560.22,
+   "end": 1561.82,
+   "ru": "Вы знаете, который час?",
+   "uz": "Soat necha boʻlganini bilasizmi?"
+  },
+  {
+   "start": 1576.36,
+   "end": 1579.28,
+   "ru": "Спросите, что он хочет делать сегодня вечером?",
+   "uz": "Undan bugun kechqurun nima qilishni xohlaysiz, deb soʻrang."
+  },
+  {
+   "start": 1589.92,
+   "end": 1593.68,
+   "ru": "Спросите, хотел ли бы он что-нибудь выпить в гостинице?",
+   "uz": "Undan mehmonxonada biror narsa ichishni xohlarmidingiz, deb soʻrang."
+  },
+  {
+   "start": 1594.18,
+   "end": 1596.2,
+   "ru": "Имею в виду конкретную гостиницу.",
+   "uz": "Muayyan mehmonxonani nazarda tutyapman."
+  },
+  {
+   "start": 1620.56,
+   "end": 1623.1,
+   "ru": "Спросите, тогда завтра вечером?",
+   "uz": "Soʻrang: unda ertaga kechqurunmi?"
+  },
+  {
+   "start": 1637.18,
+   "end": 1639.5,
+   "ru": "Он собирается задать вам вопрос.",
+   "uz": "U sizga savol bermoqchi."
+  },
+  {
+   "start": 1640.1,
+   "end": 1643.18,
+   "ru": "В своем ответе скажите в 6 часов.",
+   "uz": "Javobingizda «soat oltida» deb ayting."
+  },
+  {
+   "start": 1663.7,
+   "end": 1667.42,
+   "ru": "В следующем ответе употребите слова в семь часов.",
+   "uz": "Keyingi javobda «soat yettida» soʻzlarini ishlating."
+  },
+  {
+   "start": 1684.88,
+   "end": 1689.3,
+   "ru": "Отвечая на следующий вопрос, скажите в 10 часов.",
+   "uz": "Keyingi savolga javob berganda «soat oʻnda» deb ayting."
+  },
+  {
+   "start": 1710.34,
+   "end": 1712.86,
+   "ru": "А на этот вопрос ответьте сами.",
+   "uz": "Bu savolga esa oʻzingiz javob bering."
+  },
+  {
+   "start": 1740.9,
+   "end": 1747.42,
+   "ru": "Представьте, что вы не поняли. Как вы скажете «Простите, повторите, пожалуйста».",
+   "uz": "Tasavvur qiling, siz tushunmadingiz. «Kechirasiz, takrorlang, iltimos»ni qanday aytasiz?"
+  },
+  {
+   "start": 1763.48,
+   "end": 1767.24,
+   "ru": "Скажите «Хорошо, но слушайте, пожалуйста».",
+   "uz": "«Xoʻp, lekin tinglang, iltimos» deb ayting."
+  },
+  {
+   "start": 1783.36,
+   "end": 1784.46,
+   "ru": "Сейчас он скажет.",
+   "uz": "Hozir u aytadi:"
+  },
+  {
+   "start": 1784.96,
+   "end": 1787.84,
+   "ru": "До свидания, мисс. Ответьте ему.",
+   "uz": "Xayr, miss. Unga javob bering."
+  },
+  {
+   "start": 1797.84,
+   "end": 1800.24,
+   "ru": "Урок номер одиннадцать окончен.",
+   "uz": "Oʻn birinchi dars tugadi."
+  }
+ ]
+}

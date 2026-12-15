@@ -4,388 +4,359 @@
  "duration": 1758.09,
  "model": "mlx-community/whisper-large-v3-mlx",
  "gaps_rechecked": 127,
+ "repaired": true,
  "segments": [
   {
-   "start": 2.7,
-   "end": 6.86,
-   "text": "Американский английский язык по методу доктора Пимслера.",
+   "start": 0.12,
+   "end": 16.11,
+   "text": "Американский английский язык по методу доктора Пимслера. Урок номер 4. Слушайте этот разговор.",
    "lang": "ru"
   },
   {
-   "start": 6.9,
-   "end": 10.2,
-   "text": "Урок номер четыре. Слушайте этот разговор.",
-   "lang": "ru"
-  },
-  {
-   "start": 10.2,
-   "end": 12.24,
-   "text": "Excuse me, sir. Are you American?",
-   "lang": "en"
-  },
-  {
-   "start": 12.58,
-   "end": 14.8,
-   "text": "Yes, ma'am. I'm American. And you?",
-   "lang": "en"
-  },
-  {
-   "start": 15.04,
-   "end": 15.78,
-   "text": "I'm Russian.",
-   "lang": "en"
-  },
-  {
-   "start": 15.96,
-   "end": 17.32,
+   "start": 16.11,
+   "end": 17.64,
    "text": "But you understand English.",
    "lang": "en"
   },
   {
-   "start": 17.62,
-   "end": 19.28,
+   "start": 17.82,
+   "end": 19.52,
    "text": "A little. Not very well.",
    "lang": "en"
   },
   {
-   "start": 19.56,
-   "end": 21.16,
+   "start": 19.82,
+   "end": 21.52,
    "text": "Oh, yes. You speak very well.",
    "lang": "en"
   },
   {
-   "start": 21.18,
-   "end": 25.6,
-   "text": "Вы только что слышали, как мужчина сказал",
-   "lang": "ru"
-  },
-  {
-   "start": 26.78,
-   "end": 29.88,
-   "text": "Или вы говорите очень хорошо.",
-   "lang": "ru"
-  },
-  {
-   "start": 30.32,
-   "end": 33.94,
-   "text": "Вы говорите. Слушайте еще раз.",
-   "lang": "ru"
-  },
-  {
-   "start": 33.94,
-   "end": 36.06,
-   "text": "Excuse me, sir. Are you American?",
-   "lang": "en"
-  },
-  {
-   "start": 36.42,
-   "end": 38.52,
-   "text": "Yes, ma'am. I'm American. And you?",
-   "lang": "en"
-  },
-  {
-   "start": 38.76,
-   "end": 39.44,
-   "text": "I'm Russian.",
-   "lang": "en"
-  },
-  {
-   "start": 39.66,
-   "end": 41.06,
-   "text": "But you understand English.",
-   "lang": "en"
-  },
-  {
-   "start": 41.32,
-   "end": 42.82,
-   "text": "A little. Not very well.",
-   "lang": "en"
-  },
-  {
-   "start": 43.08,
-   "end": 44.82,
-   "text": "Oh, yes. You speak very well.",
-   "lang": "en"
-  },
-  {
-   "start": 44.96,
-   "end": 45.6,
+   "start": 21.78,
+   "end": 22.52,
    "text": "Thank you, sir.",
    "lang": "en"
   },
   {
-   "start": 45.72,
-   "end": 49.22,
+   "start": 22.88,
+   "end": 26.02,
+   "text": "Вы только что слышали, как мужчина сказал.",
+   "lang": "ru"
+  },
+  {
+   "start": 26.32,
+   "end": 30.28,
+   "text": "Или вы говорите очень хорошо.",
+   "lang": "ru"
+  },
+  {
+   "start": 30.52,
+   "end": 34.18,
+   "text": "Вы говорите. Слушайте еще раз.",
+   "lang": "ru"
+  },
+  {
+   "start": 34.54,
+   "end": 36.48,
+   "text": "Excuse me, sir. Are you American?",
+   "lang": "en"
+  },
+  {
+   "start": 36.74,
+   "end": 38.82,
+   "text": "Yes, ma'am. I'm American. And you?",
+   "lang": "en"
+  },
+  {
+   "start": 39.04,
+   "end": 39.72,
+   "text": "I'm Russian.",
+   "lang": "en"
+  },
+  {
+   "start": 40.0,
+   "end": 41.34,
+   "text": "But you understand English.",
+   "lang": "en"
+  },
+  {
+   "start": 41.56,
+   "end": 43.08,
+   "text": "A little. Not very well.",
+   "lang": "en"
+  },
+  {
+   "start": 43.36,
+   "end": 45.0,
+   "text": "Oh, yes. You speak very well.",
+   "lang": "en"
+  },
+  {
+   "start": 45.22,
+   "end": 45.9,
+   "text": "Thank you, sir.",
+   "lang": "en"
+  },
+  {
+   "start": 46.18,
+   "end": 49.34,
    "text": "Помните, как поздороваться с кем-нибудь по-английски?",
    "lang": "ru"
   },
   {
-   "start": 49.22,
-   "end": 51.58,
+   "start": 51.38,
+   "end": 51.84,
    "text": "Hello?",
    "lang": "en"
   },
   {
-   "start": 52.66,
-   "end": 54.06,
+   "start": 53.9,
+   "end": 54.4,
    "text": "Hello?",
    "lang": "en"
   },
   {
-   "start": 55.6,
-   "end": 58.68,
+   "start": 56.44,
+   "end": 58.8,
    "text": "А как бы вы сказали «до свидания»?",
    "lang": "ru"
   },
   {
-   "start": 58.68,
-   "end": 60.68,
+   "start": 61.02,
+   "end": 61.64,
    "text": "Goodbye.",
    "lang": "en"
   },
   {
-   "start": 62.62,
-   "end": 64.02,
+   "start": 63.86,
+   "end": 64.48,
    "text": "Goodbye.",
    "lang": "en"
   },
   {
-   "start": 66.1,
-   "end": 68.84,
+   "start": 66.74,
+   "end": 69.12,
    "text": "Спросите мужчину, как он поживает.",
    "lang": "ru"
   },
   {
-   "start": 71.0,
-   "end": 71.96,
+   "start": 71.48,
+   "end": 72.14,
    "text": "How are you?",
    "lang": "en"
   },
   {
-   "start": 74.2,
-   "end": 75.18,
+   "start": 74.52,
+   "end": 75.38,
    "text": "How are you, sir?",
    "lang": "en"
   },
   {
-   "start": 77.16,
-   "end": 78.28,
+   "start": 77.76,
+   "end": 78.52,
    "text": "Отвечайте.",
    "lang": "ru"
   },
   {
-   "start": 78.46,
-   "end": 79.78,
+   "start": 78.8,
+   "end": 80.24,
    "text": "Прекрасно, спасибо.",
    "lang": "ru"
   },
   {
-   "start": 82.44,
-   "end": 83.22,
+   "start": 82.76,
+   "end": 83.52,
    "text": "Fine, thanks.",
    "lang": "en"
   },
   {
-   "start": 85.6,
-   "end": 86.92,
+   "start": 86.04,
+   "end": 87.22,
    "text": "I'm fine, thanks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 90.26,
-   "end": 91.48,
+   "start": 90.28,
+   "end": 91.74,
    "text": "Спросите, а вы?",
    "lang": "ru"
   },
   {
-   "start": 93.42,
-   "end": 94.3,
+   "start": 94.0,
+   "end": 94.56,
    "text": "And you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 96.26,
-   "end": 97.14,
+   "start": 96.82,
+   "end": 97.4,
    "text": "And you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 99.48,
-   "end": 101.76,
+   "start": 99.64,
+   "end": 102.02,
    "text": "Спросите женщину, как она поживает.",
    "lang": "ru"
   },
   {
-   "start": 103.76,
-   "end": 104.8,
+   "start": 104.36,
+   "end": 104.96,
    "text": "How are you?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 106.66,
-   "end": 108.02,
+   "start": 107.28,
+   "end": 108.18,
    "text": "How are you, ma'am?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 110.96,
-   "end": 111.98,
+   "start": 110.98,
+   "end": 112.44,
    "text": "Прекрасно, спасибо.",
    "lang": "ru"
   },
   {
-   "start": 111.98,
-   "end": 112.24,
-   "text": "Спасибо.",
-   "lang": "ru"
-  },
-  {
-   "start": 114.5,
-   "end": 115.72,
+   "start": 115.04,
+   "end": 116.02,
    "text": "Fine, thanks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 118.04,
-   "end": 119.44,
+   "start": 118.6,
+   "end": 119.74,
    "text": "I'm fine, thanks.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 122.8,
-   "end": 125.04,
+   "start": 122.82,
+   "end": 125.28,
    "text": "Как сказать это более официально?",
    "lang": "ru"
   },
   {
-   "start": 125.04,
-   "end": 125.14,
-   "text": "Amen.",
+   "start": 128.62,
+   "end": 129.78,
+   "text": "I'm fine, thank you.",
    "lang": "en"
   },
   {
-   "start": 128.08,
-   "end": 129.66,
-   "text": "I'm fine, thank you.",
-   "lang": "ru"
-  },
-  {
-   "start": 134.12,
-   "end": 136.78,
+   "start": 134.22,
+   "end": 136.9,
    "text": "Скажите, я не понимаю по-английски.",
    "lang": "ru"
   },
   {
-   "start": 140.44,
-   "end": 142.4,
+   "start": 141.16,
+   "end": 142.74,
    "text": "I don't understand English.",
    "lang": "en"
   },
   {
-   "start": 144.86,
-   "end": 148.8,
+   "start": 147.02,
+   "end": 148.96,
    "text": "Вы очень хорошо понимаете.",
    "lang": "ru"
   },
   {
-   "start": 148.8,
-   "end": 154.4,
+   "start": 153.14,
+   "end": 154.62,
    "text": "you understand very well",
    "lang": "en"
   },
   {
-   "start": 156.4,
-   "end": 160.78,
+   "start": 158.78,
+   "end": 160.92,
    "text": "Как она спрашивает, вы русский?",
    "lang": "ru"
   },
   {
-   "start": 163.24,
-   "end": 164.22,
+   "start": 163.66,
+   "end": 164.48,
    "text": "Are you Russian?",
    "lang": "en"
   },
   {
-   "start": 166.78,
-   "end": 168.18,
+   "start": 167.2,
+   "end": 168.36,
    "text": "Are you Russian, sir?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 171.96,
-   "end": 173.54,
+   "start": 171.94,
+   "end": 173.68,
    "text": "Отвечайте. Да, мадам.",
    "lang": "ru"
   },
   {
-   "start": 175.84,
-   "end": 176.8,
+   "start": 176.18,
+   "end": 176.92,
    "text": "Yes, ma'am.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 179.08,
-   "end": 179.86,
+   "start": 179.46,
+   "end": 179.98,
    "text": "Ma'am.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 182.48,
-   "end": 184.5,
+   "start": 182.3,
+   "end": 184.74,
    "text": "Спросите женщину, русская ли она.",
    "lang": "ru"
   },
   {
-   "start": 187.18,
-   "end": 188.22,
+   "start": 187.58,
+   "end": 188.48,
    "text": "Are you Russian?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 190.8,
-   "end": 192.36,
+   "start": 191.32,
+   "end": 192.48,
    "text": "Are you Russian, ma'am?",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 195.06,
-   "end": 197.92,
+   "start": 195.8,
+   "end": 198.08,
    "text": "Сейчас скажите, вы не русская.",
    "lang": "ru"
   },
   {
-   "start": 200.5,
-   "end": 201.72,
+   "start": 200.96,
+   "end": 201.9,
    "text": "You're not Russian.",
    "lang": "en"
   },
   {
-   "start": 204.26,
-   "end": 205.5,
+   "start": 204.8,
+   "end": 205.72,
    "text": "You're not Russian.",
    "lang": "en"
   },
   {
-   "start": 208.24,
-   "end": 210.62,
+   "start": 208.62,
+   "end": 210.72,
    "text": "Скажите, что вы американка.",
    "lang": "ru"
   },
   {
-   "start": 212.34,
-   "end": 214.08,
+   "start": 213.58,
+   "end": 214.5,
    "text": "I'm American",
    "lang": "en"
   },
   {
-   "start": 216.32,
-   "end": 217.72,
+   "start": 217.38,
+   "end": 217.84,
    "text": "I'm",
    "lang": "en"
   },
   {
-   "start": 217.72,
-   "end": 220.46,
+   "start": 219.96,
+   "end": 220.84,
    "text": "I'm American",
    "lang": "en"
   },
@@ -396,2060 +367,2156 @@
    "lang": "ru"
   },
   {
-   "start": 228.72,
-   "end": 229.96,
+   "start": 229.26,
+   "end": 230.3,
    "text": "I'm not American.",
    "lang": "en"
   },
   {
-   "start": 233.2,
-   "end": 234.9,
+   "start": 233.32,
+   "end": 234.98,
    "text": "Скажите, что вы не русский.",
    "lang": "ru"
   },
   {
-   "start": 237.5,
-   "end": 238.78,
+   "start": 238.12,
+   "end": 239.02,
    "text": "I'm not Russian",
    "lang": "en"
   },
   {
    "start": 242.16,
-   "end": 244.76,
+   "end": 244.96,
    "text": "Спросите, вы понимаете по-русски, мисс?",
    "lang": "ru"
   },
   {
-   "start": 249.2,
-   "end": 251.24,
+   "start": 249.68,
+   "end": 251.46,
    "text": "Do you understand Russian, miss?",
    "lang": "en"
   },
   {
-   "start": 256.06,
-   "end": 256.7,
+   "start": 256.18,
+   "end": 256.96,
    "text": "Отвечайте.",
    "lang": "ru"
   },
   {
-   "start": 256.84,
-   "end": 258.68,
+   "start": 257.24,
+   "end": 259.04,
    "text": "Да, но не очень хорошо.",
    "lang": "ru"
   },
   {
-   "start": 262.46,
-   "end": 264.46,
+   "start": 263.02,
+   "end": 264.7,
    "text": "Yes, but not very well.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 268.06,
-   "end": 269.62,
+   "start": 268.68,
+   "end": 269.84,
    "text": "But not very well.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 272.46,
-   "end": 274.32,
+   "start": 273.12,
+   "end": 274.42,
    "text": "А как ей ответить?",
    "lang": "ru"
   },
   {
-   "start": 274.32,
-   "end": 275.2,
+   "start": 274.68,
+   "end": 275.36,
    "text": "Нет, сэр.",
    "lang": "ru"
   },
   {
-   "start": 277.32,
-   "end": 278.28,
+   "start": 277.86,
+   "end": 278.5,
    "text": "No, sir.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 280.4,
-   "end": 282.16,
+   "start": 281.02,
+   "end": 282.36,
    "text": "Как ей сказать вам?",
    "lang": "ru"
   },
   {
-   "start": 282.36,
-   "end": 284.26,
+   "start": 282.56,
+   "end": 284.36,
    "text": "что она не понимает по-русски.",
    "lang": "ru"
   },
   {
-   "start": 287.48,
-   "end": 289.48,
+   "start": 288.26,
+   "end": 289.82,
    "text": "I don't understand Russian.",
    "lang": "en"
   },
   {
-   "start": 292.9,
-   "end": 294.46,
+   "start": 293.7,
+   "end": 294.92,
    "text": "I don't understand.",
    "lang": "en"
   },
   {
-   "start": 297.24,
-   "end": 301.36,
+   "start": 298.2,
+   "end": 301.46,
    "text": "Она говорит, простите, я не понимаю по-русски.",
    "lang": "ru"
   },
   {
-   "start": 306.16,
-   "end": 308.62,
+   "start": 306.62,
+   "end": 308.9,
    "text": "I'm sorry, I don't understand Russian.",
    "lang": "en"
   },
   {
-   "start": 313.6,
-   "end": 314.48,
+   "start": 313.38,
+   "end": 314.78,
    "text": "I'm sorry.",
    "lang": "en"
   },
   {
-   "start": 314.86,
-   "end": 319.24,
+   "start": 316.06,
+   "end": 319.34,
    "text": "Как сказать «Вы понимаете»?",
    "lang": "ru"
   },
   {
-   "start": 321.54,
-   "end": 322.74,
+   "start": 322.42,
+   "end": 323.36,
    "text": "You understand.",
    "lang": "en"
   },
   {
-   "start": 325.36,
-   "end": 330.78,
+   "start": 326.44,
+   "end": 330.86,
    "text": "Вот как сказать «Вы говорите». Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 330.78,
-   "end": 331.52,
+   "start": 331.14,
+   "end": 331.86,
    "text": "You speak.",
    "lang": "en"
   },
   {
-   "start": 333.74,
-   "end": 334.4,
+   "start": 334.04,
+   "end": 334.66,
    "text": "Speak.",
    "lang": "en"
   },
   {
-   "start": 336.34,
-   "end": 337.0,
+   "start": 336.78,
+   "end": 337.4,
    "text": "Speak.",
    "lang": "en"
   },
   {
-   "start": 338.86,
-   "end": 339.86,
+   "start": 339.5,
+   "end": 340.22,
    "text": "You speak.",
    "lang": "en"
   },
   {
-   "start": 342.36,
-   "end": 344.22,
+   "start": 342.42,
+   "end": 344.34,
    "text": "Скажите, вы понимаете?",
    "lang": "ru"
   },
   {
-   "start": 346.42,
-   "end": 347.44,
+   "start": 347.08,
+   "end": 348.08,
    "text": "You understand.",
    "lang": "en"
   },
   {
-   "start": 350.52,
-   "end": 352.62,
+   "start": 350.84,
+   "end": 352.72,
    "text": "Скажите, вы говорите?",
    "lang": "ru"
   },
   {
-   "start": 354.42,
-   "end": 355.44,
+   "start": 355.04,
+   "end": 355.76,
    "text": "You speak.",
    "lang": "en"
   },
   {
-   "start": 357.76,
-   "end": 362.62,
+   "start": 358.1,
+   "end": 362.9,
    "text": "Скажите, вы очень хорошо говорите. Не забывайте о порядке слов.",
    "lang": "ru"
   },
   {
-   "start": 365.54,
-   "end": 367.4,
+   "start": 366.36,
+   "end": 367.64,
    "text": "You speak very well.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 370.74,
-   "end": 373.3,
+   "start": 371.12,
+   "end": 373.28,
    "text": "Попробуйте сказать «Я говорю».",
    "lang": "ru"
   },
   {
-   "start": 374.84,
-   "end": 375.94,
-   "text": "I speak.",
-   "lang": "ru"
-  },
-  {
-   "start": 377.7,
-   "end": 378.9,
+   "start": 375.5,
+   "end": 376.26,
    "text": "I speak.",
    "lang": "en"
   },
   {
-   "start": 380.28,
-   "end": 382.36,
+   "start": 378.5,
+   "end": 379.26,
+   "text": "I speak.",
+   "lang": "en"
+  },
+  {
+   "start": 381.48,
+   "end": 382.66,
    "text": "Я немного говорю.",
    "lang": "ru"
   },
   {
-   "start": 385.5,
-   "end": 386.52,
+   "start": 385.64,
+   "end": 386.7,
    "text": "I speak a little.",
-   "lang": "ru"
-  },
-  {
-   "start": 386.52,
-   "end": 387.06,
-   "text": "you",
    "lang": "en"
   },
   {
-   "start": 389.56,
-   "end": 390.58,
+   "start": 389.68,
+   "end": 390.76,
    "text": "I speak a little.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 393.28,
-   "end": 394.2,
+   "start": 393.74,
+   "end": 394.3,
    "text": "Но...",
    "lang": "ru"
   },
   {
-   "start": 396.28,
-   "end": 398.58,
+   "start": 395.94,
+   "end": 396.26,
+   "text": "But...",
+   "lang": "en"
+  },
+  {
+   "start": 397.9,
+   "end": 398.9,
    "text": "Я не понимаю.",
    "lang": "ru"
   },
   {
-   "start": 401.4,
-   "end": 402.66,
+   "start": 402.06,
+   "end": 403.24,
    "text": "I don't understand.",
    "lang": "en"
   },
   {
-   "start": 404.78,
-   "end": 409.04,
+   "start": 406.2,
+   "end": 409.44,
    "text": "Вы хотите сказать, я говорю не очень хорошо.",
    "lang": "ru"
   },
   {
-   "start": 409.34,
-   "end": 411.44,
+   "start": 409.76,
+   "end": 411.56,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 411.44,
-   "end": 413.08,
-   "text": "I don't speak very well.",
-   "lang": "ru"
-  },
-  {
-   "start": 415.84,
-   "end": 417.6,
+   "start": 411.92,
+   "end": 413.26,
    "text": "I don't speak very well.",
    "lang": "en"
   },
   {
-   "start": 420.72,
-   "end": 422.86,
+   "start": 416.44,
+   "end": 417.82,
+   "text": "I don't speak very well.",
+   "lang": "en"
+  },
+  {
+   "start": 421.0,
+   "end": 423.14,
    "text": "Обратите внимание на порядок слов.",
    "lang": "ru"
   },
   {
-   "start": 423.36,
-   "end": 425.02,
+   "start": 423.4,
+   "end": 425.1,
    "text": "Дословно вы произносите.",
    "lang": "ru"
   },
   {
-   "start": 425.06,
-   "end": 427.0,
+   "start": 425.32,
+   "end": 427.4,
    "text": "Я не говорю очень хорошо.",
    "lang": "ru"
   },
   {
-   "start": 427.4,
-   "end": 428.8,
+   "start": 427.66,
+   "end": 428.94,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 428.9,
-   "end": 430.62,
+   "start": 429.24,
+   "end": 431.0,
    "text": "Я говорю не очень хорошо.",
    "lang": "ru"
   },
   {
-   "start": 434.18,
-   "end": 436.06,
+   "start": 434.84,
+   "end": 436.24,
    "text": "I don't speak very well.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 439.56,
-   "end": 440.84,
+   "start": 440.08,
+   "end": 441.12,
    "text": "Я не понимаю.",
    "lang": "ru"
   },
   {
-   "start": 440.84,
-   "end": 445.38,
+   "start": 444.74,
+   "end": 445.92,
    "text": "I don't understand.",
    "lang": "en"
   },
   {
-   "start": 448.62,
-   "end": 450.36,
+   "start": 449.54,
+   "end": 450.5,
    "text": "Я не русская.",
    "lang": "ru"
   },
   {
-   "start": 453.6,
-   "end": 454.78,
+   "start": 454.1,
+   "end": 455.04,
    "text": "I'm not Russian.",
    "lang": "en"
   },
   {
-   "start": 458.22,
-   "end": 460.16,
+   "start": 458.68,
+   "end": 460.52,
    "text": "Простите, я не понимаю.",
    "lang": "ru"
   },
   {
-   "start": 464.68,
-   "end": 466.3,
+   "start": 465.12,
+   "end": 467.02,
    "text": "I'm sorry, I don't have...",
    "lang": "en"
   },
   {
-   "start": 466.32,
-   "end": 477.08,
+   "start": 471.6,
+   "end": 477.32,
    "text": "Как и в русском языке, американцы часто задают вопрос, просто изменяя интонацию.",
    "lang": "ru"
   },
   {
-   "start": 477.24,
-   "end": 480.12,
+   "start": 477.52,
+   "end": 480.32,
    "text": "Попробуйте спросить, вы не понимаете по-русски?",
    "lang": "ru"
   },
   {
-   "start": 480.12,
-   "end": 485.42,
+   "start": 484.24,
+   "end": 485.72,
    "text": "you. You don't understand Russian?",
    "lang": "en"
   },
   {
-   "start": 487.54,
-   "end": 492.7,
+   "start": 489.64,
+   "end": 492.9,
    "text": "как сказать ему что вы не очень хорошо говорите",
    "lang": "ru"
   },
   {
-   "start": 495.44,
-   "end": 497.74,
+   "start": 496.6,
+   "end": 497.98,
    "text": "I don't speak very well.",
    "lang": "en"
   },
   {
-   "start": 500.82,
-   "end": 502.5,
+   "start": 501.66,
+   "end": 503.02,
    "text": "Я немного понимаю.",
    "lang": "ru"
   },
   {
-   "start": 505.56,
-   "end": 507.18,
+   "start": 506.22,
+   "end": 507.4,
    "text": "I understand a little.",
    "lang": "en"
   },
   {
-   "start": 509.46,
-   "end": 511.52,
+   "start": 510.56,
+   "end": 511.86,
    "text": "И я немного говорю.",
    "lang": "ru"
   },
   {
-   "start": 511.76,
-   "end": 513.76,
+   "start": 512.08,
+   "end": 513.84,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 513.76,
-   "end": 515.16,
+   "start": 514.18,
+   "end": 515.34,
    "text": "And I speak a little.",
    "lang": "en"
   },
   {
-   "start": 518.3,
-   "end": 518.76,
+   "start": 518.46,
+   "end": 518.92,
    "text": "And.",
    "lang": "en"
   },
   {
-   "start": 520.62,
-   "end": 521.08,
+   "start": 520.92,
+   "end": 521.4,
    "text": "And.",
    "lang": "en"
   },
   {
-   "start": 523.02,
-   "end": 524.38,
+   "start": 523.38,
+   "end": 524.52,
    "text": "And I speak a little.",
    "lang": "en"
   },
   {
-   "start": 527.2,
-   "end": 528.84,
+   "start": 527.68,
+   "end": 528.96,
    "text": "Скажите еще раз.",
    "lang": "ru"
   },
   {
-   "start": 528.92,
-   "end": 530.26,
+   "start": 529.26,
+   "end": 530.54,
    "text": "И я немного говорю.",
    "lang": "ru"
   },
   {
-   "start": 533.4,
-   "end": 534.84,
+   "start": 533.88,
+   "end": 535.0,
    "text": "And I speak a little.",
    "lang": "en"
   },
   {
-   "start": 537.62,
-   "end": 539.42,
+   "start": 538.36,
+   "end": 539.52,
    "text": "Сейчас спросите.",
    "lang": "ru"
   },
   {
-   "start": 540.08,
-   "end": 540.42,
+   "start": 540.2,
+   "end": 540.68,
    "text": "А вы?",
    "lang": "ru"
   },
   {
-   "start": 542.0,
-   "end": 542.96,
+   "start": 542.62,
+   "end": 543.2,
    "text": "And you?",
    "lang": "en"
   },
   {
-   "start": 544.66,
-   "end": 545.3,
+   "start": 545.14,
+   "end": 545.56,
    "text": "And.",
    "lang": "en"
   },
   {
-   "start": 546.54,
-   "end": 554.26,
+   "start": 547.6,
+   "end": 554.56,
    "text": "В английском языке для передачи смысла слов А и И используется одно и то же слово.",
    "lang": "ru"
   },
   {
-   "start": 555.42,
-   "end": 558.5,
+   "start": 554.8,
+   "end": 558.58,
    "text": "Я понимаю и говорю по-английски.",
    "lang": "ru"
   },
   {
-   "start": 562.56,
-   "end": 565.36,
+   "start": 563.4,
+   "end": 565.66,
    "text": "I understand and speak English.",
    "lang": "en"
   },
   {
-   "start": 569.82,
-   "end": 571.6,
+   "start": 570.5,
+   "end": 571.88,
    "text": "Understand and speak.",
    "lang": "en"
   },
   {
-   "start": 575.1,
-   "end": 577.12,
+   "start": 575.48,
+   "end": 577.46,
    "text": "Скажите, не очень хорошо.",
    "lang": "ru"
   },
   {
-   "start": 579.74,
-   "end": 581.18,
+   "start": 580.46,
+   "end": 581.44,
    "text": "Not very well.",
    "lang": "en"
   },
   {
-   "start": 583.3,
-   "end": 586.06,
+   "start": 584.46,
+   "end": 586.22,
    "text": "Я немного говорю по-русски.",
    "lang": "ru"
   },
   {
-   "start": 590.14,
-   "end": 591.96,
+   "start": 590.58,
+   "end": 592.16,
    "text": "I speak Russian, a little.",
    "lang": "en"
   },
   {
-   "start": 596.3,
-   "end": 598.8,
+   "start": 596.56,
+   "end": 599.16,
    "text": "Скажите, я говорю не очень хорошо.",
    "lang": "ru"
   },
   {
-   "start": 602.22,
-   "end": 603.9,
+   "start": 602.78,
+   "end": 604.12,
    "text": "I don't speak very well.",
    "lang": "en"
   },
   {
-   "start": 607.4,
-   "end": 611.78,
+   "start": 607.74,
+   "end": 611.42,
    "text": "Попробуйте сказать «Я говорю по-русски не очень хорошо».",
    "lang": "ru"
   },
   {
-   "start": 614.96,
-   "end": 617.3,
+   "start": 615.7,
+   "end": 617.48,
    "text": "I don't speak Russian very well.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 621.04,
-   "end": 624.26,
+   "start": 621.76,
+   "end": 624.34,
    "text": "Как ему сказать «Я не американец»?",
    "lang": "ru"
   },
   {
-   "start": 626.74,
-   "end": 628.18,
-   "text": "I'm not American.",
-   "lang": "ru"
-  },
-  {
-   "start": 630.86,
-   "end": 631.96,
+   "start": 627.3,
+   "end": 628.38,
    "text": "I'm not American.",
    "lang": "en"
   },
   {
-   "start": 635.26,
-   "end": 636.44,
+   "start": 631.36,
+   "end": 632.44,
+   "text": "I'm not American.",
+   "lang": "en"
+  },
+  {
+   "start": 635.4,
+   "end": 636.68,
    "text": "Спросите, а вы?",
    "lang": "ru"
   },
   {
-   "start": 638.16,
-   "end": 639.04,
+   "start": 638.8,
+   "end": 639.34,
    "text": "And you?",
    "lang": "en"
   },
   {
-   "start": 641.0,
-   "end": 641.72,
+   "start": 641.48,
+   "end": 642.02,
    "text": "And you?",
    "lang": "en"
   },
   {
-   "start": 643.34,
-   "end": 647.66,
+   "start": 644.14,
+   "end": 647.82,
    "text": "Как женщина отвечает, да, я американка.",
    "lang": "ru"
   },
   {
-   "start": 650.52,
-   "end": 652.22,
+   "start": 651.22,
+   "end": 652.52,
    "text": "Yes, I'm American.",
    "lang": "en"
   },
   {
-   "start": 655.4,
-   "end": 656.24,
+   "start": 655.94,
+   "end": 656.62,
    "text": "American",
    "lang": "en"
   },
   {
-   "start": 658.64,
-   "end": 662.32,
+   "start": 658.98,
+   "end": 662.02,
    "text": "Попробуйте сказать «И я говорю по-английски».",
    "lang": "ru"
   },
   {
-   "start": 665.18,
-   "end": 666.92,
+   "start": 665.86,
+   "end": 667.28,
    "text": "And I speak English.",
    "lang": "en"
   },
   {
-   "start": 670.54,
-   "end": 671.36,
+   "start": 671.12,
+   "end": 671.58,
    "text": "And",
    "lang": "en"
   },
   {
-   "start": 672.14,
-   "end": 674.88,
+   "start": 673.46,
+   "end": 674.96,
    "text": "Но я не говорю по-русски.",
    "lang": "ru"
   },
   {
-   "start": 678.34,
-   "end": 679.98,
+   "start": 678.82,
+   "end": 680.28,
    "text": "But I don't speak Russian.",
    "lang": "en"
   },
   {
-   "start": 683.98,
-   "end": 687.18,
+   "start": 684.14,
+   "end": 687.24,
    "text": "Скажите «Простите, я не говорю по-русски».",
    "lang": "ru"
   },
   {
-   "start": 691.64,
-   "end": 693.74,
+   "start": 692.02,
+   "end": 694.02,
    "text": "I'm sorry, I don't speak Russian.",
    "lang": "en"
   },
   {
-   "start": 698.46,
-   "end": 699.84,
+   "start": 698.82,
+   "end": 700.44,
    "text": "Скажите, пожалуйста.",
    "lang": "ru"
   },
   {
-   "start": 699.84,
-   "end": 702.64,
+   "start": 702.68,
+   "end": 703.3,
    "text": "Please.",
    "lang": "en"
   },
   {
-   "start": 704.24,
-   "end": 705.64,
+   "start": 705.52,
+   "end": 706.16,
    "text": "Please.",
    "lang": "en"
   },
   {
-   "start": 707.56,
-   "end": 713.42,
+   "start": 708.4,
+   "end": 713.58,
    "text": "Сейчас поучимся, как спрашивать о месторасположении чего-либо по-английски.",
    "lang": "ru"
   },
   {
-   "start": 713.42,
-   "end": 718.68,
+   "start": 713.9,
+   "end": 718.8,
    "text": "Вначале спросим, как найти восточную 52-ю улицу.",
    "lang": "ru"
   },
   {
-   "start": 718.74,
-   "end": 721.3,
+   "start": 719.14,
+   "end": 721.44,
    "text": "Только слушайте, не надо повторять.",
    "lang": "ru"
   },
   {
-   "start": 723.52,
-   "end": 728.48,
+   "start": 721.74,
+   "end": 728.6,
    "text": "Улицы в больших американских городах часто обозначаются номерами.",
    "lang": "ru"
   },
   {
-   "start": 729.46,
-   "end": 731.72,
+   "start": 728.86,
+   "end": 731.92,
    "text": "Означает 52-я.",
    "lang": "ru"
   },
   {
-   "start": 731.84,
-   "end": 733.42,
+   "start": 732.2,
+   "end": 734.1,
    "text": "Начнем со слова «вторая».",
    "lang": "ru"
   },
   {
-   "start": 734.04,
-   "end": 736.08,
+   "start": 734.38,
+   "end": 736.16,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 736.08,
-   "end": 742.44,
-   "text": "second, second, second.",
+   "start": 736.46,
+   "end": 737.06,
+   "text": "Second,",
    "lang": "en"
   },
   {
-   "start": 744.36,
-   "end": 745.76,
+   "start": 739.34,
+   "end": 739.98,
+   "text": "Second,",
+   "lang": "en"
+  },
+  {
+   "start": 742.24,
+   "end": 742.88,
+   "text": "Second,",
+   "lang": "en"
+  },
+  {
+   "start": 745.16,
+   "end": 745.9,
    "text": "Пятьдесят.",
    "lang": "ru"
   },
   {
-   "start": 745.76,
-   "end": 753.08,
-   "text": "50 T fifth 50",
+   "start": 746.24,
+   "end": 746.8,
+   "text": "50.",
    "lang": "en"
   },
   {
-   "start": 753.86,
-   "end": 758.86,
+   "start": 748.74,
+   "end": 749.12,
+   "text": "T",
+   "lang": "en"
+  },
+  {
+   "start": 750.9,
+   "end": 751.28,
+   "text": "Fifth.",
+   "lang": "en"
+  },
+  {
+   "start": 753.08,
+   "end": 753.56,
+   "text": "50.",
+   "lang": "en"
+  },
+  {
+   "start": 755.48,
+   "end": 758.26,
    "text": "Сейчас скажите «пятьдесят вторая».",
    "lang": "ru"
   },
   {
-   "start": 758.86,
-   "end": 761.98,
+   "start": 761.32,
+   "end": 762.22,
    "text": "fifty-second",
    "lang": "en"
   },
   {
-   "start": 764.06,
-   "end": 765.98,
+   "start": 765.28,
+   "end": 766.2,
    "text": "fifty-second",
    "lang": "en"
   },
   {
-   "start": 767.98,
-   "end": 769.9,
+   "start": 769.24,
+   "end": 770.18,
    "text": "fifty-second",
    "lang": "en"
   },
   {
-   "start": 771.58,
-   "end": 775.58,
+   "start": 773.24,
+   "end": 775.76,
    "text": "А вот как звучит слово улица.",
    "lang": "ru"
   },
   {
-   "start": 775.82,
-   "end": 777.98,
+   "start": 776.22,
+   "end": 778.08,
    "text": "Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 778.46,
-   "end": 778.8,
-   "text": "Street.",
-   "lang": "ru"
-  },
-  {
-   "start": 778.8,
-   "end": 779.14,
+   "start": 778.68,
+   "end": 779.22,
    "text": "Street.",
    "lang": "en"
   },
   {
-   "start": 781.0,
-   "end": 781.48,
+   "start": 781.24,
+   "end": 781.84,
    "text": "Street.",
    "lang": "en"
   },
   {
-   "start": 783.62,
-   "end": 784.86,
+   "start": 783.84,
+   "end": 785.02,
    "text": "52nd Street.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 787.48,
-   "end": 789.16,
+   "start": 788.2,
+   "end": 789.4,
    "text": "52nd Street",
    "lang": "en"
   },
   {
-   "start": 792.06,
-   "end": 795.62,
+   "start": 792.88,
+   "end": 795.72,
    "text": "52-я улица.",
    "lang": "ru"
   },
   {
-   "start": 798.06,
-   "end": 800.46,
-   "text": "52-я улица.",
+   "start": 799.2,
+   "end": 800.48,
+   "text": "52nd Street.",
+   "lang": "en"
+  },
+  {
+   "start": 803.94,
+   "end": 805.2,
+   "text": "52nd Street.",
+   "lang": "en"
+  },
+  {
+   "start": 808.74,
+   "end": 812.68,
+   "text": "Направление улицы часто добавляется к ее названию.",
    "lang": "ru"
   },
   {
-   "start": 802.7,
-   "end": 805.12,
-   "text": "52-я улица.",
-   "lang": "ru"
-  },
-  {
-   "start": 815.0,
-   "end": 818.42,
+   "start": 813.24,
+   "end": 818.54,
    "text": "Восточная. Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 818.42,
-   "end": 819.3,
+   "start": 819.16,
+   "end": 819.66,
    "text": "East",
    "lang": "en"
   },
   {
-   "start": 819.3,
-   "end": 821.94,
-   "text": "East",
-   "lang": "en"
-  },
-  {
-   "start": 827.14,
-   "end": 832.44,
-   "text": "Восточная, 52-я улица. Слушайте и повторяйте.",
-   "lang": "ru"
-  },
-  {
-   "start": 832.44,
-   "end": 834.62,
-   "text": "East 52nd Street",
-   "lang": "en"
-  },
-  {
-   "start": 838.2,
-   "end": 839.92,
-   "text": "52nd Street",
-   "lang": "en"
-  },
-  {
-   "start": 839.92,
-   "end": 844.64,
-   "text": "East 52nd Street",
-   "lang": "en"
-  },
-  {
-   "start": 847.16,
-   "end": 852.2,
-   "text": "Как сказать «восточная 52-я улица»?",
-   "lang": "ru"
-  },
-  {
-   "start": 855.64,
-   "end": 857.32,
-   "text": "East 52-nd Street",
-   "lang": "ru"
-  },
-  {
-   "start": 860.02,
-   "end": 868.12,
-   "text": "Вот еще одно название улицы, которое означает «парковая». Слушайте и повторяйте.",
-   "lang": "ru"
-  },
-  {
-   "start": 868.12,
-   "end": 874.56,
-   "text": "Парк. Парк. Парк.",
-   "lang": "ru"
-  },
-  {
-   "start": 876.06,
-   "end": 880.12,
-   "text": "Сейчас попробуйте сказать «парковая улица».",
-   "lang": "ru"
-  },
-  {
-   "start": 882.16,
-   "end": 883.6,
-   "text": "Парк стрит.",
-   "lang": "ru"
-  },
-  {
-   "start": 886.18,
-   "end": 890.66,
-   "text": "А вот как спросить, где находится что-то. Только слушайте.",
-   "lang": "ru"
-  },
-  {
-   "start": 891.14,
-   "end": 893.36,
-   "text": "Where is East 52nd Street?",
-   "lang": "ru"
-  },
-  {
-   "start": 893.36,
-   "end": 899.18,
-   "text": "В начале запомним слово «где». Слушайте и повторяйте.",
-   "lang": "ru"
-  },
-  {
-   "start": 899.18,
-   "end": 900.14,
-   "text": "Where?",
-   "lang": "en"
-  },
-  {
-   "start": 902.24,
-   "end": 902.8,
-   "text": "Where?",
-   "lang": "en"
-  },
-  {
-   "start": 906.96,
-   "end": 910.36,
-   "text": "Скажите еще раз «где».",
-   "lang": "ru"
-  },
-  {
-   "start": 910.36,
-   "end": 912.3,
-   "text": "Where?",
-   "lang": "ru"
-  },
-  {
-   "start": 914.3,
-   "end": 923.68,
-   "text": "Спрашивая по-английски о местонахождении чего-то, вы дословно спрашиваете «Где есть?». Слушайте и повторяйте.",
-   "lang": "ru"
-  },
-  {
-   "start": 924.18,
-   "end": 924.88,
-   "text": "Where is?",
-   "lang": "ru"
-  },
-  {
-   "start": 927.78,
-   "end": 927.98,
-   "text": "Is.",
-   "lang": "ru"
-  },
-  {
-   "start": 930.5,
-   "end": 930.68,
-   "text": "Is.",
-   "lang": "ru"
-  },
-  {
-   "start": 932.08,
-   "end": 933.46,
-   "text": "Where is?",
-   "lang": "ru"
-  },
-  {
-   "start": 935.3,
-   "end": 936.6,
-   "text": "Where is?",
-   "lang": "ru"
-  },
-  {
-   "start": 938.56,
-   "end": 942.1,
-   "text": "Вот как сказать по-английски слово есть.",
-   "lang": "ru"
-  },
-  {
-   "start": 942.1,
-   "end": 944.46,
-   "text": "is",
-   "lang": "en"
-  },
-  {
-   "start": 946.58,
-   "end": 950.92,
-   "text": "Спросите еще раз. Где или где есть?",
-   "lang": "ru"
-  },
-  {
-   "start": 953.42,
-   "end": 954.42,
-   "text": "Where is?",
-   "lang": "en"
-  },
-  {
-   "start": 957.06,
-   "end": 961.72,
-   "text": "Попробуйте спросить. Где восточная 52-я улица?",
-   "lang": "ru"
-  },
-  {
-   "start": 966.6,
-   "end": 968.8,
-   "text": "Where is East 52nd Street?",
-   "lang": "ru"
-  },
-  {
-   "start": 973.78,
-   "end": 975.54,
-   "text": "Скажите, пожалуйста.",
-   "lang": "ru"
-  },
-  {
-   "start": 977.72,
-   "end": 978.82,
-   "text": "Please.",
-   "lang": "ru"
-  },
-  {
-   "start": 978.82,
-   "end": 979.14,
-   "text": "Please.",
-   "lang": "en"
-  },
-  {
-   "start": 981.84,
-   "end": 984.76,
-   "text": "Сейчас спросите, где Парковая улица?",
-   "lang": "ru"
-  },
-  {
-   "start": 987.1,
-   "end": 988.9,
-   "text": "Where is Park Street?",
-   "lang": "ru"
-  },
-  {
-   "start": 991.42,
-   "end": 995.42,
-   "text": "Вот как сказать по-английски слово проспект.",
-   "lang": "ru"
-  },
-  {
-   "start": 996.6,
-   "end": 997.7,
-   "text": "Продолжайте и повторяйте.",
-   "lang": "ru"
-  },
-  {
-   "start": 997.7,
-   "end": 1014.3,
-   "text": "Avenue. New. The new. The new. Avenue. Avenue.",
-   "lang": "en"
-  },
-  {
-   "start": 1015.82,
-   "end": 1019.76,
-   "text": "Попробуйте сказать «парковый проспект».",
-   "lang": "ru"
-  },
-  {
-   "start": 1021.42,
-   "end": 1023.2,
-   "text": "Park Avenue",
-   "lang": "en"
-  },
-  {
-   "start": 1025.06,
-   "end": 1026.86,
-   "text": "Park Avenue",
-   "lang": "en"
-  },
-  {
-   "start": 1028.98,
-   "end": 1032.9,
-   "text": "Сейчас спросите, где этот проспект?",
-   "lang": "ru"
-  },
-  {
-   "start": 1036.28,
-   "end": 1037.68,
-   "text": "Where is Park Avenue?",
-   "lang": "en"
-  },
-  {
-   "start": 1041.24,
-   "end": 1043.08,
-   "text": "Where is Park Avenue, please?",
-   "lang": "en"
-  },
-  {
-   "start": 1045.6,
-   "end": 1050.32,
-   "text": "Вы хотите ответить «Это здесь».",
-   "lang": "ru"
-  },
-  {
-   "start": 1050.32,
-   "end": 1053.28,
-   "text": "Слушайте и повторяйте слово «здесь».",
-   "lang": "ru"
-  },
-  {
-   "start": 1053.28,
-   "end": 1054.16,
-   "text": "here.",
-   "lang": "en"
-  },
-  {
-   "start": 1056.6,
-   "end": 1056.92,
-   "text": "Here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1059.54,
-   "end": 1063.4,
-   "text": "Обратите внимание на звук «х» в начале слова.",
-   "lang": "ru"
-  },
-  {
-   "start": 1064.38,
-   "end": 1066.02,
-   "text": "Повторяйте вслед за диктором.",
-   "lang": "ru"
-  },
-  {
-   "start": 1066.5,
-   "end": 1067.1,
-   "text": "Here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1068.74,
-   "end": 1069.86,
-   "text": "Here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1072.28,
-   "end": 1072.56,
-   "text": "Here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1074.06,
-   "end": 1079.9,
-   "text": "А сейчас «это» или дословно «это есть».",
-   "lang": "ru"
-  },
-  {
-   "start": 1079.9,
-   "end": 1081.0,
-   "text": "It is.",
-   "lang": "ru"
-  },
-  {
-   "start": 1083.58,
-   "end": 1084.08,
-   "text": "It is.",
-   "lang": "ru"
-  },
-  {
-   "start": 1086.56,
-   "end": 1087.42,
-   "text": "It is.",
-   "lang": "en"
-  },
-  {
-   "start": 1089.14,
-   "end": 1094.84,
-   "text": "Вы обратили внимание на два звука «э»? Скажите еще раз.",
-   "lang": "ru"
-  },
-  {
-   "start": 1095.02,
-   "end": 1096.02,
-   "text": "Это есть.",
-   "lang": "ru"
-  },
-  {
-   "start": 1098.28,
-   "end": 1099.24,
-   "text": "It is.",
-   "lang": "en"
-  },
-  {
-   "start": 1101.4,
-   "end": 1106.88,
-   "text": "Как вы думаете, какая часть этого выражения означает «это»?",
-   "lang": "ru"
-  },
-  {
-   "start": 1106.88,
-   "end": 1109.02,
-   "text": "It",
-   "lang": "en"
-  },
-  {
-   "start": 1109.02,
-   "end": 1110.16,
-   "text": "It",
-   "lang": "en"
-  },
-  {
-   "start": 1113.22,
-   "end": 1114.94,
-   "text": "Скажите еще раз.",
-   "lang": "ru"
-  },
-  {
-   "start": 1116.6,
-   "end": 1118.06,
-   "text": "Имея в виду это.",
-   "lang": "ru"
-  },
-  {
-   "start": 1120.38,
-   "end": 1121.42,
-   "text": "It is.",
-   "lang": "en"
-  },
-  {
-   "start": 1123.86,
-   "end": 1124.92,
-   "text": "It is.",
-   "lang": "en"
-  },
-  {
-   "start": 1127.32,
-   "end": 1129.92,
-   "text": "Скажите «здесь».",
-   "lang": "ru"
-  },
-  {
-   "start": 1129.92,
-   "end": 1132.2,
-   "text": "Here.",
-   "lang": "en"
-  },
-  {
-   "start": 1134.02,
-   "end": 1138.26,
-   "text": "Спросите, где восточная 52-я улица.",
-   "lang": "ru"
-  },
-  {
-   "start": 1143.98,
-   "end": 1146.58,
-   "text": "Where is East 52nd Street, please?",
-   "lang": "en"
-  },
-  {
-   "start": 1152.44,
-   "end": 1155.08,
-   "text": "Where is East 52nd Street, please?",
-   "lang": "en"
-  },
-  {
-   "start": 1161.38,
-   "end": 1164.3,
-   "text": "Попробуйте сказать «это здесь».",
-   "lang": "ru"
-  },
-  {
-   "start": 1166.18,
-   "end": 1167.68,
-   "text": "It is here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1170.4,
-   "end": 1171.36,
-   "text": "It is here.",
-   "lang": "en"
-  },
-  {
-   "start": 1173.94,
-   "end": 1178.3,
-   "text": "Поменяйте первые два слова местами, чтобы спросить.",
-   "lang": "ru"
-  },
-  {
-   "start": 1178.32,
-   "end": 1179.36,
-   "text": "Это здесь?",
-   "lang": "ru"
-  },
-  {
-   "start": 1182.08,
-   "end": 1182.84,
-   "text": "Is it here?",
-   "lang": "en"
-  },
-  {
-   "start": 1185.6,
-   "end": 1186.32,
-   "text": "Is it here?",
-   "lang": "en"
-  },
-  {
-   "start": 1188.88,
-   "end": 1189.4,
-   "text": "Is it?",
-   "lang": "en"
-  },
-  {
-   "start": 1190.54,
-   "end": 1192.86,
-   "text": "Сейчас отвечайте.",
-   "lang": "ru"
-  },
-  {
-   "start": 1193.0,
-   "end": 1194.58,
-   "text": "Да, это здесь.",
-   "lang": "ru"
-  },
-  {
-   "start": 1194.58,
-   "end": 1194.76,
+   "start": 821.82,
+   "end": 822.46,
    "text": "Peace.",
    "lang": "en"
   },
   {
-   "start": 1197.98,
-   "end": 1199.48,
-   "text": "Yes, it is here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1202.76,
-   "end": 1203.72,
-   "text": "It's here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1206.3,
-   "end": 1208.76,
-   "text": "Слушайте ее ответ еще раз.",
-   "lang": "ru"
-  },
-  {
-   "start": 1209.04,
-   "end": 1209.82,
-   "text": "It's here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1210.7,
-   "end": 1216.74,
-   "text": "Вы только что услышали еще одно весьма распространенное сокращение.",
-   "lang": "ru"
-  },
-  {
-   "start": 1217.48,
-   "end": 1221.9,
-   "text": "На этот раз образованное от комбинации слов it is.",
-   "lang": "ru"
-  },
-  {
-   "start": 1222.7,
-   "end": 1224.5,
-   "text": "Повторяйте вслед за диктором.",
-   "lang": "ru"
-  },
-  {
-   "start": 1225.32,
-   "end": 1225.76,
-   "text": "It's here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1227.94,
-   "end": 1234.04,
-   "text": "It's. It's. It's here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1236.96,
-   "end": 1240.56,
-   "text": "Спросите, где восточная 52-я улица?",
-   "lang": "ru"
-  },
-  {
-   "start": 1245.76,
-   "end": 1248.38,
-   "text": "Where is East 52-nd Street, please?",
-   "lang": "ru"
-  },
-  {
-   "start": 1253.6,
-   "end": 1256.6,
-   "text": "Where is East 52-nd Street, please?",
-   "lang": "ru"
-  },
-  {
-   "start": 1262.5,
-   "end": 1264.4,
-   "text": "Скажите, это здесь, сэр.",
-   "lang": "ru"
-  },
-  {
-   "start": 1264.96,
-   "end": 1269.5,
-   "text": "Продолжайте использовать сокращенную форму в повествовательных предложениях,",
-   "lang": "ru"
-  },
-  {
-   "start": 1269.5,
-   "end": 1272.28,
-   "text": "если только я не попрошу вас поступить иначе.",
-   "lang": "ru"
-  },
-  {
-   "start": 1275.56,
-   "end": 1276.84,
-   "text": "It's here, sir.",
-   "lang": "ru"
-  },
-  {
-   "start": 1280.32,
-   "end": 1281.48,
-   "text": "It's here, sir.",
-   "lang": "ru"
-  },
-  {
-   "start": 1285.12,
-   "end": 1285.76,
-   "text": "It's",
-   "lang": "ru"
-  },
-  {
-   "start": 1287.68,
-   "end": 1290.18,
-   "text": "А как спросить «Это здесь?»",
-   "lang": "ru"
-  },
-  {
-   "start": 1292.68,
-   "end": 1293.16,
-   "text": "Is it here?",
-   "lang": "ru"
-  },
-  {
-   "start": 1295.82,
-   "end": 1296.36,
-   "text": "Is it?",
+   "start": 824.78,
+   "end": 825.32,
+   "text": "East.",
    "lang": "en"
   },
   {
-   "start": 1298.32,
-   "end": 1299.04,
-   "text": "Is it here?",
+   "start": 827.62,
+   "end": 832.56,
+   "text": "Восточная, 52-я улица. Слушайте и повторяйте.",
+   "lang": "ru"
+  },
+  {
+   "start": 833.22,
+   "end": 834.82,
+   "text": "East 52nd Street",
    "lang": "en"
   },
   {
-   "start": 1301.62,
-   "end": 1304.68,
-   "text": "Отвечайте «Да, это здесь».",
-   "lang": "ru"
-  },
-  {
-   "start": 1306.76,
-   "end": 1308.22,
-   "text": "Yes, it's here.",
-   "lang": "ru"
-  },
-  {
-   "start": 1311.26,
-   "end": 1314.04,
-   "text": "Спросите еще раз «Это здесь?»",
-   "lang": "ru"
-  },
-  {
-   "start": 1316.68,
-   "end": 1317.36,
-   "text": "Is it here?",
+   "start": 838.98,
+   "end": 840.06,
+   "text": "52nd Street",
    "lang": "en"
   },
   {
-   "start": 1319.74,
-   "end": 1321.5,
-   "text": "Она отвечает.",
-   "lang": "ru"
-  },
-  {
-   "start": 1321.54,
-   "end": 1323.2,
-   "text": "Нет, это не здесь.",
-   "lang": "ru"
-  },
-  {
-   "start": 1323.58,
-   "end": 1325.66,
-   "text": "Слушайте и повторяйте.",
-   "lang": "ru"
-  },
-  {
-   "start": 1325.66,
-   "end": 1327.48,
-   "text": "No, it's not here.",
+   "start": 843.42,
+   "end": 844.86,
+   "text": "East 52nd Street",
    "lang": "en"
   },
   {
-   "start": 1331.16,
-   "end": 1331.72,
-   "text": "Not.",
+   "start": 848.38,
+   "end": 852.26,
+   "text": "Как сказать «восточная 52-я улица»?",
+   "lang": "ru"
+  },
+  {
+   "start": 856.04,
+   "end": 857.5,
+   "text": "East 52-nd Street",
    "lang": "en"
   },
   {
-   "start": 1333.62,
-   "end": 1334.42,
-   "text": "Not here.",
+   "start": 861.28,
+   "end": 868.18,
+   "text": "Вот еще одно название улицы, которое означает «парковая». Слушайте и повторяйте.",
+   "lang": "ru"
+  },
+  {
+   "start": 869.02,
+   "end": 869.46,
+   "text": "Park.",
    "lang": "en"
   },
   {
-   "start": 1336.7,
-   "end": 1337.76,
-   "text": "It's not here.",
+   "start": 871.6,
+   "end": 872.06,
+   "text": "Park.",
    "lang": "en"
   },
   {
-   "start": 1340.22,
-   "end": 1341.26,
-   "text": "It's not here.",
+   "start": 874.3,
+   "end": 874.76,
+   "text": "Park.",
    "lang": "en"
   },
   {
-   "start": 1344.04,
-   "end": 1346.14,
-   "text": "Скажите, это не здесь?",
+   "start": 876.98,
+   "end": 880.54,
+   "text": "Сейчас попробуйте сказать «парковая улица».",
    "lang": "ru"
   },
   {
-   "start": 1349.02,
-   "end": 1350.14,
-   "text": "It's not here.",
+   "start": 883.06,
+   "end": 883.76,
+   "text": "Park Street.",
    "lang": "en"
   },
   {
-   "start": 1353.12,
-   "end": 1354.14,
-   "text": "Not here.",
-   "lang": "en"
-  },
-  {
-   "start": 1357.16,
-   "end": 1359.8,
-   "text": "Спросите еще раз, здесь ли это?",
+   "start": 886.26,
+   "end": 890.94,
+   "text": "А вот как спросить, где находится что-то. Только слушайте.",
    "lang": "ru"
   },
   {
-   "start": 1359.8,
-   "end": 1366.56,
-   "text": "them is it here is it here",
-   "lang": "en"
-  },
-  {
-   "start": 1368.92,
-   "end": 1371.24,
-   "text": "Вот как сказать там.",
-   "lang": "ru"
-  },
-  {
-   "start": 1371.62,
-   "end": 1373.8,
-   "text": "Слушайте и повторяйте.",
-   "lang": "ru"
-  },
-  {
-   "start": 1374.04,
-   "end": 1375.0,
-   "text": "Over there.",
-   "lang": "ru"
-  },
-  {
-   "start": 1377.82,
-   "end": 1378.5,
-   "text": "There.",
-   "lang": "ru"
-  },
-  {
-   "start": 1380.66,
-   "end": 1381.34,
-   "text": "There.",
-   "lang": "ru"
-  },
-  {
-   "start": 1383.68,
-   "end": 1384.36,
-   "text": "Over.",
-   "lang": "ru"
-  },
-  {
-   "start": 1386.32,
-   "end": 1387.0,
-   "text": "Over.",
-   "lang": "ru"
-  },
-  {
-   "start": 1388.9,
-   "end": 1390.18,
-   "text": "It's over there.",
-   "lang": "ru"
-  },
-  {
-   "start": 1393.2,
-   "end": 1394.48,
-   "text": "It's over there.",
-   "lang": "ru"
-  },
-  {
-   "start": 1394.48,
-   "end": 1394.68,
-   "text": "there.",
-   "lang": "en"
-  },
-  {
-   "start": 1397.98,
-   "end": 1399.68,
-   "text": "Скажите, это там?",
-   "lang": "ru"
-  },
-  {
-   "start": 1402.22,
-   "end": 1403.44,
-   "text": "It's over there.",
-   "lang": "ru"
-  },
-  {
-   "start": 1406.16,
-   "end": 1412.04,
-   "text": "Удается ли вам произносить it's точно так же, как это делает диктор?",
-   "lang": "ru"
-  },
-  {
-   "start": 1412.88,
-   "end": 1414.86,
-   "text": "А как вы скажете это не там?",
-   "lang": "ru"
-  },
-  {
-   "start": 1418.26,
-   "end": 1419.56,
-   "text": "It's not over there.",
-   "lang": "en"
-  },
-  {
-   "start": 1423.0,
-   "end": 1424.32,
-   "text": "It's not over there.",
-   "lang": "en"
-  },
-  {
-   "start": 1427.82,
-   "end": 1430.38,
-   "text": "Спросите еще раз. Это здесь?",
-   "lang": "ru"
-  },
-  {
-   "start": 1432.6,
-   "end": 1433.32,
-   "text": "Is it here?",
-   "lang": "en"
-  },
-  {
-   "start": 1435.62,
-   "end": 1436.52,
-   "text": "Отвечайте.",
-   "lang": "ru"
-  },
-  {
-   "start": 1436.68,
-   "end": 1438.78,
-   "text": "Да, это здесь, сэр.",
-   "lang": "ru"
-  },
-  {
-   "start": 1442.16,
-   "end": 1443.52,
-   "text": "Yes, it's here, sir.",
-   "lang": "en"
-  },
-  {
-   "start": 1447.02,
-   "end": 1449.64,
-   "text": "Скажите, парковый проспект здесь?",
-   "lang": "ru"
-  },
-  {
-   "start": 1453.1,
-   "end": 1455.12,
-   "text": "Park Avenue is here.",
-   "lang": "en"
-  },
-  {
-   "start": 1458.58,
-   "end": 1460.48,
-   "text": "Park Avenue is here.",
-   "lang": "en"
-  },
-  {
-   "start": 1464.16,
-   "end": 1468.2,
-   "text": "Спросите, где восточная 52-я улица?",
-   "lang": "ru"
-  },
-  {
-   "start": 1472.82,
-   "end": 1475.0,
+   "start": 891.74,
+   "end": 893.58,
    "text": "Where is East 52nd Street?",
    "lang": "en"
   },
   {
-   "start": 1480.44,
-   "end": 1482.54,
-   "text": "Спросите, это здесь?",
+   "start": 894.38,
+   "end": 899.28,
+   "text": "В начале запомним слово «где». Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 1485.7,
-   "end": 1489.56,
-   "text": "Нет, сэр.",
-   "lang": "ru"
-  },
-  {
-   "start": 1491.68,
-   "end": 1492.52,
-   "text": "No, sir.",
+   "start": 900.04,
+   "end": 900.5,
+   "text": "Where?",
    "lang": "en"
   },
   {
-   "start": 1494.46,
-   "end": 1496.08,
-   "text": "Это не здесь, сэр.",
-   "lang": "ru"
-  },
-  {
-   "start": 1499.14,
-   "end": 1500.28,
-   "text": "It's not here, sir.",
+   "start": 902.72,
+   "end": 903.16,
+   "text": "Where?",
    "lang": "en"
   },
   {
-   "start": 1503.56,
-   "end": 1504.74,
-   "text": "It's not here, sir.",
+   "start": 905.22,
+   "end": 905.68,
+   "text": "Where?",
    "lang": "en"
   },
   {
-   "start": 1508.16,
-   "end": 1509.88,
-   "text": "Скажите, это там.",
+   "start": 907.94,
+   "end": 910.0,
+   "text": "Скажите еще раз «где».",
    "lang": "ru"
   },
   {
-   "start": 1512.9,
-   "end": 1513.94,
-   "text": "It's over there.",
+   "start": 912.08,
+   "end": 912.56,
+   "text": "Where?",
    "lang": "en"
   },
   {
-   "start": 1516.48,
-   "end": 1518.64,
-   "text": "А парковый проспект здесь.",
+   "start": 914.62,
+   "end": 923.76,
+   "text": "Спрашивая по-английски о местонахождении чего-то, вы дословно спрашиваете «Где есть?». Слушайте и повторяйте.",
    "lang": "ru"
   },
   {
-   "start": 1523.02,
-   "end": 1525.4,
-   "text": "And Park Avenue is here.",
+   "start": 924.48,
+   "end": 925.26,
+   "text": "Where is?",
    "lang": "en"
   },
   {
-   "start": 1529.54,
-   "end": 1534.22,
-   "text": "Сейчас вы собираетесь поговорить с молодой американкой.",
-   "lang": "ru"
-  },
-  {
-   "start": 1534.52,
-   "end": 1537.94,
-   "text": "Отвечайте на то, что она будет вам говорить.",
-   "lang": "ru"
-  },
-  {
-   "start": 1538.64,
-   "end": 1541.66,
-   "text": "Когда ответить будет непросто, я помогу вам.",
-   "lang": "ru"
-  },
-  {
-   "start": 1541.82,
-   "end": 1543.0,
-   "text": "Давайте начнем.",
-   "lang": "ru"
-  },
-  {
-   "start": 1543.96,
-   "end": 1544.44,
-   "text": "Hello.",
+   "start": 927.86,
+   "end": 928.42,
+   "text": "is.",
    "lang": "en"
   },
   {
-   "start": 1546.78,
-   "end": 1547.5,
-   "text": "Hello, Miss.",
+   "start": 930.58,
+   "end": 931.08,
+   "text": "is",
    "lang": "en"
   },
   {
-   "start": 1549.9,
-   "end": 1550.8,
-   "text": "How are you?",
+   "start": 933.04,
+   "end": 933.78,
+   "text": "Where is?",
    "lang": "en"
   },
   {
-   "start": 1553.36,
-   "end": 1554.14,
-   "text": "Fine, thanks.",
+   "start": 936.26,
+   "end": 937.08,
+   "text": "Where is?",
    "lang": "en"
   },
   {
-   "start": 1556.64,
-   "end": 1558.14,
-   "text": "I'm fine, thanks. And you?",
-   "lang": "en"
-  },
-  {
-   "start": 1561.7,
-   "end": 1563.62,
-   "text": "I'm fine. Are you Russian?",
-   "lang": "en"
-  },
-  {
-   "start": 1567.68,
-   "end": 1569.2,
-   "text": "Yes, Miss. I'm Russian.",
-   "lang": "en"
-  },
-  {
-   "start": 1573.08,
-   "end": 1575.9,
-   "text": "I'm American. Do you understand English?",
-   "lang": "en"
-  },
-  {
-   "start": 1580.16,
-   "end": 1582.1,
-   "text": "A little. Not very well.",
-   "lang": "en"
-  },
-  {
-   "start": 1585.98,
-   "end": 1589.12,
-   "text": "I understand a little. Not very well.",
+   "start": 939.54,
+   "end": 942.44,
+   "text": "Вот как сказать по-английски слово есть.",
    "lang": "ru"
   },
   {
-   "start": 1594.4,
-   "end": 1596.62,
-   "text": "You speak English very well.",
-   "lang": "ru"
-  },
-  {
-   "start": 1597.24,
-   "end": 1598.78,
-   "text": "Скажите спасибо.",
-   "lang": "ru"
-  },
-  {
-   "start": 1600.78,
-   "end": 1601.86,
-   "text": "Thank you.",
-   "lang": "ru"
-  },
-  {
-   "start": 1603.46,
-   "end": 1604.56,
-   "text": "Thank you.",
-   "lang": "ru"
-  },
-  {
-   "start": 1606.26,
-   "end": 1608.94,
-   "text": "Сейчас она задаст вам вопрос.",
-   "lang": "ru"
-  },
-  {
-   "start": 1608.94,
-   "end": 1613.26,
-   "text": "Excuse me, where is East 52nd Street, please?",
+   "start": 944.5,
+   "end": 945.04,
+   "text": "is.",
    "lang": "en"
   },
   {
-   "start": 1614.34,
-   "end": 1616.34,
-   "text": "Ответьте ей, что это здесь.",
+   "start": 947.1,
+   "end": 951.26,
+   "text": "Спросите еще раз. Где или где есть?",
    "lang": "ru"
   },
   {
-   "start": 1618.68,
-   "end": 1619.4,
+   "start": 954.04,
+   "end": 954.86,
+   "text": "Where is?",
+   "lang": "en"
+  },
+  {
+   "start": 957.66,
+   "end": 961.82,
+   "text": "Попробуйте спросить. Где восточная 52-я улица?",
+   "lang": "ru"
+  },
+  {
+   "start": 967.08,
+   "end": 969.04,
+   "text": "Where is East 52nd Street?",
+   "lang": "en"
+  },
+  {
+   "start": 974.26,
+   "end": 975.0,
+   "text": "Скажите, пожалуйста.",
+   "lang": "ru"
+  },
+  {
+   "start": 975.38,
+   "end": 976.1,
+   "text": "Пожалуйста.",
+   "lang": "ru"
+  },
+  {
+   "start": 978.64,
+   "end": 979.24,
+   "text": "Please.",
+   "lang": "en"
+  },
+  {
+   "start": 981.78,
+   "end": 984.92,
+   "text": "Сейчас спросите, где Парковая улица?",
+   "lang": "ru"
+  },
+  {
+   "start": 988.12,
+   "end": 989.16,
+   "text": "Where is Park Street?",
+   "lang": "en"
+  },
+  {
+   "start": 992.36,
+   "end": 995.58,
+   "text": "Вот как сказать по-английски слово проспект.",
+   "lang": "ru"
+  },
+  {
+   "start": 996.16,
+   "end": 997.76,
+   "text": "Продолжайте и повторяйте.",
+   "lang": "ru"
+  },
+  {
+   "start": 998.54,
+   "end": 999.14,
+   "text": "Avenue.",
+   "lang": "en"
+  },
+  {
+   "start": 1001.66,
+   "end": 1002.08,
+   "text": "New",
+   "lang": "en"
+  },
+  {
+   "start": 1004.3,
+   "end": 1004.86,
+   "text": "The New.",
+   "lang": "en"
+  },
+  {
+   "start": 1007.3,
+   "end": 1007.86,
+   "text": "The New.",
+   "lang": "en"
+  },
+  {
+   "start": 1010.28,
+   "end": 1011.2,
+   "text": "Avenue.",
+   "lang": "en"
+  },
+  {
+   "start": 1014.14,
+   "end": 1014.7,
+   "text": "Avenue.",
+   "lang": "en"
+  },
+  {
+   "start": 1016.78,
+   "end": 1019.7,
+   "text": "Попробуйте сказать «парковый проспект».",
+   "lang": "ru"
+  },
+  {
+   "start": 1022.66,
+   "end": 1023.46,
+   "text": "Park Avenue",
+   "lang": "en"
+  },
+  {
+   "start": 1026.44,
+   "end": 1027.24,
+   "text": "Park Avenue",
+   "lang": "en"
+  },
+  {
+   "start": 1030.2,
+   "end": 1033.04,
+   "text": "Сейчас спросите, где этот проспект?",
+   "lang": "ru"
+  },
+  {
+   "start": 1036.78,
+   "end": 1038.0,
+   "text": "Where is Park Avenue?",
+   "lang": "en"
+  },
+  {
+   "start": 1041.76,
+   "end": 1043.42,
+   "text": "Where is Park Avenue, please?",
+   "lang": "en"
+  },
+  {
+   "start": 1047.98,
+   "end": 1050.36,
+   "text": "Вы хотите ответить «Это здесь».",
+   "lang": "ru"
+  },
+  {
+   "start": 1050.94,
+   "end": 1053.3,
+   "text": "Слушайте и повторяйте слово «здесь».",
+   "lang": "ru"
+  },
+  {
+   "start": 1053.98,
+   "end": 1054.44,
+   "text": "here.",
+   "lang": "en"
+  },
+  {
+   "start": 1056.7,
+   "end": 1057.14,
+   "text": "Here.",
+   "lang": "en"
+  },
+  {
+   "start": 1059.54,
+   "end": 1063.7,
+   "text": "Обратите внимание на звук «х» в начале слова.",
+   "lang": "ru"
+  },
+  {
+   "start": 1064.36,
+   "end": 1066.1,
+   "text": "Повторяйте вслед за диктором.",
+   "lang": "ru"
+  },
+  {
+   "start": 1066.86,
+   "end": 1067.38,
+   "text": "Here.",
+   "lang": "en"
+  },
+  {
+   "start": 1069.64,
+   "end": 1070.14,
+   "text": "Here.",
+   "lang": "en"
+  },
+  {
+   "start": 1072.4,
+   "end": 1072.92,
+   "text": "Here.",
+   "lang": "en"
+  },
+  {
+   "start": 1075.2,
+   "end": 1079.86,
+   "text": "А сейчас «это» или дословно «это есть».",
+   "lang": "ru"
+  },
+  {
+   "start": 1080.52,
+   "end": 1081.26,
+   "text": "It is.",
+   "lang": "en"
+  },
+  {
+   "start": 1083.68,
+   "end": 1084.44,
+   "text": "It is.",
+   "lang": "en"
+  },
+  {
+   "start": 1087.1,
+   "end": 1087.82,
+   "text": "It is.",
+   "lang": "en"
+  },
+  {
+   "start": 1090.5,
+   "end": 1095.02,
+   "text": "Вы обратили внимание на два звука «э»? Скажите еще раз.",
+   "lang": "ru"
+  },
+  {
+   "start": 1095.62,
+   "end": 1096.34,
+   "text": "Это есть.",
+   "lang": "ru"
+  },
+  {
+   "start": 1098.96,
+   "end": 1099.68,
+   "text": "It is.",
+   "lang": "en"
+  },
+  {
+   "start": 1102.3,
+   "end": 1106.96,
+   "text": "Как вы думаете, какая часть этого выражения означает «это»?",
+   "lang": "ru"
+  },
+  {
+   "start": 1108.98,
+   "end": 1109.42,
+   "text": "It",
+   "lang": "en"
+  },
+  {
+   "start": 1111.42,
+   "end": 1111.82,
+   "text": "It.",
+   "lang": "en"
+  },
+  {
+   "start": 1113.84,
+   "end": 1115.1,
+   "text": "Скажите еще раз.",
+   "lang": "ru"
+  },
+  {
+   "start": 1115.56,
+   "end": 1116.32,
+   "text": "Это есть.",
+   "lang": "ru"
+  },
+  {
+   "start": 1116.9,
+   "end": 1118.34,
+   "text": "Имея в виду это.",
+   "lang": "ru"
+  },
+  {
+   "start": 1121.04,
+   "end": 1121.82,
+   "text": "It is.",
+   "lang": "en"
+  },
+  {
+   "start": 1124.54,
+   "end": 1125.3,
+   "text": "It is.",
+   "lang": "en"
+  },
+  {
+   "start": 1128.02,
+   "end": 1129.68,
+   "text": "Скажите «здесь».",
+   "lang": "ru"
+  },
+  {
+   "start": 1131.96,
+   "end": 1132.42,
+   "text": "Here.",
+   "lang": "en"
+  },
+  {
+   "start": 1134.66,
+   "end": 1138.4,
+   "text": "Спросите, где восточная 52-я улица.",
+   "lang": "ru"
+  },
+  {
+   "start": 1144.54,
+   "end": 1146.86,
+   "text": "Where is East 52nd Street, please?",
+   "lang": "en"
+  },
+  {
+   "start": 1153.0,
+   "end": 1155.38,
+   "text": "Where is East 52nd Street, please?",
+   "lang": "en"
+  },
+  {
+   "start": 1162.0,
+   "end": 1164.18,
+   "text": "Попробуйте сказать «это здесь».",
+   "lang": "ru"
+  },
+  {
+   "start": 1167.16,
+   "end": 1167.94,
+   "text": "It is here.",
+   "lang": "en"
+  },
+  {
+   "start": 1170.9,
+   "end": 1171.68,
+   "text": "It is here.",
+   "lang": "en"
+  },
+  {
+   "start": 1174.64,
+   "end": 1178.34,
+   "text": "Поменяйте первые два слова местами, чтобы спросить.",
+   "lang": "ru"
+  },
+  {
+   "start": 1178.94,
+   "end": 1179.62,
+   "text": "Это здесь?",
+   "lang": "ru"
+  },
+  {
+   "start": 1182.44,
+   "end": 1183.12,
+   "text": "Is it here?",
+   "lang": "en"
+  },
+  {
+   "start": 1185.94,
+   "end": 1186.6,
+   "text": "Is it here?",
+   "lang": "en"
+  },
+  {
+   "start": 1189.22,
+   "end": 1189.58,
+   "text": "Is it?",
+   "lang": "en"
+  },
+  {
+   "start": 1191.78,
+   "end": 1193.04,
+   "text": "Сейчас отвечайте.",
+   "lang": "ru"
+  },
+  {
+   "start": 1193.42,
+   "end": 1194.88,
+   "text": "Да, это здесь.",
+   "lang": "ru"
+  },
+  {
+   "start": 1198.58,
+   "end": 1199.66,
+   "text": "Yes, it is here.",
+   "lang": "en"
+  },
+  {
+   "start": 1203.34,
+   "end": 1204.0,
    "text": "It's here.",
    "lang": "en"
   },
   {
-   "start": 1621.64,
-   "end": 1622.7,
+   "start": 1206.52,
+   "end": 1208.94,
+   "text": "Слушайте ее ответ еще раз.",
+   "lang": "ru"
+  },
+  {
+   "start": 1209.42,
+   "end": 1210.06,
+   "text": "It's here.",
+   "lang": "en"
+  },
+  {
+   "start": 1210.52,
+   "end": 1211.2,
+   "text": "It's here.",
+   "lang": "en"
+  },
+  {
+   "start": 1211.68,
+   "end": 1216.96,
+   "text": "Вы только что услышали еще одно весьма распространенное сокращение.",
+   "lang": "ru"
+  },
+  {
+   "start": 1217.42,
+   "end": 1221.48,
+   "text": "На этот раз образованное от комбинации слов it is.",
+   "lang": "ru"
+  },
+  {
+   "start": 1221.82,
+   "end": 1222.34,
+   "text": "is",
+   "lang": "en"
+  },
+  {
+   "start": 1222.88,
+   "end": 1224.56,
+   "text": "Повторяйте вслед за диктором.",
+   "lang": "ru"
+  },
+  {
+   "start": 1225.34,
+   "end": 1226.0,
+   "text": "It's here.",
+   "lang": "en"
+  },
+  {
+   "start": 1228.48,
+   "end": 1228.92,
+   "text": "It's",
+   "lang": "en"
+  },
+  {
+   "start": 1230.96,
+   "end": 1231.4,
+   "text": "It's",
+   "lang": "en"
+  },
+  {
+   "start": 1233.64,
+   "end": 1234.34,
+   "text": "It's here.",
+   "lang": "en"
+  },
+  {
+   "start": 1237.12,
+   "end": 1240.7,
+   "text": "Спросите, где восточная 52-я улица?",
+   "lang": "ru"
+  },
+  {
+   "start": 1246.48,
+   "end": 1248.62,
+   "text": "Where is East 52-nd Street, please?",
+   "lang": "en"
+  },
+  {
+   "start": 1254.4,
+   "end": 1256.86,
+   "text": "Where is East 52-nd Street, please?",
+   "lang": "en"
+  },
+  {
+   "start": 1262.6,
+   "end": 1264.52,
+   "text": "Скажите, это здесь, сэр.",
+   "lang": "ru"
+  },
+  {
+   "start": 1265.1,
+   "end": 1269.52,
+   "text": "Продолжайте использовать сокращенную форму в повествовательных предложениях,",
+   "lang": "ru"
+  },
+  {
+   "start": 1269.9,
+   "end": 1272.4,
+   "text": "если только я не попрошу вас поступить иначе.",
+   "lang": "ru"
+  },
+  {
+   "start": 1276.02,
+   "end": 1277.08,
+   "text": "It's here, sir.",
+   "lang": "en"
+  },
+  {
+   "start": 1280.7,
+   "end": 1281.74,
+   "text": "It's here, sir.",
+   "lang": "en"
+  },
+  {
+   "start": 1285.38,
+   "end": 1285.8,
+   "text": "It's",
+   "lang": "en"
+  },
+  {
+   "start": 1287.86,
+   "end": 1290.04,
+   "text": "А как спросить «Это здесь?»",
+   "lang": "ru"
+  },
+  {
+   "start": 1292.72,
+   "end": 1293.38,
+   "text": "Is it here?",
+   "lang": "en"
+  },
+  {
+   "start": 1296.06,
+   "end": 1296.5,
+   "text": "Is it?",
+   "lang": "en"
+  },
+  {
+   "start": 1298.64,
+   "end": 1299.32,
+   "text": "Is it here?",
+   "lang": "en"
+  },
+  {
+   "start": 1301.86,
+   "end": 1304.18,
+   "text": "Отвечайте «Да, это здесь».",
+   "lang": "ru"
+  },
+  {
+   "start": 1307.36,
+   "end": 1308.42,
+   "text": "Yes, it's here.",
+   "lang": "en"
+  },
+  {
+   "start": 1311.62,
+   "end": 1313.94,
+   "text": "Спросите еще раз «Это здесь?»",
+   "lang": "ru"
+  },
+  {
+   "start": 1316.96,
+   "end": 1317.58,
+   "text": "Is it here?",
+   "lang": "en"
+  },
+  {
+   "start": 1320.64,
+   "end": 1321.56,
+   "text": "Она отвечает.",
+   "lang": "ru"
+  },
+  {
+   "start": 1321.98,
+   "end": 1323.46,
+   "text": "Нет, это не здесь.",
+   "lang": "ru"
+  },
+  {
+   "start": 1323.94,
+   "end": 1325.76,
+   "text": "Слушайте и повторяйте.",
+   "lang": "ru"
+  },
+  {
+   "start": 1326.42,
+   "end": 1327.7,
+   "text": "No, it's not here.",
+   "lang": "en"
+  },
+  {
+   "start": 1331.5,
+   "end": 1331.92,
+   "text": "Not.",
+   "lang": "en"
+  },
+  {
+   "start": 1334.04,
+   "end": 1334.7,
+   "text": "Not here.",
+   "lang": "en"
+  },
+  {
+   "start": 1337.12,
+   "end": 1338.0,
+   "text": "It's not here.",
+   "lang": "en"
+  },
+  {
+   "start": 1340.66,
+   "end": 1341.54,
+   "text": "It's not here.",
+   "lang": "en"
+  },
+  {
+   "start": 1344.42,
+   "end": 1346.34,
+   "text": "Скажите, это не здесь?",
+   "lang": "ru"
+  },
+  {
+   "start": 1349.5,
+   "end": 1350.4,
+   "text": "It's not here.",
+   "lang": "en"
+  },
+  {
+   "start": 1353.54,
+   "end": 1354.46,
+   "text": "Not here.",
+   "lang": "en"
+  },
+  {
+   "start": 1357.66,
+   "end": 1360.06,
+   "text": "Спросите еще раз, здесь ли это?",
+   "lang": "ru"
+  },
+  {
+   "start": 1362.74,
+   "end": 1363.46,
+   "text": "Is it here?",
+   "lang": "en"
+  },
+  {
+   "start": 1366.14,
+   "end": 1366.86,
+   "text": "Is it here?",
+   "lang": "en"
+  },
+  {
+   "start": 1369.56,
+   "end": 1371.5,
+   "text": "Вот как сказать там.",
+   "lang": "ru"
+  },
+  {
+   "start": 1372.06,
+   "end": 1373.88,
+   "text": "Слушайте и повторяйте.",
+   "lang": "ru"
+  },
+  {
+   "start": 1374.5,
+   "end": 1375.34,
+   "text": "Over there.",
+   "lang": "en"
+  },
+  {
+   "start": 1378.28,
+   "end": 1378.82,
+   "text": "There.",
+   "lang": "en"
+  },
+  {
+   "start": 1381.2,
+   "end": 1381.72,
+   "text": "There.",
+   "lang": "en"
+  },
+  {
+   "start": 1384.08,
+   "end": 1384.62,
+   "text": "Over.",
+   "lang": "en"
+  },
+  {
+   "start": 1386.78,
+   "end": 1387.28,
+   "text": "Over.",
+   "lang": "en"
+  },
+  {
+   "start": 1389.44,
+   "end": 1390.46,
+   "text": "It's over there.",
+   "lang": "en"
+  },
+  {
+   "start": 1393.72,
+   "end": 1394.78,
+   "text": "It's over there.",
+   "lang": "en"
+  },
+  {
+   "start": 1398.06,
+   "end": 1399.88,
+   "text": "Скажите, это там?",
+   "lang": "ru"
+  },
+  {
+   "start": 1402.72,
+   "end": 1403.72,
+   "text": "It's over there.",
+   "lang": "en"
+  },
+  {
+   "start": 1406.54,
+   "end": 1412.2,
+   "text": "Удается ли вам произносить it's точно так же, как это делает диктор?",
+   "lang": "ru"
+  },
+  {
+   "start": 1412.9,
+   "end": 1415.08,
+   "text": "А как вы скажете это не там?",
+   "lang": "ru"
+  },
+  {
+   "start": 1418.64,
+   "end": 1419.84,
+   "text": "It's not over there.",
+   "lang": "en"
+  },
+  {
+   "start": 1423.38,
+   "end": 1424.6,
+   "text": "It's not over there.",
+   "lang": "en"
+  },
+  {
+   "start": 1428.16,
+   "end": 1430.6,
+   "text": "Спросите еще раз. Это здесь?",
+   "lang": "ru"
+  },
+  {
+   "start": 1432.96,
+   "end": 1433.6,
+   "text": "Is it here?",
+   "lang": "en"
+  },
+  {
+   "start": 1435.94,
+   "end": 1436.72,
+   "text": "Отвечайте.",
+   "lang": "ru"
+  },
+  {
+   "start": 1437.16,
+   "end": 1438.92,
+   "text": "Да, это здесь, сэр.",
+   "lang": "ru"
+  },
+  {
+   "start": 1442.48,
+   "end": 1443.74,
+   "text": "Yes, it's here, sir.",
+   "lang": "en"
+  },
+  {
+   "start": 1447.3,
+   "end": 1450.04,
+   "text": "Скажите, парковый проспект здесь?",
+   "lang": "ru"
+  },
+  {
+   "start": 1454.02,
+   "end": 1455.38,
+   "text": "Park Avenue is here.",
+   "lang": "en"
+  },
+  {
+   "start": 1459.34,
+   "end": 1460.74,
+   "text": "Park Avenue is here.",
+   "lang": "en"
+  },
+  {
+   "start": 1464.72,
+   "end": 1468.32,
+   "text": "Спросите, где восточная 52-я улица?",
+   "lang": "ru"
+  },
+  {
+   "start": 1473.38,
+   "end": 1475.24,
+   "text": "Where is East 52nd Street?",
+   "lang": "en"
+  },
+  {
+   "start": 1480.98,
+   "end": 1482.82,
+   "text": "Спросите, это здесь?",
+   "lang": "ru"
+  },
+  {
+   "start": 1485.62,
+   "end": 1486.26,
+   "text": "Is it here?",
+   "lang": "en"
+  },
+  {
+   "start": 1489.04,
+   "end": 1489.74,
+   "text": "— Нет, сэр.",
+   "lang": "ru"
+  },
+  {
+   "start": 1492.1,
+   "end": 1492.72,
+   "text": "No, sir.",
+   "lang": "en"
+  },
+  {
+   "start": 1495.08,
+   "end": 1496.1,
+   "text": "Это не здесь, сэр.",
+   "lang": "ru"
+  },
+  {
+   "start": 1499.44,
+   "end": 1500.5,
+   "text": "It's not here, sir.",
+   "lang": "en"
+  },
+  {
+   "start": 1503.84,
+   "end": 1504.96,
+   "text": "It's not here, sir.",
+   "lang": "en"
+  },
+  {
+   "start": 1508.3,
+   "end": 1510.06,
+   "text": "Скажите, это там.",
+   "lang": "ru"
+  },
+  {
+   "start": 1513.26,
+   "end": 1514.24,
+   "text": "It's over there.",
+   "lang": "en"
+  },
+  {
+   "start": 1517.42,
+   "end": 1519.02,
+   "text": "А парковый проспект здесь.",
+   "lang": "ru"
+  },
+  {
+   "start": 1523.86,
+   "end": 1525.64,
+   "text": "And Park Avenue is here.",
+   "lang": "en"
+  },
+  {
+   "start": 1530.48,
+   "end": 1534.4,
+   "text": "Сейчас вы собираетесь поговорить с молодой американкой.",
+   "lang": "ru"
+  },
+  {
+   "start": 1535.0,
+   "end": 1538.18,
+   "text": "Отвечайте на то, что она будет вам говорить.",
+   "lang": "ru"
+  },
+  {
+   "start": 1538.62,
+   "end": 1541.82,
+   "text": "Когда ответить будет непросто, я помогу вам.",
+   "lang": "ru"
+  },
+  {
+   "start": 1542.26,
+   "end": 1543.16,
+   "text": "Давайте начнем.",
+   "lang": "ru"
+  },
+  {
+   "start": 1544.26,
+   "end": 1544.68,
+   "text": "Hello.",
+   "lang": "en"
+  },
+  {
+   "start": 1547.18,
+   "end": 1547.82,
+   "text": "Hello, Miss.",
+   "lang": "en"
+  },
+  {
+   "start": 1550.32,
+   "end": 1551.0,
+   "text": "How are you?",
+   "lang": "en"
+  },
+  {
+   "start": 1553.64,
+   "end": 1554.38,
+   "text": "Fine, thanks.",
+   "lang": "en"
+  },
+  {
+   "start": 1557.02,
+   "end": 1558.38,
+   "text": "I'm fine, thanks. And you?",
+   "lang": "en"
+  },
+  {
+   "start": 1562.08,
+   "end": 1563.92,
+   "text": "I'm fine. Are you Russian?",
+   "lang": "en"
+  },
+  {
+   "start": 1568.08,
+   "end": 1569.46,
+   "text": "Yes, Miss. I'm Russian.",
+   "lang": "en"
+  },
+  {
+   "start": 1573.62,
+   "end": 1576.24,
+   "text": "I'm American. Do you understand English?",
+   "lang": "en"
+  },
+  {
+   "start": 1580.78,
+   "end": 1582.32,
+   "text": "A little. Not very well.",
+   "lang": "en"
+  },
+  {
+   "start": 1586.86,
+   "end": 1589.34,
+   "text": "I understand a little. Not very well.",
+   "lang": "en"
+  },
+  {
+   "start": 1595.28,
+   "end": 1596.84,
+   "text": "You speak English very well.",
+   "lang": "en"
+  },
+  {
+   "start": 1597.6,
+   "end": 1599.36,
+   "text": "Скажите спасибо.",
+   "lang": "ru"
+  },
+  {
+   "start": 1601.54,
+   "end": 1602.02,
+   "text": "Thank you.",
+   "lang": "en"
+  },
+  {
+   "start": 1604.2,
+   "end": 1604.7,
+   "text": "Thank you.",
+   "lang": "en"
+  },
+  {
+   "start": 1606.88,
+   "end": 1609.32,
+   "text": "Сейчас она задаст вам вопрос.",
+   "lang": "ru"
+  },
+  {
+   "start": 1609.96,
+   "end": 1613.54,
+   "text": "Excuse me, where is East 52nd Street, please?",
+   "lang": "en"
+  },
+  {
+   "start": 1614.3,
+   "end": 1616.66,
+   "text": "Ответьте ей, что это здесь.",
+   "lang": "ru"
+  },
+  {
+   "start": 1619.06,
+   "end": 1619.68,
+   "text": "It's here.",
+   "lang": "en"
+  },
+  {
+   "start": 1622.08,
+   "end": 1623.04,
    "text": "It's here, miss.",
    "lang": "en"
   },
   {
-   "start": 1625.92,
-   "end": 1627.18,
+   "start": 1626.36,
+   "end": 1627.46,
    "text": "And Park Avenue?",
    "lang": "en"
   },
   {
-   "start": 1628.02,
-   "end": 1629.48,
+   "start": 1628.1,
+   "end": 1629.7,
    "text": "Скажите, что это там.",
    "lang": "ru"
   },
   {
-   "start": 1632.46,
-   "end": 1633.62,
+   "start": 1632.94,
+   "end": 1633.88,
    "text": "It's over there.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1637.06,
-   "end": 1640.76,
+   "start": 1637.12,
+   "end": 1641.02,
    "text": "Скажите, что восточная 52-я улица не там.",
    "lang": "ru"
   },
   {
-   "start": 1646.46,
-   "end": 1649.36,
+   "start": 1646.98,
+   "end": 1649.6,
    "text": "East 52-nd Street is not over there.",
-   "lang": "ru"
-  },
-  {
-   "start": 1649.36,
-   "end": 1649.5,
-   "text": "there.",
    "lang": "en"
   },
   {
-   "start": 1654.96,
-   "end": 1657.78,
+   "start": 1655.56,
+   "end": 1658.04,
    "text": "East 52-nd Street is not over there.",
-   "lang": "ru"
-  },
-  {
-   "start": 1657.78,
-   "end": 1657.94,
-   "text": "there.",
    "lang": "en"
   },
   {
-   "start": 1663.48,
-   "end": 1666.78,
-   "text": "Скажите, что парковый проспект там.",
+   "start": 1663.02,
+   "end": 1663.68,
+   "text": "Thank you.",
+   "lang": "en"
+  },
+  {
+   "start": 1664.02,
+   "end": 1667.06,
+   "text": "«Скажите, что парковый проспект там».",
    "lang": "ru"
   },
   {
-   "start": 1671.56,
-   "end": 1673.86,
+   "start": 1672.3,
+   "end": 1674.14,
    "text": "Park Avenue is over there.",
    "lang": "en"
   },
   {
-   "start": 1678.84,
-   "end": 1683.3,
+   "start": 1679.4,
+   "end": 1683.64,
    "text": "Скажите, но восточная 52-я улица здесь.",
    "lang": "ru"
   },
   {
-   "start": 1689.48,
-   "end": 1691.24,
-   "text": "Но 52-я улица здесь.",
-   "lang": "ru"
-  },
-  {
-   "start": 1691.24,
-   "end": 1691.5,
-   "text": "here.",
+   "start": 1689.66,
+   "end": 1691.74,
+   "text": "But East 52nd Street is here.",
    "lang": "en"
   },
   {
-   "start": 1696.88,
-   "end": 1699.42,
-   "text": "Но 52-я улица здесь.",
-   "lang": "ru"
-  },
-  {
-   "start": 1699.42,
-   "end": 1699.66,
-   "text": "here.",
+   "start": 1697.72,
+   "end": 1699.92,
+   "text": "But East 52nd Street is here.",
    "lang": "en"
   },
   {
-   "start": 1705.36,
-   "end": 1708.94,
+   "start": 1705.92,
+   "end": 1709.34,
    "text": "Сейчас она собирается задать вам еще один вопрос.",
    "lang": "ru"
   },
   {
-   "start": 1710.02,
-   "end": 1712.7,
+   "start": 1709.98,
+   "end": 1712.92,
    "text": "Если не поймете, скажите ей об этом.",
    "lang": "ru"
   },
   {
-   "start": 1713.12,
-   "end": 1714.94,
-   "text": "Вы знаете, где есть хороший ресторан?",
-   "lang": "ru"
+   "start": 1713.62,
+   "end": 1715.06,
+   "text": "Do you know where there is a good restaurant?",
+   "lang": "en"
   },
   {
-   "start": 1718.56,
-   "end": 1720.38,
+   "start": 1719.26,
+   "end": 1720.6,
    "text": "I don't understand, miss.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1724.18,
-   "end": 1726.34,
+   "start": 1724.78,
+   "end": 1726.72,
    "text": "I'm sorry, I don't understand.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
    "start": 1731.84,
-   "end": 1735.34,
+   "end": 1735.54,
    "text": "Она говорит, ничего, не обращайте внимания.",
    "lang": "ru"
   },
   {
-   "start": 1736.3,
-   "end": 1737.7,
+   "start": 1736.38,
+   "end": 1737.96,
    "text": "No problem, never mind.",
-   "lang": "ru"
+   "lang": "en"
   },
   {
-   "start": 1738.54,
-   "end": 1741.04,
+   "start": 1738.78,
+   "end": 1741.26,
    "text": "Скажите ей, до свидания, мисс.",
    "lang": "ru"
   },
   {
-   "start": 1744.0,
-   "end": 1744.66,
+   "start": 1744.16,
+   "end": 1744.98,
    "text": "Goodbye, Miss.",
    "lang": "en"
   },
   {
-   "start": 1747.68,
-   "end": 1748.02,
+   "start": 1747.86,
+   "end": 1748.46,
    "text": "Goodbye.",
    "lang": "en"
   },
   {
-   "start": 1750.82,
-   "end": 1751.38,
+   "start": 1751.02,
+   "end": 1751.7,
    "text": "Goodbye, sir.",
    "lang": "en"
   },
   {
-   "start": 1751.54,
-   "end": 1754.62,
+   "start": 1752.48,
+   "end": 1754.76,
    "text": "Урок номер четыре окончен.",
    "lang": "ru"
   }
