@@ -9,7 +9,7 @@ import android.os.SystemClock
  */
 object LessonClock {
     class Snapshot(
-        val lesson: Int?,
+        val lesson: LessonVersion?,
         val positionMs: Long,
         val atRealtimeMs: Long,
         val playing: Boolean,
@@ -29,7 +29,7 @@ object LessonClock {
 
     private var epoch = 0L
 
-    fun publish(lesson: Int?, positionMs: Long, playing: Boolean, speed: Float, jumped: Boolean = false) {
+    fun publish(lesson: LessonVersion?, positionMs: Long, playing: Boolean, speed: Float, jumped: Boolean = false) {
         if (jumped) epoch++
         snapshot = Snapshot(lesson, positionMs, SystemClock.elapsedRealtime(), playing, speed, epoch)
     }

@@ -44,6 +44,7 @@ fun SettingsScreen(onBack: () -> Unit) {
     val context = LocalContext.current
     val store = remember { SettingsStore(context) }
     var mode by remember { mutableStateOf(store.buttonMode()) }
+    var narrator by remember { mutableStateOf(store.narrator()) }
     var recordAnswers by remember { mutableStateOf(store.recordAnswers() && VoicePractice.hasMicPermission(context)) }
     var permissionDenied by remember { mutableStateOf(false) }
     var confirmDelete by remember { mutableStateOf(false) }
@@ -73,7 +74,27 @@ fun SettingsScreen(onBack: () -> Unit) {
             Text("Settings", style = MaterialTheme.typography.headlineMedium)
         }
 
-        Text("Button mode", style = MaterialTheme.typography.titleLarge)
+        Text("Narrator", style = MaterialTheme.typography.titleLarge)
+        Text(
+            "Who explains the lessons. A lesson without a Pimsleur_…uz.mp3 file plays in Russian and is marked RU. " +
+                "Switching during a lesson carries on at the same line.",
+            style = MaterialTheme.typography.bodyLarge,
+            color = dim,
+        )
+        Segmented(
+            count = Narrator.entries.size,
+            selected = Narrator.entries.indexOf(narrator),
+            onSelect = { i ->
+                val n = Narrator.entries[i]
+                store.setNarrator(n)
+                narrator = n
+            },
+            modifier = Modifier.width(480.dp).height(80.dp),
+        ) { i ->
+            Text(Narrator.entries[i].name, style = MaterialTheme.typography.labelLarge, color = LocalContentColor.current)
+        }
+
+        Text("Button mode", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(top = 16.dp))
         Text(
             "What ⏮ ⏭ do on the steering wheel, the car's now-playing widget and Bluetooth keys. " +
                 "Holding ◀ ▶ on the wheel does the other choice. " +

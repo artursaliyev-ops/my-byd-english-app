@@ -130,6 +130,7 @@ class LibraryModel(context: Context, private val scope: CoroutineScope) {
 fun LibraryScreen(
     model: LibraryModel,
     nowPlaying: Int?,
+    narrator: Narrator,
     onOpenPlayer: () -> Unit,
     onOpenSettings: () -> Unit,
     onPlay: (lesson: Lesson, all: List<Lesson>) -> Unit,
@@ -205,6 +206,7 @@ fun LibraryScreen(
                 folderLabel = folder?.let(::treeLabel).orEmpty(),
                 completed = completed,
                 nowPlaying = nowPlaying,
+                narrator = narrator,
                 onChangeFolder = pickFolder,
                 onPlay = { onPlay(it, state.scan.lessons) },
                 onOpenPlayer = onOpenPlayer,
@@ -221,6 +223,7 @@ private fun LessonList(
     folderLabel: String,
     completed: Set<Int>,
     nowPlaying: Int?,
+    narrator: Narrator,
     onChangeFolder: () -> Unit,
     onOpenPlayer: () -> Unit,
     onOpenSettings: () -> Unit,
@@ -270,6 +273,8 @@ private fun LessonList(
             Text("${l.label}   $done/${inLevel.size}", style = MaterialTheme.typography.titleLarge, color = LocalContentColor.current)
         }
         val byNumber = scan.byLevel(level).associateBy { it.number }
+        // With Uzbek chosen and Uzbek files in the folder, a lesson that has none plays in Russian: mark it.
+        val markRussian = narrator == Narrator.Uzbek && scan.lessons.any { it.uzUri != null }
         LazyVerticalGrid(
             columns = GridCells.Adaptive(minSize = 150.dp),
             contentPadding = PaddingValues(vertical = 24.dp),
@@ -283,6 +288,7 @@ private fun LessonList(
                     lesson = byNumber[number],
                     done = number in completed,
                     playing = nowPlaying == number,
+                    russian = markRussian && byNumber[number]?.let { !it.playsUzbek(narrator) } == true,
                     onPlay = onPlay,
                     onToggleDone = onToggleDone,
                 )
@@ -298,6 +304,7 @@ private fun LessonTile(
     lesson: Lesson?,
     done: Boolean,
     playing: Boolean,
+    russian: Boolean,
     onPlay: (Lesson) -> Unit,
     onToggleDone: (Lesson) -> Unit,
 ) {
@@ -337,6 +344,7 @@ private fun LessonTile(
             playing -> Caption("▶ playing", Modifier.align(Alignment.BottomCenter), t.text)
             done -> Caption("done", Modifier.align(Alignment.BottomCenter), t.textSecondary)
         }
+        if (russian) Caption("RU", Modifier.align(Alignment.TopStart), t.textSecondary)
         if (done) {
             Text("✓", Modifier.align(Alignment.TopEnd), fontSize = 32.sp, fontWeight = FontWeight.Bold, color = t.done)
         }

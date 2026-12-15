@@ -30,10 +30,13 @@ private val CYRILLIC = Regex("[А-Яа-яЁё]")
 /** Russian by alphabet: Whisper's own language tag often marks English lines as Russian. */
 fun isRussian(text: String) = CYRILLIC.containsMatchIn(text)
 
+/** The narrator's line, not English to repeat: Russian by alphabet, or marked Uzbek (Uzbek is written in Latin letters). */
+fun isNarrator(seg: Segment) = seg.uzbek || isRussian(seg.text)
+
 /**
  * Every speaking pause in [segments] (sorted by start): a gap of at least 1 s between two
- * lines that isn't Russian → Russian, with at least 0.5 s left after trimming. English →
- * Russian is an echo of the line before; everything else answers the line after.
+ * lines that isn't narrator → narrator, with at least 0.5 s left after trimming. English →
+ * narrator is an echo of the line before; everything else answers the line after.
  */
 fun speakingPauses(segments: List<Segment>): List<SpeakingPause> {
     val out = mutableListOf<SpeakingPause>()
@@ -41,8 +44,8 @@ fun speakingPauses(segments: List<Segment>): List<SpeakingPause> {
         val before = segments[i]
         val after = segments[i + 1]
         if (after.startMs - before.endMs < MIN_PAUSE_MS) continue
-        val beforeRu = isRussian(before.text)
-        val afterRu = isRussian(after.text)
+        val beforeRu = isNarrator(before)
+        val afterRu = isNarrator(after)
         if (beforeRu && afterRu) continue
         val keepStart = before.endMs + KEEP_FROM_MS
         val keepEnd = after.startMs - KEEP_UNTIL_MS

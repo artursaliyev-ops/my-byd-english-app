@@ -88,8 +88,8 @@ private data class PlayerUi(
     val maxVolume: Int,
     val abA: Long?,
     val abB: Long?,
-    /** 1-90 course number of the current lesson, from the media item id. */
-    val lessonNumber: Int?,
+    /** The current lesson version (course number, narrator language), from the media item id. */
+    val lesson: LessonVersion?,
 )
 
 private fun MediaController.readUi(): PlayerUi {
@@ -111,7 +111,7 @@ private fun MediaController.readUi(): PlayerUi {
         maxVolume = if (deviceVolume) deviceInfo.maxVolume.coerceAtLeast(1) else 10,
         abA = extras.getLong(PlaybackService.EXTRA_AB_A, -1L).takeIf { it >= 0 },
         abB = extras.getLong(PlaybackService.EXTRA_AB_B, -1L).takeIf { it >= 0 },
-        lessonNumber = currentMediaItem?.mediaId?.toIntOrNull(),
+        lesson = LessonVersion.of(currentMediaItem?.mediaId),
     )
 }
 
@@ -172,7 +172,7 @@ fun PlayerScreen(controller: MediaController, onShowLessons: () -> Unit) {
         }
         Spacer(Modifier.width(40.dp))
         TranscriptArea(
-            lessonNumber = ui.lessonNumber,
+            lesson = ui.lesson,
             positionMs = ui.positionMs,
             controller = controller,
             onSeek = { AttemptPlayer.stop(); controller.seekTo(it); if (!ui.playing) controller.play() },
@@ -425,15 +425,15 @@ private fun AbButton(ui: PlayerUi, onMark: () -> Unit, modifier: Modifier) {
  * If the user scrolls the list by hand, following pauses for [FOLLOW_PAUSE_MS].
  */
 @Composable
-private fun TranscriptArea(lessonNumber: Int?, positionMs: Long, controller: MediaController, onSeek: (Long) -> Unit, modifier: Modifier) {
+private fun TranscriptArea(lesson: LessonVersion?, positionMs: Long, controller: MediaController, onSeek: (Long) -> Unit, modifier: Modifier) {
     val context = LocalContext.current
-    val segments by produceState<List<Segment>?>(null, lessonNumber) {
-        value = lessonNumber?.let { n -> withContext(Dispatchers.IO) { loadTranscript(context, n) } }
+    val segments by produceState<List<Segment>?>(null, lesson) {
+        value = lesson?.let { v -> withContext(Dispatchers.IO) { loadTranscript(context, v) } }
     }
     // Voice practice: this lesson's Attempts, by the transcript line each is compared with.
     val attempts by produceState(emptyMap<Int, List<Pair<AttemptKind, java.io.File>>>(), segments, VoicePractice.storeVersion) {
         val segs = segments
-        val id = lessonNumber?.let(::transcriptId)
+        val id = lesson?.transcriptId
         value = if (segs == null || id == null) emptyMap() else withContext(Dispatchers.IO) { attemptsByLine(context, id, segs) }
     }
     val box = modifier.background(Ui6.colors.glass, RoundedCornerShape(Ui6.Radius))
@@ -494,7 +494,7 @@ private const val FOLLOW_PAUSE_MS = 6_000L
 
 @Composable
 private fun SegmentLine(seg: Segment, isActive: Boolean, onClick: () -> Unit, trailing: @Composable () -> Unit = {}) {
-    // English lines are what the listener repeats, so they read brighter than the Russian narration.
+    // English lines are what the listener repeats, so they read brighter than the narration.
     val t = Ui6.colors
     val color by animateColorAsState(
         when {

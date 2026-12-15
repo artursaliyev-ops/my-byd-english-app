@@ -4,8 +4,8 @@ import android.content.Context
 import org.json.JSONObject
 import java.io.FileNotFoundException
 
-/** One Whisper segment of a lesson transcript. Times are in milliseconds. */
-data class Segment(val startMs: Long, val endMs: Long, val text: String, val english: Boolean)
+/** One Whisper segment of a lesson transcript. Times are in milliseconds. [uzbek]: the Uzbek narrator's line. */
+data class Segment(val startMs: Long, val endMs: Long, val text: String, val english: Boolean, val uzbek: Boolean = false)
 
 /**
  * The asset name of a lesson's transcript: course number 1 → "I_01", 31 → "II_01", 90 → "III_30".
@@ -37,7 +37,7 @@ fun activeSegmentIndex(segments: List<Segment>, positionMs: Long): Int {
     return found
 }
 
-/** Parses a transcript JSON (`{"segments":[{start,end,text,lang}]}`, seconds). */
+/** Parses a transcript JSON (`{"segments":[{start,end,text,lang}]}`, seconds; lang "en", "ru" or "uz"). */
 fun parseTranscript(json: String): List<Segment> {
     val arr = JSONObject(json).getJSONArray("segments")
     return List(arr.length()) { i ->
@@ -47,13 +47,14 @@ fun parseTranscript(json: String): List<Segment> {
             endMs = (s.getDouble("end") * 1000).toLong(),
             text = s.getString("text").trim(),
             english = s.optString("lang") == "en",
+            uzbek = s.optString("lang") == "uz",
         )
     }.sortedBy { it.startMs }
 }
 
-/** Loads the bundled transcript for a lesson, or null if the APK has none for it yet. */
-fun loadTranscript(context: Context, lessonNumber: Int): List<Segment>? {
-    val id = transcriptId(lessonNumber) ?: return null
+/** Loads the bundled transcript for a lesson version, or null if the APK has none for it yet. */
+fun loadTranscript(context: Context, lesson: LessonVersion): List<Segment>? {
+    val id = lesson.transcriptId ?: return null
     return try {
         context.assets.open("transcripts/$id.json").bufferedReader().use { parseTranscript(it.readText()) }
     } catch (_: FileNotFoundException) {
