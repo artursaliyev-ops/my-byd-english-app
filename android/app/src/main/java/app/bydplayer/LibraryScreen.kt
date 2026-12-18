@@ -28,9 +28,11 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
@@ -85,9 +87,14 @@ class LibraryModel(context: Context, private val scope: CoroutineScope) {
         private set
     var completed by mutableStateOf(store.completed())
         private set
+    var completedWords by mutableStateOf(store.completedWords())
+        private set
 
     // Kept in a field: SharedPreferences holds change listeners weakly.
-    private val completedListener = store.onCompletedChanged { completed = store.completed() }
+    private val completedListener = store.onCompletedChanged {
+        completed = store.completed()
+        completedWords = store.completedWords()
+    }
 
     init {
         folder?.let(::rescan)
@@ -119,20 +126,23 @@ class LibraryModel(context: Context, private val scope: CoroutineScope) {
     }
 
     fun toggleDone(lesson: Lesson) = store.setCompleted(lesson.number, lesson.number !in completed)
+
+    fun toggleDone(lesson: WordLesson) = store.setCompleted(lesson.version, lesson.number !in completedWords)
 }
 
 /**
  * First screen: asks for the lesson folder once (SAF tree picker, permission persisted),
- * then lists the I/II/III lessons found there with completed marks.
+ * then lists the I/II/III lessons and the Word lessons found there with completed marks.
  * Tap a lesson to play it; long-press to toggle its completed mark.
  */
 @Composable
 fun LibraryScreen(
     model: LibraryModel,
-    nowPlaying: Int?,
+    nowPlaying: LessonVersion?,
     narrator: Narrator,
     onOpenPlayer: () -> Unit,
     onOpenSettings: () -> Unit,
+    onPlayWords: (lesson: WordLesson, all: List<WordLesson>) -> Unit,
     onPlay: (lesson: Lesson, all: List<Lesson>) -> Unit,
 ) {
     val folder = model.folder
@@ -190,10 +200,10 @@ fun LibraryScreen(
             onSecondary = pickFolder,
             error = pickerError,
         )
-        is LibraryUi.Ready -> if (state.scan.lessons.isEmpty()) {
+        is LibraryUi.Ready -> if (state.scan.isEmpty) {
             Message(
                 title = "No lessons in this folder",
-                body = "Looked in ${folder?.let(::treeLabel)} for files named like Pimsleur_I_01.mp3 and found none.",
+                body = "Looked in ${folder?.let(::treeLabel)} for files named like Pimsleur_I_01.mp3 or Words_01.mp3 and found none.",
                 action = "Choose another folder",
                 onAction = pickFolder,
                 secondary = "Scan again",
@@ -205,10 +215,13 @@ fun LibraryScreen(
                 scan = state.scan,
                 folderLabel = folder?.let(::treeLabel).orEmpty(),
                 completed = completed,
+                completedWords = model.completedWords,
                 nowPlaying = nowPlaying,
                 narrator = narrator,
                 onChangeFolder = pickFolder,
                 onPlay = { onPlay(it, state.scan.lessons) },
+                onPlayWords = { onPlayWords(it, state.scan.wordLessons) },
+                onToggleWordDone = model::toggleDone,
                 onOpenPlayer = onOpenPlayer,
                 onOpenSettings = onOpenSettings,
                 onToggleDone = model::toggleDone,
@@ -222,27 +235,32 @@ private fun LessonList(
     scan: LibraryScan,
     folderLabel: String,
     completed: Set<Int>,
-    nowPlaying: Int?,
+    completedWords: Set<Int>,
+    nowPlaying: LessonVersion?,
     narrator: Narrator,
     onChangeFolder: () -> Unit,
     onOpenPlayer: () -> Unit,
     onOpenSettings: () -> Unit,
     onPlay: (Lesson) -> Unit,
     onToggleDone: (Lesson) -> Unit,
+    onPlayWords: (WordLesson) -> Unit,
+    onToggleWordDone: (WordLesson) -> Unit,
 ) {
-    // Open on the level of the first unfinished lesson.
+    // Open on Words while a Word lesson plays (or when there are only Word lessons), else on the
+    // level of the first unfinished lesson.
     var levelIndex by remember {
-        val firstOpen = scan.lessons.firstOrNull { it.number !in completed } ?: scan.lessons.first()
-        mutableIntStateOf(firstOpen.level.ordinal)
+        val firstOpen = scan.lessons.firstOrNull { it.number !in completed } ?: scan.lessons.firstOrNull()
+        mutableIntStateOf(if (nowPlaying?.words == true || firstOpen == null) WORDS_TAB else firstOpen.level.ordinal)
     }
-    val level = Level.entries[levelIndex]
+    val playingCourse = nowPlaying?.takeIf { !it.words }?.number
+    val playingWords = nowPlaying?.takeIf { it.words }?.number
 
     Column(Modifier.fillMaxSize().padding(horizontal = 40.dp, vertical = 24.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text("Pimsleur English", style = MaterialTheme.typography.headlineMedium)
                 Text(
-                    "${scan.lessons.size} of 90 lessons in $folderLabel · ${completed.size} completed" +
+                    "${scan.lessons.size} of 90 lessons in $folderLabel · ${completed.count { n -> scan.lessons.any { it.number == n } }} completed" +
                         " · Long-press a lesson to mark it done",
                     style = MaterialTheme.typography.bodyLarge,
                     color = Ui6.colors.textSecondary,
@@ -250,7 +268,7 @@ private fun LessonList(
             }
             if (nowPlaying != null) {
                 GlassButton(onClick = onOpenPlayer, modifier = Modifier.heightIn(min = 72.dp), blue = true) {
-                    GlassLabel("▶  Lesson $nowPlaying")
+                    GlassLabel(if (playingWords != null) "▶  Words $playingWords" else "▶  Lesson $playingCourse")
                 }
                 Spacer(Modifier.widthIn(min = 16.dp))
             }
@@ -262,16 +280,27 @@ private fun LessonList(
         }
         Spacer(Modifier.heightIn(min = 16.dp))
         Segmented(
-            count = Level.entries.size,
+            count = Level.entries.size + 1,
             selected = levelIndex,
             onSelect = { levelIndex = it },
             modifier = Modifier.fillMaxWidth().height(80.dp),
         ) { i ->
-            val l = Level.entries[i]
-            val inLevel = scan.byLevel(l)
-            val done = inLevel.count { it.number in completed }
-            Text("${l.label}   $done/${inLevel.size}", style = MaterialTheme.typography.titleLarge, color = LocalContentColor.current)
+            val label = if (i == WORDS_TAB) {
+                val done = scan.wordLessons.count { it.number in completedWords }
+                "Words   $done/${scan.wordLessons.size}"
+            } else {
+                val l = Level.entries[i]
+                val inLevel = scan.byLevel(l)
+                val done = inLevel.count { it.number in completed }
+                "${l.label}   $done/${inLevel.size}"
+            }
+            Text(label, style = MaterialTheme.typography.titleLarge, color = LocalContentColor.current)
         }
+        if (levelIndex == WORDS_TAB) {
+            WordLessonList(scan.wordLessons, completedWords, playingWords, onPlayWords, onToggleWordDone)
+            return@Column
+        }
+        val level = Level.entries[levelIndex]
         val byNumber = scan.byLevel(level).associateBy { it.number }
         // With Uzbek chosen and Uzbek files in the folder, a lesson that has none plays in Russian: mark it.
         val markRussian = narrator == Narrator.Uzbek && scan.lessons.any { it.uzUri != null }
@@ -287,13 +316,96 @@ private fun LessonList(
                     number = number,
                     lesson = byNumber[number],
                     done = number in completed,
-                    playing = nowPlaying == number,
+                    playing = playingCourse == number,
                     russian = markRussian && byNumber[number]?.let { !it.playsUzbek(narrator) } == true,
                     onPlay = onPlay,
                     onToggleDone = onToggleDone,
                 )
             }
         }
+    }
+}
+
+/** The fourth segment after I · II · III. */
+private val WORDS_TAB = Level.entries.size
+
+/** Word lessons as rows, newest first: "12 · 1.5 Grammar 1", word count, length, ✓ when done. */
+@Composable
+private fun WordLessonList(
+    lessons: List<WordLesson>,
+    completed: Set<Int>,
+    playing: Int?,
+    onPlay: (WordLesson) -> Unit,
+    onToggleDone: (WordLesson) -> Unit,
+) {
+    if (lessons.isEmpty()) {
+        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+            Text("No Word lessons yet", style = MaterialTheme.typography.titleLarge, color = Ui6.colors.textSecondary)
+        }
+        return
+    }
+    LazyColumn(
+        contentPadding = PaddingValues(vertical = 24.dp),
+        verticalArrangement = Arrangement.spacedBy(Ui6.Gap),
+        modifier = Modifier.fillMaxSize(),
+    ) {
+        items(lessons, key = { it.number }) { lesson ->
+            WordLessonRow(lesson, done = lesson.number in completed, playing = playing == lesson.number, onPlay, onToggleDone)
+        }
+    }
+}
+
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+private fun WordLessonRow(
+    lesson: WordLesson,
+    done: Boolean,
+    playing: Boolean,
+    onPlay: (WordLesson) -> Unit,
+    onToggleDone: (WordLesson) -> Unit,
+) {
+    val t = Ui6.colors
+    val shape = RoundedCornerShape(Ui6.Radius)
+    val source = remember { MutableInteractionSource() }
+    val pressed by source.collectIsPressedAsState()
+    val fill by animateColorAsState(
+        if (pressed) t.glassPressed else t.glass,
+        Ui6.tween(if (pressed) Ui6.PRESS_IN_MS else Ui6.PRESS_OUT_MS),
+        label = "row fill",
+    )
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .heightIn(min = 96.dp)
+            .background(fill, shape)
+            .border(if (playing) 3.dp else 0.dp, if (playing) t.blue else Color.Transparent, shape)
+            .combinedClickable(
+                interactionSource = source,
+                indication = null,
+                onClick = { onPlay(lesson) },
+                onLongClick = { onToggleDone(lesson) },
+            )
+            .padding(horizontal = 28.dp, vertical = 16.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(24.dp),
+    ) {
+        Text(lesson.title, Modifier.weight(1f), fontSize = 30.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+        val state = when {
+            playing -> "▶ playing · "
+            done -> "done · "
+            else -> ""
+        }
+        Text(
+            "$state${lesson.words} words · ${formatTime(lesson.durationMs)}",
+            style = MaterialTheme.typography.titleLarge,
+            color = if (playing) t.text else t.textSecondary,
+        )
+        Text(
+            "✓",
+            fontSize = 32.sp,
+            fontWeight = FontWeight.Bold,
+            color = if (done) t.done else Color.Transparent,
+        )
     }
 }
 

@@ -1,12 +1,12 @@
 {
  "number": 13,
  "title": "1.5 Grammar 2",
- "source": "words/source/unit-1.md (1.5 Grammar, owner's photo)",
- "notes": "[[...]] inside Uzbek text is said by the English voice.",
+ "source": "words/source/unit-1.md (1.5 Grammar)",
  "words": [
   {
    "en": "look good",
    "uz": "yaxshi koʻrinmoq",
+   "note": "",
    "explain": "Tashqi koʻrinishi yaxshi, chiroyli boʻlmoq. Kiyim haqida aytilsa, yarashmoq maʼnosini beradi.",
    "forms": [],
    "examples": [
@@ -27,6 +27,7 @@
   {
    "en": "prefer",
    "uz": "afzal koʻrmoq",
+   "note": "",
    "explain": "Ikki narsadan birini koʻproq yoqtirmoq. Ikkinchi narsa oldidan [[to]] soʻzi keladi.",
    "forms": [
     {
@@ -52,6 +53,7 @@
   {
    "en": "pretend",
    "uz": "oʻzini kimdir qilib koʻrsatmoq",
+   "note": "",
    "explain": "Aslida boʻlmagan narsani bordek koʻrsatmoq, oʻzini goʻyo kimdir qilib koʻrsatmoq. Keyin [[to]] va feʼl keladi.",
    "forms": [
     {
@@ -77,6 +79,7 @@
   {
    "en": "priority",
    "uz": "eng muhim narsa",
+   "note": "",
    "explain": "Eng muhim, birinchi navbatda qilinadigan narsa.",
    "forms": [
     {
@@ -102,6 +105,7 @@
   {
    "en": "refuse",
    "uz": "bosh tortmoq",
+   "note": "",
    "explain": "Biror narsani qilishdan yoki olishdan bosh tortmoq, rad etmoq. Keyin [[to]] va feʼl keladi: [[refuse to help]].",
    "forms": [
     {
@@ -127,6 +131,7 @@
   {
    "en": "second-hand clothes",
    "uz": "ishlatilgan kiyim",
+   "note": "",
    "explain": "Avval boshqa kishi kiygan, qayta sotiladigan kiyim.",
    "forms": [],
    "examples": [
@@ -147,6 +152,7 @@
   {
    "en": "skinny jeans",
    "uz": "tor jinsi shim",
+   "note": "",
    "explain": "Oyoqqa yopishib turadigan tor jinsi shim.",
    "forms": [],
    "examples": [
@@ -167,6 +173,7 @@
   {
    "en": "suit",
    "uz": "kostyum",
+   "note": "",
    "explain": "Bir xil matodan tikilgan pidjak va shim, yaʼni kostyum. Feʼl sifatida yarashmoq maʼnosi ham bor.",
    "forms": [],
    "examples": [
@@ -187,6 +194,7 @@
   {
    "en": "sweatpants",
    "uz": "sport shimi",
+   "note": "",
    "explain": "Yumshoq matodan tikilgan qulay sport shimi. Bu soʻz doim koʻplikda ishlatiladi.",
    "forms": [],
    "examples": [
@@ -207,6 +215,7 @@
   {
    "en": "tie",
    "uz": "galstuk",
+   "note": "",
    "explain": "Boʻyinga, koʻylak yoqasi ostidan taqiladigan galstuk. Feʼl sifatida bogʻlamoq maʼnosi ham bor.",
    "forms": [],
    "examples": [
@@ -227,6 +236,7 @@
   {
    "en": "uniform",
    "uz": "forma",
+   "note": "",
    "explain": "Maktab oʻquvchilari, harbiylar yoki ishchilar kiyadigan bir xil kiyim, forma.",
    "forms": [],
    "examples": [
@@ -247,6 +257,7 @@
   {
    "en": "winter coat",
    "uz": "qishki palto",
+   "note": "",
    "explain": "Qishda kiyiladigan issiq, uzun ustki kiyim, palto.",
    "forms": [],
    "examples": [

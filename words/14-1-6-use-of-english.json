@@ -1,0 +1,231 @@
+{
+ "number": 14,
+ "title": "1.6 Use of English",
+ "source": "words/source/unit-1.md (1.6 Use of English)",
+ "words": [
+  {
+   "en": "be lucky",
+   "uz": "omadli boʻlmoq",
+   "note": "",
+   "explain": "Omadli boʻlmoq, ishi oʻngidan kelmoq. Keyin [[to]] va feʼl kelishi mumkin: [[be lucky to have]].",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "luck"
+    },
+    {
+     "label": "Ravish shakli",
+     "en": "luckily"
+    }
+   ],
+   "examples": [
+    {
+     "en": "You are lucky to have such friends.",
+     "uz": "Bunday doʻstlaringiz borligi uchun omadlisiz."
+    },
+    {
+     "en": "We were lucky with the weather.",
+     "uz": "Ob-havo jihatidan omadimiz keldi."
+    },
+    {
+     "en": "He was lucky to find a job.",
+     "uz": "Bu yigitning omadi kelib, ish topdi."
+    }
+   ]
+  },
+  {
+   "en": "busy",
+   "uz": "band",
+   "note": "",
+   "explain": "Ishi koʻp, boʻsh vaqti yoʻq, band. Koʻcha yoki joy haqida aytilsa, odam va mashinaga gavjum degani.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "I'm very busy at work today.",
+     "uz": "Bugun ishda juda bandman."
+    },
+    {
+     "en": "Are you busy this evening?",
+     "uz": "Bugun kechqurun bandmisiz?"
+    },
+    {
+     "en": "She is always busy with her children.",
+     "uz": "Bu ayol doim bolalari bilan band."
+    }
+   ]
+  },
+  {
+   "en": "cook (n)",
+   "uz": "oshpaz",
+   "note": "",
+   "say": "cook",
+   "explain": "Ovqat pishiradigan kishi, oshpaz. Ehtiyot boʻling: [[cooker]] oshpaz emas, balki oshxonadagi plita.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "My mother is a very good cook.",
+     "uz": "Onam juda yaxshi oshpaz."
+    },
+    {
+     "en": "He works as a cook in a hotel.",
+     "uz": "Bu yigit mehmonxonada oshpaz boʻlib ishlaydi."
+    },
+    {
+     "en": "I'm not a good cook.",
+     "uz": "Men unchalik yaxshi oshpaz emasman."
+    }
+   ]
+  },
+  {
+   "en": "crowded",
+   "uz": "gavjum",
+   "note": "",
+   "explain": "Odamga toʻla, gavjum. Koʻpincha joylar haqida aytiladi: avtobus, doʻkon, koʻcha.",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "crowd"
+    }
+   ],
+   "examples": [
+    {
+     "en": "The bus was very crowded this morning.",
+     "uz": "Bugun ertalab avtobus odamga liq toʻla edi."
+    },
+    {
+     "en": "I don't like crowded places.",
+     "uz": "Men gavjum joylarni yoqtirmayman."
+    },
+    {
+     "en": "The beach is crowded in summer.",
+     "uz": "Yozda plyaj gavjum boʻladi."
+    }
+   ]
+  },
+  {
+   "en": "elderly",
+   "uz": "keksa",
+   "note": "",
+   "explain": "Keksa, yoshi ulugʻ. Bu [[old]] soʻzidan koʻra hurmatliroq, odobliroq eshitiladi.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "We help our elderly neighbour.",
+     "uz": "Biz keksa qoʻshnimizga yordam beramiz."
+    },
+    {
+     "en": "My grandparents are elderly now.",
+     "uz": "Buvim va bobom endi keksayib qolishgan."
+    },
+    {
+     "en": "Give your seat to elderly people.",
+     "uz": "Joyingizni keksalarga boʻshatib bering."
+    }
+   ]
+  },
+  {
+   "en": "experienced",
+   "uz": "tajribali",
+   "note": "",
+   "explain": "Biror ishni koʻp yillar qilgan va uni yaxshi biladigan, tajribali. Nimada tajribali ekanini [[in]] soʻzi bildiradi.",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "experience"
+    }
+   ],
+   "examples": [
+    {
+     "en": "She is an experienced teacher.",
+     "uz": "Bu ayol tajribali oʻqituvchi."
+    },
+    {
+     "en": "We need an experienced driver.",
+     "uz": "Bizga tajribali haydovchi kerak."
+    },
+    {
+     "en": "My doctor is very experienced.",
+     "uz": "Mening shifokorim juda tajribali."
+    }
+   ]
+  },
+  {
+   "en": "poor",
+   "uz": "kambagʻal",
+   "note": "",
+   "explain": "Puli kam, kambagʻal. Uning teskarisi [[rich]]. Baʼzan sifati past maʼnosida ham keladi: [[poor quality]].",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "poverty"
+    }
+   ],
+   "examples": [
+    {
+     "en": "They were very poor when they were young.",
+     "uz": "Ular yoshligida juda kambagʻal boʻlishgan."
+    },
+    {
+     "en": "He comes from a poor family.",
+     "uz": "Bu yigit kambagʻal oiladan chiqqan."
+    },
+    {
+     "en": "Many poor people live in this area.",
+     "uz": "Bu hududda koʻp kambagʻal odamlar yashaydi."
+    }
+   ]
+  },
+  {
+   "en": "rude",
+   "uz": "qoʻpol",
+   "note": "",
+   "explain": "Odobsiz, qoʻpol: boshqalar bilan hurmatsizlarcha gaplashadigan yoki muomala qiladigan. Kimga ekanini [[to]] soʻzi bildiradi: [[rude to people]].",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "rudeness"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Don't be rude to your teacher.",
+     "uz": "Oʻqituvchingizga qoʻpollik qilmang."
+    },
+    {
+     "en": "The waiter was very rude to us.",
+     "uz": "Ofitsiant bizga juda qoʻpol muomala qildi."
+    },
+    {
+     "en": "It's rude to talk with your mouth full.",
+     "uz": "Ogʻzingiz toʻla holda gapirish odobsizlik."
+    }
+   ]
+  },
+  {
+   "en": "useful",
+   "uz": "foydali",
+   "note": "",
+   "explain": "Foydali, biror ishga yaraydigan. Uning teskarisi [[useless]], yaʼni foydasiz.",
+   "forms": [
+    {
+     "label": "Feʼl shakli",
+     "en": "use"
+    }
+   ],
+   "examples": [
+    {
+     "en": "This app is very useful.",
+     "uz": "Bu ilova juda foydali."
+    },
+    {
+     "en": "Thanks, that's really useful advice.",
+     "uz": "Rahmat, bu juda foydali maslahat."
+    },
+    {
+     "en": "A dictionary is useful for learning English.",
+     "uz": "Lugʻat ingliz tilini oʻrganishda foydali."
+    }
+   ]
+  }
+ ]
+}

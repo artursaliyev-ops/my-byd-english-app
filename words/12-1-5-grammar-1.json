@@ -1,12 +1,12 @@
 {
  "number": 12,
  "title": "1.5 Grammar 1",
- "source": "words/source/unit-1.md (1.5 Grammar, owner's photo)",
- "notes": "[[...]] inside Uzbek text is said by the English voice.",
+ "source": "words/source/unit-1.md (1.5 Grammar)",
  "words": [
   {
    "en": "avoid",
    "uz": "qochmoq",
+   "note": "",
    "explain": "Biror narsadan qochmoq, uni qilmaslikka harakat qilmoq. Undan keyingi feʼl ing qoʻshimchasini oladi: [[avoid driving]].",
    "forms": [
     {
@@ -32,6 +32,7 @@
   {
    "en": "can't stand",
    "uz": "chiday olmaslik",
+   "note": "",
    "explain": "Biror narsani juda yomon koʻrish, unga chiday olmaslik. Bu [[hate]] soʻzidan ham kuchliroq. Keyingi feʼl ing qoʻshimchasini oladi.",
    "forms": [],
    "examples": [
@@ -52,6 +53,7 @@
   {
    "en": "casual clothes",
    "uz": "kundalik kiyim",
+   "note": "",
    "explain": "Rasmiy boʻlmagan, qulay kundalik kiyim, masalan jinsi shim va futbolka. Uning teskarisi rasmiy kiyim.",
    "forms": [
     {
@@ -77,6 +79,7 @@
   {
    "en": "consider",
    "uz": "oʻylab koʻrmoq",
+   "note": "",
    "explain": "Biror ishni qilish yoki qilmaslikni jiddiy oʻylab koʻrmoq. Keyingi feʼl ing qoʻshimchasini oladi: [[consider moving]].",
    "forms": [
     {
@@ -102,6 +105,7 @@
   {
    "en": "decide",
    "uz": "qaror qilmoq",
+   "note": "",
    "explain": "Qaror qilmoq. Bu feʼldan keyin [[to]] va feʼl keladi: [[decide to go]].",
    "forms": [
     {
@@ -131,6 +135,7 @@
   {
    "en": "don't mind",
    "uz": "qarshi emasman",
+   "note": "",
    "explain": "Biror narsa sizga xalaqit bermasligini, unga qarshi emasligingizni bildiradi. Keyingi feʼl ing qoʻshimchasini oladi.",
    "forms": [],
    "examples": [
@@ -151,6 +156,7 @@
   {
    "en": "enjoy",
    "uz": "zavqlanmoq",
+   "note": "",
    "explain": "Biror narsadan zavq olmoq, uni yoqtirib qilmoq. Keyingi feʼl ing qoʻshimchasini oladi: [[enjoy reading]].",
    "forms": [
     {
@@ -180,6 +186,7 @@
   {
    "en": "get a job",
    "uz": "ishga joylashmoq",
+   "note": "",
    "explain": "Ishga joylashmoq, ish topmoq.",
    "forms": [],
    "examples": [
@@ -200,6 +207,7 @@
   {
    "en": "hate",
    "uz": "yomon koʻrmoq",
+   "note": "",
    "explain": "Biror narsani juda yoqtirmaslik, yomon koʻrish. Keyingi feʼl ing qoʻshimchasini ham, [[to]] shaklini ham olishi mumkin.",
    "forms": [],
    "examples": [
@@ -220,6 +228,7 @@
   {
    "en": "hoodie",
    "uz": "kapyushonli kofta",
+   "note": "",
    "explain": "Boshga kiyiladigan qalpogʻi bor, sport uslubidagi issiq kofta.",
    "forms": [],
    "examples": [
@@ -240,6 +249,7 @@
   {
    "en": "identity",
    "uz": "oʻziga xoslik",
+   "note": "",
    "explain": "Insonni boshqalardan ajratib turadigan narsa: uning kimligi, oʻziga xosligi. Hujjatlarda shaxs maʼnosida ham keladi.",
    "forms": [
     {
@@ -265,6 +275,7 @@
   {
    "en": "jacket",
    "uz": "kurtka",
+   "note": "",
    "explain": "Kalta ustki kiyim, kurtka. Kostyumning ustki qismi ham shunday ataladi, yaʼni pidjak.",
    "forms": [],
    "examples": [

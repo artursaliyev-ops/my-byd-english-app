@@ -52,8 +52,12 @@ fun parseTranscript(json: String): List<Segment> {
     }.sortedBy { it.startMs }
 }
 
-/** Loads the bundled transcript for a lesson version, or null if the APK has none for it yet. */
+/**
+ * Loads the transcript for a lesson version, or null if there is none: course lessons from the
+ * APK's assets, Word lessons from their JSON in the lesson folder.
+ */
 fun loadTranscript(context: Context, lesson: LessonVersion): List<Segment>? {
+    if (lesson.words) return WordTranscripts.load(context, lesson.number)
     val id = lesson.transcriptId ?: return null
     return try {
         context.assets.open("transcripts/$id.json").bufferedReader().use { parseTranscript(it.readText()) }

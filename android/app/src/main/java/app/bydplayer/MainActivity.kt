@@ -86,7 +86,7 @@ private fun App() {
     val scope = rememberCoroutineScope()
     val library = remember { LibraryModel(context, scope) }
     var controller by remember { mutableStateOf<MediaController?>(null) }
-    var current by remember { mutableStateOf<Int?>(null) }
+    var current by remember { mutableStateOf<LessonVersion?>(null) }
     var showPlayer by rememberSaveable { mutableStateOf(false) }
     var showSettings by rememberSaveable { mutableStateOf(false) }
     var resumeHandled by rememberSaveable { mutableStateOf(false) }
@@ -107,10 +107,10 @@ private fun App() {
     }
     DisposableEffect(controller) {
         val c = controller
-        current = LessonVersion.of(c?.currentMediaItem?.mediaId)?.number
+        current = LessonVersion.of(c?.currentMediaItem?.mediaId)
         val listener = object : Player.Listener {
             override fun onMediaItemTransition(item: MediaItem?, reason: Int) {
-                current = LessonVersion.of(item?.mediaId)?.number
+                current = LessonVersion.of(item?.mediaId)
             }
 
             override fun onIsPlayingChanged(isPlaying: Boolean) {
@@ -134,6 +134,12 @@ private fun App() {
         val scan = (ui as? LibraryUi.Ready)?.scan ?: return@LaunchedEffect
         resumeHandled = true
         val saved = PlaybackStore(context).resume() ?: return@LaunchedEffect
+        if (saved.lesson.words) {
+            val word = scan.wordLessons.firstOrNull { it.number == saved.lesson.number } ?: return@LaunchedEffect
+            c.loadWords(scan.wordLessons, word, saved.positionMs)
+            showPlayer = true
+            return@LaunchedEffect
+        }
         val lesson = scan.lessons.firstOrNull { it.number == saved.lesson.number } ?: return@LaunchedEffect
         // The narrator may have changed since: carry on at the same line of the version that plays now.
         val position = carryOver(context, saved.lesson, lesson.version(narrator), saved.positionMs)
@@ -146,6 +152,8 @@ private fun App() {
         val c = controller ?: return@LaunchedEffect
         val scan = (ui as? LibraryUi.Ready)?.scan ?: return@LaunchedEffect
         val playing = LessonVersion.of(c.currentMediaItem?.mediaId) ?: return@LaunchedEffect
+        // Word lessons are always Uzbek: the Narrator setting doesn't touch them.
+        if (playing.words) return@LaunchedEffect
         val lesson = scan.lessons.firstOrNull { it.number == playing.number } ?: return@LaunchedEffect
         val wanted = lesson.version(narrator)
         if (wanted == playing) return@LaunchedEffect
@@ -176,11 +184,18 @@ private fun App() {
                 narrator = narrator,
                 onOpenPlayer = { showPlayer = true },
                 onOpenSettings = { showSettings = true },
+                onPlayWords = { word, all ->
+                    val player = controller ?: return@LibraryScreen
+                    player.loadWords(all, word, 0L)
+                    player.play()
+                    current = word.version
+                    showPlayer = true
+                },
             ) { lesson, all ->
                 val player = controller ?: return@LibraryScreen
                 player.load(all, lesson, narrator, 0L)
                 player.play()
-                current = lesson.number
+                current = lesson.version(narrator)
                 showPlayer = true
             }
         }
@@ -209,6 +224,28 @@ private fun Player.load(all: List<Lesson>, start: Lesson, narrator: Narrator, po
     setMediaItems(all.map { mediaItem(it, narrator) }, all.indexOf(start), positionMs)
     prepare()
 }
+
+/**
+ * Queues the Word lessons only, in number order, so prev/next and auto-advance stay among Word
+ * lessons (spec "Word lessons" §8); course lessons have their own queue.
+ */
+private fun Player.loadWords(all: List<WordLesson>, start: WordLesson, positionMs: Long) {
+    val queue = all.sortedBy { it.number }
+    setMediaItems(queue.map(::wordItem), queue.indexOf(start), positionMs)
+    prepare()
+}
+
+private fun wordItem(lesson: WordLesson): MediaItem =
+    MediaItem.Builder()
+        .setMediaId(lesson.version.mediaId)
+        .setUri(lesson.mp3)
+        .setMediaMetadata(
+            MediaMetadata.Builder()
+                .setTitle(lesson.title)
+                .setAlbumTitle("Word lessons · ${lesson.words} words")
+                .build(),
+        )
+        .build()
 
 private fun mediaItem(lesson: Lesson, narrator: Narrator): MediaItem {
     val version = lesson.version(narrator)

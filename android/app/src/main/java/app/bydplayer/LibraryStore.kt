@@ -34,21 +34,32 @@ class LibraryStore(context: Context) {
         prefs.edit { putString(KEY_TREE, uri.toString()) }
     }
 
-    fun completed(): Set<Int> =
-        prefs.getStringSet(KEY_COMPLETED, emptySet())!!.mapNotNull { it.toIntOrNull() }.toSet()
+    fun completed(): Set<Int> = numbers(KEY_COMPLETED)
 
-    fun setCompleted(lesson: Int, done: Boolean) {
-        val next = completed().let { if (done) it + lesson else it - lesson }
-        prefs.edit { putStringSet(KEY_COMPLETED, next.map(Int::toString).toSet()) }
+    /** Completed Word lessons, by their own numbers (apart from the 1-90 course numbers). */
+    fun completedWords(): Set<Int> = numbers(KEY_COMPLETED_WORDS)
+
+    fun setCompleted(lesson: Int, done: Boolean) = setNumber(KEY_COMPLETED, lesson, done)
+
+    fun setCompleted(lesson: LessonVersion, done: Boolean) =
+        setNumber(if (lesson.words) KEY_COMPLETED_WORDS else KEY_COMPLETED, lesson.number, done)
+
+    private fun numbers(key: String): Set<Int> =
+        prefs.getStringSet(key, emptySet())!!.mapNotNull { it.toIntOrNull() }.toSet()
+
+    private fun setNumber(key: String, number: Int, done: Boolean) {
+        val next = numbers(key).let { if (done) it + number else it - number }
+        prefs.edit { putStringSet(key, next.map(Int::toString).toSet()) }
     }
 
     /** Calls [onChange] whenever the completed set changes. Keep the returned listener referenced. */
     fun onCompletedChanged(onChange: () -> Unit): SharedPreferences.OnSharedPreferenceChangeListener =
-        SharedPreferences.OnSharedPreferenceChangeListener { _, key -> if (key == KEY_COMPLETED) onChange() }
+        SharedPreferences.OnSharedPreferenceChangeListener { _, key -> if (key == KEY_COMPLETED || key == KEY_COMPLETED_WORDS) onChange() }
             .also(prefs::registerOnSharedPreferenceChangeListener)
 
     private companion object {
         const val KEY_TREE = "tree_uri"
         const val KEY_COMPLETED = "completed"
+        const val KEY_COMPLETED_WORDS = "completed_words"
     }
 }

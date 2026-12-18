@@ -191,7 +191,7 @@ class PlaybackService : MediaSessionService() {
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
             // Auto-advance means the previous lesson played to its end.
             if (reason == Player.MEDIA_ITEM_TRANSITION_REASON_AUTO) {
-                currentLesson?.let { library.setCompleted(it.number, true) }
+                currentLesson?.let { library.setCompleted(it, true) }
             }
             currentLesson = LessonVersion.of(mediaItem?.mediaId)
             publishClock(jumped = true)
@@ -204,7 +204,7 @@ class PlaybackService : MediaSessionService() {
             if (state != Player.STATE_ENDED) return
             // The last lesson in the queue finished. Mark it and resume from its start next time.
             val lesson = currentLesson ?: return
-            library.setCompleted(lesson.number, true)
+            library.setCompleted(lesson, true)
             playback.saveResume(lesson, 0L)
             ab.clear()
             publishAb()

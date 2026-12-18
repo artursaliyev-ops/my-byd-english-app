@@ -1,7 +1,15 @@
-"""PROTOTYPE. Kokoro TTS. stdin jobs: [{"text","path","voice","speed"}]"""
-import json, os, sys
-import numpy as np, soundfile as sf
+"""Reads English lines aloud with Kokoro. Runs inside Kokoro's own environment (tools/out/kokoro_venv).
+
+Usage: kokoro_venv/bin/python kokoro_say.py < jobs.json      jobs: [{"text", "path", "voice", "speed"}, ...]
+"""
+import json
+import os
+import sys
+
+import numpy as np
+import soundfile as sf
 from kokoro import KPipeline
+
 pipes = {}
 for job in json.load(sys.stdin):
     lang = job["voice"][0]

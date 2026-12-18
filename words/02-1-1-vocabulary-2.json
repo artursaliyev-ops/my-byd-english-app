@@ -1,0 +1,297 @@
+{
+ "number": 2,
+ "title": "1.1 Vocabulary 2",
+ "source": "words/source/unit-1.md (1.1 Vocabulary)",
+ "words": [
+  {
+   "en": "friendly",
+   "uz": "samimiy",
+   "note": "",
+   "explain": "Odamlarga iliq munosabatda boʻladigan, samimiy, doʻstona. [[friend]] soʻzidan yasalgan.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "Our neighbours are very friendly.",
+     "uz": "Qoʻshnilarimiz juda samimiy."
+    },
+    {
+     "en": "The staff were friendly and helpful.",
+     "uz": "Xodimlar samimiy va yordamga tayyor edi."
+    },
+    {
+     "en": "She gave me a friendly smile.",
+     "uz": "Bu qiz menga samimiy jilmaydi."
+    }
+   ]
+  },
+  {
+   "en": "generous",
+   "uz": "saxiy",
+   "note": "",
+   "explain": "Pulini, vaqtini boshqalar bilan bajonidil baham koʻradigan, saxiy. Teskarisi [[mean]].",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "generosity"
+    }
+   ],
+   "examples": [
+    {
+     "en": "My grandfather is very generous.",
+     "uz": "Bobom juda saxiy."
+    },
+    {
+     "en": "Thank you, you're very generous.",
+     "uz": "Rahmat, siz juda saxiysiz."
+    },
+    {
+     "en": "She is generous with her time.",
+     "uz": "Bu ayol vaqtini ayamaydi."
+    }
+   ]
+  },
+  {
+   "en": "hard-working",
+   "uz": "mehnatkash",
+   "note": "",
+   "explain": "Koʻp va astoydil ishlaydigan, mehnatkash. Teskarisi [[lazy]].",
+   "forms": [],
+   "examples": [
+    {
+     "en": "My dad is very hard-working.",
+     "uz": "Dadam juda mehnatkash."
+    },
+    {
+     "en": "She is a hard-working student.",
+     "uz": "Bu qiz mehnatkash talaba."
+    },
+    {
+     "en": "We need hard-working people.",
+     "uz": "Bizga mehnatkash odamlar kerak."
+    }
+   ]
+  },
+  {
+   "en": "honest",
+   "uz": "rostgoʻy",
+   "note": "",
+   "explain": "Yolgʻon gapirmaydigan, rostgoʻy va halol. Bu soʻz boshidagi h harfi talaffuz qilinmaydi.",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "honesty"
+    },
+    {
+     "label": "Ravish shakli",
+     "en": "honestly"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Please be honest with me.",
+     "uz": "Iltimos, menga rostini ayting."
+    },
+    {
+     "en": "He is an honest man.",
+     "uz": "Bu kishi halol inson."
+    },
+    {
+     "en": "Children are usually honest.",
+     "uz": "Bolalar odatda rostgoʻy boʻladi."
+    }
+   ]
+  },
+  {
+   "en": "impolite",
+   "uz": "odobsiz",
+   "note": "",
+   "explain": "Boshqalarga hurmatsizlik qiladigan, odobsiz. [[polite]] soʻzining teskarisi; [[rude]] soʻzi bundan kuchliroq.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "It's impolite to talk with your mouth full.",
+     "uz": "Ogʻzingiz toʻla gapirish odobsizlik."
+    },
+    {
+     "en": "Don't be impolite to your teacher.",
+     "uz": "Oʻqituvchingizga odobsizlik qilmang."
+    },
+    {
+     "en": "He asked an impolite question.",
+     "uz": "Bu yigit odobsiz savol berdi."
+    }
+   ]
+  },
+  {
+   "en": "independent",
+   "uz": "mustaqil",
+   "note": "",
+   "explain": "Boshqalarga qaram boʻlmagan, oʻz ishini oʻzi qiladigan, mustaqil. Teskarisi [[dependent]].",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "independence"
+    }
+   ],
+   "examples": [
+    {
+     "en": "She is very independent for her age.",
+     "uz": "Bu qiz yoshiga nisbatan juda mustaqil."
+    },
+    {
+     "en": "I want to be independent.",
+     "uz": "Men mustaqil boʻlishni xohlayman."
+    },
+    {
+     "en": "Our son lives an independent life now.",
+     "uz": "Oʻgʻlimiz endi mustaqil hayot kechiryapti."
+    }
+   ]
+  },
+  {
+   "en": "insensitive",
+   "uz": "befarq",
+   "note": "",
+   "explain": "Boshqalarning his-tuygʻularini oʻylamaydigan, ularni bilmasdan xafa qilib qoʻyadigan. [[sensitive]] soʻzining teskarisi.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "He is insensitive to other people's feelings.",
+     "uz": "Bu yigit boshqalarning his-tuygʻulariga befarq."
+    },
+    {
+     "en": "Don't be so insensitive!",
+     "uz": "Bunchalik befarq boʻlmang!"
+    },
+    {
+     "en": "Her comment was insensitive.",
+     "uz": "Bu ayolning gapi koʻngilni ogʻritadigan edi."
+    }
+   ]
+  },
+  {
+   "en": "irresponsible",
+   "uz": "masʼuliyatsiz",
+   "note": "",
+   "explain": "Oʻz ishiga va uning oqibatiga befarq qaraydigan, masʼuliyatsiz. [[responsible]] soʻzining teskarisi.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "It's irresponsible to drive so fast.",
+     "uz": "Bunchalik tez haydash masʼuliyatsizlik."
+    },
+    {
+     "en": "My brother is a bit irresponsible.",
+     "uz": "Ukam biroz masʼuliyatsiz."
+    },
+    {
+     "en": "That was an irresponsible decision.",
+     "uz": "Bu masʼuliyatsiz qaror edi."
+    }
+   ]
+  },
+  {
+   "en": "kind",
+   "uz": "mehribon",
+   "note": "",
+   "explain": "Boshqalarga yaxshilik qiladigan, mehribon. Kimgadir nisbatan boʻlsa, [[kind to]] deyiladi. Bu soʻz tur, xil maʼnosida ham ishlatiladi.",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "kindness"
+    },
+    {
+     "label": "Ravish shakli",
+     "en": "kindly"
+    }
+   ],
+   "examples": [
+    {
+     "en": "She is kind to everyone.",
+     "uz": "Bu ayol hammaga mehribon."
+    },
+    {
+     "en": "That's very kind of you.",
+     "uz": "Siz juda mehribonsiz."
+    },
+    {
+     "en": "Our teacher is kind and patient.",
+     "uz": "Oʻqituvchimiz mehribon va sabrli."
+    }
+   ]
+  },
+  {
+   "en": "lazy",
+   "uz": "dangasa",
+   "note": "",
+   "explain": "Ishlashni yoki harakat qilishni yoqtirmaydigan, dangasa. Teskarisi [[hard-working]].",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "laziness"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Don't be lazy, help me!",
+     "uz": "Dangasalik qilmang, menga yordam bering!"
+    },
+    {
+     "en": "My cat is fat and lazy.",
+     "uz": "Mushugim semiz va dangasa."
+    },
+    {
+     "en": "I feel lazy on Sundays.",
+     "uz": "Yakshanba kunlari dangasalik qilgim keladi."
+    }
+   ]
+  },
+  {
+   "en": "lonely",
+   "uz": "yolgʻiz",
+   "note": "",
+   "explain": "Yonida hech kim yoʻqligidan oʻzini yolgʻiz his qiladigan, gʻamgin. [[alone]] shunchaki yolgʻiz degani, [[lonely]] esa yolgʻizlikdan xafa degani.",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "loneliness"
+    }
+   ],
+   "examples": [
+    {
+     "en": "I feel lonely without my friends.",
+     "uz": "Doʻstlarimsiz oʻzimni yolgʻiz his qilaman."
+    },
+    {
+     "en": "My grandma is lonely at home.",
+     "uz": "Buvim uyda yolgʻizlikdan zerikadi."
+    },
+    {
+     "en": "He was lonely in the new city.",
+     "uz": "Bu yigit yangi shaharda oʻzini yolgʻiz his qildi."
+    }
+   ]
+  },
+  {
+   "en": "look after",
+   "uz": "qarab turmoq",
+   "note": "",
+   "explain": "Kimgadir yoki biror narsaga qarab turmoq, gʻamxoʻrlik qilmoq. [[look at]] bilan adashtirmang: u koʻz tashlamoq degani.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "I look after my little sister.",
+     "uz": "Men singlimga qarab turaman."
+    },
+    {
+     "en": "Can you look after my dog this weekend?",
+     "uz": "Shu dam olish kunlari itimga qarab tura olasizmi?"
+    },
+    {
+     "en": "Nurses look after sick people.",
+     "uz": "Hamshiralar bemorlarga qaraydi."
+    }
+   ]
+  }
+ ]
+}

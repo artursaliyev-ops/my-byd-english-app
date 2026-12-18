@@ -49,6 +49,7 @@ One JSON per Word lesson in `words/NN-<slug>.json` (in git), e.g. `words/12-1-5-
 ```
 
 - `en`, `uz` (short meaning, also used in the review prompt) and `note` come from the owner where given; Claude writes the rest.
+- `say` (optional): the English as spoken and shown when it differs from `en`: `/` variants (`"look cheerful/tired"` → `"look cheerful, look tired"`) and markers like `cook (n)` → `cook`. `sth`/`sb` are written out without it.
 - `[[…]]` inside Uzbek text is said by the English voice. Punctuation left alone between such parts is dropped, never spoken.
 - Uzbek follows the Uzbek lessons' rules ([Decide how the Uzbek narrator speaks](../uzbek-lessons/issues/04-uzbek-wording.md)): "siz", Latin script with ʻ (U+02BB) and ʼ (U+02BC), turned into `'` only in what is sent to the voice; gender named ("bu ayol", "bu yigit") where "u" would hide it; an English word inside Uzbek takes no suffix.
 - Text rules from [Write the Word lesson script](issues/02-word-lesson-script.md): one meaning per word (others in at most one sentence); explanation 2–3 sentences, about 15 s, main meaning first, then at most one useful note; then up to two forms in other word classes, each as an Uzbek label and the English word ("Ot shakli:" → "decision", "Sifat shakli:" → "decisive"), no examples; three examples of 5–10 words, everyday, simple grammar, a different situation each, all in the taught meaning.

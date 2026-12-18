@@ -11,12 +11,13 @@ class PlaybackStore(context: Context) {
 
     fun resume(): Resume? {
         val number = prefs.getInt(KEY_LESSON, 0).takeIf { it > 0 } ?: return null
-        return Resume(LessonVersion(number, prefs.getBoolean(KEY_UZBEK, false)), prefs.getLong(KEY_POSITION, 0L))
+        val lesson = if (prefs.getBoolean(KEY_WORDS, false)) LessonVersion.word(number) else LessonVersion(number, prefs.getBoolean(KEY_UZBEK, false))
+        return Resume(lesson, prefs.getLong(KEY_POSITION, 0L))
     }
 
     fun saveResume(lesson: LessonVersion, positionMs: Long) {
         prefs.edit {
-            putInt(KEY_LESSON, lesson.number).putBoolean(KEY_UZBEK, lesson.uzbek).putLong(KEY_POSITION, positionMs.coerceAtLeast(0L))
+            putInt(KEY_LESSON, lesson.number).putBoolean(KEY_UZBEK, lesson.uzbek).putBoolean(KEY_WORDS, lesson.words).putLong(KEY_POSITION, positionMs.coerceAtLeast(0L))
         }
     }
 
@@ -29,6 +30,7 @@ class PlaybackStore(context: Context) {
     private companion object {
         const val KEY_LESSON = "lesson"
         const val KEY_UZBEK = "uzbek"
+        const val KEY_WORDS = "words"
         const val KEY_POSITION = "position_ms"
         const val KEY_SPEED = "speed"
     }

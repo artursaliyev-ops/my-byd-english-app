@@ -36,8 +36,11 @@ fun playsUzbek(narrator: Narrator, hasRussian: Boolean, hasUzbek: Boolean) =
 /** A lesson file name read: its level, 1-90 course number, and whether it is the Uzbek version. */
 data class LessonFile(val level: Level, val number: Int, val uzbek: Boolean)
 
-data class LibraryScan(val lessons: List<Lesson>, val duplicates: Int) {
+/** [wordLessons]: newest (highest number) first. */
+data class LibraryScan(val lessons: List<Lesson>, val duplicates: Int, val wordLessons: List<WordLesson> = emptyList()) {
     fun byLevel(level: Level) = lessons.filter { it.level == level }
+
+    val isEmpty get() = lessons.isEmpty() && wordLessons.isEmpty()
 }
 
 // Pimsleur_I_01.mp3 .. Pimsleur_III_30.mp3, and the Uzbek Pimsleur_I_01.uz.mp3 beside them.
@@ -57,13 +60,16 @@ fun parseLessonFileName(name: String): LessonFile? {
 /**
  * Walks the picked SAF tree (a few levels deep, so the user can pick either the course
  * folder or one of its I/II/III subfolders) and collects the lesson mp3s, sorted 1-90. A lesson's
- * Russian and Uzbek files make one lesson, not a duplicate.
+ * Russian and Uzbek files make one lesson, not a duplicate. Word lessons (`Words_NN.mp3`) are
+ * collected too, each only when its `Words_NN.json` sits beside it; their JSON is read for the title.
  * Throws if the tree can't be listed (permission lost, USB stick removed).
  */
 fun scanLibrary(context: Context, tree: Uri): LibraryScan {
     val ru = mutableMapOf<Int, Uri>()
     val uz = mutableMapOf<Int, Uri>()
     val levels = mutableMapOf<Int, Level>()
+    val wordMp3 = mutableMapOf<Int, Pair<String, Uri>>()
+    val wordJson = mutableMapOf<Pair<String, Int>, Uri>()
     var duplicates = 0
     var visited = 0
     fun walk(docId: String, depth: Int) {
@@ -86,6 +92,16 @@ fun scanLibrary(context: Context, tree: Uri): LibraryScan {
                     if (depth < 4) walk(id, depth + 1)
                     continue
                 }
+                val word = parseWordFileName(name)
+                if (word != null) {
+                    val uri = DocumentsContract.buildDocumentUriUsingTree(tree, id)
+                    when {
+                        word.json -> wordJson[docId to word.number] = uri
+                        word.number in wordMp3 -> duplicates++
+                        else -> wordMp3[word.number] = docId to uri
+                    }
+                    continue
+                }
                 val file = parseLessonFileName(name) ?: continue
                 val found = if (file.uzbek) uz else ru
                 if (file.number in found) {
@@ -99,7 +115,16 @@ fun scanLibrary(context: Context, tree: Uri): LibraryScan {
     }
     walk(DocumentsContract.getTreeDocumentId(tree), 0)
     val lessons = levels.keys.sorted().map { n -> Lesson(levels.getValue(n), n, ru[n], uz[n]) }
-    return LibraryScan(lessons, duplicates)
+    val words = wordMp3.mapNotNull { (n, found) ->
+        val (folder, mp3) = found
+        val json = wordJson[folder to n] ?: return@mapNotNull null
+        val info = runCatching {
+            context.contentResolver.openInputStream(json)!!.bufferedReader().use { parseWordLessonInfo(it.readText(), n) }
+        }.getOrNull() ?: return@mapNotNull null
+        WordLesson(n, info.title, info.words, info.durationMs, mp3, json)
+    }.sortedByDescending { it.number }
+    WordTranscripts.update(words)
+    return LibraryScan(lessons, duplicates, words)
 }
 
 /** Human-readable folder name for a tree URI, e.g. "Music/Pimsleur_I". */

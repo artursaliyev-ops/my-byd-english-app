@@ -1,6 +1,14 @@
-"""PROTOTYPE. Piper TTS. stdin jobs: [{"text","path","model","length_scale"}]"""
-import json, os, sys, wave
-from piper import PiperVoice, SynthesisConfig
+"""Reads Uzbek lines aloud with Piper. Runs inside Piper's own environment (tools/out/piper_venv).
+
+Usage: piper_venv/bin/python piper_say.py < jobs.json      jobs: [{"text", "path", "model", "length_scale"}, ...]
+"""
+import json
+import os
+import sys
+import wave
+
+from piper_tts import PiperVoice, SynthesisConfig
+
 voices = {}
 for job in json.load(sys.stdin):
     v = voices.get(job["model"]) or voices.setdefault(job["model"], PiperVoice.load(job["model"]))
