@@ -1,0 +1,12 @@
+# Unit 1 word list (read from the owner's photo, confirmed 2026-12-18)
+
+Phonetic transcriptions left out. Split into Word lessons by book section; a section over 15 words is split evenly (at most 15 a lesson).
+
+- 1.1 Vocabulary (47) → Word lessons 01–04: adventurous, bad mood, be popular with, be successful, be the centre of attention, caring, charity, cheerful, confident, dependent, dishonest, experience, friendly, generous, hard-working, honest, impolite, independent, insensitive, irresponsible, kind, lazy, lonely, look after, look cheerful/tired, look forward to, mean, miserable, outgoing, polite, popular, responsible, selfish, sensible, sensitive, serious, shy, silly, sociable, stupid, talkative, tattoo, tell lies, unadventurous, unpopular, unwise, wise
+- 1.2 Grammar (10) → 05: admire, be passionate about sth, follow sb on Twitter, foreign country, in person, inspire, it takes sb a minute/an hour to do sth, role model, run a foundation, work on
+- 1.3 Listening (35) → 06–08: accommodation, act, active, adapt to, adaptable, ambitious, communicate, communicative, developing country, difficult conditions, fantastic, farm, fit, healthy, homeless, hospital, imaginative, imagine, impress, inspired by, library, make a good impression, nursery, old people's home, opportunity, personal quality, pessimistic, prison, protect, protective, soup kitchen for homeless people, sure of yourself, team player, voluntary work, volunteer
+- 1.4 Reading (34) → 09–11: adventure, ambition, average age, be afraid of, believe in, belong to, can't afford, care about, connect with, deal with, depend on, enormous, focus on, generation, get married, get up, gig, go out, good at, grow up, impatience, impatient, independence, listen to, loneliness, miss out, passion, popularity, share, spend money on, spend time, think about, unemployment, worry about
+- 1.5 Grammar (24) → 12–13: avoid, can't stand, casual clothes, consider, decide, don't mind, enjoy, get a job, hate, hoodie, identity, jacket, look good, prefer, pretend, priority, refuse, second-hand clothes, skinny jeans, suit, sweatpants, tie, uniform, winter coat
+- 1.6 Use of English (9) → 14: be lucky, busy, cook (n), crowded, elderly, experienced, poor, rude, useful
+- 1.7 Writing (12) → 15: bad at, be crazy about, be into/keen on, be involved in, be mad about, be obsessed with, be serious about, disappointed with, excited about, interested in, unfit, useless at
+- 1.8 Speaking (5) → 16: can't wait, do sport, have sth in common, play the violin/guitar, socialise with

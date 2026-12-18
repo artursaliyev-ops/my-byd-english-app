@@ -1,0 +1,268 @@
+{
+ "number": 13,
+ "title": "1.5 Grammar 2",
+ "source": "words/source/unit-1.md (1.5 Grammar, owner's photo)",
+ "notes": "[[...]] inside Uzbek text is said by the English voice.",
+ "words": [
+  {
+   "en": "look good",
+   "uz": "yaxshi koʻrinmoq",
+   "explain": "Tashqi koʻrinishi yaxshi, chiroyli boʻlmoq. Kiyim haqida aytilsa, yarashmoq maʼnosini beradi.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "You look good today.",
+     "uz": "Bugun ajoyib koʻrinyapsiz."
+    },
+    {
+     "en": "That jacket looks good on you.",
+     "uz": "Bu kurtka sizga yarashibdi."
+    },
+    {
+     "en": "The food looks good.",
+     "uz": "Ovqat mazali koʻrinyapti."
+    }
+   ]
+  },
+  {
+   "en": "prefer",
+   "uz": "afzal koʻrmoq",
+   "explain": "Ikki narsadan birini koʻproq yoqtirmoq. Ikkinchi narsa oldidan [[to]] soʻzi keladi.",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "preference"
+    }
+   ],
+   "examples": [
+    {
+     "en": "I prefer tea to coffee.",
+     "uz": "Men kofedan koʻra choyni afzal koʻraman."
+    },
+    {
+     "en": "She prefers walking to driving.",
+     "uz": "Bu ayol mashina haydashdan koʻra piyoda yurishni afzal koʻradi."
+    },
+    {
+     "en": "Which do you prefer?",
+     "uz": "Qaysi biri sizga koʻproq yoqadi?"
+    }
+   ]
+  },
+  {
+   "en": "pretend",
+   "uz": "oʻzini kimdir qilib koʻrsatmoq",
+   "explain": "Aslida boʻlmagan narsani bordek koʻrsatmoq, oʻzini goʻyo kimdir qilib koʻrsatmoq. Keyin [[to]] va feʼl keladi.",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "pretence"
+    }
+   ],
+   "examples": [
+    {
+     "en": "He pretended to be ill.",
+     "uz": "Bu yigit oʻzini kasal qilib koʻrsatdi."
+    },
+    {
+     "en": "Don't pretend you didn't see me.",
+     "uz": "Meni koʻrmaganga olmang."
+    },
+    {
+     "en": "The children pretended to sleep.",
+     "uz": "Bolalar oʻzlarini uxlayotganga solishdi."
+    }
+   ]
+  },
+  {
+   "en": "priority",
+   "uz": "eng muhim narsa",
+   "explain": "Eng muhim, birinchi navbatda qilinadigan narsa.",
+   "forms": [
+    {
+     "label": "Feʼl shakli",
+     "en": "prioritise"
+    }
+   ],
+   "examples": [
+    {
+     "en": "My family is my priority.",
+     "uz": "Oilam men uchun birinchi oʻrinda."
+    },
+    {
+     "en": "Safety is our top priority.",
+     "uz": "Xavfsizlik biz uchun eng muhim narsa."
+    },
+    {
+     "en": "What are your priorities this year?",
+     "uz": "Bu yil siz uchun eng muhim narsalar qaysilar?"
+    }
+   ]
+  },
+  {
+   "en": "refuse",
+   "uz": "bosh tortmoq",
+   "explain": "Biror narsani qilishdan yoki olishdan bosh tortmoq, rad etmoq. Keyin [[to]] va feʼl keladi: [[refuse to help]].",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "refusal"
+    }
+   ],
+   "examples": [
+    {
+     "en": "He refused to help me.",
+     "uz": "Bu yigit menga yordam berishdan bosh tortdi."
+    },
+    {
+     "en": "She refused the job offer.",
+     "uz": "Bu ayol ish taklifini rad etdi."
+    },
+    {
+     "en": "I refuse to answer that question.",
+     "uz": "Men bu savolga javob berishdan bosh tortaman."
+    }
+   ]
+  },
+  {
+   "en": "second-hand clothes",
+   "uz": "ishlatilgan kiyim",
+   "explain": "Avval boshqa kishi kiygan, qayta sotiladigan kiyim.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "I often buy second-hand clothes.",
+     "uz": "Men koʻpincha ishlatilgan kiyim sotib olaman."
+    },
+    {
+     "en": "Second-hand clothes are cheap.",
+     "uz": "Ishlatilgan kiyimlar arzon."
+    },
+    {
+     "en": "This shop sells second-hand clothes.",
+     "uz": "Bu doʻkon ishlatilgan kiyim sotadi."
+    }
+   ]
+  },
+  {
+   "en": "skinny jeans",
+   "uz": "tor jinsi shim",
+   "explain": "Oyoqqa yopishib turadigan tor jinsi shim.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "She is wearing skinny jeans.",
+     "uz": "Bu ayol tor jinsi shim kiygan."
+    },
+    {
+     "en": "Skinny jeans are not comfortable.",
+     "uz": "Tor jinsi shim qulay emas."
+    },
+    {
+     "en": "I don't wear skinny jeans.",
+     "uz": "Men tor jinsi shim kiymayman."
+    }
+   ]
+  },
+  {
+   "en": "suit",
+   "uz": "kostyum",
+   "explain": "Bir xil matodan tikilgan pidjak va shim, yaʼni kostyum. Feʼl sifatida yarashmoq maʼnosi ham bor.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "He wears a suit to work.",
+     "uz": "Bu yigit ishga kostyum kiyib boradi."
+    },
+    {
+     "en": "I need a new suit for the wedding.",
+     "uz": "Toʻy uchun menga yangi kostyum kerak."
+    },
+    {
+     "en": "That's a very nice suit.",
+     "uz": "Bu juda chiroyli kostyum."
+    }
+   ]
+  },
+  {
+   "en": "sweatpants",
+   "uz": "sport shimi",
+   "explain": "Yumshoq matodan tikilgan qulay sport shimi. Bu soʻz doim koʻplikda ishlatiladi.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "I wear sweatpants at home.",
+     "uz": "Uyda sport shimi kiyaman."
+    },
+    {
+     "en": "These sweatpants are very comfortable.",
+     "uz": "Bu sport shimi juda qulay."
+    },
+    {
+     "en": "He went to the shop in sweatpants.",
+     "uz": "Bu yigit doʻkonga sport shimida bordi."
+    }
+   ]
+  },
+  {
+   "en": "tie",
+   "uz": "galstuk",
+   "explain": "Boʻyinga, koʻylak yoqasi ostidan taqiladigan galstuk. Feʼl sifatida bogʻlamoq maʼnosi ham bor.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "He is wearing a blue tie.",
+     "uz": "Bu yigit koʻk galstuk taqqan."
+    },
+    {
+     "en": "Do I need to wear a tie?",
+     "uz": "Galstuk taqishim kerakmi?"
+    },
+    {
+     "en": "My father has many ties.",
+     "uz": "Otamning galstuklari koʻp."
+    }
+   ]
+  },
+  {
+   "en": "uniform",
+   "uz": "forma",
+   "explain": "Maktab oʻquvchilari, harbiylar yoki ishchilar kiyadigan bir xil kiyim, forma.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "Students wear a uniform at my school.",
+     "uz": "Bizning maktabda oʻquvchilar forma kiyadi."
+    },
+    {
+     "en": "Police officers wear a uniform.",
+     "uz": "Politsiyachilar forma kiyadi."
+    },
+    {
+     "en": "I don't like my work uniform.",
+     "uz": "Ish formam menga yoqmaydi."
+    }
+   ]
+  },
+  {
+   "en": "winter coat",
+   "uz": "qishki palto",
+   "explain": "Qishda kiyiladigan issiq, uzun ustki kiyim, palto.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "Take your winter coat, it's snowing.",
+     "uz": "Qishki paltongizni oling, qor yogʻyapti."
+    },
+    {
+     "en": "I need a new winter coat.",
+     "uz": "Menga yangi qishki palto kerak."
+    },
+    {
+     "en": "Her winter coat is red.",
+     "uz": "Bu ayolning qishki paltosi qizil."
+    }
+   ]
+  }
+ ]
+}

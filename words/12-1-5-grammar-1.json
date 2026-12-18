@@ -1,0 +1,286 @@
+{
+ "number": 12,
+ "title": "1.5 Grammar 1",
+ "source": "words/source/unit-1.md (1.5 Grammar, owner's photo)",
+ "notes": "[[...]] inside Uzbek text is said by the English voice.",
+ "words": [
+  {
+   "en": "avoid",
+   "uz": "qochmoq",
+   "explain": "Biror narsadan qochmoq, uni qilmaslikka harakat qilmoq. Undan keyingi feʼl ing qoʻshimchasini oladi: [[avoid driving]].",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "avoidance"
+    }
+   ],
+   "examples": [
+    {
+     "en": "I avoid driving in the city centre.",
+     "uz": "Men shahar markazida mashina haydashdan qochaman."
+    },
+    {
+     "en": "She always avoids my questions.",
+     "uz": "Bu ayol doim savollarimdan qochadi."
+    },
+    {
+     "en": "Try to avoid eating late at night.",
+     "uz": "Kechasi kech ovqatlanmaslikka harakat qiling."
+    }
+   ]
+  },
+  {
+   "en": "can't stand",
+   "uz": "chiday olmaslik",
+   "explain": "Biror narsani juda yomon koʻrish, unga chiday olmaslik. Bu [[hate]] soʻzidan ham kuchliroq. Keyingi feʼl ing qoʻshimchasini oladi.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "I can't stand waiting in queues.",
+     "uz": "Men navbatda kutishga chiday olmayman."
+    },
+    {
+     "en": "He can't stand loud music.",
+     "uz": "Bu yigit baland musiqaga chiday olmaydi."
+    },
+    {
+     "en": "We can't stand cold weather.",
+     "uz": "Biz sovuq havoga chiday olmaymiz."
+    }
+   ]
+  },
+  {
+   "en": "casual clothes",
+   "uz": "kundalik kiyim",
+   "explain": "Rasmiy boʻlmagan, qulay kundalik kiyim, masalan jinsi shim va futbolka. Uning teskarisi rasmiy kiyim.",
+   "forms": [
+    {
+     "label": "Ravish shakli",
+     "en": "casually"
+    }
+   ],
+   "examples": [
+    {
+     "en": "I wear casual clothes at the weekend.",
+     "uz": "Dam olish kunlari men kundalik kiyim kiyaman."
+    },
+    {
+     "en": "Casual clothes are fine for the party.",
+     "uz": "Ziyofat uchun kundalik kiyim ham boʻlaveradi."
+    },
+    {
+     "en": "Can I come to work in casual clothes?",
+     "uz": "Ishga kundalik kiyimda kelsam boʻladimi?"
+    }
+   ]
+  },
+  {
+   "en": "consider",
+   "uz": "oʻylab koʻrmoq",
+   "explain": "Biror ishni qilish yoki qilmaslikni jiddiy oʻylab koʻrmoq. Keyingi feʼl ing qoʻshimchasini oladi: [[consider moving]].",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "consideration"
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'm considering buying a new car.",
+     "uz": "Men yangi mashina sotib olishni oʻylab koʻryapman."
+    },
+    {
+     "en": "Have you considered changing your job?",
+     "uz": "Ishingizni oʻzgartirishni oʻylab koʻrganmisiz?"
+    },
+    {
+     "en": "We will consider your idea.",
+     "uz": "Biz gʻoyangizni koʻrib chiqamiz."
+    }
+   ]
+  },
+  {
+   "en": "decide",
+   "uz": "qaror qilmoq",
+   "explain": "Qaror qilmoq. Bu feʼldan keyin [[to]] va feʼl keladi: [[decide to go]].",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "decision"
+    },
+    {
+     "label": "Sifat shakli",
+     "en": "decisive"
+    }
+   ],
+   "examples": [
+    {
+     "en": "I decided to learn English.",
+     "uz": "Men ingliz tilini oʻrganishga qaror qildim."
+    },
+    {
+     "en": "She decided to stay at home.",
+     "uz": "Bu ayol uyda qolishga qaror qildi."
+    },
+    {
+     "en": "We haven't decided yet.",
+     "uz": "Biz hali qaror qilmadik."
+    }
+   ]
+  },
+  {
+   "en": "don't mind",
+   "uz": "qarshi emasman",
+   "explain": "Biror narsa sizga xalaqit bermasligini, unga qarshi emasligingizni bildiradi. Keyingi feʼl ing qoʻshimchasini oladi.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "I don't mind waiting.",
+     "uz": "Men kutishga qarshi emasman."
+    },
+    {
+     "en": "He doesn't mind cooking.",
+     "uz": "Bu yigit ovqat pishirishga qarshi emas."
+    },
+    {
+     "en": "I don't mind the rain.",
+     "uz": "Menga yomgʻir xalaqit bermaydi."
+    }
+   ]
+  },
+  {
+   "en": "enjoy",
+   "uz": "zavqlanmoq",
+   "explain": "Biror narsadan zavq olmoq, uni yoqtirib qilmoq. Keyingi feʼl ing qoʻshimchasini oladi: [[enjoy reading]].",
+   "forms": [
+    {
+     "label": "Ot shakli",
+     "en": "enjoyment"
+    },
+    {
+     "label": "Sifat shakli",
+     "en": "enjoyable"
+    }
+   ],
+   "examples": [
+    {
+     "en": "I enjoy reading in the evening.",
+     "uz": "Kechqurun kitob oʻqishni yoqtiraman."
+    },
+    {
+     "en": "Did you enjoy the film?",
+     "uz": "Film sizga yoqdimi?"
+    },
+    {
+     "en": "We enjoyed our holiday.",
+     "uz": "Taʼtildan juda zavq oldik."
+    }
+   ]
+  },
+  {
+   "en": "get a job",
+   "uz": "ishga joylashmoq",
+   "explain": "Ishga joylashmoq, ish topmoq.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "My brother got a job in a bank.",
+     "uz": "Akam bankka ishga joylashdi."
+    },
+    {
+     "en": "It's hard to get a job without experience.",
+     "uz": "Tajribasiz ishga joylashish qiyin."
+    },
+    {
+     "en": "I want to get a job in London.",
+     "uz": "Men Londonda ish topmoqchiman."
+    }
+   ]
+  },
+  {
+   "en": "hate",
+   "uz": "yomon koʻrmoq",
+   "explain": "Biror narsani juda yoqtirmaslik, yomon koʻrish. Keyingi feʼl ing qoʻshimchasini ham, [[to]] shaklini ham olishi mumkin.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "I hate getting up early.",
+     "uz": "Erta turishni yomon koʻraman."
+    },
+    {
+     "en": "She hates cold weather.",
+     "uz": "Bu ayol sovuq havoni yomon koʻradi."
+    },
+    {
+     "en": "They hate waiting.",
+     "uz": "Ular kutishni yomon koʻrishadi."
+    }
+   ]
+  },
+  {
+   "en": "hoodie",
+   "uz": "kapyushonli kofta",
+   "explain": "Boshga kiyiladigan qalpogʻi bor, sport uslubidagi issiq kofta.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "He always wears a black hoodie.",
+     "uz": "Bu yigit doim qora kapyushonli kofta kiyadi."
+    },
+    {
+     "en": "Take a hoodie, it's cold.",
+     "uz": "Kapyushonli kofta olib oling, havo sovuq."
+    },
+    {
+     "en": "I bought a new hoodie.",
+     "uz": "Men yangi kapyushonli kofta sotib oldim."
+    }
+   ]
+  },
+  {
+   "en": "identity",
+   "uz": "oʻziga xoslik",
+   "explain": "Insonni boshqalardan ajratib turadigan narsa: uning kimligi, oʻziga xosligi. Hujjatlarda shaxs maʼnosida ham keladi.",
+   "forms": [
+    {
+     "label": "Feʼl shakli",
+     "en": "identify"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Clothes are part of your identity.",
+     "uz": "Kiyim sizning oʻziga xosligingizning bir qismi."
+    },
+    {
+     "en": "Music is an important part of my identity.",
+     "uz": "Musiqa mening shaxsiyatimning muhim qismi."
+    },
+    {
+     "en": "Young people often look for their identity.",
+     "uz": "Yoshlar koʻpincha oʻzligini izlaydi."
+    }
+   ]
+  },
+  {
+   "en": "jacket",
+   "uz": "kurtka",
+   "explain": "Kalta ustki kiyim, kurtka. Kostyumning ustki qismi ham shunday ataladi, yaʼni pidjak.",
+   "forms": [],
+   "examples": [
+    {
+     "en": "Put on your jacket.",
+     "uz": "Kurtkangizni kiying."
+    },
+    {
+     "en": "This jacket is too small for me.",
+     "uz": "Bu kurtka menga juda kichik."
+    },
+    {
+     "en": "He wore a jacket and tie.",
+     "uz": "Bu yigit pidjak kiyib, galstuk taqqan edi."
+    }
+   ]
+  }
+ ]
+}

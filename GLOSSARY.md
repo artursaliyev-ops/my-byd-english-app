@@ -47,3 +47,11 @@ _Avoid_: Correction, feedback
 **Notes**:
 The short things Anna keeps about the learner and the topics of their recent Talks, carried into the next Talk. The learner can read them and wipe them, but not edit them.
 _Avoid_: Memory, history, profile
+
+**Word list**:
+A list of English words the owner hands over to be learned, in any form (typed, a table, a photo). One Word list becomes one Word lesson; a long one is split into several.
+_Avoid_: Dictionary, vocabulary, glossary
+
+**Word lesson**:
+An audio lesson made from a Word list: each word is said in English, explained by the narrator in Uzbek, then used in three example sentences the learner repeats in speaking pauses; the lesson ends with a review of all its words. Word lessons sit in their own "Words" list in the app, apart from the course lessons.
+_Avoid_: Vocabulary lesson, word audio, flashcards
