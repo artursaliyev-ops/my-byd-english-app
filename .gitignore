@@ -1,5 +1,5 @@
 .DS_Store
-sources/
+/sources/
 tools/.venv/
 tools/out/
 android/.gradle/
