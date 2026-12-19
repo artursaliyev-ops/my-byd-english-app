@@ -28,3 +28,5 @@ Agreed with the owner on 2026-12-18. The Uzbek lessons' wording rules still hold
 8. **Pace**: sentences at the English voice's natural speed; only the slow word in step 2.4 is slowed.
 9. **New fixed commands** added to the list: "Yangi soʻz.", "Misol.", "Endi takrorlaymiz.", "Dars tugadi." To be adjusted after the trial Word lesson is heard.
 10. **Length target**: about 1 minute a word, so a 15-word Word lesson runs 15–20 min. If the trial feels long, the Narrator's explanation is cut first, never the examples.
+
+**Changed by the owner on 2026-12-19, after listening**: Speaking pauses a little longer (1.5 × + 2 s, at least 3.5 s), and a breath before each new word (2.5 s) and each example (1.5 s), because the lesson moved on too quickly. This replaces the numbers in point 6; details in [the spec](../spec.md), section 5.

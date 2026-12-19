@@ -53,8 +53,24 @@ class Plan(unittest.TestCase):
                 self.assertEqual((b.lang, b.text), ("en", a.repeat))
 
     def test_pause_length(self):
-        self.assertEqual(script.pause_seconds(0.5), 2.5)
-        self.assertEqual(script.pause_seconds(2.0), 4.0)
+        self.assertEqual(script.pause_seconds(0.5), 3.5)
+        self.assertEqual(script.pause_seconds(2.0), 5.0)
+
+    def test_breath_before_new_word_and_example_is_heard_but_is_no_pause(self):
+        steps = script.plan(lesson(2))
+        clips = {s: np.full(int(len(s.text) * 0.1 * RATE), 0.1, np.float32) for s in steps if isinstance(s, Line)}
+        audio, segments = script.assemble(steps, clips)
+        lines = [s for s in steps if isinstance(s, Line)]
+        for n, (line, seg) in enumerate(zip(lines, segments)):
+            voice_start = seg["end"] - len(line.text) * 0.1
+            if line.rest:
+                self.assertEqual(line.lang, "uz")
+                silent = audio[int((segments[n - 1]["end"] + 0.02) * RATE): int((voice_start - 0.02) * RATE)]
+                self.assertFalse(silent.any())
+                self.assertAlmostEqual(voice_start - segments[n - 1]["end"], line.rest, delta=0.03)
+                self.assertLess(seg["start"] - segments[n - 1]["end"], 1.0)
+        rests = {l.text: l.rest for l in lines}
+        self.assertEqual((rests["Yangi soʻz."], rests["Misol."]), (script.WORD_BREAK, script.BREAK))
 
 
 class Checks(unittest.TestCase):

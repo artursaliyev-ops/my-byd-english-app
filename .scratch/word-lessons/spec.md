@@ -19,7 +19,7 @@ From [Build one trial Word lesson and judge it](issues/05-trial-word-lesson.md),
 
 | | per Word lesson (≤ 15 words) | Unit 1 (176 words, 16 lessons) |
 |---|---|---|
-| Audio length | about 1 min a word: 5–15 min | about 2 h 50 min |
+| Audio length | about 1.2 min a word: 6–15 min | about 3 h 30 min |
 | Machine time (voices + assembly) | about 35 s from scratch, under 15 s on rebuild | about 10 min |
 | Writing the text (Claude, in session) | a few minutes | about an hour |
 | Money | none | none |
@@ -67,8 +67,9 @@ From [Write the Word lesson script](issues/02-word-lesson-script.md):
 4. Narrator "Dars tugadi. Barakalla!"
 
 Timing:
-- **Speaking pause**: 1.5 × the length of the English to repeat + 1 s, at least 2.5 s.
-- Every other gap under 1 s (0.6 s between lines, 0.25 s between the Uzbek and English parts of one sentence), so the app finds exactly the planned pauses (`MIN_PAUSE_MS` = 1 s in `SpeakingPauses.kt`). Each pause is followed by the English line the Attempt is compared with.
+- **Speaking pause**: 1.5 × the length of the English to repeat + 2 s, at least 3.5 s (lengthened by 1 s on 2026-12-19, after the owner listened).
+- **Breath** (same date): 2.5 s of silence before each new word and before the review, 1.5 s before each example, each review question and the closing line. In the transcript the breath belongs to the Narrator's line after it, which starts while it is still silent; left as a gap of 1 s or more, the app would take it for a Speaking pause.
+- Every other gap in the transcript under 1 s (0.6 s between lines, 0.25 s between the Uzbek and English parts of one sentence), so the app finds exactly the planned pauses (`MIN_PAUSE_MS` = 1 s in `SpeakingPauses.kt`). Each pause is followed by the English line the Attempt is compared with.
 - 0.5 s of silence at the start.
 
 Voices (from [Find the free English voices worth trying](issues/01-english-voice-options.md) and the trial):
