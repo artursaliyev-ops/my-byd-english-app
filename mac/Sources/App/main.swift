@@ -44,7 +44,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         window.setFrameAutosaveName("main")
 
         buildMenu()
-        NSEvent.addLocalMonitorForEvents(matching: [.keyDown, .scrollWheel]) { [weak self] in self?.handle($0) ?? $0 }
+        // Following the audio pauses after the reader scrolls the transcript by hand.
+        NSEvent.addLocalMonitorForEvents(matching: .scrollWheel) {
+            ManualScroll.last = Date()
+            return $0
+        }
         window.makeKeyAndOrderFront(nil)
         NSApp.activate()
     }
@@ -56,26 +60,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     func applicationWillTerminate(_ notification: Notification) { model.save() }
-
-    /// Returns nil for an event it used up.
-    private func handle(_ event: NSEvent) -> NSEvent? {
-        if event.type == .scrollWheel {
-            ManualScroll.last = Date()
-            return event
-        }
-        guard event.modifierFlags.isDisjoint(with: [.command, .control, .option]) else { return event }
-        switch event.keyCode {
-        case 49: if !event.isARepeat { model.togglePlay() } // Space
-        case 123: model.skip(-PlayerModel.skipMs) // ←
-        case 124: model.skip(PlayerModel.skipMs) // →
-        case 126: model.changeVolume(up: true) // ↑
-        case 125: model.changeVolume(up: false) // ↓
-        case 15: if !event.isARepeat { model.markAb() } // R
-        case 53 where model.screen == .player && !window.styleMask.contains(.fullScreen): model.screen = .lessons // Esc
-        default: return event
-        }
-        return nil
-    }
 
     // MARK: Menu
 
@@ -106,14 +90,20 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             .separator(),
             system("Quit Pimsleur Player", #selector(NSApplication.terminate(_:)), "q"),
         ])
+        // The keyboard shortcuts live here and only here: anything else that also handled these
+        // keys would act a second time, and Space would play and pause again at once.
         menu("Playback", [
             own("Play / Pause", #selector(playPause), 0x20),
             own("Back 5 Seconds", #selector(back), NSLeftArrowFunctionKey),
             own("Forward 5 Seconds", #selector(forward), NSRightArrowFunctionKey),
             own("Repeat a Part (A-B)", #selector(repeatPart), 0x72),
             .separator(),
+            own("Volume Up", #selector(volumeUp), NSUpArrowFunctionKey),
+            own("Volume Down", #selector(volumeDown), NSDownArrowFunctionKey),
+            .separator(),
             own("Previous Lesson", #selector(previous), NSLeftArrowFunctionKey, .command),
             own("Next Lesson", #selector(next), NSRightArrowFunctionKey, .command),
+            own("Show Lessons", #selector(showLessons), 0x1B),
         ])
         menu("Window", [
             system("Close", #selector(NSWindow.performClose(_:)), "w"),
@@ -123,10 +113,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         NSApp.mainMenu = bar
     }
 
-    @objc private func playPause() { model.togglePlay() }
+    /// Holding a key down repeats it; for a toggle that would flicker.
+    private var repeated: Bool { NSApp.currentEvent?.type == .keyDown && NSApp.currentEvent?.isARepeat == true }
+
+    @objc private func playPause() { if !repeated { model.togglePlay() } }
     @objc private func back() { model.skip(-PlayerModel.skipMs) }
     @objc private func forward() { model.skip(PlayerModel.skipMs) }
-    @objc private func repeatPart() { model.markAb() }
+    @objc private func repeatPart() { if !repeated { model.markAb() } }
+    @objc private func volumeUp() { model.changeVolume(up: true) }
+    @objc private func volumeDown() { model.changeVolume(up: false) }
+    @objc private func showLessons() { model.screen = .lessons }
     @objc private func previous() { model.step(-1) }
     @objc private func next() { model.step(1) }
 }
