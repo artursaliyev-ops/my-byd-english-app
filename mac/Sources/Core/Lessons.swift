@@ -75,7 +75,7 @@ struct Library {
     /// Course lesson numbers present in each narrator language.
     private(set) var russian: Set<Int> = []
     private(set) var uzbek: Set<Int> = []
-    /// Newest (highest number) first.
+    /// From the first: Word lesson 1 at the top, as the course lessons run 1-90.
     private(set) var words: [WordLesson] = []
 
     var courseLessons: [Int] { russian.union(uzbek).sorted() }
@@ -93,7 +93,7 @@ struct Library {
                   let file = transcriptFile(.word(n)) else { return nil }
             return WordLesson(number: n, title: file.title ?? String(format: "%02d · Words", n),
                               words: file.words ?? 0, durationMs: Int((file.duration ?? 0) * 1000))
-        }.sorted { $0.number > $1.number }
+        }.sorted { $0.number < $1.number }
     }
 
     /// Uzbek when the Narrator setting asks for it and the file is there, or when it is the only file.
@@ -108,7 +108,7 @@ struct Library {
 
     /// What ⏮ ⏭ and auto-advance move through: Word lessons stay among Word lessons.
     func neighbour(of v: LessonVersion, by step: Int, narrator: Narrator) -> LessonVersion? {
-        let queue = v.words ? words.map(\.number).sorted() : courseLessons
+        let queue = v.words ? words.map(\.number) : courseLessons
         guard let i = queue.firstIndex(of: v.number), queue.indices.contains(i + step) else { return nil }
         return v.words ? .word(queue[i + step]) : version(queue[i + step], narrator: narrator)
     }

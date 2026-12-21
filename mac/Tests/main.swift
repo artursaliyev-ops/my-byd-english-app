@@ -66,7 +66,8 @@ if CommandLine.arguments.count > 1 {
     for n in 1...90 {
         check(lib.transcript(all[2 * n - 2]).count, lib.transcript(all[2 * n - 1]).count, "lines line up in \(n)")
     }
-    check(lib.neighbour(of: .word(lib.words.last!.number), by: -1, narrator: .uzbek), nil, "no Word lesson before the first")
+    check(lib.words.map(\.number), lib.words.map(\.number).sorted(), "Word lessons listed from the first")
+    check(lib.neighbour(of: .word(lib.words.first!.number), by: -1, narrator: .uzbek), nil, "no Word lesson before the first")
     check(lib.neighbour(of: LessonVersion(number: 30, uzbek: true), by: 1, narrator: .russian)?.id, "31", "next crosses levels")
     check(lib.neighbour(of: LessonVersion(number: 90, uzbek: true), by: 1, narrator: .uzbek), nil, "90 is last")
     print("\(all.count) lessons checked")
